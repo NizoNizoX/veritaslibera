@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veritas Libera — Pravda bez cenzúry</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    :root {
+      --bg: #0a0a0f;
+      --fg: #e8e8ec;
+      --accent: #c8ff00;
+      --muted: #6b6b7b;
+      --card-bg: #12121a;
+    }
+    
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      overflow-x: hidden;
+    }
+    
+    .container {
+      max-width: 700px;
+    }
+    
+    .tagline {
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      opacity: 0.9;
+    }
+    
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+    
+    h1 span {
+      color: var(--accent);
+    }
+    
+    .subtext {
+      font-size: 1.15rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+    
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(200, 255, 0, 0.25);
+    }
+    
+    .btn-secondary {
+      background: transparent;
+      color: var(--fg);
+      border: 1px solid #2a2a3a;
+    }
+    
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.5rem;
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 1px solid #1a1a28;
+      width: 100%;
+    }
+    
+    .feature {
+      padding: 1.5rem;
+      background: var(--card-bg);
+      border-radius: 12px;
+      border: 1px solid #1a1a28;
+    }
+    
+    .feature-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+    
+    .feature h3 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--fg);
+    }
+    
+    .feature p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    
+    @media (max-width: 600px) {
+      .actions { flex-direction: column; align-items: center; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="tagline">Veritas Libera · Est. 2026</p>
+    <h1>Karty na stôl.<br><span>Bez kecov.</span></h1>
+    <p class="subtext">
+      Verejný priestor pre overovanie tvrdení. Povedz to. Dokáž to. 
+      Žiadne mazanie. Žiadny ban. Len dôkazy a argumenty.
+    </p>
+    <div class="actions">
+      <a href="#" class="btn btn-primary">Zverejniť tvrdenie</a>
+      <a href="#how" class="btn btn-secondary">Ako to funguje</a>
+    </div>
+    
+    <div class="features" id="how">
+      <div class="feature">
+        <div class="feature-icon">🔓</div>
+        <h3>Sloboda zverejnenia</h3>
+        <p>Ktokoľvek môže zverejniť akékoľvek tvrdenie bez predbežnej cenzúry.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚖️</div>
+        <h3>Právo na obhajobu</h3>
+        <p>Spochybnené tvrdenie dostane verejný priestor na obhajobu s dôkazmi.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>Dôkazový scoring</h3>
+        <p>Verejná oponentúra určí viditeľnosť. Bez kazu, len reputácia.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
