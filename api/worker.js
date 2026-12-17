@@ -1,216 +1,124 @@
-// Veritas Libera - API Worker
-// Stores claims in Workers KV namespace
-// Endpoints: /api/claim, /api/claim/:id, /api/claim/:id/challenge, /api/claim/:id/defend
+// Veritas Libera — Cloudflare Workers KV API
+// CRUD for curated verified facts. MVP password gate via body.password.
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const method = request.method;
 
-    // CORS headers
-    const headers = {
+    const corsHeaders = {
       'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
+      'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
       'Access-Control-Allow-Headers': 'Content-Type',
       'Content-Type': 'application/json',
     };
 
     if (method === 'OPTIONS') {
-      return new Response(null, { headers });
+      return new Response(null, { headers: corsHeaders });
     }
 
-    // API routes
-    if (url.pathname === '/api/claims' && method === 'GET') {
-      return handleGetClaims(env, url);
+    // ── GET /api/facts ──────────────────────────────────────
+    if (url.pathname === '/api/facts' && method === 'GET') {
+      const status = url.searchParams.get('status');
+      const limit  = parseInt(url.searchParams.get('limit') || '100');
+      const offset = parseInt(url.searchParams.get('offset') || '0');
+
+      const list   = await env.FACTS.list({ prefix: 'fact:', limit, offset });
+      const facts  = [];
+      const batch  = env.FACTS.batch();
+
+      for (const key of list.keys) {
+        batch.get(key.name);
+      }
+
+      const results = await batch;
+
+      for (let i = 0; i < results.length; i++) {
+        const result = results[i];
+        if (!result.ok) continue;
+        const f = JSON.parse(result.value);
+        if (!status || f.status === status) {
+          facts.push(f);
+        }
+      }
+
+      return jsonResponse({ facts }, corsHeaders);
     }
 
-    if (url.pathname === '/api/claim/new' && method === 'POST') {
-      return handleCreateClaim(env, request);
+    // ── GET /api/fact/:id ───────────────────────────────────
+    const idMatch = url.pathname.match(/^\/api\/fact\/([^/]+)$/);
+    if (idMatch && method === 'GET') {
+      const id = decodeURIComponent(idMatch[1]);
+      const raw = await env.FACTS.get(`fact:${id}`);
+      if (!raw) return jsonError('Fact not found', 404, corsHeaders);
+      return jsonResponse({ fact: JSON.parse(raw) }, corsHeaders);
     }
 
-    const claimMatch = url.pathname.match(/^\/api\/claim\/([^/]+)$/);
-    if (claimMatch && method === 'GET') {
-      return handleGetClaim(env, claimMatch[1]);
+    // ── POST /api/fact (create) ─────────────────────────────
+    if (url.pathname === '/api/fact' && method === 'POST') {
+      const { password, ...body } = await request.json();
+      if (password !== env.ADMIN_PASSWORD) {
+        return jsonError('Unauthorized', 401, corsHeaders);
+      }
+
+      const id = uid(body.id);
+      const now = new Date().toISOString();
+      const sources = Array.isArray(body.sourceLinks)
+        ? body.sourceLinks
+        : body.sources?.split('\n').filter(Boolean) || [];
+
+      const fact = {
+        id,
+        text: (body.text || '').trim(),
+        category: body.category || 'society',
+        status: body.draft ? 'draft' : 'published',
+        sourceLinks: sources,
+        author: body.author || 'Kurátorský tím VL',
+        createdAt: now,
+        updatedAt: now,
+        featured: Boolean(body.featured),
+        views: 0,
+      };
+
+      await env.FACTS.put(`fact:${id}`, JSON.stringify(fact));
+      return jsonResponse({ success: true, fact }, corsHeaders, 201);
     }
 
-    const challengeMatch = url.pathname.match(/^\/api\/claim\/([^/]+)\/challenge$/);
-    if (challengeMatch && method === 'POST') {
-      return handleChallenge(env, challengeMatch[1], request);
+    // ── DELETE /api/fact/:id ────────────────────────────────
+    if (idMatch && method === 'DELETE') {
+      const { password } = await request.json();
+      if (password !== env.ADMIN_PASSWORD) {
+        return jsonError('Unauthorized', 401, corsHeaders);
+      }
+      const id = decodeURIComponent(idMatch[1]);
+      try { await env.FACTS.delete(`fact:${id}`); } catch (_) {}
+      return jsonResponse({ deleted: id }, corsHeaders);
     }
 
-    const defendMatch = url.pathname.match(/^\/api\/claim\/([^/]+)\/defend$/);
-    if (defendMatch && method === 'POST') {
-      return handleDefend(env, defendMatch[1], request);
-    }
-
-    return new Response(JSON.stringify({ error: 'Not found' }), {
-      status: 404,
-      headers,
-    });
+    // ── Not found ───────────────────────────────────────────
+    return jsonResponse({ error: 'Not found' }, corsHeaders, 404);
   },
 };
 
-async function handleGetClaims(env, url) {
-  const status = url.searchParams.get('status') || 'active';
-  const limit = parseInt(url.searchParams.get('limit') || '20');
-  const offset = parseInt(url.searchParams.get('offset') || '0');
+// ── Helpers ───────────────────────────────────────────────────
 
-  const claims = await env.CLAIMS.list({ prefix: 'claim:', limit, offset });
-  const claimsList = [];
-
-  for (const key of claims.keys) {
-    const data = await env.CLAIMS.get(key);
-    if (data) {
-      const claim = JSON.parse(data);
-      if (status === 'active' || claim.status === status) {
-        claimsList.push(claim);
-      }
-    }
-  }
-
-  // Sort by score descending
-  claimsList.sort((a, b) => b.score - a.score);
-
-  return new Response(JSON.stringify({ claims: claimsList, total: claimsList.length }), {
-    headers: { 'Content-Type': 'application/json' },
+function jsonBody(obj, headers, status = 200) {
+  return new Response(JSON.stringify(obj), {
+    headers: { ...headers, 'Content-Type': 'application/json' },
+    status,
   });
 }
 
-async function handleCreateClaim(env, request) {
-  const body = await request.json();
-  const { text, category, sourceLinks } = body;
-
-  if (!text || text.length < 10) {
-    return new Response(JSON.stringify({ error: 'Claim must be at least 10 characters' }), {
-      status: 400,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const id = `claim-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  const now = new Date().toISOString();
-
-  const claim = {
-    id,
-    author: `anon-${Math.random().toString(36).substr(2, 8)}`,
-    text: text.trim(),
-    category: category || 'claim', // 'claim' or 'opinion'
-    status: 'active',
-    score: 100,
-    createdAt: now,
-    updatedAt: now,
-    challenges: [],
-    defenses: [],
-    sourceLinks: sourceLinks || [],
-  };
-
-  await env.CLAIMS.put(`claim:${id}`, JSON.stringify(claim));
-
-  return new Response(JSON.stringify({ claim, success: true }), {
-    status: 201,
-    headers: { 'Content-Type': 'application/json' },
-  });
+function jsonError(msg, status, headers) {
+  return jsonBody({ error: msg }, headers, status);
 }
 
-async function handleGetClaim(env, id) {
-  const data = await env.CLAIMS.get(`claim:${id}`);
-  if (!data) {
-    return new Response(JSON.stringify({ error: 'Claim not found' }), {
-      status: 404,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const claim = JSON.parse(data);
-  return new Response(JSON.stringify({ claim }), {
-    headers: { 'Content-Type': 'application/json' },
-  });
+function jsonResponse(data, headers, status = 200) {
+  return jsonBody(data, headers, status);
 }
 
-async function handleChallenge(env, id, request) {
-  const body = await request.json();
-  const { reasoning, evidence, sourceLinks } = body;
-
-  if (!reasoning || reasoning.length < 5) {
-    return new Response(JSON.stringify({ error: 'Challenge reasoning must be at least 5 characters' }), {
-      status: 400,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const data = await env.CLAIMS.get(`claim:${id}`);
-  if (!data) {
-    return new Response(JSON.stringify({ error: 'Claim not found' }), {
-      status: 404,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const claim = JSON.parse(data);
-  const now = new Date().toISOString();
-
-  const challenge = {
-    id: `challenge-${Date.now()}`,
-    challenger: `anon-${Math.random().toString(36).substr(2, 8)}`,
-    reasoning: reasoning.trim(),
-    evidence: evidence || '',
-    sourceLinks: sourceLinks || [],
-    createdAt: now,
-  };
-
-  claim.challenges.push(challenge);
-  claim.status = 'challenged';
-  claim.score = Math.max(0, claim.score - 15);
-  claim.updatedAt = now;
-
-  await env.CLAIMS.put(`claim:${id}`, JSON.stringify(claim));
-
-  return new Response(JSON.stringify({ challenge, claim, success: true }), {
-    status: 200,
-    headers: { 'Content-Type': 'application/json' },
-  });
-}
-
-async function handleDefend(env, id, request) {
-  const body = await request.json();
-  const { defense, evidence, sourceLinks } = body;
-
-  if (!defense || defense.length < 10) {
-    return new Response(JSON.stringify({ error: 'Defense must be at least 10 characters' }), {
-      status: 400,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const data = await env.CLAIMS.get(`claim:${id}`);
-  if (!data) {
-    return new Response(JSON.stringify({ error: 'Claim not found' }), {
-      status: 404,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
-
-  const claim = JSON.parse(data);
-  const now = new Date().toISOString();
-
-  const defenseRecord = {
-    id: `defense-${Date.now()}`,
-    author: claim.author,
-    text: defense.trim(),
-    evidence: evidence || '',
-    sourceLinks: sourceLinks || [],
-    createdAt: now,
-  };
-
-  claim.defenses.push(defenseRecord);
-  claim.status = 'defending';
-  claim.score = Math.min(100, claim.score + 10);
-  claim.updatedAt = now;
-
-  await env.CLAIMS.put(`claim:${id}`, JSON.stringify(claim));
-
-  return new Response(JSON.stringify({ defense: defenseRecord, claim, success: true }), {
-    status: 200,
-    headers: { 'Content-Type': 'application/json' },
-  });
+function uid(preferred) {
+  if (preferred) return preferred;
+  try { return crypto.randomUUID(); } catch (_) {}
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 9);
 }

@@ -3,24 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Veritas Libera · Karty na stôl. Bez kecov.</title>
-  <meta name="description" content="Verejný priestor pre overovanie tvrdení. Povedz to. Dokáž to. Žiadne mazanie. Žiadny ban. Len dôkazy a argumenty.">
+  <title>Veritas Libera — Overené fakty. Dnes.</title>
+  <meta name="description" content="Verejný priestor pre overené fakty s pozitívnym obsahom. Kurátorské výbery úspešných príbehov, vedeckých objavov a riešení globálnych problémov.">
+  <meta name="theme-color" content="#0e1a10">
+  <meta property="og:title" content="Veritas Libera — Overené fakty. Dnes.">
+  <meta property="og:description" content="Kurátorský výber overených kladných faktov so zdrojmi. Denný prehľad toho najlepšieho zo sveta.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://veritaslibera.eu">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <nav class="nav">
-    <a href="#/" class="nav-logo">Veritas Libera</a>
-    <div class="nav-links">
-      <a href="#/claim/new">Zverejniť tvrdenie</a>
-      <a href="#/how">Ako to funguje</a>
-      <a href="#/claims">Tvrdenia</a>
+  <nav class="nav" id="main-nav">
+    <a href="#/" class="nav-logo" aria-label="Veritas Libera domov">
+      <span class="nav-logo-mark">VL</span>
+      <span class="nav-logo-text">Veritas Libera</span>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="#/feed" class="nav-link" data-route="/feed">Prehľad</a>
+      <a href="#/about" class="nav-link" data-route="/about">O projekte</a>
+      <a href="#/admin" class="nav-link nav-admin" data-route="/admin">Admin</a>
     </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 
   <div id="app"></div>
 
   <footer class="footer">
-    <p>Veritas Libera · Est. 2026 · <a href="#/privacy">Privacy</a> · <a href="#/terms">Podmienky</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo-mark">VL</span>
+        <p>Overené fakty. Dnes.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#/feed">Denný prehľad</a>
+        <a href="#/about">O projekte</a>
+        <a href="mailto:info@veritaslibera.eu">Kontakt</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Veritas Libera &middot; Verejný priestor pre overené fakty</p>
+    </div>
   </footer>
 
   <script src="/app.js"></script>

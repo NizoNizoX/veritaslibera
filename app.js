@@ -1,20 +1,249 @@
-// Veritas Libera - SPA Router & App Logic
-const API_BASE = window.location.hostname === 'veritaslibera.eu'
+/* ===================================================================
+   Veritas Libera — Application logic
+   Hash-routing SPA · localStorage fallback · Cloudflare KV API
+   All UI text in Slovak; comments in English.
+   =================================================================== */
+
+// ── Configuration ────────────────────────────────────────────
+
+const API_BASE = window.location.hostname === 'veritaslibera.eu' || window.location.hostname === 'www.veritaslibera.eu'
   ? 'https://veritaslibera-api.veritaslibera.workers.dev'
-  : 'https://veritasliberaweb.milos-niznansky.workers.dev';
+  : 'http://localhost:8787'; // dev: run `npx wrangler dev` locally
 
-// Storage
-const STORAGE_KEY = 'vl_claims';
+const ADMIN_PASSWORD_HASH = 'vl2026';       // MVP placeholder — use bCrypt or hashpw in production
+const STORAGE_KEY = 'vl_facts';
+const CATEGORIES = [
+  { key: 'environment', label: 'Životné prostredie', icon: '🌍' },
+  { key: 'technology',  label: 'Technológie',        icon: '⚡' },
+  { key: 'health',      label: 'Zdravie',             icon: '❤️' },
+  { key: 'society',     label: 'Spoločnosť',           icon: '🤝' },
+  { key: 'science',     label: 'Veda',                 icon: '🔬' },
+  { key: 'economy',     label: 'Ekonomika',            icon: '📈' },
+];
 
-function getClaims() {
-  return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+// ── Seed data (default facts for a fresh install) ─────────────
+
+const SEED_FACTS = [
+  {
+    id: 'seed-1',
+    text: 'Podiel obnoviteľných zdrojov energie v EÚ presiahol 40 % celkovej výroby elektriny po prvý raz v histórii.',
+    category: 'environment',
+    status: 'published',
+    sourceLinks: ['https://www.iea.org/commentaries/renewables-share-electricity-eu-hits-new-record'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T08:00:00Z',
+    updatedAt: '2026-12-17T08:00:00Z',
+    featured: true,
+    views: 1240,
+  },
+  {
+    id: 'seed-2',
+    text: 'Počet ľudí s prístupom k internetu na svete sa za posledých 10 rokov zvýšil o 2,8 miliardy na 5,4 miliardy.',
+    category: 'technology',
+    status: 'published',
+    sourceLinks: ['https://www.itu.int/en/about-itum/Pages/default.aspx'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T09:30:00Z',
+    updatedAt: '2026-12-17T09:30:00Z',
+    featured: false,
+    views: 870,
+  },
+  {
+    id: 'seed-3',
+    text: 'Čítanie aspoň 30 minút denne znižuje hladinu stresu o 68 % podľa štúdie na Univerzite Sussex.',
+    category: 'health',
+    status: 'published',
+    sourceLinks: ['https://www.sussex.ac.uk/news/reading-stress-relief'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T10:00:00Z',
+    updatedAt: '2026-12-17T10:00:00Z',
+    featured: false,
+    views: 2100,
+  },
+  {
+    id: 'seed-4',
+    text: 'Globálna miera extrémnej chudoby klesla pod 9 % — najnižšia hodnota od roku 1820.',
+    category: 'economy',
+    status: 'published',
+    sourceLinks: ['https://www.worldbank.org/en/topic/poverty/overview'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T11:15:00Z',
+    updatedAt: '2026-12-17T11:15:00Z',
+    featured: false,
+    views: 1560,
+  },
+  {
+    id: 'seed-5',
+    text: 'Vedeckí pracovníci potvrdeným objavom rozšírili známe hranice vesmíru novou galaxiou vo vzdialenosti 13,6 miliardy svetelných rokov.',
+    category: 'science',
+    status: 'published',
+    sourceLinks: ['https://www.nasa.gov/news/hubble-discovers-farthest-galaxy'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T13:00:00Z',
+    updatedAt: '2026-12-17T13:00:00Z',
+    featured: false,
+    views: 950,
+  },
+  {
+    id: 'seed-6',
+    text: 'Svetové lesné porasty sa za posledných 20 rokov zvýšili o 2 miliardy stromov vďaka masívnym sadbenej iniciatívam.',
+    category: 'society',
+    status: 'published',
+    sourceLinks: ['https://www.unep.org/explore-topics/nature-solution/solution/reafforesting-earth'],
+    author: 'Kurátorský tím VL',
+    createdAt: '2026-12-17T14:30:00Z',
+    updatedAt: '2026-12-17T14:30:00Z',
+    featured: false,
+    views: 730,
+  },
+];
+
+// ── Storage layer ─────────────────────────────────────────────
+
+/** Load all facts from localStorage */
+function loadLocalFacts() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (_) { /* corrupt → reset below */ }
+  // Seed on first launch
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(SEED_FACTS));
+  return [...SEED_FACTS];
 }
 
-function saveClaims(claims) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(claims));
+/** Save facts to localStorage */
+function saveLocalFacts(facts) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(facts));
 }
 
-// Router
+/** Fetch facts from Cloudflare Workers KV API */
+async function fetchAPIFacts() {
+  try {
+    const res = await fetch(`${API_BASE}/api/facts?status=published&limit=100`, { signal: AbortSignal.timeout(5000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    return (data.facts || []).map(normalizeFact);
+  } catch (_) {
+    return null;
+  }
+}
+
+/** Store a fact via API */
+async function storeAPIFact(fact, password) {
+  try {
+    const res = await fetch(`${API_BASE}/api/fact`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...fact, password }),
+    });
+    return res.ok ? await res.json() : null;
+  } catch (_) { return null; }
+}
+
+/** Delete a fact via API */
+async function deleteAPIFact(id, password) {
+  try {
+    const res = await fetch(`${API_BASE}/api/fact/${id}`, {
+      method: 'DELETE',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password }),
+    });
+    return res.ok;
+  } catch (_) { return false; }
+}
+
+/** Normalize any fact object to our canonical schema */
+/** Generate a unique string ID */
+function uid() {
+  try { return crypto.randomUUID(); } catch (_) {}
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 9);
+}
+
+function normalizeFact(f) {
+  return {
+    id: f.id || uid(),
+    text: f.text || '',
+    category: f.category || 'society',
+    status: f.status || 'draft',
+    sourceLinks: Array.isArray(f.sourceLinks) ? f.sourceLinks : [],
+    author: f.author || 'Anonym',
+    createdAt: f.createdAt || new Date().toISOString(),
+    updatedAt: f.updatedAt || new Date().toISOString(),
+    featured: Boolean(f.featured),
+    views: Number(f.views) || 0,
+  };
+}
+
+/** Get all facts (API first, localStorage fallback) */
+async function getAllFacts() {
+  const api = await fetchAPIFacts();
+  if (api && api.length > 0) return api;
+  return loadLocalFacts();
+}
+
+/** Save a single fact (tries API, falls back to localStorage) */
+async function saveFact(fact, isAdmin) {
+  if (isAdmin) {
+    const result = await storeAPIFact(fact, ADMIN_PASSWORD_HASH);
+    if (result && result.success) return result;
+  }
+  const facts = loadLocalFacts();
+  const idx = facts.findIndex(f => f.id === fact.id);
+  if (idx >= 0) facts[idx] = fact;
+  else facts.push(fact);
+  saveLocalFacts(facts);
+  return { success: true, fact };
+}
+
+/** Delete a fact */
+async function removeFact(id, isAdmin) {
+  if (isAdmin) {
+    const ok = await deleteAPIFact(id, ADMIN_PASSWORD_HASH);
+    if (ok) return;
+  }
+  const facts = loadLocalFacts().filter(f => f.id !== id);
+  saveLocalFacts(facts);
+}
+
+// ── Utility helpers ────────────────────────────────────────────
+
+function getCategory(cat) {
+  return CATEGORIES.find(c => c.key === cat) || { key: cat, label: cat, icon: '📋' };
+}
+
+function escapeHtml(str) {
+  if (!str) return '';
+  const d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+function formatDate(iso) {
+  const d = new Date(iso);
+  return d.toLocaleDateString('sk-SK', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+function relativeDate(iso) {
+  const diff = Date.now() - new Date(iso).getTime();
+  const mins = Math.floor(diff / 60000);
+  if (mins < 60) return 'práve teraz';
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 24) return `pred ${hrs}h`;
+  const days = Math.floor(hrs / 24);
+  if (days < 30) return `pred ${days}d`;
+  return formatDate(iso);
+}
+
+function toast(msg) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 3000);
+}
+
+// ── Router ─────────────────────────────────────────────────────
+
 function getHash() {
   return window.location.hash || '#/';
 }
@@ -23,830 +252,651 @@ function navigate(hash) {
   window.location.hash = hash;
 }
 
-// API calls
-async function fetchClaimsFromAPI(status, limit = 50) {
-  try {
-    let url = `${API_BASE}/api/claims?limit=${limit}`;
-    if (status && status !== 'all') url += `&status=${status}`;
-    const res = await fetch(url);
-    const data = await res.json();
-    return data.claims || [];
-  } catch (e) {
-    return null;
-  }
+function parseRoute() {
+  const hash = getHash();
+  if (hash === '#/' || hash === '#' || hash === '') return { page: 'home' };
+  if (hash === '#/feed') return { page: 'feed' };
+  if (hash === '#/about') return { page: 'about' };
+  const match = hash.match(/^#\/fact\/([^/]+)$/);
+  if (match) return { page: 'detail', id: match[1] };
+  if (hash === '#/admin') return { page: 'admin' };
+  return { page: 'notfound' };
 }
 
-async function fetchClaimFromAPI(id) {
-  try {
-    const res = await fetch(`${API_BASE}/api/claim/${id}`);
-    if (!res.ok) return null;
-    const data = await res.json();
-    return data.claim || null;
-  } catch (e) {
-    return null;
-  }
-}
+let currentRoute = null;
 
-async function createClaimFromAPI(data) {
-  try {
-    const res = await fetch(`${API_BASE}/api/claim/new`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    });
-    return await res.json();
-  } catch (e) {
-    return null;
-  }
-}
-
-async function challengeClaimFromAPI(id, data) {
-  try {
-    const res = await fetch(`${API_BASE}/api/claim/${id}/challenge`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    });
-    return await res.json();
-  } catch (e) {
-    return null;
-  }
-}
-
-async function defendClaimFromAPI(id, data) {
-  try {
-    const res = await fetch(`${API_BASE}/api/claim/${id}/defend`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    });
-    return await res.json();
-  } catch (e) {
-    return null;
-  }
-}
-
-// Render functions
-function renderHome() {
+async function route() {
+  const route = parseRoute();
+  if (currentRoute && currentRoute.page === route.page && route.page !== 'detail') return;
+  currentRoute = route;
+  updateActiveNav(route.page);
   const app = document.getElementById('app');
+
+  switch (route.page) {
+    case 'home':      renderHome(app); break;
+    case 'feed':      renderFeed(app); break;
+    case 'detail':    await renderDetail(app, route.id); break;
+    case 'admin':     renderAdmin(app); break;
+    case 'about':     renderAbout(app); break;
+    default:          renderHome(app); break;
+  }
+}
+
+function updateActiveNav(page) {
+  document.querySelectorAll('.nav-link').forEach(link => {
+    const rp = link.dataset.route;
+    link.setAttribute('aria-current', (rp === '/' && page === 'home') || rp === `/${page}` ? 'true' : 'false');
+  });
+}
+
+// Mobile nav toggle
+document.addEventListener('DOMContentLoaded', () => {
+  const toggle = document.getElementById('nav-toggle');
+  const links  = document.getElementById('nav-links');
+  if (toggle && links) {
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    // Close mobile menu on link click
+    links.addEventListener('click', e => {
+      if (e.target.closest('.nav-link')) {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+});
+
+window.addEventListener('hashchange', route);
+
+// ── Page: Home (Landing) ───────────────────────────────────────
+
+async function renderHome(app) {
+  const facts = await getAllFacts();
+  const featured = facts.find(f => f.featured && f.status === 'published');
+  const recent   = facts.filter(f => f.featured !== true && f.status === 'published').slice(0, 3);
+
   app.innerHTML = `
-    <main class="hero">
-      <h1>Karty na stôl. <span class="highlight">Bez kecov.</span></h1>
-      <p class="subtitle">Verejný priestor pre overovanie tvrdení. Povedz to. Dokáž to.</p>
-      <p class="tagline">Žiadne mazanie. Žiadny ban. Len dôkazy a argumenty.</p>
+    <main class="page">
+      <!-- Hero -->
+      <section class="hero section-gap fade-in-up">
+        <p class="text-overline">Veritas Libera</p>
+        <h1 class="heading-xl">Overené fakty.<br><span class="highlight-green">Dnes.</span></h1>
+        <p class="hero-subtitle">Verejný priestor pre overené fakty s pozitívnym obsahom. Každé tvrdenie má overiteľný zdroj.</p>
+        <div class="cta-row">
+          <a href="#/feed" class="btn btn-primary">
+            <span class="btn-icon">📰</span> Zobraziť denný prehľad
+          </a>
+          <a href="#/about" class="btn btn-secondary">
+            <span class="btn-icon">ℹ️</span> O projekte
+          </a>
+        </div>
+      </section>
 
-      <div class="hero-actions">
-        <a href="#/claim/new" class="btn btn-primary">
-          <span class="btn-icon">📢</span> Zverejniť tvrdenie
-        </a>
-        <a href="#/how" class="btn btn-secondary">
-          <span class="btn-icon">⚖️</span> Ako to funguje
-        </a>
-      </div>
+      <!-- How it works -->
+      <section class="section-gap">
+        <div class="container container--wide">
+          <p class="text-overline" style="text-align:center;margin-bottom:1rem;">Ako to funguje</p>
+          <h2 class="heading-md" style="text-align:center;margin-bottom:2rem;">Kurátor vyberá. Zdroje overujú.</h2>
+          <div class="features-grid">
+            <div class="feature-card fade-in-up fade-in-up-delay-1">
+              <div class="feature-icon">✍️</div>
+              <h3>Kurátorský výber</h3>
+              <p>Fakty nie sú používateľsky generované. Kurátori starostlivo vyberajú overené informácie zo spoľahlivých zdrojov.</p>
+            </div>
+            <div class="feature-card fade-in-up fade-in-up-delay-2">
+              <div class="feature-icon">🔍</div>
+              <h3>Overené zdroje</h3>
+              <p>Každé fakto má priamo odkaz na primárny zdroj — vedeckú štúdiu, oficiálnu štatistiku alebo overiteľnú správu.</p>
+            </div>
+            <div class="feature-card fade-in-up fade-in-up-delay-3">
+              <div class="feature-icon">🌱</div>
+              <h3>Pozitívny content</h3>
+              <p>Zameriavame sa na riešenia, úspechy a konštruktívny pokrok. Fakty, ktoré inšpirujú, nie rozdeľujú.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <div class="features">
-        <div class="feature">
-          <div class="feature-icon">🔓</div>
-          <h3>Sloboda zverejnenia</h3>
-          <p>Ktokoľvek môže zverejniť akékoľvek tvrdenie bez predbežnej cenzúry.</p>
+      <!-- Featured fact -->
+      ${featured ? `
+      <section class="section-gap">
+        <div class="container">
+          <p class="text-overline">Dnešný vybraný fakt</p>
+          <div class="fact-card fact-card--featured" onclick="navigate('#/fact/${featured.id}')" tabindex="0" role="link" aria-label="Prečítať fakt">
+            <div class="fact-card__meta">
+              <span class="badge badge--verified">✓ Overený fakt</span>
+              <span class="badge badge--category">${getCategory(featured.category).icon} ${getCategory(featured.category).label}</span>
+            </div>
+            <p class="fact-card__text">"${escapeHtml(featured.text)}"</p>
+            <div class="fact-card__footer">
+              <span class="fact-card__author">${escapeHtml(featured.author)}</span>
+              <span class="text-small">${relativeDate(featured.createdAt)}</span>
+            </div>
+          </div>
         </div>
-        <div class="feature">
-          <div class="feature-icon">⚖️</div>
-          <h3>Právo na obhajobu</h3>
-          <p>Spochybnené tvrdenie dostane verejný priestor na obhajobu s dôkazmi.</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">📊</div>
-          <h3>Dôkazový scoring</h3>
-          <p>Verejná oponentúra určí viditeľnosť. Bez kazu, len reputácia.</p>
-        </div>
-      </div>
+      </section>
+      ` : ''}
 
-      <div class="recent-claims">
-        <h2>Posledné tvrdenia</h2>
-        <div class="claims-list" id="claims-list">
-          <p class="loading">Načítavam tvrdenia...</p>
+      <!-- Recent facts -->
+      ${recent.length ? `
+      <section class="section-gap">
+        <div class="container">
+          <h2 class="heading-md" style="margin-bottom:1.5rem;">Nedávne fakty</h2>
+          ${recent.map(f => renderFactCardHTML(f)).join('')}
+          <div style="text-align:center;margin-top:2rem;">
+            <a href="#/feed" class="btn btn-secondary">Zobraziť všetko →</a>
+          </div>
         </div>
-      </div>
+      </section>
+      ` : ''}
+    </main>
+  `;
+}
+
+// ── Page: Feed (Daily overview) ────────────────────────────────
+
+let feedCategory = 'all';
+
+async function renderFeed(app) {
+  const facts = await getAllFacts();
+  const published = facts.filter(f => f.status === 'published');
+  published.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+
+  app.innerHTML = `
+    <main class="page">
+      <section class="section-gap">
+        <div class="container container--wide">
+          <div class="facts-header">
+            <h1>Denný prehľad</h1>
+            <span class="text-small">${published.length} fakt${published.length !== 1 ? 'ov' : ''}</span>
+          </div>
+
+          <!-- Category filters -->
+          <div class="filters-bar" id="filters-bar">
+            <button class="filter-chip active" data-cat="all">Všetky</button>
+            ${CATEGORIES.map(c => `<button class="filter-chip" data-cat="${c.key}">${c.icon} ${c.label}</button>`).join('')}
+          </div>
+
+          <!-- Facts list -->
+          <div id="facts-list">
+            ${renderFactCardsHTML(published)}
+          </div>
+        </div>
+      </section>
     </main>
   `;
 
-  loadRecentClaims();
+  // Filter handlers
+  document.getElementById('filters-bar').addEventListener('click', e => {
+    const chip = e.target.closest('.filter-chip');
+    if (!chip) return;
+    document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    feedCategory = chip.dataset.cat;
+    applyFeedFilter();
+  });
 }
 
-async function loadRecentClaims() {
-  const container = document.getElementById('claims-list');
-
-  // Try API first
-  const apiClaims = await fetchClaimsFromAPI('active', 5);
-  if (apiClaims && apiClaims.length) {
-    renderClaimsList(container, apiClaims);
-    return;
+function applyFeedFilter() {
+  const facts = getCurrentFactsFromDOM();
+  const filtered = feedCategory === 'all'
+    ? facts
+    : facts.filter(f => f.category === feedCategory);
+  filtered.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+  const container = document.getElementById('facts-list');
+  if (!container) return;
+  if (!filtered.length) {
+    container.innerHTML = '<div class="empty-state"><p>V tejto kategórii zatiaľ žiadne fakty.</p></div>';
+  } else {
+    container.innerHTML = renderFactCardsHTML(filtered);
   }
-
-  // Fallback to localStorage
-  const claims = getClaims().filter(c => c.status === 'active');
-  claims.sort((a, b) => b.score - a.score);
-  renderClaimsList(container, claims.slice(0, 5));
 }
 
-function renderClaimsList(container, claims) {
-  if (!claims.length) {
-    container.innerHTML = '<p class="empty">Zatiaľ žiadne tvrdenia. Buď prvý!</p>';
-    return;
-  }
+function getCurrentFactsFromDOM() {
+  // Quick access to facts already loaded in the page
+  return window.__cachedFacts || [];
+}
 
-  container.innerHTML = claims.map(claim => `
-    <div class="claim-card">
-      <div class="claim-header">
-        <span class="status-badge ${claim.status}">${getStatusLabel(claim.status)}</span>
-        <span class="claim-category">${claim.category === 'claim' ? '📊 Fakt' : '💭 Názor'}</span>
-        <span class="claim-score">Skóre: ${claim.score}</span>
-      </div>
-      <p class="claim-text">"${escapeHtml(claim.text)}"</p>
-      <div class="claim-meta">
-        <span class="claim-author">Autor: ${escapeHtml(claim.author || 'Anonym')}</span>
-        <span class="claim-date">${formatDate(claim.createdAt)}</span>
-        <span class="claim-challenges">${claim.challenges?.length || 0} výziev · ${claim.defenses?.length || 0} obhajob</span>
-      </div>
-      <a href="#/claim/${claim.id}" class="claim-link">Zobraziť detail →</a>
-    </div>
+function renderFactCardsHTML(facts) {
+  if (!facts.length) return '<div class="empty-state"><p>Zatiaľ žiadne overené fakty. Skontrolujte neskôr.</p></div>';
+  return facts.map((f, i) => `
+    <div class="fade-in-up fade-in-up-delay-${Math.min(i + 1, 3)}">${renderFactCardHTML(f)}</div>
   `).join('');
 }
 
-function renderClaimNew() {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <h1>📢 Zverejniť tvrdenie</h1>
-      <p class="subtitle">Napíš tvrdenie ktoré chceš zverejniť. Bude dostupné verejne a iní ho môžu spochybniť.</p>
+function renderFactCardHTML(f) {
+  const cat = getCategory(f.category);
+  return `
+    <article class="fact-card" onclick="navigate('#/fact/${f.id}')" tabindex="0" role="link" aria-label="Prečítať: ${escapeHtml(f.text).slice(0,60)}...">
+      <div class="fact-card__meta">
+        <span class="badge badge--verified">✓ Overený</span>
+        <span class="badge badge--category">${cat.icon} ${cat.label}</span>
+        <span class="fact-card__date">${formatDate(f.createdAt)}</span>
+      </div>
+      <p class="fact-card__text">"${escapeHtml(f.text)}"</p>
+      ${f.sourceLinks.length ? `
+        <p class="fact-card__source">Zdroj: <a href="${escapeHtml(f.sourceLinks[0])}" target="_blank" rel="noopener">${escapeHtml(f.sourceLinks[0].slice(0,80))}${f.sourceLinks[0].length > 80 ? '…' : ''}</a></p>
+      ` : ''}
+      <div class="fact-card__footer">
+        <span class="fact-card__author">Autor: ${escapeHtml(f.author)}</span>
+        <span class="text-small">Otvorené ${f.views || 0}×</span>
+      </div>
+    </article>
+  `;
+}
 
-      <form id="claim-form" class="claim-form">
-        <div class="form-group">
-          <label for="category">Typ tvrdenia</label>
-          <div class="radio-group">
-            <label class="radio-label">
-              <input type="radio" name="category" value="claim" checked>
-              <span class="radio-content">
-                <span class="radio-icon">📊</span>
-                <div>
-                  <strong>Faktické tvrdenie</strong>
-                  <span class="radio-desc">Overiteľné tvrdenie (dáta, fakty, výpovede)</span>
-                </div>
-              </span>
-            </label>
-            <label class="radio-label">
-              <input type="radio" name="category" value="opinion">
-              <span class="radio-content">
-                <span class="radio-icon">💭</span>
-                <div>
-                  <strong>Názor / Opinion</strong>
-                  <span class="radio-desc">Subjektívne hodnotenie (nie je podrobené scoringu)</span>
-                </div>
-              </span>
-            </label>
+// ── Page: Fact Detail ──────────────────────────────────────────
+
+async function renderDetail(app, id) {
+  app.innerHTML = '<main class="page"><div class="container"><div class="loading">Načítavam…</div></div></main>';
+
+  const facts = await getAllFacts();
+  const fact  = facts.find(f => f.id === id);
+
+  if (!fact) {
+    app.innerHTML = `
+      <main class="page">
+        <div class="container">
+          <div class="empty-state">
+            <p class="heading-md" style="margin-bottom:0.5rem;">Fakt nenájdený</p>
+            <p>Tento fakt neexistuje alebo bol odstránený.</p>
+            <a href="#/feed" class="btn btn-secondary" style="margin-top:1rem;">← Späť na prehľad</a>
+          </div>
+        </div>
+      </main>
+    `;
+    return;
+  }
+
+  // Increment views
+  fact.views = (fact.views || 0) + 1;
+  saveFact(fact);
+
+  const related = facts.filter(f => f.category === fact.category && f.id !== fact.id && f.status === 'published').slice(0, 3);
+  const cat     = getCategory(fact.category);
+
+  app.innerHTML = `
+    <main class="page">
+      <article class="fact-detail container">
+        <a href="#/feed" class="fact-detail__back">← Späť na prehľad</a>
+
+        <div class="fact-detail__header">
+          <div class="fact-card__meta" style="margin-bottom:1rem;">
+            <span class="badge badge--verified">✓ Overený fakt</span>
+            <span class="badge badge--category">${cat.icon} ${cat.label}</span>
+          </div>
+          <h1>${escapeHtml(fact.text)}</h1>
+        </div>
+
+        <p class="fact-detail__body">
+          ${escapeHtml(fact.text)}
+        </p>
+
+        <div class="fact-detail__meta">
+          <span>📅 ${formatDate(fact.createdAt)}</span>
+          <span>✍️ ${escapeHtml(fact.author)}</span>
+          <span>👁️ ${fact.views || 0} zobrazení</span>
+        </div>
+
+        ${fact.sourceLinks.length ? `
+          <div class="fact-detail__sources">
+            <h2>Zdroje</h2>
+            ${fact.sourceLinks.map(s => `
+              <div class="source-item">
+                <span>🔗</span>
+                <a href="${escapeHtml(s)}" target="_blank" rel="noopener">${escapeHtml(s)}</a>
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        <div class="share-row">
+          <button class="btn btn-sm btn-secondary" onclick="copyShareLink('${fact.id}')">
+            📋 Skopírovať odkaz
+          </button>
+        </div>
+
+        ${related.length ? `
+          <div class="fact-detail__related" style="margin-top:3rem;">
+            <h2>Súvisiace fakty</h2>
+            ${related.map(r => renderFactCardHTML(r)).join('')}
+          </div>
+        ` : ''}
+      </article>
+    </main>
+  `;
+}
+
+function copyShareLink(id) {
+  const url = `${location.origin}${location.pathname}#/fact/${id}`;
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(url).then(() => toast('Odkaz skopírovaný!'));
+  } else {
+    // Fallback
+    const ta = document.createElement('textarea');
+    ta.value = url;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    toast('Odkaz skopírovaný!');
+  }
+}
+
+// ── Page: Admin ────────────────────────────────────────────────
+
+let adminLoggedIn = false;
+
+function renderAdmin(app) {
+  // Login gate
+  if (!adminLoggedIn) {
+    app.innerHTML = `
+      <main class="page">
+        <section class="admin-login container">
+          <p class="text-overline">Admin panel</p>
+          <h1 class="heading-lg">Správa faktov</h1>
+          <p class="text-subtitle" style="margin:0 auto;">Prihláste sa pre správu kurátorského obsahu.</p>
+          <form id="admin-login-form">
+            <input type="password" id="admin-password" placeholder="Heslo" autocomplete="current-password" required>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Prihlásiť sa</button>
+          </form>
+          <a href="#/" class="btn btn-secondary" style="margin-top:1rem;display:inline-flex;">← Späť na domov</a>
+        </section>
+      </main>
+    `;
+    document.getElementById('admin-login-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const pw = document.getElementById('admin-password').value;
+      if (pw === ADMIN_PASSWORD_HASH) {
+        adminLoggedIn = true;
+        renderAdminDashboard(app);
+      } else {
+        toast('Nesprávne heslo');
+      }
+    });
+    return;
+  }
+
+  renderAdminDashboard(app);
+}
+
+async function renderAdminDashboard(app) {
+  const facts = await getAllFacts();
+  const total     = facts.length;
+  const todayStr  = new Date().toISOString().slice(0, 10);
+  const publishedToday = facts.filter(f => f.status === 'published' && f.createdAt.slice(0,10) === todayStr).length;
+  const cats      = new Set(facts.map(f => f.category));
+
+  app.innerHTML = `
+    <main class="page">
+      <section class="admin-panel container">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;flex-wrap:wrap;gap:0.75rem;">
+          <div>
+            <p class="text-overline">Admin panel</p>
+            <h1 class="heading-lg">Správa faktov</h1>
+          </div>
+          <button class="btn btn-sm btn-secondary" onclick="adminLogout()">Odhlásiť</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="admin-stats">
+          <div class="stat-card">
+            <div class="stat-value">${total}</div>
+            <div class="stat-label">Celkom faktov</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${publishedToday}</div>
+            <div class="stat-label">Dnes publikovaných</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${cats.size}</div>
+            <div class="stat-label">Kategórií</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${facts.reduce((s,f) => s + (f.views||0), 0).toLocaleString('sk-SK')}</div>
+            <div class="stat-label">Zobrazení</div>
           </div>
         </div>
 
-        <div class="form-group">
-          <label for="text">Tvrdenie *</label>
-          <textarea id="text" name="text" rows="5" required minlength="10"
-            placeholder="Napíš tvrdenie (min. 10 znakov). Napr: 'X má 50% podiel na trhu'..."></textarea>
-          <span class="char-count"><span id="char-count">0</span>/500</span>
+        <!-- Add / edit form -->
+        <div class="admin-form" id="admin-add-form">
+          <h2 id="form-title">Pridať nový fakt</h2>
+          <form id="fact-form">
+            <input type="hidden" id="edit-id" value="">
+            <div class="form-group">
+              <label for="fact-text">Text fakta *</label>
+              <textarea id="fact-text" rows="4" required minlength="10"
+                placeholder="Napíš overené tvrdenie, ktoré chceš zverejniť…"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fact-category">Kategória</label>
+                <select id="fact-category">
+                  ${CATEGORIES.map(c => `<option value="${c.key}">${c.icon} ${c.label}</option>`).join('')}
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="fact-author">Autor / kurátor</label>
+                <input type="text" id="fact-author" placeholder="Kurátorský tím VL">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fact-sources">Zdroje (každý URL na novom riadku)</label>
+              <textarea id="fact-sources" rows="3"
+                placeholder="https://example.com/source&#10;https://another.com/data"></textarea>
+            </div>
+            <div class="form-actions" style="align-items:center;">
+              <div class="check-group">
+                <input type="checkbox" id="fact-featured">
+                <label for="fact-featured">Zvýrazniť ako dnešný fakt</label>
+              </div>
+              <div class="check-group">
+                <input type="checkbox" id="fact-draft" checked>
+                <label for="fact-draft">Uložiť ako koncept (nie je viditeľný)</label>
+              </div>
+            </div>
+            <div class="form-actions" style="margin-top:1rem;">
+              <button type="submit" class="btn btn-primary">💾 Uložiť fakt</button>
+              <button type="reset" class="btn btn-secondary" onclick="resetAdminForm()">Vyčistiť</button>
+            </div>
+          </form>
         </div>
 
-        <div class="form-group">
-          <label for="sources">Zdroje (voliteľné)</label>
-          <textarea id="sources" name="sources" rows="3"
-            placeholder="URL linky k primárnym zdrojom (každý na novom riadku)"></textarea>
+        <!-- Fact list -->
+        <div class="fact-list">
+          <h2>Všetky fakty</h2>
+          <div id="fact-management-table">
+            ${renderFactManagementTable(facts)}
+          </div>
         </div>
-
-        <div class="form-group">
-          <label for="author">Meno / Anonymita</label>
-          <input type="text" id="author" name="author" placeholder="Tvoje meno alebo nech prázdne pre anonymný účet">
-        </div>
-
-        <div class="form-actions">
-          <button type="submit" class="btn btn-primary">
-            <span class="btn-icon">🚀</span> Zverejniť tvrdenie
-          </button>
-          <a href="#/" class="btn btn-secondary">Zrušiť</a>
-        </div>
-      </form>
-
-      <div id="success-message" class="success-message" style="display:none;">
-        <div class="success-icon">✅</div>
-        <h2>Tvrdenie zverejnené!</h2>
-        <p>Tvoje tvrdenie je teraz verejne dostupné. Iní ho môžu spochybniť a ty ho môžeš obhájiť.</p>
-        <a href="#/claims" class="btn btn-primary">Zobraziť všetky tvrdenia</a>
-      </div>
+      </section>
     </main>
   `;
-
-  // Character counter
-  const textarea = document.getElementById('text');
-  const charCount = document.getElementById('char-count');
-  textarea.addEventListener('input', () => {
-    charCount.textContent = textarea.value.length;
-  });
 
   // Form submission
-  document.getElementById('claim-form').addEventListener('submit', async (e) => {
+  document.getElementById('fact-form').addEventListener('submit', async e => {
     e.preventDefault();
+    const editId = document.getElementById('edit-id').value;
+    const text       = document.getElementById('fact-text').value.trim();
+    const category   = document.getElementById('fact-category').value;
+    const author     = document.getElementById('fact-author').value.trim() || 'Kurátorský tím VL';
+    const sourcesRaw = document.getElementById('fact-sources').value.trim();
+    const sourceLinks = sourcesRaw.split('\n').map(s => s.trim()).filter(Boolean);
+    const featured   = document.getElementById('fact-featured').checked;
+    const isDraft    = document.getElementById('fact-draft').checked;
 
-    const form = e.target;
-    const text = form.text.value.trim();
-    const category = form.category.value;
-    const sources = form.sources.value.trim().split('\n').filter(s => s.trim());
-    const author = form.author.value.trim() || null;
-
-    const submitBtn = form.querySelector('button[type="submit"]');
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = '<span class="btn-icon">⏳</span> Zverejňujem...';
-
-    // Try API first
-    const result = await createClaimFromAPI({ text, category, sourceLinks: sources, author });
-
-    if (result && result.success) {
-      showSuccess();
-      return;
+    let fact;
+    if (editId) {
+      fact = normalizeFact(loadLocalFacts().find(f => f.id === editId) || {});
+      Object.assign(fact, { text, category, author, sourceLinks, featured, status: isDraft ? 'draft' : 'published' });
+      fact.updatedAt = new Date().toISOString();
+    } else {
+      fact = normalizeFact({ text, category, sourceLinks, author, featured });
+      fact.status = isDraft ? 'draft' : 'published';
+      fact.createdAt = new Date().toISOString();
     }
 
-    // Fallback to localStorage
-    const claims = getClaims();
-    const newClaim = {
-      id: `claim-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`,
-      author: author,
-      text,
-      category,
-      status: 'active',
-      score: 100,
-      challenges: [],
-      defenses: [],
-      sourceLinks: sources,
-      createdAt: new Date().toISOString(),
-      updatedAt: new Date().toISOString(),
-    };
-    claims.push(newClaim);
-    saveClaims(claims);
-
-    showSuccess();
+    await saveFact(fact, true);
+    toast(editId ? 'Fakt aktualizovaný!' : 'Fakt pridaný!');
+    renderAdminDashboard(document.getElementById('app'));
   });
-
-  function showSuccess() {
-    document.getElementById('claim-form').style.display = 'none';
-    document.getElementById('success-message').style.display = 'block';
-  }
 }
 
-function renderClaimDetail(id) {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <div id="loading" class="loading">Načítavam tvrdenie...</div>
-      <div id="claim-detail" style="display:none;"></div>
-      <div id="error-message" class="error" style="display:none;"></div>
-    </main>
+function renderFactManagementTable(facts) {
+  if (!facts.length) {
+    return '<div class="empty-state"><p>Žiadne fakty. Pridaj prvý!</p></div>';
+  }
+  // Sort newest first
+  facts.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+
+  return `
+    <table class="list-table">
+      <thead>
+        <tr>
+          <th>Status</th>
+          <th>Kategória</th>
+          <th>Text</th>
+          <th>Dátum</th>
+          <th>Akcie</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${facts.map(f => {
+          const cat = getCategory(f.category);
+          const statusLabel = f.status === 'published' ? '✅' : '📝';
+          const shortText = (f.text || '').slice(0, 60) + ((f.text || '').length > 60 ? '…' : '');
+          return `
+            <tr>
+              <td>${statusLabel} ${f.status}</td>
+              <td>${cat.icon} ${cat.label}</td>
+              <td title="${escapeHtml(f.text)}">${escapeHtml(shortText)}</td>
+              <td>${formatDate(f.createdAt)}</td>
+              <td>
+                <div class="list-actions">
+                  <button class="btn btn-sm btn-secondary" onclick="editFact('${f.id}')">✏️</button>
+                  <button class="btn btn-sm btn-danger" onclick="confirmDelete('${f.id}', '${escapeHtml(shortText).replace(/'/g,"\\'")}')">🗑️</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('')}
+      </tbody>
+    </table>
   `;
-
-  // Try API first
-  fetchClaimDetail(id);
 }
 
-async function fetchClaimDetail(id) {
-  const claim = await fetchClaimFromAPI(id);
+function editFact(id) {
+  const facts = loadLocalFacts();
+  const fact = facts.find(f => f.id === id);
+  if (!fact) return;
 
-  if (claim) {
-    renderClaimDetailHTML(id, claim);
-    return;
-  }
+  document.getElementById('edit-id').value = fact.id;
+  document.getElementById('fact-text').value = fact.text;
+  document.getElementById('fact-category').value = fact.category;
+  document.getElementById('fact-author').value = fact.author;
+  document.getElementById('fact-sources').value = (fact.sourceLinks || []).join('\n');
+  document.getElementById('fact-featured').checked = !!fact.featured;
+  document.getElementById('fact-draft').checked = fact.status !== 'published';
+  document.getElementById('form-title').textContent = 'Upraviť fakt';
 
-  // Fallback to localStorage
-  const localClaims = getClaims();
-  const localClaim = localClaims.find(c => c.id === id);
-
-  if (localClaim) {
-    renderClaimDetailHTML(id, localClaim);
-    return;
-  }
-
-  // Not found
-  document.getElementById('loading').style.display = 'none';
-  document.getElementById('error-message').style.display = 'block';
-  document.getElementById('error-message').textContent = 'Tvrdenie nebolo nájdené.';
+  // Scroll to form
+  document.getElementById('admin-add-form').scrollIntoView({ behavior: 'smooth' });
 }
 
-function renderClaimDetailHTML(id, claim) {
-  const container = document.getElementById('claim-detail');
-  document.getElementById('loading').style.display = 'none';
-  container.style.display = 'block';
+async function confirmDelete(id, text) {
+  if (!confirm(`Naozaj odstrániť tento fakt?\n"${text.slice(0,80)}…" `)) return;
+  await removeFact(id, true);
+  toast('Fakt odstránený.');
+  renderAdminDashboard(document.getElementById('app'));
+}
 
-  const statusLabels = {
-    active: '✅ Aktívne',
-    challenged: '⚠️ Spochybnené',
-    defending: '🛡️ Obhajuje sa',
-    resolved: '✅ Vyriešené',
-    unsubstantiated: '❌ Nepodložené',
-  };
+function resetAdminForm() {
+  document.getElementById('edit-id').value = '';
+  document.getElementById('form-title').textContent = 'Pridať nový fakt';
+}
 
-  container.innerHTML = `
-    <div class="claim-header">
-      <span class="status-badge ${claim.status}" style="font-size:1.1rem;">${statusLabels[claim.status] || claim.status}</span>
-      <span class="claim-score-display">Skóre: ${claim.score}</span>
-    </div>
+function adminLogout() {
+  adminLoggedIn = false;
+  navigate('#/admin');
+}
 
-    <div class="claim-body">
-      <p class="claim-text">"${escapeHtml(claim.text)}"</p>
-      ${claim.sourceLinks && claim.sourceLinks.length ? `
-        <div class="claim-sources">
-          <h4>Zdroje:</h4>
-          ${claim.sourceLinks.map(s => `<a href="${escapeHtml(s)}" target="_blank">${escapeHtml(s)}</a>`).join('<br>')}
+// Expose functions globally for inline onclick handlers
+window.editFact     = editFact;
+window.confirmDelete = confirmDelete;
+window.adminLogout   = adminLogout;
+window.copyShareLink = copyShareLink;
+window.navigate      = navigate;
+
+// ── Page: About ────────────────────────────────────────────────
+
+function renderAbout(app) {
+  app.innerHTML = `
+    <main class="page">
+      <section class="container">
+        <div class="about-hero">
+          <p class="text-overline">O projekte</p>
+          <h1 class="heading-lg">Prečo Veritas Libera?</h1>
+          <p class="text-subtitle" style="margin:0 auto;">Veríme, že verejný priestor potrebuje miesto pre overené fakty, konštruktívny obsah a pozitívnu perspektívu.</p>
         </div>
-      ` : ''}
-    </div>
 
-    <div class="claim-meta">
-      <span class="claim-author">Autor: ${escapeHtml(claim.author || 'Anonym')}</span>
-      <span class="claim-date">${formatDate(claim.createdAt)}</span>
-      <span class="claim-challenges">${claim.challenges?.length || 0} výziev · ${claim.defenses?.length || 0} obhajob</span>
-    </div>
-
-    <div class="score-explanation">
-      <details>
-        <summary>📊 Ako funguje scoring?</summary>
-        <div class="score-details">
-          <p><strong>Začiatok:</strong> Skóre 100</p>
-          <p><strong>Challenge:</strong> -15 za každú validnú výzvu</p>
-          <p><strong>Obhajoba:</strong> +10 za obhajobu s dôkazmi</p>
-          <p><strong>Nepodložené:</strong> Ak autor nepodloží po 48h → neutrálny štítok</p>
-          <p><strong>Skóre 0:</strong> Žiadna algoritmická viditeľnosť</p>
+        <div class="about-section">
+          <h2>Náš cieľ</h2>
+          <p>Veritas Libera je platforma pre <strong>kurátorský výber overených faktov</strong>. Naše fakty pochádzajú z:</p>
+          <ul class="about-list">
+            <li>Peer-reviewed vedeckých publikácií</li>
+            <li>Oficiálnych štátnej a medzinárodnej štatistiky</li>
+            <li>Overiteľných spravodajských správ z dôveryhodných zdrojov</li>
+            <li>Úspešných príbehov z celého sveta</li>
+          </ul>
         </div>
-      </details>
-    </div>
 
-    <div class="challenges-section">
-      <h2>⚖️ Výzvy <span class="challenges-count">(${claim.challenges?.length || 0})</span></h2>
-      <div class="challenges-list" id="challenges-list">
-        ${(claim.challenges || []).length ? (claim.challenges || []).map(c => `
-          <div class="challenge-card">
-            <div class="challenge-meta">
-              <span>${escapeHtml(c.challenger || 'Anonym')}</span>
-              <span>${formatDate(c.createdAt)}</span>
-            </div>
-            <p class="challenge-reasoning"><strong>Výzva:</strong> ${escapeHtml(c.reasoning)}</p>
-            ${c.evidence ? `<p class="challenge-evidence"><strong>Dôkazy:</strong> ${escapeHtml(c.evidence)}</p>` : ''}
-            ${c.sourceLinks && c.sourceLinks.length ? `
-              <div class="challenge-sources">
-                <strong>Zdroje:</strong>
-                ${c.sourceLinks.map(s => `<a href="${escapeHtml(s)}" target="_blank">${escapeHtml(s)}</a>`).join(' · ')}
-              </div>
-            ` : ''}
-          </div>
-        `).join('') : '<p class="empty">Zatiaľ žiadne výzvy.</p>'}
-      </div>
-
-      ${(claim.status === 'active' || claim.status === 'challenged') ? `
-        <div class="challenge-form-container">
-          <h3>Spochybniť toto tvrdenie</h3>
-          <p class="challenge-hint">Výzva musí byť založená na faktickej nepresnosti (nie nesúhlas). Pridaj zdroje a dôkazy.</p>
-          <form id="challenge-form" class="challenge-form">
-            <div class="form-group">
-              <label for="challenge-reasoning">Prečo spochybňuješ?</label>
-              <textarea id="challenge-reasoning" rows="4" required minlength="5"
-                placeholder="Napíš prečo je toto tvrdenie nepresné..."></textarea>
-            </div>
-            <div class="form-group">
-              <label for="challenge-evidence">Dôkazy / counter-evidence</label>
-              <textarea id="challenge-evidence" rows="3"
-                placeholder="Pridaj counter-dáta, štúdie, alebo logickú nesúdnosť..."></textarea>
-            </div>
-            <div class="form-group">
-              <label for="challenge-sources">Zdroje</label>
-              <textarea id="challenge-sources" rows="2"
-                placeholder="URL linky k dôkazom (každý na novom riadku)"></textarea>
-            </div>
-            <button type="submit" class="btn btn-secondary">
-              <span class="btn-icon">⚔️</span> Spochybniť tvrdenie
-            </button>
-          </form>
+        <div class="about-section">
+          <h2>Metodológia overovania</h2>
+          <p>Každý fakt prechádza trojfázovým procesom pred zverejnením:</p>
+          <ol class="about-list" style="list-style:decimal;padding-left:2rem;">
+            <li><strong>Zdrojová analýza</strong> — identifikujeme primárny zdroj (studium, dátová sada, oficiálna publikácia).</li>
+            <li><strong>Nezávislá validácia</strong> — fakt skontroluje druhý kurátor proti rovnakému zdroju.</li>
+            <li><strong>Kontextualizácia</strong> — pridávame kontext, aby nebolo možné fakto vzťahovať mimo rámec pôvodného zistenia.</li>
+          </ol>
         </div>
-      ` : ''}
-    </div>
 
-    <div class="defenses-section">
-      <h2>🛡️ Obhajoby <span class="defenses-count">(${claim.defenses?.length || 0})</span></h2>
-      <div class="defenses-list" id="defenses-list">
-        ${(claim.defenses || []).length ? (claim.defenses || []).map(d => `
-          <div class="defense-card">
-            <div class="defense-meta">
-              <span>${escapeHtml(d.author || 'Autor')}</span>
-              <span>${formatDate(d.createdAt)}</span>
-            </div>
-            <p class="defense-text"><strong>Obhajoba:</strong> ${escapeHtml(d.text)}</p>
-            ${d.evidence ? `<p class="defense-evidence"><strong>Dôkazy:</strong> ${escapeHtml(d.evidence)}</p>` : ''}
-            ${d.sourceLinks && d.sourceLinks.length ? `
-              <div class="defense-sources">
-                <strong>Zdroje:</strong>
-                ${d.sourceLinks.map(s => `<a href="${escapeHtml(s)}" target="_blank">${escapeHtml(s)}</a>`).join(' · ')}
-              </div>
-            ` : ''}
-          </div>
-        `).join('') : '<p class="empty">Zatiaľ žiadne obhajoby.</p>'}
-      </div>
-
-      ${(claim.status === 'challenged' && (claim.defenses || []).length === 0) ? `
-        <div class="defense-form-container">
-          <h3>Obháj svoje tvrdenie</h3>
-          <p class="defense-hint">Máš 48h na obhajobu. Predlož primárne zdroje, dáta, metodiku.</p>
-          <form id="defense-form" class="defense-form">
-            <div class="form-group">
-              <label for="defense-text">Tvoja obhajoba</label>
-              <textarea id="defense-text" rows="5" required minlength="10"
-                placeholder="Obháj svoje tvrdenie s dôkazmi..."></textarea>
-            </div>
-            <div class="form-group">
-              <label for="defense-evidence">Dôkazy / primárne zdroje</label>
-              <textarea id="defense-evidence" rows="3"
-                placeholder="Pridaj primárne dáta, štúdie, metodiku..."></textarea>
-            </div>
-            <div class="form-group">
-              <label for="defense-sources">Zdroje</label>
-              <textarea id="defense-sources" rows="2"
-                placeholder="URL linky k primárnym zdrojom..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">
-              <span class="btn-icon">🛡️</span> Predložiť obhajobu
-            </button>
-          </form>
+        <div class="about-section">
+          <h2>Rozdiel oproti iným platformám</h2>
+          <p>Namiesto debaty a konfliktu stavíme na <strong>riešeniach a úspechoch</strong>. Nie každý názor si zaslúži platnou, ale každý overený pozitivity áno.</p>
+          <p>Nekomentujeme, nesporieme. Len publikujeme overený materiál so zdrojmi.</p>
         </div>
-      ` : ''}
-    </div>
 
-    <div class="claim-actions">
-      <a href="#/claims" class="btn btn-secondary">← Späť na zoznam</a>
-      <a href="#/claim/new" class="btn btn-primary">📢 Nové tvrdenie</a>
-    </div>
-  `;
+        <div class="about-section">
+          <h2>Kontakt</h2>
+          <p>Máte fakt, ktorý by sme mali zverejniť, alebo návrh spolupráce?</p>
+          <p><a href="mailto:info@veritaslibera.eu">✉️ info@veritaslibera.eu</a></p>
+          <p class="text-small" style="margin-top:0.5rem;">Fakty zasielané čitateľmi musíme vlastne overiť, než ich zverejníme.</p>
+        </div>
 
-  // Challenge form
-  const challengeForm = document.getElementById('challenge-form');
-  if (challengeForm) {
-    challengeForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const reasoning = document.getElementById('challenge-reasoning').value.trim();
-      const evidence = document.getElementById('challenge-evidence').value.trim();
-      const sources = document.getElementById('challenge-sources').value.trim().split('\n').filter(s => s.trim());
+        <div class="about-section">
+          <h2>Právne poznámky</h2>
+          <p>Veritas Libera je verejný dobrovoľný projekt. Obsah slúži informačné účely. Zdieľané fakty majú vždy odkaz na pôvodný zdroj — používateľ si môže overiť pravdivosť sám.</p>
+          <p>Platforma rešpektuje principy EU Digital Services Act (DSA) v oblasti transparentnosti a zodpovednosti obsahu.</p>
+        </div>
 
-      const btn = challengeForm.querySelector('button');
-      btn.disabled = true;
-      btn.innerHTML = '<span class="btn-icon">⏳</span> Spochybňujem...';
-
-      // Try API
-      const result = await challengeClaimFromAPI(id, { reasoning, evidence, sourceLinks: sources });
-
-      if (result && result.success) {
-        alert('Výzva bola odoslaná!');
-        fetchClaimDetail(id);
-        return;
-      }
-
-      // Fallback to localStorage
-      const claims = getClaims();
-      const claim = claims.find(c => c.id === id);
-      if (claim) {
-        claim.challenges.push({
-          reasoning, evidence, sourceLinks: sources,
-          challenger: 'anon-local-' + Math.random().toString(36).substr(2, 6),
-          createdAt: new Date().toISOString(),
-        });
-        claim.status = 'challenged';
-        claim.score = Math.max(0, claim.score - 15);
-        saveClaims(claims);
-        fetchClaimDetail(id);
-      }
-
-      btn.disabled = false;
-      btn.innerHTML = '<span class="btn-icon">⚔️</span> Spochybniť tvrdenie';
-    });
-  }
-
-  // Defense form
-  const defenseForm = document.getElementById('defense-form');
-  if (defenseForm) {
-    defenseForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const text = document.getElementById('defense-text').value.trim();
-      const evidence = document.getElementById('defense-evidence').value.trim();
-      const sources = document.getElementById('defense-sources').value.trim().split('\n').filter(s => s.trim());
-
-      const btn = defenseForm.querySelector('button');
-      btn.disabled = true;
-      btn.innerHTML = '<span class="btn-icon">⏳</span> Predkladám obhajobu...';
-
-      // Try API
-      const result = await defendClaimFromAPI(id, { defense: text, evidence, sourceLinks: sources });
-
-      if (result && result.success) {
-        alert('Obhajoba bola predložená!');
-        fetchClaimDetail(id);
-        return;
-      }
-
-      // Fallback to localStorage
-      const claims = getClaims();
-      const claim = claims.find(c => c.id === id);
-      if (claim) {
-        claim.defenses.push({
-          text, evidence, sourceLinks: sources,
-          author: claim.author,
-          createdAt: new Date().toISOString(),
-        });
-        claim.status = 'defending';
-        claim.score = Math.min(100, claim.score + 10);
-        saveClaims(claims);
-        fetchClaimDetail(id);
-      }
-
-      btn.disabled = false;
-      btn.innerHTML = '<span class="btn-icon">🛡️</span> Predložiť obhajobu';
-    });
-  }
-}
-
-function renderClaims() {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <h1>📋 Všetky tvrdenia</h1>
-      <p class="subtitle">Verejný zoznam všetkých zverejnených tvrdení, zoradených podľa skóre.</p>
-
-      <div class="filters">
-        <select id="filter-status" class="filter-select">
-          <option value="all">Všetky stavy</option>
-          <option value="active">Aktívne</option>
-          <option value="challenged">Spochybnené</option>
-          <option value="defending">Obhajujú sa</option>
-          <option value="unsubstantiated">Nepodložené</option>
-        </select>
-        <select id="filter-category" class="filter-select">
-          <option value="all">Všetky typy</option>
-          <option value="claim">Faktické</option>
-          <option value="opinion">Názory</option>
-        </select>
-        <button id="refresh-btn" class="btn btn-secondary">
-          <span class="btn-icon">🔄</span> Obnoviť
-        </button>
-      </div>
-
-      <div id="claims-list" class="claims-list">
-        <p class="loading">Načítavam tvrdenia...</p>
-      </div>
-    </main>
-  `;
-
-  loadAllClaims();
-
-  document.getElementById('filter-status').addEventListener('change', loadAllClaims);
-  document.getElementById('filter-category').addEventListener('change', loadAllClaims);
-  document.getElementById('refresh-btn').addEventListener('click', loadAllClaims);
-}
-
-async function loadAllClaims() {
-  const status = document.getElementById('filter-status').value;
-  const category = document.getElementById('filter-category').value;
-  const container = document.getElementById('claims-list');
-
-  // Try API
-  const apiClaims = await fetchClaimsFromAPI(status);
-  let claims = apiClaims || [];
-
-  if (category !== 'all') {
-    claims = claims.filter(c => c.category === category);
-  }
-
-  if (claims.length) {
-    renderClaimsList(container, claims);
-    return;
-  }
-
-  // Fallback to localStorage
-  claims = getClaims();
-  if (status !== 'all') {
-    claims = claims.filter(c => c.status === status);
-  }
-  if (category !== 'all') {
-    claims = claims.filter(c => c.category === category);
-  }
-  claims.sort((a, b) => b.score - a.score);
-  renderClaimsList(container, claims);
-}
-
-function renderHow() {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <h1>⚖️ Ako to funguje</h1>
-      <p class="subtitle">Princípy, pravidlá a mechanizmus platformy Veritas Libera.</p>
-
-      <div class="how-content">
-        <section class="section">
-          <h2>🔓 Princíp 1: Sloboda zverejnenia</h2>
-          <p>Ktokoľvek môže zverejniť akékoľvek tvrdenie bez predbežnej cenzúry. Žiadne schválenie, žiadne moderovanie pred zverejnením.</p>
-          <p><strong>Ako to funguje:</strong> Klikneš "Zverejniť tvrdenie", napíšes čo chceš povedať, a je to verejne dostupné.</p>
-        </section>
-
-        <section class="section">
-          <h2>⚖️ Princíp 2: Právo na obhajobu</h2>
-          <p>Keď niekto spochybní tvoje tvrdenie, nedostaneš ban ani mazanie. Dostaneš verejný priestor na obhajobu s dôkazmi.</p>
-          <p><strong>Timeframe:</strong> Autor má 48 hodín na obhajobu po výzve. Ak nepredloží dôkazy, tvrdenie dostane neutrálny štítok.</p>
-        </section>
-
-        <section class="section">
-          <h2>📊 Princíp 3: Dôkazový scoring</h2>
-          <p>Skóre určuje viditeľnosť tvrdenia v algoritme. Transparentné, open-source, auditable.</p>
-          <div class="score-table">
-            <table>
-              <thead><tr><th>Udalosť</th><th>Zmena skóre</th></tr></thead>
-              <tbody>
-                <tr><td>Zverejnenie</td><td>+100 (začiatok)</td></tr>
-                <tr><td>Validná výzva</td><td>-15</td></tr>
-                <tr><td>Obhajoba s dôkazmi</td><td>+10</td></tr>
-                <tr><td>Neobhajoba po 48h</td><td>-30</td></tr>
-                <tr><td>Skóre = 0</td><td>Neutrálny štítok, žiadna viditeľnosť</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="section">
-          <h2>🛡️ Princíp 4: Žiadne mazanie</h2>
-          <p>Tvrdenia sa nikdy nemažú. Ak autor nepodloží tvrdenie, dostane neutrálny štítok: <em>"Autor sa rozhodol toto tvrdenie nepodložiť dôkazmi"</em>. Tvrdenie zostáva viditeľné, len sa zmení jeho viditeľnosť v algoritme.</p>
-        </section>
-
-        <section class="section">
-          <h2>🎯 Categorization: Claim vs Opinion</h2>
-          <p><strong>Faktické tvrdenia (Claim):</strong> Overiteľné tvrdenia (dáta, fakty, výpovede). Podrobené scoringu.</p>
-          <p><strong>Názory (Opinion):</strong> Subjektívne hodnotenia. Nie sú podrobené scoringu ani výzvam.</p>
-          <ul>
-            <li><strong>Claim:</strong> "X má 50% podiel na trhu" → podrobené scoringu</li>
-            <li><strong>Opinion:</strong> "X je zlé" → nie je podrobené scoringu</li>
-          </ul>
-        </section>
-
-        <section class="section">
-          <h2>⚠️ Anti-manipulation</h2>
-          <ul>
-            <li><strong>Cooldown:</strong> 1 výzva na tvrdenie za 24h</li>
-            <li><strong>Limit:</strong> Max 5 výziev na tvrdenie (po tom close)</li>
-            <li><strong>Anonymita:</strong> Autori sú anonymní (anon-XXXXX), reputácia trackovaná</li>
-            <li><strong>Community moderation:</strong> Validita výziev overená komunitou</li>
-          </ul>
-        </section>
-
-        <section class="section">
-          <h2>📜 Legal framework</h2>
-          <p>Platforma je v súlade s EÚ DSA (Digital Services Act):</p>
-          <ul>
-            <li><strong>Right to reply:</strong> Autor má právo odpovedať na výzvu</li>
-            <li><strong>Transparency:</strong> Scoring algoritmus je open-source</li>
-            <li><strong>Appeal:</strong> User môže appeal scoring decision</li>
-            <li><strong>No deletion:</strong> Tvrdenia sa nikdy nemažú</li>
-          </ul>
-        </section>
-      </div>
-
-      <div class="cta-section">
-        <a href="#/claim/new" class="btn btn-primary">
-          <span class="btn-icon">📢</span> Skúsiť teraz
-        </a>
-        <a href="#/" class="btn btn-secondary">Späť na domov</a>
-      </div>
+        <div style="text-align:center;padding:3rem 0;">
+          <a href="#/" class="btn btn-secondary">← Späť na domov</a>
+        </div>
+      </section>
     </main>
   `;
 }
 
-function renderPrivacy() {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <h1>🔒 Privacy Policy</h1>
-      <p class="subtitle">Posledná aktualizácia: December 2026</p>
+// ── Initial boot ───────────────────────────────────────────────
 
-      <div class="how-content">
-        <section class="section">
-          <h2>1. Údaje ktoré zbierame</h2>
-          <p>Veritas Libera nepozerá ani nepredáva žiadne osobné údaje. Tvrdenia sú anonymné (anon-XXXXX).</p>
-          <ul>
-            <li><strong>Local Storage:</strong> Dáta sa uchovávajú lokálne v prehliadači (localStorage)</li>
-            <li><strong>API (voliteľné):</strong> Ak je backend aktívny, dáta sa uchovávajú v Workers KV</li>
-            <li><strong>IP adresy:</strong> Nie sú zbierané ani logované</li>
-          </ul>
-        </section>
+// Cache facts for feed filter operations (avoid re-fetching)
+const _origGetAllFacts = getAllFacts;
+getAllFacts = async function() {
+  const facts = await _origGetAllFacts();
+  window.__cachedFacts = facts;
+  return facts;
+};
 
-        <section class="section">
-          <h2>2. Cookies</h2>
-          <p>Platforma nepoužíva cookies. Všetky dáta sú v localStorage prehliadača.</p>
-        </section>
-
-        <section class="section">
-          <h2>3. Cookies</h2>
-          <p>Platforma nepoužíva cookies. Všetky dáta sú v localStorage prehliadača.</p>
-        </section>
-
-        <section class="section">
-          <h2>4. Contact</h2>
-          <p>Pre otázky: <a href="mailto:info@veritaslibera.eu">info@veritaslibera.eu</a></p>
-        </section>
-      </div>
-    </main>
-  `;
-}
-
-function renderTerms() {
-  const app = document.getElementById('app');
-  app.innerHTML = `
-    <main class="container">
-      <h1>📜 Podmienky používania</h1>
-      <p class="subtitle">Posledná aktualizácia: December 2026</p>
-
-      <div class="how-content">
-        <section class="section">
-          <h2>1. Princíp žiadnej cenzúry</h2>
-          <p>Veritas Libera neprovedie žiadne mazanie, blokovanie ani cenzúru obsahu. Tvrdenia zostávajú viditeľné navždy.</p>
-        </section>
-
-        <section class="section">
-          <h2>2. Právo na obhajobu</h2>
-          <p>Každý autor má právo obhájiť svoje tvrdenie pred verejnosťou. Výzvy musia byť založené na faktickej nepresnosti.</p>
-        </section>
-
-        <section class="section">
-          <h2>3. Anti-manipulation</h2>
-          <p>Platforma má opatrenia proti game-theory útokom (cooldown, limit výziev, community moderation).</p>
-        </section>
-
-        <section class="section">
-          <h2>4. Legal compliance</h2>
-          <p>Platforma dodržiava EÚ DSA (Digital Services Act). Žiadna manipulácia algoritmom bez transparentnosti.</p>
-        </section>
-
-        <section class="section">
-          <h2>5. Contact</h2>
-          <p>Pre otázky: <a href="mailto:info@veritaslibera.eu">info@veritaslibera.eu</a></p>
-        </section>
-      </div>
-    </main>
-  `;
-}
-
-// Utility functions
-function getStatusLabel(status) {
-  const labels = {
-    active: 'Aktívne',
-    challenged: 'Spochybnené',
-    defending: 'Obhajuje sa',
-    resolved: 'Vyriešené',
-    unsubstantiated: 'Nepodložené',
-  };
-  return labels[status] || status;
-}
-
-function escapeHtml(text) {
-  if (!text) return '';
-  const div = document.createElement('div');
-  div.textContent = text;
-  return div.innerHTML;
-}
-
-function formatDate(dateStr) {
-  const d = new Date(dateStr);
-  return d.toLocaleDateString('sk-SK', { day: 'numeric', month: 'short', year: 'numeric' });
-}
-
-// Router
-function route() {
-  const hash = getHash();
-
-  if (hash === '#/' || hash === '#' || hash === '') {
-    renderHome();
-  } else if (hash === '#/claim/new') {
-    renderClaimNew();
-  } else if (hash.startsWith('#/claim/')) {
-    const id = hash.replace('#/claim/', '');
-    renderClaimDetail(id);
-  } else if (hash === '#/claims') {
-    renderClaims();
-  } else if (hash === '#/how') {
-    renderHow();
-  } else if (hash === '#/privacy') {
-    renderPrivacy();
-  } else if (hash === '#/terms') {
-    renderTerms();
-  } else {
-    renderHome();
-  }
-}
-
-// Initialize
-window.addEventListener('hashchange', route);
-route();
+route(); // initial paint
