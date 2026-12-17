@@ -5,125 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Veritas Libera · Karty na stôl. Bez kecov.</title>
   <meta name="description" content="Verejný priestor pre overovanie tvrdení. Povedz to. Dokáž to. Žiadne mazanie. Žiadny ban. Len dôkazy a argumenty.">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <nav class="nav">
-    <a href="/" class="nav-logo">Veritas Libera</a>
+    <a href="#/" class="nav-logo">Veritas Libera</a>
     <div class="nav-links">
-      <a href="/claim/new">Zverejniť tvrdenie</a>
-      <a href="/how">Ako to funguje</a>
-      <a href="/claims">Tvrdenia</a>
+      <a href="#/claim/new">Zverejniť tvrdenie</a>
+      <a href="#/how">Ako to funguje</a>
+      <a href="#/claims">Tvrdenia</a>
     </div>
   </nav>
 
-  <main class="hero">
-    <h1>Karty na stôl. <span class="highlight">Bez kecov.</span></h1>
-    <p class="subtitle">Verejný priestor pre overovanie tvrdení. Povedz to. Dokáž to.</p>
-    <p class="tagline">Žiadne mazanie. Žiadny ban. Len dôkazy a argumenty.</p>
-
-    <div class="hero-actions">
-      <a href="/claim/new" class="btn btn-primary">
-        <span class="btn-icon">📢</span> Zverejniť tvrdenie
-      </a>
-      <a href="#how" class="btn btn-secondary">
-        <span class="btn-icon">⚖️</span> Ako to funguje
-      </a>
-    </div>
-
-    <div class="features">
-      <div class="feature">
-        <div class="feature-icon">🔓</div>
-        <h3>Sloboda zverejnenia</h3>
-        <p>Ktokoľvek môže zverejniť akékoľvek tvrdenie bez predbežnej cenzúry.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-icon">⚖️</div>
-        <h3>Právo na obhajobu</h3>
-        <p>Spochybnené tvrdenie dostane verejný priestor na obhajobu s dôkazmi.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-icon">📊</div>
-        <h3>Dôkazový scoring</h3>
-        <p>Verejná oponentúra určí viditeľnosť. Bez kazu, len reputácia.</p>
-      </div>
-    </div>
-
-    <div class="recent-claims" id="recent-claims">
-      <h2>Posledné tvrdenia</h2>
-      <div class="claims-list" id="claims-list">
-        <p class="loading">Načítavam tvrdenia...</p>
-      </div>
-    </div>
-  </main>
+  <div id="app"></div>
 
   <footer class="footer">
-    <p>Veritas Libera · Est. 2026 · <a href="/privacy">Privacy</a> · <a href="/terms">Podmienky</a></p>
+    <p>Veritas Libera · Est. 2026 · <a href="#/privacy">Privacy</a> · <a href="#/terms">Podmienky</a></p>
   </footer>
 
-  <script>
-    const API_BASE = window.location.hostname === 'veritaslibera.eu'
-      ? 'https://veritaslibera-api.veritaslibera.workers.dev'
-      : 'https://veritasliberaweb.milos-niznansky.workers.dev';
-
-    async function fetchClaims() {
-      try {
-        const res = await fetch(`${API_BASE}/api/claims?limit=5&status=active`);
-        const data = await res.json();
-        renderClaims(data.claims || []);
-      } catch (e) {
-        document.getElementById('claims-list').innerHTML =
-          '<p class="error">Nepodarilo sa načítať tvrdenia. Skúsiť neskôr.</p>';
-      }
-    }
-
-    function renderClaims(claims) {
-      const container = document.getElementById('claims-list');
-      if (!claims.length) {
-        container.innerHTML = '<p class="empty">Zatiaľ žiadne tvrdenia. Buď prvý!</p>';
-        return;
-      }
-
-      container.innerHTML = claims.map(claim => `
-        <div class="claim-card">
-          <div class="claim-header">
-            <span class="status-badge ${claim.status}">${getStatusLabel(claim.status)}</span>
-            <span class="claim-score">Skóre: ${claim.score}</span>
-          </div>
-          <p class="claim-text">"${escapeHtml(claim.text)}"</p>
-          <div class="claim-meta">
-            <span class="claim-author">Autor: ${escapeHtml(claim.author)}</span>
-            <span class="claim-date">${formatDate(claim.createdAt)}</span>
-            <span class="claim-challenges">${claim.challenges?.length || 0} výziev</span>
-          </div>
-          <a href="/claim/${claim.id}" class="claim-link">Zobraziť →</a>
-        </div>
-      `).join('');
-    }
-
-    function getStatusLabel(status) {
-      const labels = {
-        active: 'Aktívne',
-        challenged: 'Spochybnené',
-        defending: 'Obhajuje sa',
-        resolved: 'Vyriešené',
-        unsubstantiated: 'Nepodložené',
-      };
-      return labels[status] || status;
-    }
-
-    function escapeHtml(text) {
-      const div = document.createElement('div');
-      div.textContent = text;
-      return div.innerHTML;
-    }
-
-    function formatDate(dateStr) {
-      const d = new Date(dateStr);
-      return d.toLocaleDateString('sk-SK', { day: 'numeric', month: 'short', year: 'numeric' });
-    }
-
-    fetchClaims();
-  </script>
+  <script src="/app.js"></script>
 </body>
 </html>
