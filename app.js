@@ -1472,8 +1472,16 @@ const SEED_FACTS = [
 function loadLocalFacts() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) return JSON.parse(raw);
-  } catch (_) { /* corrupt → reset below */ }
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      // Detect stale cache: if we have data but fewer facts than seed → old version
+      if (Array.isArray(parsed) && parsed.length < SEED_FACTS.length) {
+        localStorage.removeItem(STORAGE_KEY);
+        throw new Error('stale');
+      }
+      return parsed;
+    }
+  } catch (_) { /* corrupt or stale → reset below */ }
   // Seed on first launch
   localStorage.setItem(STORAGE_KEY, JSON.stringify(SEED_FACTS));
   return [...SEED_FACTS];
