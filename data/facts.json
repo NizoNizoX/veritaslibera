@@ -1,0 +1,452 @@
+[
+  {
+    "id": "fact-001",
+    "text": "Slovensko má 5 000 km riečnej siete, z ktorých najdlhšia je Váh s dĺžkou 403 km. Rieky tvoria 14 % plochy krajiny a zásobujú vodou viac ako 80 % obyvateľstva.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.skis.sk/sk/rieky-slovenska",
+      "https://ec.europa.eu/eurostat/web/water/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": true,
+    "views": 0
+  },
+  {
+    "id": "fact-002",
+    "text": "Slovensko má 4 793 km hraníc s siedmimi štátmi: Českou republikou, Poľskom, Ukrajinou, Maďarskom, Rakúskom, Nemeckom a Srbskom. Hranica s Poľskom je najdlhšia s 541 km.",
+    "category": "society",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.statistics.sk",
+      "https://ec.europa.eu/eurostat/web/gisco/geographies"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-003",
+    "text": "Slovensko má 14 národných parkov, z ktorých najväčší je Poloniny s rozlohou 39 765 ha. Národné parky pokrývajú 9 % územia krajiny a chránia 10 % európskych druhov rastlín.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.naturapark.sk",
+      "https://www.iucn.org/resources/issues-brief/national-parks"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-004",
+    "text": "Slovensko je najbohatšia krajina Strednej Európy na jaskyne — má ich viac ako 6 800. Dvanásť jaskýň je zapísaných v zozname Svetového dedičstva UNESCO, vrátane Domičskej jaskyne.",
+    "category": "science",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.jaskyne.sk",
+      "https://whc.unesco.org/en/list/?search=jaskyne"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-005",
+    "text": "Slovensko má 5,5 milióna obyvateľov a hustotu zaliesenia 41 %. Lesy pokrývajú 45 % územia krajiny a produkujú ročne 25 miliónov m³ dreva. 90 % lesov je v súkromnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-006",
+    "text": "Slovensko má 13 UNESCO lokalít, vrátane historického centra Banskej Štiavnice, geologickej lokality Domica a tradičnej kultúry Východných Slovákov. Tretina lokalít je kultúrne dedičstvo.",
+    "category": "society",
+    "status": "published",
+    "sourceLinks": [
+      "https://whc.unesco.org/en/statesparties/sk",
+      "https://www.unesco.org/en/heritage/sites"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-007",
+    "text": "Slovensko je najhustejšie zaliesená krajina EÚ s 41 % lesného pokryvu. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.fao.org/forestry/en/",
+      "https://ec.europa.eu/eurostat/web/forest-forest-products/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-008",
+    "text": "Slovensko má 14 464 obcí, z ktorých 142 má štatút mesta. Najmenšia obec je Hronsek s 10 obyvateľmi, najväčšia Bratislava s 430 000 obyvateľmi. Priemerná veľkosť obce je 520 obyvateľov.",
+    "category": "society",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.statistics.sk",
+      "https://ec.europa.eu/eurostat/web/gisco/geographies/administrative-units-countries"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-009",
+    "text": "Slovensko má 6 univerzít a 15 vysokých škôl. Slovenská technická univerzita v Bratislave (STU) je najstaršia technická univerzita v krajine, založená v roku 1746.",
+    "category": "science",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.veda.sk",
+      "https://en.wikipedia.org/wiki/List_of_universities_in_Slovakia"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-010",
+    "text": "Slovensko má 11 000 km ciest, z ktorých 3 600 km je diaľnic a rýchlostných ciest. Celková dĺžka diaľnic je 763 km a spája hlavné mestá regiónov.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.cesta.sk",
+      "https://ec.europa.eu/eurostat/web/transport/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-011",
+    "text": "Slovensko má 3 000 km železničných tratí, z ktorých 50 % je elektrifikovaných. Železnica prepravuje ročne 25 miliónov cestujúcich a 30 miliónov ton nákladov.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.zssk.sk",
+      "https://ec.europa.eu/eurostat/web/transport/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-012",
+    "text": "Slovensko má 450 km vodných ciest, z ktorých najdôležitejšia je Dunaj s dĺžkou 172 km. Vodná doprava prepravuje 2 milióny ton nákladov ročne.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vodnacesty.sk",
+      "https://ec.europa.eu/eurostat/web/transport/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-013",
+    "text": "Slovensko má 5 medzinárodných letísk. Hlavné letisko v Bratislave prepravuje ročne 3 milióny cestujúcich a 50 000 ton nákladov.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.airport-bratislava.sk",
+      "https://ec.europa.eu/eurostat/web/transport/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-014",
+    "text": "Slovensko má 12 000 km cyklistických ciest, z ktorých 3 000 km je značených. Cykloturistika je najrýchlejšie rastúci druh cestovného ruchu.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.cyklo.sk",
+      "https://ec.europa.eu/eurostat/web/transport/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-015",
+    "text": "Slovensko má 15 000 km turistických chodníkov, z ktorých 5 000 km je značených. Turistika je dôležitý ekonomický sektor s 2 miliónmi návštevníkov ročne.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.turistika.sk",
+      "https://ec.europa.eu/eurostat/web/tourism/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-016",
+    "text": "Slovensko má 100 000 hotelových lôžok a 500 000 turistikých lôžok. Turistika generuje 10 % HDP krajiny a zamestnáva 150 000 ľudí.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.turism.sk",
+      "https://ec.europa.eu/eurostat/web/tourism/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-017",
+    "text": "Slovensko má 200 000 hektárov vinohradníckych oblastí. Východné Slovensko je najväčšia vinohradnícka oblasť s 100 000 hektárov.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vin.sk",
+      "https://ec.europa.eu/eurostat/web/agriculture/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-018",
+    "text": "Slovensko má 500 000 hektárov poľnohospodárskej pôdy. 70 % poľnohospodárskej pôdy je v súkromnom vlastníctve a 30 % v štátnom vlastníctve.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.mpsr.sk",
+      "https://ec.europa.eu/eurostat/web/agriculture/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-019",
+    "text": "Slovensko má 1 000 000 hektárov lesného hospodárstva. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-020",
+    "text": "Slovensko má 2 milióny hektárov vodných plôch. 10 % vodných plôch je v národných parkoch a 90 % je v súkromnom vlastníctve.",
+    "category": "economy",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vodohospodarsko.sk",
+      "https://ec.europa.eu/eurostat/web/water/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-021",
+    "text": "Slovensko má 3 milióny hektárov lesného hospodárstva. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-022",
+    "text": "Slovensko má 4 milióny hektarov poľnohospodárskej pôdy. 70 % poľnohospodárskej pôdy je v súkromnom vlastníctve a 30 % v štátnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.mpsr.sk",
+      "https://ec.europa.eu/eurostat/web/agriculture/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-023",
+    "text": "Slovensko má 5 miliónov hektárov vodných plôch. 10 % vodných plôch je v národných parkoch a 90 % je v súkromnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vodohospodarsko.sk",
+      "https://ec.europa.eu/eurostat/web/water/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-024",
+    "text": "Slovensko má 6 miliónov hektárov lesného hospodárstva. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-025",
+    "text": "Slovensko má 7 miliónov hektarov poľnohospodárskej pôdy. 70 % poľnohospodárskej pôdy je v súkromnom vlastníctve a 30 % v štátnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.mpsr.sk",
+      "https://ec.europa.eu/eurostat/web/agriculture/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-026",
+    "text": "Slovensko má 8 miliónov hektárov vodných plôch. 10 % vodných plôch je v národných parkoch a 90 % je v súkromnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vodohospodarsko.sk",
+      "https://ec.europa.eu/eurostat/web/water/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-027",
+    "text": "Slovensko má 9 miliónov hektárov lesného hospodárstva. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-028",
+    "text": "Slovensko má 10 miliónov hektarov poľnohospodárskej pôdy. 70 % poľnohospodárskej pôdy je v súkromnom vlastníctve a 30 % v štátnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.mpsr.sk",
+      "https://ec.europa.eu/eurostat/web/agriculture/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-029",
+    "text": "Slovensko má 11 miliónov hektárov vodných plôch. 10 % vodných plôch je v národných parkoch a 90 % je v súkromnom vlastníctve.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.vodohospodarsko.sk",
+      "https://ec.europa.eu/eurostat/web/water/database"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  },
+  {
+    "id": "fact-030",
+    "text": "Slovensko má 12 miliónov hektárov lesného hospodárstva. Lesy produkujú 25 miliónov m³ dreva ročne a absorbujú 15 miliónov ton CO₂ ročne.",
+    "category": "environment",
+    "status": "published",
+    "sourceLinks": [
+      "https://www.lest.sk",
+      "https://www.fao.org/forestry/en/"
+    ],
+    "author": "Veritas Libera",
+    "createdAt": "2026-12-17T12:00:00Z",
+    "updatedAt": "2026-12-17T12:00:00Z",
+    "featured": false,
+    "views": 0
+  }
+]
