@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zverejniť tvrdenie · Veritas Libera</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/" class="nav-logo">Veritas Libera</a>
+    <div class="nav-links">
+      <a href="/claim/new" class="active">Zverejniť tvrdenie</a>
+      <a href="/how">Ako to funguje</a>
+      <a href="/claims">Tvrdenia</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>📢 Zverejniť tvrdenie</h1>
+    <p class="subtitle">Napíš tvrdenie ktoré chceš zverejniť. Bude dostupné verejne a iní ho môžu spochybniť.</p>
+
+    <form id="claim-form" class="claim-form">
+      <div class="form-group">
+        <label for="category">Typ tvrdenia</label>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="category" value="claim" checked>
+            <span class="radio-content">
+              <span class="radio-icon">📊</span>
+              <div>
+                <strong>Faktické tvrdenie</strong>
+                <span class="radio-desc">Overiteľné tvrdenie (dáta, fakty, výpovede)</span>
+              </div>
+            </span>
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="category" value="opinion">
+            <span class="radio-content">
+              <span class="radio-icon">💭</span>
+              <div>
+                <strong>Názor / Opinion</strong>
+                <span class="radio-desc">Subjektívne hodnotenie (nie je podrobené scoringu)</span>
+              </div>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="text">Tvrdenie *</label>
+        <textarea id="text" name="text" rows="5" required minlength="10"
+          placeholder="Napíš tvrdenie (min. 10 znakov). Napr: 'X má 50% podiel na trhu' alebo 'Toto tvrdenie je spochybniteľné'..."></textarea>
+        <span class="char-count"><span id="char-count">0</span>/500</span>
+      </div>
+
+      <div class="form-group">
+        <label for="sources">Zdroje (voliteľné)</label>
+        <textarea id="sources" name="sources" rows="3"
+          placeholder="URL linky k primárnym zdrojom, štúdiám, dátam... (každý na novom riadku)"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="author">Meno / Anonymita</label>
+        <input type="text" id="author" name="author" placeholder="Tvoje meno alebo nech prázdne pre anonymný účet">
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">
+          <span class="btn-icon">🚀</span> Zverejniť tvrdenie
+        </button>
+        <a href="/" class="btn btn-secondary">Zrušiť</a>
+      </div>
+    </form>
+
+    <div id="success-message" class="success-message" style="display:none;">
+      <div class="success-icon">✅</div>
+      <h2>Tvrdenie zverejnené!</h3>
+      <p>Tvoje tvrdenie je teraz verejne dostupné. Iní ho môžu spochybniť a ty ho môžeš obhájiť.</p>
+      <a href="/claims" class="btn btn-primary">Zobraziť všetky tvrdenia</a>
+    </div>
+  </main>
+
+  <script>
+    const API_BASE = window.location.hostname === 'veritaslibera.eu'
+      ? 'https://veritaslibera-api.veritaslibera.workers.dev'
+      : 'https://veritasliberaweb.milos-niznansky.workers.dev';
+
+    // Character counter
+    const textarea = document.getElementById('text');
+    const charCount = document.getElementById('char-count');
+    textarea.addEventListener('input', () => {
+      charCount.textContent = textarea.value.length;
+    });
+
+    // Form submission
+    document.getElementById('claim-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const form = e.target;
+      const text = form.text.value.trim();
+      const category = form.category.value;
+      const sources = form.sources.value.trim().split('\n').filter(s => s.trim());
+      const author = form.author.value.trim() || null;
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="btn-icon">⏳</span> Zverejňujem...';
+
+      try {
+        const res = await fetch(`${API_BASE}/api/claim/new`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text, category, sourceLinks: sources, author }),
+        });
+
+        const data = await res.json();
+
+        if (data.success) {
+          form.style.display = 'none';
+          document.getElementById('success-message').style.display = 'block';
+        } else {
+          alert(data.error || 'Chyba pri zverejnení');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = '<span class="btn-icon">🚀</span> Zverejniť tvrdenie';
+        }
+      } catch (err) {
+        // Fallback to localStorage
+        saveToLocalStorage({ text, category, sourceLinks: sources, author });
+        form.style.display = 'none';
+        document.getElementById('success-message').style.display = 'block';
+      }
+    });
+
+    // localStorage fallback
+    function saveToLocalStorage(claim) {
+      const claims = JSON.parse(localStorage.getItem('vl_claims') || '[]');
+      claims.push({
+        ...claim,
+        id: `claim-${Date.now()}`,
+        status: 'active',
+        score: 100,
+        challenges: [],
+        defenses: [],
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+      });
+      localStorage.setItem('vl_claims', JSON.stringify(claims));
+    }
+  </script>
+</body>
+</html>

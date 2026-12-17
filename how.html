@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ako to funguje · Veritas Libera</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/" class="nav-logo">Veritas Libera</a>
+    <div class="nav-links">
+      <a href="/claim/new">Zverejniť tvrdenie</a>
+      <a href="/how" class="active">Ako to funguje</a>
+      <a href="/claims">Tvrdenia</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>⚖️ Ako to funguje</h1>
+    <p class="subtitle">Princípy, pravidlá a mechanizmus platformy Veritas Libera.</p>
+
+    <div class="how-content">
+      <section class="section">
+        <h2>🔓 Princíp 1: Sloboda zverejnenia</h2>
+        <p>Ktokoľvek môže zverejniť akékoľvek tvrdenie bez predbežnej cenzúry. Žiadne schválenie, žiadne moderovanie pred zverejnením.</p>
+        <p><strong>Ako to funguje:</strong> Klikneš "Zverejniť tvrdenie", napíšes čo chceš povedať, a je to verejne dostupné.</p>
+      </section>
+
+      <section class="section">
+        <h2>⚖️ Princíp 2: Právo na obhajobu</h2>
+        <p>Keď niekto spochybní tvoje tvrdenie, nedostaneš ban ani mazanie. Dostaneš verejný priestor na obhajobu s dôkazmi.</p>
+        <p><strong>Timeframe:</strong> Autor má 48 hodín na obhajobu po výzve. Ak nepredloží dôkazy, tvrdenie dostane neutrálny štítok.</p>
+      </section>
+
+      <section class="section">
+        <h2>📊 Princíp 3: Dôkazový scoring</h2>
+        <p>Skóre určuje viditeľnosť tvrdenia v algoritme. Transparentné, open-source, auditable.</p>
+
+        <div class="score-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Udalosť</th>
+                <th>Zmena skóre</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Zverejnenie</td><td>+100 (začiatok)</td></tr>
+              <tr><td>Validná výzva</td><td>-15</td></tr>
+              <tr><td>Obhajoba s dôkazmi</td><td>+10</td></tr>
+              <tr><td>Neobhajoba po 48h</td><td>-30</td></tr>
+              <tr><td>Skóre = 0</td><td>Neutrálny štítok, žiadna viditeľnosť</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>🛡️ Princíp 4: Žiadne mazanie</h2>
+        <p>Tvrdenia sa nikdy nemažú. Ak autor nepodloží tvrdenie, dostane neutrálny štítok: <em>"Autor sa rozhodol toto tvrdenie nepodložiť dôkazmi"</em>. Tvrdenie zostáva viditeľné, len sa zmení jeho viditeľnosť v algoritme.</p>
+      </section>
+
+      <section class="section">
+        <h2>🎯 Categorization: Claim vs Opinion</h2>
+        <p><strong>Faktické tvrdenia (Claim):</strong> Overiteľné tvrdenia (dáta, fakty, výpovede). Podrobené scoringu.</p>
+        <p><strong>Názory (Opinion):</strong> Subjektívne hodnotenia. Nie sú podrobené scoringu ani výzvam.</p>
+        <p><strong>Príklad:</strong></p>
+        <ul>
+          <li><strong>Claim:</strong> "X má 50% podiel na trhu" → podrobené scoringu</li>
+          <li><strong>Opinion:</strong> "X je zlé" → nie je podrobené scoringu</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>⚠️ Anti-manipulation</h2>
+        <p>Platforma má opatrenia proti game-theory útokom:</p>
+        <ul>
+          <li><strong>Cooldown:</strong> 1 výzva na tvrdenie za 24h</li>
+          <li><strong>Limit:</strong> Max 5 výziev na tvrdenie (po tom sa automaticky close)</li>
+          <li><strong>Anonymita:</strong> Autori sú anonymní (anon-XXXXX), ale reputácia sa trackuje</li>
+          <li><strong>Community moderation:</strong> Validita výziev môže byť overená komunitou</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>📜 Legal framework</h2>
+        <p>Platforma je v súlade s EÚ DSA (Digital Services Act):</p>
+        <ul>
+          <li><strong>Right to reply:</strong> Autor má právo odpovedať na výzvu</li>
+          <li><strong>Transparency:</strong> Scoring algoritmus je open-source</li>
+          <li><strong>Appeal:</strong> User môže appeal scoring decision</li>
+          <li><strong>No deletion:</strong> Tvrdenia sa nikdy nemažú</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="cta-section">
+      <a href="/claim/new" class="btn btn-primary">
+        <span class="btn-icon">📢</span> Skúsiť teraz
+      </a>
+      <a href="/" class="btn btn-secondary">Späť na domov</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Veritas Libera · Est. 2026 · <a href="/privacy">Privacy</a> · <a href="/terms">Podmienky</a></p>
+  </footer>
+
+  <style>
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .how-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .section p, .section ul {
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .section ul {
+      padding-left: 1.5rem;
+    }
+
+    .section li {
+      margin-bottom: 0.5rem;
+    }
+
+    .score-table {
+      margin-top: 1rem;
+      overflow-x: auto;
+    }
+
+    .score-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .score-table th, .score-table td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .score-table th {
+      background: var(--surface-2);
+      font-weight: 600;
+    }
+
+    .score-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .cta-section {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .challenge-hint, .defense-hint {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</body>
+</html>
