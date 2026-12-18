@@ -331,4 +331,75 @@ strong, b { color: #fff; }
   .heading-lg { font-size: 1.5rem; }
   .features-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
+  .kauza-grid { grid-template-columns: 1fr; }
 }
+
+/* ── Kauzy Index Page ─────────────────────────────────── */
+
+.kauzy-hero { text-align:center; padding: 3rem 0 2rem; }
+.kauza-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+
+.kauza-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.5rem; cursor: pointer;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.kauza-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 8px 30px rgba(166,227,161,.08); }
+.case-emoji-large { font-size: 2.5rem; display: block; margin-bottom: .75rem; }
+.kauza-card h3 { color: #fff; font-size: 1.15rem; margin-bottom: .25rem; }
+.case-period { font-size: .8rem; color: var(--accent); font-weight: 600; display: inline-block; margin-bottom: .5rem; }
+.kauza-card p { color: var(--muted); font-size: .9rem; line-height: 1.6; margin-bottom: .75rem; }
+.kauza-read-more { color: var(--link); font-weight: 600; font-size: .9rem; }
+
+/* ── Case Preview Cards (homepage) ─────────────────────── */
+
+.case-preview-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem; text-align: center;
+  transition: transform .2s, border-color .2s;
+}
+.case-preview-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.case-preview-card h3 { color: #fff; margin-bottom: .5rem; font-size: 1rem; }
+.case-preview-card p { color: var(--muted); font-size: .85rem; line-height: 1.5; margin-bottom: .5rem; }
+.case-emoji { font-size: 2rem; display: block; margin-bottom: .5rem; }
+
+/* ── Article Page Styling ─────────────────────────────────── */
+
+.article-page { max-width: 800px; margin: 0 auto; }
+.main-article { line-height: 1.8; }
+.article-section { margin-bottom: 2.5rem; padding: 1.5rem; background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border); }
+.article-section h2 { color: #fff; margin-bottom: 1rem; font-size: 1.4rem; }
+.article-section p { margin-bottom: .75rem; color: var(--muted); }
+.article-list { margin: 1rem 0; padding-left: 1.5rem; }
+.article-list li { margin-bottom: .75rem; color: var(--text); }
+.article-footer { margin-top: 2rem; }
+.article-footer-content { padding: 1.5rem 0; }
+.text-large { font-size: 1.1rem; }
+
+/* ── Timeline ─────────────────────────────────────────────── */
+
+.timeline { position: relative; padding-left: 2rem; margin: 1.5rem 0; }
+.timeline::before { content: ''; position: absolute; left: .75rem; top: 0; bottom: 0; width: 2px; background: var(--border); }
+.timeline-item { position: relative; margin-bottom: 1.5rem; padding: 1rem 1.25rem; background: rgba(255,255,255,.02); border-radius: var(--radius); border-left: 2px solid transparent; }
+.timeline-item:hover { border-left-color: var(--accent); background: rgba(166,227,161,.04); }
+.timeline-item.highlight { border-left-color: var(--accent-dk); background: rgba(166,227,161,.08); }
+.timeline-date { font-weight: 700; color: var(--accent); font-size: .9rem; margin-bottom: .5rem; letter-spacing: .02em; }
+.timeline-item p { margin-bottom: .5rem; }
+
+/* ── Video Grid ─────────────────────────────────────────── */
+
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0; }
+.video-card { background: rgba(255,255,255,.02); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: transform .2s, border-color .2s; }
+.video-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.video-card iframe { width: 100%; aspect-ratio: 16/9; display: block; }
+.video-card h3 { color: #fff; padding: .75rem 1rem .25rem; font-size: 1rem; }
+.video-card .text-small { padding: 0 1rem 1rem; }
+.video-card a { padding: .5rem 1rem; display: block; color: var(--link); font-size: .85rem; font-weight: 600; }
+
+/* ── Related Cases Grid ─────────────────────────────────── */
+
+.related-cases-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.related-case-card { background: rgba(255,255,255,.02); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; cursor: pointer; transition: transform .2s, border-color .2s; }
+.related-case-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.related-case-card h4 { color: #fff; font-size: .95rem; margin-bottom: .25rem; }
+.related-case-card .case-emoji { font-size: 1.5rem; display: block; margin-bottom: .5rem; }

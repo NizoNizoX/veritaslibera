@@ -1,5 +1,5 @@
 // ===================================================================
-// Veritas Libera — App (Kauza Gorila Edition)
+// Veritas Libera — App (Viacero kauz Edition)
 // Single-page application, no dependencies
 // ===================================================================
 
@@ -7,23 +7,344 @@
   'use strict';
 
   // ─── State ────────────────────────────────────────────────
-  let currentRoute = '#/gorila';
   let isAdmin = false;
+
+  // ─── Case Data ────────────────────────────────────────────
+  // Each case is a self-contained "unified article" with intro, figures, timeline, etc.
+  const CASES = [
+    {
+      slug: 'gorila',
+      emoji: '🦍',
+      title: 'Kauza Gorila',
+      period: '2005–2025',
+      desc: 'Najväčšia politická korupčná aféra nezávislého Slovenska — 39 hodín odpočúvaných rozhovorov medzi politikmi biznismenami.',
+      sections: {
+        intro: `<p><strong>Kauza Gorila</strong> je najväčšia politická korupčná aféra na Slovensku v histórii nezávislého štátu. Zvuková nahrávka s názvom <em>"Gorila"</em> má približne <strong>39 hodín dĺžky</strong> a obsahuje diskusie medzi prominentnými politikmi a biznismenmi.</p>
+        <p>Nahrávky boli vytvorené v rokoch <strong>2005–2006</strong> na Bratislavskom paneláku č. 18, kde bolo umiestnené odpočúvacie zariadenie SIS. Odpočúvanie bolo realizované <strong>bez súhlasu sudcu a bez legálneho podkladu</strong>.</p>
+        <p>V novembri <strong>2011</strong> boli nahrávky anonymne zverejnené na internete, čo spustilo masívnu verejnú debatu a protestný pohyb. Podľa analýzy SME obsahuje nahrávka cca <strong>60 000 slovných výrazov</strong> medzi <strong>60 osobami</strong>.</p>
+        <p>Hlavným nositeľom nahrávok bol <strong>Jaroslav Haščák</strong>, spoluzakladateľ skupiny Penta Investments.</p>`,
+        sources_intro: '<a href="https://en.wikipedia.org/wiki/Gorilla_scandal" target="_blank" rel="noopener">Wikipedia</a> · <a href="https://www.sme.sk/c/23486331/zvukove-nahavky-gorila-pozrite-vsetko" target="_blank" rel="noopener">SME</a> · <a href="https://spectator.sme.sk/politics-and-society/c/gorilla-a-slovakian-political-scandal" target="_blank" rel="noopener">Slovak Spectator</a> · <a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">CrimeCases</a>',
+        figures: [
+          ['Robert Fico', 'predseda strany Smer-SD, dlhoročný premiér SR, objavuje sa na nahrávkach'],
+          ['Jaroslav Haščák', 'spoluzakladateľ Penta Investments, hlavný nositeľ nahrávok'],
+          ['František Határ', 'tajomník Roberta Fica, stretnutý s Haščákom 18. júna 2006'],
+          ['Daniel Lipšic', 'minister vnútra, umožnil sprístupnenie nahrávok verejnosti'],
+          ['Zoltán Varga', 'bývalý policajt, vlastník bytu č. 18 na paneláku'],
+          ['Ľubomír Galko', 'bývalý minister obrany, podal trestné oznámenie v jan. 2012']
+        ],
+        timeline: [
+          ['23. november 2005', 'Bratislavský krajský súd vydal rozsudok na odpočúvanie bytu č. 18.'],
+          ['18. máj 2006', 'Druhý súdny rozsudok na odpočúvanie.'],
+          ['18. jún 2006', 'Haščák sa stretol s Határom, ponúkol financovanie Smere.'],
+          ['25. november 2011', 'Nahrávky anonymne uverejnené na internete.'],
+          ['9. január 2012', 'Ľubomír Galko podal trestné oznámenie, Lipšic zriadil tím kriminalistov.'],
+          ['27. január 2012', 'Prvý masívny protest proti Gorile na Námestí SNP v Bratislave. Banány na prezidentský palác, skandovanie "vlastizrada".', true],
+          ['Marzec 2012', 'Voľby do NR SR — zásadný dopad kauzy.'],
+          ['Október 2019', 'Zverejnenie audionahrávok na YouTube.'],
+          ['Koniec 2020', 'Jaroslav Haščák obvinený zo súvislosti s Gorilou.'],
+          ['December 2021', 'Obvinenia voči Haščákovi stiahnuté.'],
+          ['September 2022', 'Obvinení ďalší účastníci.'],
+          ['29. január 2025', 'Ústavný súd SR nariadil SIS zničiť všetky zvukové záznamy týkajúce sa Haščáka.', true],
+          ['30. január 2025', 'Najvyšší súd SR zamietol odvolanie Haščáka.']
+        ],
+        financial: [
+          'Na nahrávkach sa diskutuje platba <strong>500 000 €</strong> pre stranu Smer-SD.',
+          'Haščák diskutoval odkazy peniazi cez účet Kancelária pre podporu nadácií.',
+          'Ponuka zahŕňala neoficiálne financovanie pre ľudí, ktorí pomáhali v kampani.',
+          'Návrh na získanie výhodných štátnych zakázok pre Penta.'
+        ],
+        courts: [
+          ['Január 2012', 'Ústavný súd potvrdil, že odpočúvanie bolo povolené agentúrou SIS.'],
+          ['2012', 'Ústavný súd zrušil mandáty na odpočúvanie bytu č. 18 ako nezákonné.'],
+          ['21. jún 2022', 'ESĽP uznal porušenie článku 8 EHP — odpočúvanie "nie v súlade so zákonom".'],
+          ['29. január 2025', 'Ústavný súd SR nariadil SIS zničiť všetky zvukové záznamy.'],
+          ['30. január 2025', 'Najvyšší súd SR zamietol odvolanie Haščáka.']
+        ],
+        videoUrls: [
+          ['bylUdU7VCW4', 'Fico a Haščák (59:17)', '"Dal by som si obyčajnú kolu." Rozprávajú o čistiacich procesoch v Smere po voľbách 2002.'],
+          ['Ln70lp2fK3U', 'Výber z 39 hodín (01:40)', 'Čo sa bavia Fico s Haščákom na úvod stretnutia.'],
+          ['fRnYZBaZfCI', 'Haščák & Határ — financovanie (12:22)', 'Neoficiálne peniaze pre Smer rozoberal Haščák s Határom, pobočníkom Roberta Fica.'],
+          ['2KJ2Ufi8sTo', 'Haščák & Határ — obchody (31:46)', 'Haščák prosí Határa, aby odkomunikoval so šéfom jednu spoločnosť.'],
+          ['02JUTjxaeec', 'Haščák & Fico od 29:30', 'Pasáž, ktorá zachytáva údajný rozhovor od 29 hodín 30 minút.']
+        ]
+      }
+    },
+    {
+      slug: 'nastenkovy-tender',
+      emoji: '📋',
+      title: 'Nástenkový tender',
+      period: '2006–2017',
+      desc: 'Tender za 120 miliónov eur vypísaný len na nástenke ministerstva, vyhralo ho konzorcium firiem blízkych SNS.',
+      sections: {
+        intro: `<p><strong>Kauza nástenkový tender</strong> je jedna z najkontroverznejších kauz prvej Ficovej vlády. Ministerstvo výstavby a regionálneho rozvoja (pod vedením SNS) vypísalo <strong>tender v hodnote približne 120 miliónov EUR</strong> (3,6 miliardy SKK) na informačné, poradenské a právne služby pri čerpaní eurofondov.</p>
+        <p>Oznam o tendri sa mal objaviť len na <strong>malopribístupnej nástenke v uzavretej chodbe ministerstva</strong>. Súťaž nebola zverejnená vo Vestníku verejného obstarávania. Do tendra sa prihlásil jediný uchádzač — konzorcium firiem <strong>Zamedia a Avocat</strong> s belgickým partnerom European Consultants Organisation, blízke vtedajšiemu predsedovi SNS <strong>Jánovi Slotovi</strong>.</p>
+        <p>Tender spôsobil nevýhodnosť zmluvy pre Slovensko aj EÚ. Európska komisia následne rozhodla, že milióny EUR Slovensku nepreplatí.</p>`,
+        sources_intro: '<a href="https://sk.wikipedia.org/wiki/Nástenkový_tender" target="_blank" rel="noopener">Wikipedia SK</a> · <a href="https://www.cas.sk/clanok/766963/definitivny-verdikt-za-nastenkovy-tender-slotovi-ministri-idu-do-basy-tvrda-kritika-vysetrovatelov/" target="_blank" rel="noopener">Cas.sk</a> · <a href="https://www.teraz.sk/spravy/exministrov-za-sns-i-stefanova-a-m-ja/361324-clanok.html" target="_blank" rel="noopener">Teraz.sk</a> · <a href="https://www.aktuality.sk/clanok/777595/statna-tajomnicka-brunckova-pracovala-pre-advokatov-z-nastenkoveho-tendra-v-zivotopise-ich-neuvadza/" target="_blank" rel="noopener">Aktuality.sk</a>',
+        figures: [
+          ['Marián Janušek', 'minister výstavby (SNS), odsúdený na 12 rokov'],
+          ['Igor Štefanov', 'riaditeľ ministerskej agentúry, odsúdený na 9 rokov'],
+          ['Ján Slota', ' predseda SNS, firme blízke konzorcium vyhralo tender'],
+          ['Katarína Bruncková', 'štátna tajomníčka, v minulosti pracovala pre firmu z tendera'],
+          ['EK', 'Európska komisia, ktorá nepreplatila milióny EUR']
+        ],
+        timeline: [
+          ['Máj 2007', 'Ministerstvo výstavby vypísalo tender za 120 mil. EUR len na nástenke. Víťaz: konzorcium Zamedia a Avocat.'],
+          ['Apríl 2009', 'Úrad pre verejné obstarávanie konštatoval porušenie zákona. Premiér odvolal ministra Januška.'],
+          ['Máj 2011', 'Polícia obvinila exministrov Mariána Januška aj Igora Štefanova.'],
+          ['Oktober 2017', 'Špecializovaný trestný súd: Janušek na 12 rokov, Štefanov na 9 rokov.', true]
+        ],
+        financial: [
+          'Hodnota tendera: <strong>120 miliónov EUR</strong> (3,6 miliardy SKK).',
+          'EÚ nepreplatila milióny EUR, ktoré mali byť prevedené zo štrukturálnych fondov.',
+          'EK po preverení konštatovala, že poskytnuté služby zo strany konzorcia boli predražené.',
+          'Niektoré časti sumy neboli vynaložené v súlade so stanoveným účelom.'
+        ],
+        courts: [
+          ['April 2009', 'ÚVO konštatoval porušenie zákona pri výbere dodávateľa.'],
+          ['18. október 2017', 'ŠTS odsúdil Mariána Januška na 12 rokov, Igora Štefanova na 9 rokov.', true]
+        ]
+      }
+    },
+    {
+      slug: 'sasanka',
+      emoji: '👂',
+      title: 'Kauza Sasanka',
+      period: '2010–2012',
+      desc: 'SMS komunikácia a videozáznamy z domu Mariana Kočnera medzi Richardom Sulíkom a Kočnerom o vládnom zákulisí.',
+      sections: {
+        intro: `<p><strong>Kauza Sasanka</strong> odhalila vzťahy medzi lídrom SaS <strong>Richardom Sulíkom</strong> a kontroverzným podnikateľom <strong>Marianom Kočnerom</strong>. Koncom januára 2012 sa na web dostali prepisy SMS správ z novembra 2010 a neskôr aj videozáznamy z Kočnerovho domu.</p>
+        <p>Sulík v SMS správach preberal s Kočnerom záležitosti vládneho zákulia vrátane voľby generálneho prokurátora, situácie premiérky Radičovej a potenciálneho vymenenia Mikuláša Dzurindu. Kočner mal pomôcť Sulíkovi získať informácie o "zradcoch koalície".</p>
+        <p>Sulík pravosť SMS správ pripustil, no spomenutie Radičovej či Trnku vyvracal. Video považoval za nakrútené bez jeho vedomia.</p>`,
+        sources_intro: '<a href="https://hnonline.sk/focus/politika-s-spolocnost/1878799-kauza-sasanka" target="_blank" rel="noopener">HNonline</a> · <a href="https://www.pravda.sk/spravy/domace/clanok/386415-co-bola-kauza-sasanka" target="_blank" rel="noopener">Pravda</a> · <a href="https://sita.sk/richard-sulik-o-kauze-sasanka-klame-tvrdi-marian-kocner/" target="_blank" rel="noopener">SITA</a> · <a href="https://www.pravda.sk/spravy/domace/clanok/505475-zname-kauzy-mariana-kocnera" target="_blank" rel="noopener">Pravda — Kočnerove kauzy</a>',
+        figures: [
+          ['Richard Sulík', 'predseda SaS, predseda NR SR, komunikoval s Kočnerom cez SMS'],
+          ['Marian Kočner', 'kontroverzný podnikateľ, dom v Sasanku bol miesto nahrávania'],
+          ['Dobroslav Trnka', 'bývalý generálny prokurátor, cez Kočnera mal tlak naňho']
+        ],
+        timeline: [
+          ['2. november 2010', 'SMS: Kočner – "Zdravím ťa pane. Tak hold sa nám to zajtra ukáže." Sulík odpovedá na voľbu GP.'],
+          ['3. november 2010', 'SMS: Sulík hlási Kočnerovi výsledok hlasovania o generálnom prokurátorovi.'],
+          ['Január 2012', 'Niečo na web umiestnilo prepisy SMS medzi Sulíkom a Kočnerom.', true],
+          ['Február 2012', 'Objavili sa aj videozáznamy zo stretnutia Sulíka a Kočnera v dome v Sasanku.'],
+          ['28. február 2012', 'Kočner tvrdí, že Sulík klame o kauze Sasanka.', true]
+        ],
+        financial: [],
+        courts: []
+      }
+    },
+    {
+      slug: 'ct',
+      emoji: '🏥',
+      title: 'Kauza CT',
+      period: '2014',
+      desc: 'Nákup CT prístroja pre piešťanskú nemocnicu za dvojnásobnú cenu, ktorý stál ministorku Zvolenskú, predsedu Pašku aj Zmajkovičovú.',
+      sections: {
+        intro: `<p><strong>Kauza CT</strong> odhalila nákupy predraženého počítačového tomografu pre Nemocnicu Alexandra Wintera v Piešťanoch. Nemocnica si v roku 2012 vo verejnom obstarávaní vybrala CT prístroj od firmy Siemens za približne <strong>1 milión EUR</strong>, napokon ho však nekúpila.</p>
+        <p>V marci 2014 bola opätovne otvorená súťaž. Tú vyhrala firma <strong>Medical Group</strong> za približne <strong>1,6 milióna EUR</strong> — teda o 600 000 EUR viac než predtým od Siemensa. Firma Medical Group mala v elektronickej aukcii len jedného konkurenta — nitriansku firmu Meditecona. Rozdiel v ponukách bol zhruba <strong>300 EUR</strong> (dve stotiny percenta).</p>
+        <p>Po zverejnení okolností nákupu odišla z funkcie <strong>ministryňa zdravotníctva Zuzana Zvolenská</strong>, predsedníčka dozornej rady <strong>Renáta Zmajkovičová</strong> a predseda parlamentu <strong>Pavol Paška</strong>.</p>`,
+        sources_intro: '<a href="https://www.cas.sk/spravy/domace-spravy/kauza-piestanskeho-ct-cka-nemocnica-zrusila-zmluvu-o-jeho-nakupe" target="_blank" rel="noopener">Cas.sk</a> · <a href="https://www.aktuality.sk/clanok/304225/kauza-ct-vysetrovatel-obvinil-v-pripade-piestanskej-nemocnice-osem-ludi/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://www.tyzden.sk/casopis/17553/kauza-ct-pol-roka-po/" target="_blank" rel="noopener">Týždeň</a> · <a href="https://e.dennikn.sk/386623/deviatou-obvinenou-kauze-ct-zena-ktora-pripravovala-tender/" target="_blank" rel="noopener">Denník N</a>',
+        figures: [
+          ['Zuzana Zvolenská', 'ministryňa zdravotníctva (Smer), odstúpila'],
+          ['Pavol Paška', 'predseda NR SR (Smer), bývalý akcionár firmy Medical Group, odstúpil'],
+          ['Renáta Zmajkovičová', 'podpredsedníčka NR SR a predsedníčka dozornej rady nemocnice, odstúpila'],
+          ['Martin Senčák', 'vedúci služobného úradu SZ, skončil'],
+          ['Medical Group', 'firma, ktorá vyhrala tender za 1,6 mil. EUR']
+        ],
+        timeline: [
+          ['2012', 'Nemocnica zvolala verejné obstarávanie. Símtens vyhral za ~1 mil. EUR.'],
+          ['Marec 2014', 'Nová súťaž vo Vestníku SR. Víťaz: Medical Group za ~1,6 mil. EUR.'],
+          ['Október 2014', 'Zmluva o kúpe podpísaná 9. októbra.'],
+          ['November 2014', 'Mediá reportujú predraženie. Nemocnica ruší zmluvu.', true],
+          ['Koniec 2014', 'Rezignácia Zvolenskej, Zmajkovičovej aj Pašku.', true],
+          ['2015', 'Vyšetrovateľ obvinil v kauze CT ôsmich ľudí pre obzvlášť závažný zločin.'],
+          ['2016', 'Deviatou obvinenou žena, ktorá pripravovala tender.']
+        ],
+        financial: [
+          'Cena CT prístroja: <strong>~1,6 milióna EUR</strong> (vs. predchádzajúca ponuka Siemensa za ~1 mil. EUR).',
+          'Rozdiel v aukčných ponukách: <strong>cca 300 EUR</strong>.',
+          'Nemocnica obnovila prevádzku staršieho demontovaného CT prístroja.'
+        ],
+        courts: [
+          ['2015', 'Vyšetrovateľ obvinil ôsmich ľudí pre obzvlášť závažný zločin porušovania povinnosti.'],
+          ['2016', 'Deviatou obvinenou žena pripravujúca tender.']
+        ]
+      }
+    },
+    {
+      slug: 'vahostav',
+      emoji: '🏗️',
+      title: 'Kauza Váhostav',
+      period: '2014–2016',
+      desc: 'Stavebná spoločnosť Váhostav získala veľké diaľničné zákazky a išla do reštrukturalizácie. Státisíce firiem prišli o peniaze.',
+      sections: {
+        intro: `<p><strong>Kauza Váhostav</strong> odhalila problematiku verejného obstarávania na Slovensku. Spoločnosť <strong>Váhostav – SK</strong> získala veľké štátne diaľničné zákazky, no v septembri <strong>2014</strong> sa dostala do reštrukturalizácie.</p>
+        <p>Desiatky malých subdodávateľov a živnostníkov tak prišli o väčšinu peňazí za odvedenú prácu. Súd povolil reštrukturalizáciu a veriteľom hrozilo stratiť <strong>až 85 % pohľadávok</strong>.</p>
+        <p>Vláda Roberta Fica nakoniec predstavila pomoc pre drobných veriteľov. Štát prisľúbil odkúpene ich pohľadávok za oveľa vyššiu sumu, než pôvodne navrhoval Váhostav. Opozícia návrh kritizovala, keďže majiteľ Juraj Široký bol dlhodobo považovaný za vplyvného muža v pozadí SMERu-SD.</p>`,
+        sources_intro: '<a href="https://www.aktuality.sk/clanok/321629/v-kauze-vahostav-padli-tri-obvinenia/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://ec.europa.eu/competition/state_aid/cases1/202117/281686_2268568_212_5.pdf" target="_blank" rel="noopener">EU Commission — State Aid</a> · <a href="https://www.asb.sk/stavebnictvo/nestabilna-situacia-zvalcovala-trh-ako-na-tom-boli-a-su-mzdy" target="_blank" rel="noopener">ASB.sk</a>',
+        figures: [
+          ['Juraj Široký', 'majiteľ Váhostavu, dlhodobo považovaný za vplyvného muža v pozadí Smeru'],
+          ['Robert Fico', 'premiér, ktorý najprv odmietol pomoc veriteľom, neskôr schválil štátnu intervenciu'],
+          ['Ján Figeľ', 'nový minister dopravy (KDH), zrušil balíky PPP po zmene vlády'],
+          ['SRS', 'Štátna rekštrukturalizačná spoločnosť, ktorá odkúpila pohľadávky']
+        ],
+        timeline: [
+          ['Septembra 2014', 'Bratislavský okresný súd povolil reštrukturalizáciu zadlženej firmy Váhostav-SK.', true],
+          ['Október 2014', 'Váhostav meškal s platením faktúr, dlhoval veriteľom vyše 100 mil. EUR.'],
+          ['Marec 2015', 'Opoziční poslanci podali trestné oznámenie. Návrh na odškodnenie Fico najprv odmietol.', true],
+          ['Máj 2015', 'Súd schválil reštrukturalizačný plán.'],
+          ['September 2015', 'Veritelia mohli začať podávať žiadosti na odkup pohľadávok.'],
+          ['2015–2016', 'SRS kúpila pohľadávky 467 veriteľov za ~12,6 mil. EUR.', true]
+        ],
+        financial: [
+          'Váhostav-SK dlhoval veriteľom vyše <strong>100 miliónov EUR</strong>.',
+          'Veritelia stratili až <strong>85 % pohľadávok</strong>.',
+          'Štát kúpil pohľadávky 467 veriteľov za <strong>~12,6 mil. EUR</strong> cez SRS.'
+        ],
+        courts: [
+          ['Október 2014', 'OK povolo reštrukturalizáciu Váhostavu-SK.'],
+          ['Máj 2015', 'Súd schválil reštrukturalizačný plán.']
+        ]
+      }
+    },
+    {
+      slug: 'basternak',
+      emoji: '🏠',
+      title: 'Kauza Bašternák / Bonaparte',
+      period: '2016–2020+',
+      desc: 'Podnikateľ Bašternák postavil komplex Bonaparte, kde dlhodobo býval Robert Fico. Kauza sa týkala fiktívnych obchodov s vratkou DPH.',
+      sections: {
+        intro: `<p><strong>Kauza Bašternák</strong> nabrala politickú rovinu, keď sa ukázalo, že kontroverzný podnikateľ <strong>Ladislav Bašternák</strong> postavil luxusný bytový komplex <strong>Bonaparte</strong> v Bratislave, kde dlhodobo bývá vtedajší premiér <strong>Robert Fico</strong> v podnájme.</p>
+        <p>Podozrenia sa týkali nákupu siedmich bytov v komplexe Five Stars Residence (postavenom Marianom Kočnerom) za neprimeranú cenu <strong>12 miliónov EUR</strong>. Firma BL 202 si následne uplatnila vratku DPH v hodnote <strong>2 miliónov EUR</strong> — štát ju vyplatil hoci existovali podozrenia z fiktívneho obchodu. Štát potom vyplatil ďalších <strong>6 miliónov EUR</strong> na vratkách DPH.</p>
+        <p>Kauza dostala nový rozmer, keď sa ukázalo, že s Bašternákovou firmou obchodoval aj minister vnútra <strong>Robert Kaliňák</strong>.</p>`,
+        sources_intro: '<a href="https://www.aktuality.sk/clanok/371776/fico-bude-byvat-v-dome-prestahuje-sa-z-bonaparte/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://www.ta3.com/slovensko/clanok/84704/policajti-zacali-stihanie-v-kauze-podnikatela-basternaka" target="_blank" rel="noopener">TA3</a> · <a href="https://www.topky.sk/cl/10/1615895/Najkontroverznejsi-podnikatel-na-Slovensku-prelomil-mlcanie--Basternak-o-biznise-so-smerakmi" target="_blank" rel="noopener">Topky</a> · <a href="https://www.aktuality.sk/clanok/qpPDRyR/rozsudok-v-kauze-bonaparte-mestsky-sud-v-bratislave-rozhodol-o-osude-obzalovanych/" target="_blank" rel="noopener">Aktuality.sk — rozsudok</a>',
+        figures: [
+          ['Ladislav Bašternák', 'podnikateľ, postavitel Bonaparte, právoplatne odsúdený za daňové podvody (5 rokov)'],
+          ['Robert Fico', 'premieri, býval v byte Bašternáka v komplexe Bonaparte od roku 2012'],
+          ['Robert Kaliňák', 'minister vnútra, v kauze spájaný s Bašternákom'],
+          ['Ivan Piterka', 'obvinený v kauze Bonaparte'],
+          ['Stanislav Plutko', 'obvinený v kauze Bonaparte']
+        ],
+        timeline: [
+          ['Marec 2016', 'Trend a Denník N priniesli informáciu, že polícia odmietla vyšetrovať BL 202.', true],
+          ['19. apríl 2016', 'Národná kriminálna agentúra začala trestné stíhanie v kauze Bašternák.'],
+          ['21. december 2016', 'Vyšetrovanie zastavené policajným vyšetrovateľom.'],
+          ['Marec 2016', 'Vyšetrovanie obnovené po verejnom tlaku.'],
+          ['Február 2020', 'Obvinenie štyroch mužov vrátane Bašternáka — vratky DPH vo výške 900-tis. EUR.']
+        ],
+        financial: [
+          'Kúpny obchod siedmich bytov: <strong>12 miliónov EUR</strong>.',
+          'Uplatnená vratka DPH: <strong>2 milióny EUR</strong>.',
+          'Dodatočná platba štátu: <strong>6 miliónov EUR</strong> na vratkách DPH.',
+          'Fico platil za byt ~2 650 EUR mesačne.'
+        ],
+        courts: [
+          ['April 2016', 'NKÁ začala trestné stíhanie.'],
+          ['21. december 2016', 'Vyšetrovanie zastavené.'],
+          ['Marec 2016', 'Vyšetrovanie obnované.', true],
+          ['Február 2020', 'Obvinení 4 muži vrátane Bašternáka.'],
+          ['Súdny verdikt', 'Mestský súd v Bratislave oslobodil všetkých troch obžalovaných vrátane Bašternáka.']
+        ]
+      }
+    },
+    {
+      slug: 'kuciak',
+      emoji: '🔪',
+      title: 'Vražda Jána Kuciaka a Martiny Kušnírovej',
+      period: '2018–2023+',
+      desc: 'Vražda investigatívneho novinára a jeho snúbenice, najväčšie protesty od roku 1989. Objavila sieť Kočnerových väzieb na politiku.',
+      sections: {
+        intro: `<p><strong>Vražda Jána Kuciaka a Martiny Kušnírovej</strong> je najmrasnejší zločin na novinárovi na modernom Slovensku a zároveň bod zlomu v politickej historie. Ján Kuciak bol investigatívny novinár pracujúci pre <strong>Denník N</strong>, Martina Kušnírová jeho snúbenica.</p>
+        <p>Vrahovia ich zastrelili <strong>21. februára 2018</strong> vo Veľkej Mači v okrese Galanta. Marček strieľal, Szabó bol v aute ako odvádzáč. Obaja utrpeli smrtelné zranenia — Martinu Kušnírovú usmrtil streľbou do hlavy, Jána Kuciaka dvoma výstrelmi do hrude.</p>
+        <p>Táto vražda viedla k <strong>najväčším protestom od roku 1989</strong>, demisii Roberta Fica a Roberta Kaliňáka a následnému odhaleniu rozsiahlej siete Kovnerovych kontaktov na politiku, sudcovia a prokuratory. Vyšetrovanie komunikácie Kočnera v aplikácii Threema odhalilo pokusy ovplyvňovať sudcov, prokuratúru a políciu.</p>`,
+        sources_intro: '<a href="https://sk.wikipedia.org/wiki/Vražda_Jána_Kuciaka_a_Martiny_Kušnírovej" target="_blank" rel="noopener">Wikipedia SK</a> · <a href="https://www.aktuality.sk/clanok/764094/od-vrazdy-jana-a-martiny-az-po-zaverecne-reci-ako-vyzeralo-vysetrovanie-a-sudny-proces-chronologia/" target="_blank" rel="noopener">Aktuality.sk — Chronológia</a> · <a href="https://www.topky.sk/cl/10/1963343/Chronologia-pripadu-vrazdy-Jana-Kuciaka-a-Martiny-Kusnirovej" target="_blank" rel="noopener">Topky.sk</a> · <a href="https://juzneslovensko.parameter.sk/sk/vyberova-chronologia-kauzy-vrazdy-j-kuciaka-m-kusnirovej-sudnych-verdiktov" target="_blank" rel="noopener">Parameter.sk — Verdikt</a>',
+        figures: [
+          ['Ján Kuciak', 'investigatívny novinár Denníka N, 27 rokov, zavraždený'],
+          ['Martina Kušnírová', 'snúbenica Jána Kuciaka, 27 rokov, zavraždená'],
+          ['Marian Kočner', 'podnikateľ, obvinený z objednávky vraždy, Threema komunikácia'],
+          ['Miroslav Marček', 'vrah — vystrieľal obe obete, odsúdený na 25 rokov'],
+          ['Tomáš Szabó', 'komplic (odvádzáč), odsúdený na 25 rokov'],
+          ['Alena Zsuzsová', 'prostredníčka, spolupracovala s políciou, odsúdená na 25 rokov'],
+          ['Zoltán Andruskó', 'podnikateľ, obvinený, spolupráca s políciou'],
+          ['Robert Fico', 'premiér, po vraždach odstúpil'],
+          ['Robert Kaliňák', 'minister vnútra, po vraždách odstúpil']
+        ],
+        timeline: [
+          ['5. február 2018', 'Obvinení z vraždy si prišli pozrieť dom vo Veľkej Mači.'],
+          ['21. február 2018', 'Vražda Jána Kuciaka a Martiny Kušnírovej vo Veľkej Mači (20:21).', true],
+          ['27. február 2018', 'Masívne protesty "Za slušné Slovensko" po celom Slovensku.', true],
+          ['28. september 2018', 'Polícia obvinila Szabóa, Marčeka, Andruskóa a Zsuzsovú z úkladnej vraždy.'],
+          ['30. september 2018', 'Všetci štyria obvinení išli do väzby.'],
+          ['1. október 2018', 'Prokurátor oznamil, že objednávka vraždy bola za 50 000 EUR + odpustenie 20 000 EUR dlhu.', true],
+          ['4. marec 2019', 'Marián Kočner obvinený z objednávky vraždy.', true],
+          ['August 2019', 'Denník N zverejnil správy z Threemy Mariana Kočnera.', true],
+          ['Máj 2020', 'Prvýkrát čítali správy z Threemy na súde.'],
+          ['30. apríl 2020', 'Senát ŠTS zahrnul správy z Threemy do dokazovania.', true]
+        ],
+        financial: [
+          'Odmena vrahov: <strong>50 000 EUR</strong> + odpustenie <strong>20 000 EUR</strong> dlhu.'],
+        courts: [
+          ['28. september 2018', 'Obvinení Szabó, Marček, Andruskó a Zsuzsová.'],
+          ['4. marec 2019', 'Kočner obvinený z objednávky vraždy.'],
+          ['August 2019', 'Zverejnenie správ z Threemy.'],
+          ['2020+','Súdny proces prebieha — čítanie správ z Threemy ako dôkaz.', true],
+          ['[Verdikt]', 'Alena Zsuzsová — 25 rokov, Miroslav Marček — 25 rokov, Tomáš Szabó — 25 rokov, Zoltán Andruskó — 15 rokov.']
+        ]
+      }
+    },
+    {
+      slug: 'ktag',
+      emoji: '💰',
+      title: 'Daňová kauza KTAG',
+      period: '2017–2024',
+      desc: 'Prešovská firma Andreja Kisku krátila dane v súvislosti s nákladmi na jeho prezidentskú kampaň. Kiska je právoplatne odsúdený.',
+      sections: {
+        intro: `<p><strong>Kauza KTAG</strong> sa týka daňového podvodu rodinnej firmy KTAG, s.r.o., Poprad, spojená s exprezidentom <strong>Andrejom Kiskom</strong>. Firma bola obvinená z neoprávneného uplatnenia nároku na vrátenie nadmerného odpočtu DPH v súvislosti s účtovaním nákladov na Kiskovu predvolebnú kampaň.</p>
+        <p>Kauza prepukla v roku <strong>2017</strong>, keď anonym zverejnil dokumenty z Finančnej správy ohľadom daňovej kontroly v KTAG. Tie boli predmetom daňového tajomstva.</p>
+        <p>Kiska zaplatil svoju kampaň v hodnote <strong>1,3 milióna EUR</strong> z vlastných peňazí, ktoré požičal svojej spoločnosti. Neskôr KTAG daňový úrad spochybnil oprávnenosť vratky DPH v sume 146 000 EUR. Firma spornú sumu nakoniec doplatila vrátane penále.</p>`,
+        sources_intro: '<a href="https://www.teraz.sk/slovensko/najvyssi-sud-odmietol-dovolanie-a-k/1010024-clanok.html" target="_blank" rel="noopener">Teraz.sk</a> · <a href="https://www.ta3.com/slovensko/clanek/1082559/exprezident-kiska-prehral-dalsi-pravny-boj-najvyssi-sud-odmietol-jeho-mimoriadny-opravny-prostriedok" target="_blank" rel="noopener">TA3</a> · <a href="https://www.startitup.sk/exprezident-kiska-je-vinny-verdikt-je-definitivny/" target="_blank" rel="noopener">StartItUp</a> · <a href="https://zssambra.sk/blog/kiska-uplatnil-narok-vratenie-dph/" target="_blank" rel="noopener">ZSS Ambra</a>',
+        figures: [
+          ['Andrej Kiska', 'exprezident SR (2014–2019), organizátor daňového podvodu'],
+          ['Eduard Kučkovský', 'konateľ firmy KTAG, spoluobžalovaný'],
+          ['KTAG s.r.o.', 'firmu Andreja Kisku, Poprad']
+        ],
+        timeline: [
+          ['2013–2014', 'KTAG uplatňuje neoprávnenú vratku DPH ~155 000 EUR súvislosti s kampaňou.'],
+          ['2014', 'Daňový úrad spochybňuje oprávnenosť vratky DPH v sume 146 000 EUR. Penále: 15 543 EUR.'],
+          ['Február 2017', 'Anonym zverejnil dokumenty z Finančnej správy o daňovej kontrole v KTAG.', true],
+          ['Oktober 2023', 'Okresný súd Poprad uznal Kisku vinným z pokračujúceho daňového podvodu.', true],
+          ['Október 2024', 'Krajský súd v Prešove: Kiska na jednoročný trest s podmienečným odkladom.', true],
+          ['November 2024', 'Najvyšší súd zamietol dovolanie Kisku.', true]
+        ],
+        financial: [
+          'Sporná vratka DPH: <strong>cca 155 000 EUR</strong>.',
+          'Penále vyrubené firme: <strong>15 543 EUR</strong>.',
+          'Kampaň: <strong>1,3 milióna EUR</strong>.']
+        ,
+        courts: [
+          ['Október 2023', 'Okresný súd Poprad: Kiska vinný z pokračujúceho daňového podvodu.'],
+          ['31. október 2024', 'Krajský súd v Prešove: jednoročný trest s podmienečným odkladom na 2 roky.', true],
+          ['24. november 2024', 'Najvyšší súd zamietol dovolanie Kisku. Verdikt je právoplatný.', true]
+        ]
+      }
+    }
+  ];
 
   // ─── Router ───────────────────────────────────────────────
   function handleRoute() {
-    currentRoute = window.location.hash || '#/gorila';
+    const hash = window.location.hash || '#/';
     
-    if (currentRoute.startsWith('#/fact/')) {
+    if (hash.startsWith('#/fact/')) {
       renderFactDetail();
-    } else if (currentRoute === '#/admin') {
+    } else if (hash === '#/admin') {
       renderAdminLogin();
-    } else if (currentRoute === '#/login-success') {
+    } else if (hash === '#/login-success') {
       isAdmin = true;
       renderAdminDashboard();
-    } else if (currentRoute === '#/gorila') {
-      renderGorilaArticle();
-    } else if (currentRoute === '#/about') {
+    } else if (hash === '/kauzy' || hash === '#/kauzy') {
+      renderKauzyIndex();
+    } else if (hash.startsWith('#/kauzy/')) {
+      renderCaseArticle(hash);
+    } else if (hash === '#/about') {
       renderAboutPage();
     } else {
       renderHomePage();
@@ -35,306 +356,188 @@
   function updateNav() {
     document.querySelectorAll('.nav-link').forEach(link => {
       link.setAttribute('aria-current', 'false');
-      if (link.dataset.route === currentRoute) {
+      if (link.dataset.route === currentHash()) {
         link.setAttribute('aria-current', 'true');
       }
     });
   }
 
+  function currentHash() {
+    return window.location.hash || '#/';
+  }
+
+  // ─── Helper: build article HTML ──────────────────────────
+  function buildArticleHTML(caseData, showVideos) {
+    const cs = caseData.sections;
+    let html = '';
+
+    // Intro
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">Úvod</h2>${cs.intro}<p class="text-small"><strong>Zdroje:</strong> ${cs.sources_intro}</p></section>`;
+
+    // Figures
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">Kľúčové postavy</h2><ul class="article-list">${cs.figures.map(f => `<li><strong>${f[0]}</strong> — ${f[1]}</li>`).join('')}</ul></section>`;
+
+    // Timeline
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">Časová os udalostí</h2><div class="timeline">${cs.timeline.map(t => {
+      const hlClass = t[2] ? ' highlight' : '';
+      return `<div class="timeline-item${hlClass}"><div class="timeline-date">${t[0]}</div><p>${t[1]}</p></div>`;
+    }).join('')}</div></section>`;
+
+    // Financial
+    if (cs.financial && cs.financial.length > 0) {
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">Finančné zložky</h2><ul class="article-list">${cs.financial.map(f => `<li>${f}</li>`).join('')}</ul></section>`;
+    }
+
+    // Court decisions
+    if (cs.courts && cs.courts.length > 0) {
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">Súdne rozhodnutia</h2><ul class="article-list">${cs.courts.map(c => `<li><strong>${c[0]}:</strong> ${c[1]}</li>`).join('')}</ul></section>`;
+    }
+
+    // Videos (only for Gorila)
+    if (showVideos && cs.videoUrls && cs.videoUrls.length > 0) {
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">🎬 Audionahrávky na YouTube</h2><p>Originálne nahrávky kauzy dostupné na YouTube:</p><div class="video-grid">${cs.videoUrls.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
+    }
+
+    return html;
+  }
+
   // ─── Render Homepage ─────────────────────────────────────
   function renderHomePage() {
     const app = document.getElementById('app');
+    const featuredCases = CASES.slice(0, 4).map(c => 
+      `<div class="case-preview-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+        <span class="case-emoji">${c.emoji}</span>
+        <h3>${c.title}</h3>
+        <p>${c.desc.substring(0, 120)}…</p>
+        <span class="case-period">${c.period} →</span>
+      </div>`
+    ).join('');
     
     app.innerHTML = `
       <div class="page hero">
         <h1 class="heading-xl fade-in-up">
-          <span class="highlight-green">Kauza Gorila</span><br/>
-          Prehľad overených faktov
+          <span class="highlight-green">Veritas Libera</span><br/>
+          Overené fakty. Bez filtru.
         </h1>
         <p class="hero-subtitle fade-in-up fade-in-up-delay-1">
-          Kompletný prehľad najväčšej politickej korupčnej aféry na Slovensku.<br/>
-          Časová os, kľúčové fakty, sudné rozhodnutia a audionahrávky.
+          Verejný priestor pre overené fakty s pozitívnym obsahom.<br/>
+          Každé tvrdenie má overiteľný zdroj.
         </p>
         <div class="cta-row justify-center fade-in-up fade-in-up-delay-2">
-          <a href="#/gorila" class="btn btn-primary">🦍 Čítať celý článok</a>
+          <a href="#/kauzy" class="btn btn-primary">📚 Politické kauzy</a>
           <a href="#/about" class="btn btn-secondary">ℹ️ O projekte</a>
         </div>
         
         <section class="section-gap">
-          <h2 class="heading-md" style="text-align:center;">Odkazy</h2>
+          <h2 class="heading-md" style="text-align:center;">Všetky kauzy</h2>
           <div class="features-grid">
-            <div class="feature-card fade-in-up">
-              <div class="feature-icon">✍️</div>
-              <h3>Kurátorský výber</h3>
-              <p>Fakty nie sú používateľsky generované. Kurátori starostlivo vyberajú overené informácie zo spoľahlivých zdrojov.</p>
-            </div>
-            <div class="feature-card fade-in-up fade-in-up-delay-1">
-              <div class="feature-icon">🔍</div>
-              <h3>Overené zdroje</h3>
-              <p>Každé tvrdenie má priamo odkaz na primárny zdroj — mediálnu reportáž, súdne rozhodnutie alebo overiteľnú správu.</p>
-            </div>
-            <div class="feature-card fade-in-up fade-in-up-delay-2">
-              <div class="feature-icon">📅</div>
-              <h3>Časová os</h3>
-              <p>Fakty sú zoradené chronologicky, aby ste mohli sledovať priebeh celého prípadu krok za krokom.</p>
-            </div>
+            ${featuredCases}
+          </div>
+          <div style="text-align:center;margin-top:1.5rem;">
+            <a href="#/kauzy" class="btn btn-secondary">Zobraziť všetky kauzy →</a>
           </div>
         </section>
       </div>
     `;
   }
 
-  // ─── Render Gorila Article (single page, not cards) ──────
-  function renderGorilaArticle() {
+  // ─── Render Kauzy Index ──────────────────────────────────
+  function renderKauzyIndex() {
     const app = document.getElementById('app');
     
+    const cards = CASES.map(c => `
+      <div class="kauza-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+        <span class="case-emoji-large">${c.emoji}</span>
+        <h3>${c.title}</h3>
+        <span class="case-period">${c.period}</span>
+        <p>${c.desc}</p>
+        <span class="kauza-read-more">Čítať článok →</span>
+      </div>
+    `).join('');
+
+    app.innerHTML = `
+      <div class="page">
+        <div class="kauzy-hero">
+          <h1 class="heading-xl fade-in-up">📜 Všetky kauzy</h1>
+          <p class="hero-subtitle">Kompletný prehľad najvýznamnejších politických a korupčných kauz na Slovensku — od Nástenkového tendera po zrušenie ŠP.</p>
+        </div>
+        
+        <div class="kauza-grid">${cards}</div>
+        
+        <div class="cta-row" style="margin-top:2rem;">
+          <a href="#/" class="btn btn-secondary">← Domov</a>
+        </div>
+      </div>
+    `;
+  }
+
+  // ─── Render Case Article ─────────────────────────────────
+  function renderCaseArticle(hash) {
+    const slug = hash.replace('#/kauzy/', '');
+    const caseData = CASES.find(c => c.slug === slug);
+    
+    if (!caseData) {
+      renderNotFound();
+      return;
+    }
+
+    const app = document.getElementById('app');
+    const showVideos = (slug === 'gorila');
+    const articleBody = buildArticleHTML(caseData, showVideos);
+
+    const otherCases = CASES.filter(c => c.slug !== slug).slice(0, 5);
+
     app.innerHTML = `
       <div class="page article-page">
         <article class="main-article">
           <header>
             <span class="text-overline">Verejný priestor pre overené fakty</span>
-            <h1 class="heading-xl">🦍 Kauza Gorila</h1>
-            <p class="text-subtitle">Kompletný prehľad najväčšej politickej korupčnej aféry v histórii nezávislého Slovenska — od počiatkov odpočúvania po dnešné sudné rozhodnutia.</p>
+            <h1 class="heading-xl">${caseData.emoji} ${caseData.title}</h1>
+            <p class="text-subtitle">Obdobie: <strong>${caseData.period}</strong> — Kompletný prehľad najväčšej politickej aféry — od počiatkov po dnešné súdne rozhodnutia.</p>
           </header>
+          
+          ${articleBody}
 
-          <!-- ===== INTRO / SUMMARY ===== -->
+          <!-- Related Cases -->
           <section class="article-section fade-in-up">
-            <h2 class="heading-md">Úvod</h2>
-            <p><strong>Kauza Gorila</strong> je najväčšia politická korupčná aféra na Slovensku v histórii nezávislého štátu. Zvuková nahrávka s názvom <em>"Gorila"</em> má približne <strong>39 hodín dĺžky</strong> a obsahuje diskusie medzi prominentnými politikmi a biznismenmi.</p>
-            <p>Nahrávky boli vytvorené v rokoch <strong>2005–2006</strong> na Bratislavskom paneláku č. 18, kde bolo umiestnené odpočúvacie zariadenie SIS. Odpočúvanie bolo realizované <strong>bez súhlasu sudcu a bez legálneho podkladu</strong>.</p>
-            <p>V novembri <strong>2011</strong> boli nahrávky anonymne zverejnené na internete, čo spustilo masívnu verejnú debatu a protestný pohyb. Podľa analýzy SME obsahuje nahrávka cca <strong>60 000 slovných výrazov</strong> medzi <strong>60 osobami</strong>.</p>
-            <p>Hlavným nositeľom nahrávok bol <strong>Jaroslav Haščák</strong>, spoluzakladateľ skupiny Penta Investments.</p>
-            
-            <p class="text-small"><strong>Zdroje:</strong> 
-              <a href="https://en.wikipedia.org/wiki/Gorilla_scandal" target="_blank" rel="noopener">Wikipedia — Gorilla scandal</a> ·
-              <a href="https://www.sme.sk/c/23486331/zvukove-nahavky-gorila-pozrite-vsetko" target="_blank" rel="noopener">SME — Zvukové nahrávky Gorila</a> ·
-              <a href="https://spectator.sme.sk/politics-and-society/c/gorilla-a-slovakian-political-scandal" target="_blank" rel="noopener">The Slovak Spectator</a> ·
-              <a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">CrimeCases</a>
-            </p>
-          </section>
-
-          <!-- ===== KEY FIGURES ===== -->
-          <section class="article-section fade-in-up fade-in-up-delay-1">
-            <h2 class="heading-md">Kľúčové postavy</h2>
-            <ul class="article-list">
-              <li><strong>Robert Fico</strong> — predseda strany Smer-SD, dlhoročný premiér SR. Na nahrávkach sa objavuje v rozhovoroch s Haščákom.</li>
-              <li><strong>Jaroslav Haščák</strong> — spoluzakladateľ Penta Investments, hlavný nositeľ nahrávok.</li>
-              <li><strong>František Határ</strong> — tajomník Roberta Fica, stretnutý s Haščákom na nahrávke dňa 18. júna 2006.</li>
-              <li><strong>Daniel Lipšic</strong> — minister vnútra, ktorý umožnil sprístupnenie nahrávok verejnosti.</li>
-              <li><strong>Zoltán Varga</strong> — bývalý policajt, vlastník bytu č. 18, kde bolo odpočúvanie realizované.</li>
-              <li><strong>Ľubomír Galko</strong> — bývalý minister obrany, podal trestné oznámenie v januári 2012.</li>
-              <li><strong>Ivan Gašparovič</strong> — prezident SR, kritik konania vlády v kauze Gorila.</li>
-            </ul>
-            <p class="text-small"><strong>Zdroje:</strong> 
-              <a href="https://en.wikipedia.org/wiki/Robert_Fico" target="_blank" rel="noopener">Wikipedia — Robert Fico</a> ·
-              <a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">CrimeCases</a> ·
-              <a href="https://hudoc.echr.coe.int/" target="_blank" rel="noopener">ECtHR — Zoltán Varga v. Slovakia</a> ·
-              <a href="https://www.teraz.sk/slovensko/chronologia-udalosti-v-slovenskej-repu/33122/clanok.html" target="_blank" rel="noopener">Teraz.sk</a>
-            </p>
-          </section>
-
-          <!-- ===== TIMELINE ===== -->
-          <section class="article-section fade-in-up">
-            <h2 class="heading-md">Časová os udalostí</h2>
-            
-            <div class="timeline">
-              <div class="timeline-item">
-                <div class="timeline-date">23. november 2005</div>
-                <p>Bratislavský krajský súd vydal rozsudok na odpočúvanie bytu č. 18 na Bratislavskom paneláku.</p>
-                <p class="text-small"><a href="https://hudoc.echr.coe.int/" target="_blank" rel="noopener">Zdroj: HUDOC ECtHR</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">18. máj 2006</div>
-                <p>Druhý súdny rozsudok na odpočúvanie.</p>
-                <p class="text-small"><a href="https://www.ta3.com/clanek/978781/after-years-of-litigation-hascak-has-lived-to-see-the-end-the-constitutional-court-has-ruled-that-the-sis-must-finally-destroy-the-gorilla-recordings" target="_blank" rel="noopener">Zdroj: TA3</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">18. jún 2006</div>
-                <p>Haščák sa stretol s Františkom Határom, pobočníkom Roberta Fica. Počas schôdzky Haščák ponúkol Hatarovi financovanie strany Smer-SD pre ľudí, ktorí pomáhali v kampani.</p>
-                <p class="text-small"><a href="https://www.youtube.com/watch?v=fRnYZBaZfCI" target="_blank" rel="noopener">🎬 YouTube nahrávka</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">25. november 2011</div>
-                <p>Nahrávky boli anonymne uverejnené na internete. Spustili masívnu verejnú debatu.</p>
-                <p class="text-small"><a href="https://www.sme.sk/c/23486331/zvukove-nahavky-gorila-pozrite-vsetko" target="_blank" rel="noopener">Zdroj: SME</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">9. január 2012</div>
-                <p>Ľubomír Galko podal trestné oznámenie. Daniel Lipšic zriadil špecializovaný tím kriminalistov.</p>
-                <p class="text-small"><a href="https://www.teraz.sk/slovensko/chronologia-udalosti-v-slovenskej-repu/33122/clanok.html" target="_blank" rel="noopener">Zdroj: Teraz.sk</a></p>
-              </div>
-              
-              <div class="timeline-item highlight">
-                <div class="timeline-date">27. január 2012</div>
-                <p><strong>Prvý masívny protest proti Gorile na Námestí SNP v Bratislave.</strong> Niekoľko tisíc ľudí všetkých vekových kategórií prekonalo zátarasy pred Národnou radou SR. Protestujúci obhádzali prezidentský palác desiatkami banánov a skandovali "vlastizrada" a "odstúpiť". Organizátori prečítali 10 bodov požiadaviek, vrátane posunu predčasných volieb z marca na september.</p>
-                <p class="text-small"><a href="https://sita.sk/ulicami-bratislavy-sa-ozyvalo-dost-bolo-goril/" target="_blank" rel="noopener">Zdroj: SITA</a> · <a href="https://www.noviny.sk/slovensko/99390-protestujuci-proti-gorile-si-zmylili-adresu-tvrdi-gasparovic" target="_blank" rel="noopener">Zdroj: Noviny.sk</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">Marzec 2012</div>
-                <p>Voľby do NR SR. Kauza Gorila mala zásadný dopad na výsledky volieb.</p>
-                <p class="text-small"><a href="https://en.wikipedia.org/wiki/Gorilla_scandal" target="_blank" rel="noopener">Zdroj: Wikipedia</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">2019 – Október</div>
-                <p>Zverejnenie audionahrávok na YouTube — viacero sekcií nahrávky (Fico &amp; Haščák, Haščák &amp; Határ).</p>
-                <p class="text-small">
-                  <a href="https://www.youtube.com/watch?v=bylUdU7VCW4" target="_blank" rel="noopener">🎬 Fico & Haščák (59:17)</a> ·
-                  <a href="https://www.youtube.com/watch?v=02JUTjxaeec" target="_blank" rel="noopener">🎬 Haščák & Fico od 29:30</a> ·
-                  <a href="https://www.youtube.com/watch?v=fRnYZBaZfCI" target="_blank" rel="noopener">🎬 Haščák & Határ (12:22)</a> ·
-                  <a href="https://www.youtube.com/watch?v=Ln70lp2fK3U" target="_blank" rel="noopener">🎬 Výber z 39h (01:40)</a> ·
-                  <a href="https://www.youtube.com/watch?v=2KJ2Ufi8sTo" target="_blank" rel="noopener">🎬 Haščák & Határ (31:46)</a>
-                </p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">Koncom roka 2020</div>
-                <p>Jaroslav Haščák bol obvinený zo súvislosti s Gorilou.</p>
-                <p class="text-small"><a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">Zdroj: CrimeCases</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">December 2021</div>
-                <p>Obvinenia voči Haščákovi boli stiahnuté.</p>
-                <p class="text-small"><a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">Zdroj: CrimeCases</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">September 2022</div>
-                <p>Obvinení ďalší účastníci kauzy Gorila.</p>
-                <p class="text-small"><a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">Zdroj: CrimeCases</a></p>
-              </div>
-              
-              <div class="timeline-item highlight">
-                <div class="timeline-date">29. január 2025</div>
-                <p><strong>Ústavný súd SR rozhodol, že SIS porušila právo Haščáka na súkromie a nariadil zničiť všetky výsledky odpočúvania.</strong></p>
-                <p class="text-small"><a href="https://www.ta3.com/clanek/978781/after-years-of-litigation-hascak-has-lived-to-see-the-end-the-constitutional-court-has-ruled-that-the-sis-must-finally-destroy-the-gorilla-recordings" target="_blank" rel="noopener">Zdroj: TA3</a></p>
-              </div>
-              
-              <div class="timeline-item">
-                <div class="timeline-date">30. január 2025</div>
-                <p>Najvyšší súd SR zamietol odvolanie Haščáka proti nárokovaniu peňažných náhrad.</p>
-                <p class="text-small"><a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">Zdroj: CrimeCases</a></p>
-              </div>
+            <h2 class="heading-md">📌 Ďalšie kauzy</h2>
+            <div class="related-cases-grid">
+              ${otherCases.map(c => `
+                <div class="related-case-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+                  <span class="case-emoji">${c.emoji}</span>
+                  <h4>${c.title}</h4>
+                  <p class="text-small">${c.desc.substring(0, 100)}…</p>
+                </div>
+              `).join('')}
             </div>
           </section>
 
-          <!-- ===== FINANCIAL DETAILS ===== -->
-          <section class="article-section fade-in-up">
-            <h2 class="heading-md">Finančné zložky</h2>
-            <ul class="article-list">
-              <li>Na nahrávkach sa diskutuje platba <strong>500 000 €</strong> pre stranu Smer-SD.</li>
-              <li>Haščák diskutoval odkazy peniazi cez účet Kancelária pre podporu nadácií.</li>
-              <li>Ponuka zahŕňala neoficiálne financovanie strany Smer-SD pre ľudí, ktorí pomáhali v kampani.</li>
-              <li>Haščák ponúkol Határovi aj pomoc s firmou, ktorá mala mať špecifické podmienky.</li>
-              <li>Na nahrávkach sa objavil návrh na získanie výhodných štátnych zakázok pre Penta.</li>
-            </ul>
-            <p class="text-small"><strong>Zdroje:</strong> 
-              <a href="https://www.sme.sk/c/23486331/zvukove-nahavky-gorila-pozrite-vsetko" target="_blank" rel="noopener">SME — Nahrávky</a> ·
-              <a href="https://www.youtube.com/watch?v=fRnYZBaZfCI" target="_blank" rel="noopener">YouTube — Haščák & Határ</a> ·
-              <a href="https://www.youtube.com/watch?v=2KJ2Ufi8sTo" target="_blank" rel="noopener">YouTube — Obchody</a> ·
-              <a href="https://en.wikipedia.org/wiki/Gorilla_scandal" target="_blank" rel="noopener">Wikipedia</a>
-            </p>
-          </section>
-
-          <!-- ===== COURT DECISIONS ===== -->
-          <section class="article-section fade-in-up">
-            <h2 class="heading-md">Sudné rozhodnutia</h2>
-            <ul class="article-list">
-              <li><strong>12. januára 2012</strong> — Ústavný súd SR potvrdil, že odpočúvanie bolo povolené agentúrou SIS.</li>
-              <li><strong>2012</strong> — Ústavný súd SR zrušil mandáty na odpočúvanie bytu č. 18 ako nezákonné.</li>
-              <li><strong>21. júna 2022</strong> — Európsky súd pre ľudské práva (ESĽP) uznal porušenie článku 8 EHP (právo na súkromie) a rozhodol, že implementácia mandate bola "nie v súlade so zákonom".</li>
-              <li><strong>25. júna 2019</strong> — ESĽP v prípade Zoltán Varga v. Slovakia uznal uloženie analytického materiálu ako nezákonné.</li>
-              <li><strong>29. januára 2025</strong> — Ústavný súd SR nariadil SIS zničiť všetky zvukové záznamy týkajúce sa Haščáka.</li>
-              <li><strong>30. januára 2025</strong> — Najvyšší súd SR zamietol odvolanie Haščáka.</li>
-              <li><strong>Do dnes žiadne konečné verdikt</strong> nebolo dosiaľ ohlásené v trestnom stíhaní Haščáka a ďalších.</li>
-            </ul>
-            <p class="text-small"><strong>Zdroje:</strong> 
-              <a href="https://hudoc.echr.coe.int/" target="_blank" rel="noopener">ECtHR — Haščák v. Slovakia</a> ·
-              <a href="https://eulawlive.com/secret-slovakian-surveillance-operation-was-not-lawful-and-violated-applicants-right-to-respect-for-private-life-ecthr-rules/" target="_blank" rel="noopener">EU Law Live</a> ·
-              <a href="https://www.ta3.com/clanek/978781/after-years-of-litigation-hascak-has-lived-to-see-the-end-the-constitutional-court-has-ruled-that-the-sis-must-finally-destroy-the-gorilla-recordings" target="_blank" rel="noopener">TA3</a> ·
-              <a href="https://spectator.sme.sk/politics-and-society/c/recordings-from-gorilla-were-destroyed-in-2008" target="_blank" rel="noopener">Spectator SME</a> ·
-              <a href="https://crimecases.in/post/gorilla-affair" target="_blank" rel="noopener">CrimeCases</a>
-            </p>
-          </section>
-
-          <!-- ===== PROTEST MOVEMENT ===== -->
-          <section class="article-section fade-in-up">
-            <h2 class="heading-md">Protestný pohyb</h2>
-            <p>Protest Gorila bol hromadný občiansky protest, ktorý sa konal v januári 2012. Na prvom proteste bolo niekoľko tisíc ľudí všetkých vekových kategórií.</p>
-            <ul class="article-list">
-              <li>Protestujúci skandovali "<strong>vlastizrada</strong>" a "<strong>odstúpiť</strong>" pred Národou radou SR.</li>
-              <li>Organizátori prečítali <strong>10 bodov požiadaviek</strong> protestujúcich.</li>
-              <li>Protestujúci požadovali okamžité zbavenie mlčanlivosti orgánov a odstúpenie politikov zo spisu.</li>
-              <li>Protestujúci požadovali posun predčasných volieb z marca 2012 na september.</li>
-            </ul>
-            <p class="text-small"><strong>Zdroje:</strong> 
-              <a href="https://sita.sk/ulicami-bratislavy-sa-ozyvalo-dost-bolo-goril/" target="_blank" rel="noopener">SITA — Protesty</a> ·
-              <a href="https://www.noviny.sk/slovensko/99390-protestujuci-proti-gorile-si-zmylili-adresu-tvrdi-gasparovic" target="_blank" rel="noopener">Noviny.sk</a>
-            </p>
-          </section>
-
-          <!-- ===== AUDIO RECORDINGS SECTION ===== -->
-          <section class="article-section fade-in-up">
-            <h2 class="heading-md">🎬 Audionahrávky na YouTube</h2>
-            <p>Na YouTube je dostupných viacero sekcií originálnej nahrávky Gorila:</p>
-            
-            <div class="video-grid">
-              <div class="video-card">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/bylUdU7VCW4" title="Fico a Haščák" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-                <h3>Fico a Haščák</h3>
-                <p class="text-small">Dĺžka: 59:17 min. Haščák začína schôdzku slovami "Dal by som si obyčajnú kolu." Rozprávajú o čistiacich procesoch v Smere po voľbách 2002.</p>
-                <a href="https://www.youtube.com/watch?v=bylUdU7VCW4" target="_blank" rel="noopener">Original →</a>
-              </div>
-              
-              <div class="video-card">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/02JUTjxaeec" title="Haščák a Fico od 29:30" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-                <h3>Haščák a Fico na nahrávke</h3>
-                <p class="text-small">Dĺžka: 59:18 min. Pasáž, ktorá zachytáva údajný rozhovor Haščáka s Ficom sa začína od 29 hodín a 30 minút.</p>
-                <a href="https://www.youtube.com/watch?v=02JUTjxaeec" target="_blank" rel="noopener">Original →</a>
-              </div>
-              
-              <div class="video-card">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/fRnYZBaZfCI" title="Haščák a Határ" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-                <h3>Haščák a Határ — financovanie</h3>
-                <p class="text-small">Dĺžka: 12:22 min. Neoficiálne peniaze pre Smer rozoberal Haščák s Határom, vtedajším pobočníkom Roberta Fica.</p>
-                <a href="https://www.youtube.com/watch?v=fRnYZBaZfCI" target="_blank" rel="noopener">Original →</a>
-              </div>
-              
-              <div class="video-card">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/Ln70lp2fK3U" title="Výber z 39hodinovej nahrávky" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-                <h3>Výber z 39-hodinovej nahrávky</h3>
-                <p class="text-small">Dĺžka: 01:40 min. Čo sa bavia Fico s Haščákom na úvod stretnutia.</p>
-                <a href="https://www.youtube.com/watch?v=Ln70lp2fK3U" target="_blank" rel="noopener">Original →</a>
-              </div>
-              
-              <div class="video-card">
-                <iframe width="100%" height="315" src="https://www.youtube.com/embed/2KJ2Ufi8sTo" title="Haščák a Határ — obchody" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-                <h3>Haščák a Határ — obchody</h3>
-                <p class="text-small">Dĺžka: 31:46 min. Haščák prosí Határa, aby odkomunikoval so šéfom jednu spoločnosť.</p>
-                <a href="https://www.youtube.com/watch?v=2KJ2Ufi8sTo" target="_blank" rel="noopener">Original →</a>
-              </div>
-            </div>
-          </section>
-
-          <!-- ===== FOOTER ===== -->
+          <!-- Footer -->
           <footer class="article-footer">
             <hr/>
             <div class="article-footer-content">
               <p class="text-large"><strong>Autor:</strong> Kurátorský tím Veritas Libera</p>
-              <p class="text-small">Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: január 2025.</p>
+              <p class="text-small">Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: december 2025.</p>
               <div class="cta-row" style="margin-top:1rem;">
                 <a href="#/" class="btn btn-secondary">← Domov</a>
+                <a href="#/kauzy" class="btn btn-secondary">Všetky kauzy →</a>
                 <a href="#/about" class="btn btn-secondary">O projekte →</a>
               </div>
             </div>
           </footer>
         </article>
+      </div>
+    `;
+  }
+
+  // ─── 404 ─────────────────────────────────────────────────
+  function renderNotFound() {
+    const app = document.getElementById('app');
+    app.innerHTML = `
+      <div class="page">
+        <h1 class="heading-xl">Stránka nenájdená</h1>
+        <p class="text-subtitle">Hľadaná kauza neexistuje alebo bola odstránená.</p>
+        <a href="#/kauzy" class="btn btn-primary">Všetky kauzy</a>
       </div>
     `;
   }
@@ -371,7 +574,7 @@
         
         <div class="cta-row" style="margin-top:2rem;">
           <a href="#/" class="btn btn-primary">Domov</a>
-          <a href="#/gorila" class="btn btn-secondary">Kauza Gorila</a>
+          <a href="#/kauzy" class="btn btn-secondary">Všetky kauzy →</a>
         </div>
       </div>
     `;
@@ -416,18 +619,14 @@
           
           <div class="admin-stats">
             <div class="stat-card">
-              <div class="stat-value">68</div>
-              <div class="stat-label">Počet faktov</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">8</div>
-              <div class="stat-label">Kategórií</div>
+              <div class="stat-value">${CASES.length}</div>
+              <div class="stat-label">Politických kauz</div>
             </div>
           </div>
           
           <div class="cta-row" style="margin-top:2rem;">
             <a href="#/" class="btn btn-secondary">← Domov</a>
-            <a href="#/gorila" class="btn btn-secondary">Článok Gorila</a>
+            <a href="#/kauzy" class="btn btn-secondary">Všetky kauzy</a>
             <button class="btn btn-danger js-logout" id="logout-btn">Odhlásiť sa</button>
           </div>
         </div>
