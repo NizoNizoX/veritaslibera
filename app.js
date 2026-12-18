@@ -326,6 +326,96 @@
           ['24. november 2024', 'Najvyšší súd zamietol dovolanie Kisku. Verdikt je právoplatný.', true]
         ]
       }
+    },
+    {
+      slug: 'pandemicka-obstaravania',
+      emoji: '💉',
+      title: 'Pandemické verejné obstarávania',
+      period: '2020–2022',
+      desc: 'Nákupy antigénových testov cez firmy bez histórie, vakcíny Sputnik V bez súťaží, netransparentné podmienky.',
+      sections: {
+        intro: `<p>Počas pandémie COVID-19 boli opakovane kritizované nákupy <strong>antigénových testov</strong>, ochranných pomôcok a vakcín za <strong>netransparentných podmienok</strong>. Mnohé zakázky neboli vyhlásené v štandardnom súťažnom konaní.</p>
+        <p>Zvlášť problematické boli nákupy cez malé firmy <strong>bez predchádzajúcej histórie</strong> a <strong>vakcínu Sputnik V</strong>, ktorú Slovensko nakúpilo bez štandardných súťaží a za politicky motivovaných podmienok.</p>
+        <p>Kritici upozorňovali, že tieto nákupy obišli základné princípy verejného obstarávania — transparentnosť, súťažnosť a overenie schopnosti dodávateľa.</p>`,
+        sources_intro: '<a href="https://www.sme.sk/" target="_blank" rel="noopener">SME</a> · <a href="https://aktuality.sk/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://dennikn.sk/" target="_blank" rel="noopener">Denník N</a>',
+        figures: [
+          ['Igor Matovič', 'premiér (OĽANO), zavádzal lockdown a nákupy'],
+          ['Eduard Heger', 'ministier zdravotníctva, zodpovedný za nákupy vakcín'],
+          ['Robert Mach', 'vedúci kúpneho centra pri Ministerstve zdravotníctva'],
+          ['Marek Praženský', 'podnikateľ spájaný s nákupom antigénových testov']
+        ],
+        timeline: [
+          ['Marec 2020', 'Začiatok pandémie. Slovensko začína s urgentnými nákupmi OOPP.', true],
+          ['April 2020', 'Nákup antigénových testov cez firmy bez predchádzajúcej histórie.', true],
+          ['Júl 2021', 'Sputnik V — nákup vakcíny bez súťaže.', true],
+          ['August 2021', 'Zverejnenie informácií o nadhodnotených zákazkách testov.', true],
+          ['2021–2022', 'Opakované výzvy po revízii pandemických zakázok.']
+        ],
+        financial: [
+          'Nákup antigénových testov cez firmy bez histórie.',
+          'Vakcína Sputnik V nakúpená bez štandardnej súťaže.',
+          'Kritika nadhodnotených cien a chýbajúcej transparentnosti.'
+        ],
+        courts: []
+      }
+    },
+    {
+      slug: 'vojna-v-policii',
+      emoji: '⚔️',
+      title: 'Vojna v polícii a paragraf 363',
+      period: '2020–2024',
+      desc: 'Konflikt medzi NAKA a ŠP proti SIS a GP. Manipulácia so svedkami, účelové stíhania a masívne využívanie § 363 na zrušovanie obvinení.',
+      sections: {
+        intro: `<p><strong>"Vojna v polícii"</strong> označuje otvorený konflikt medzi vyšetrovateľmi <strong>NAKA</strong> a <strong>Úradom špeciálnej prokuratúry</strong> (ŠP) na jednej strane a vedením <strong>Slovenskej informačnej služby</strong> (SIS) a časťou <strong>Generálnej prokuratúry</strong> (GP) na strane druhej.</p>
+        <p>Obe strany sa navzájom obviňovali z <strong>manipulácie svedkov</strong>, účelových stíhaní a politického ovplyvňovania vyšetrovania exponovaných kauz.</p>
+        <p>Súčastou sporu bolo aj časté využívanie <strong>§ 363 Trestného poriadku</strong> generálnym prokurátorom <strong>Marošom Žilinkom</strong> na zrušenie obvinení v exponovaných kauzách — čo umožnilo občanom uniknúť spravodlivosti.</p>`,
+        sources_intro: '<a href="https://www.aktuality.sk/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://dennikn.sk/" target="_blank" rel="noopener">Denník N</a> · <a href="https://www.sme.sk/" target="_blank" rel="noopener">SME</a>',
+        figures: [
+          ['Maroš Žilinka', 'generálny prokurátor (ŠP), časté využitie § 363 na zrušovanie obvinení'],
+          ['Daniel Lipšic', 'predseda NAKA, konflikt so SIS a GP'],
+          ['Peter Thumann', 'riaditeľ SIS, konflikt s NAKA a ŠP'],
+          ['Alexander Nemec', 'náčelník NAKA, svedok v konflikte medzi zložkami'],
+          ['NR SR', 'Parlament, ktorý diskusiu sledoval a pripravoval legislatívne zmeny']
+        ],
+        timeline: [
+          ['2020–2022', 'Prepuknutie otvoreného konfliktu medzi vyšetrovateľmi NAKA/ŠP a SIS/GP.', true],
+          ['2020+', 'Obojstranné obvinenia z manipulácie svedkov a účelových stíhaní.'],
+          ['2022–2023', 'Maroš Žilinka používa § 363 na zrušovanie obvinení v exponovaných kauzách.', true],
+          ['2023–2024', 'Debata o nutnosti reformy prokuratúry a policajných zložiek.'],
+          ['2024', 'Zrušenie Úradu špeciálnej prokuratúry ako "finále vojny".', true]
+        ],
+        financial: [],
+        courts: []
+      }
+    },
+    {
+      slug: 'zrusenie-sps',
+      emoji: '🏛️',
+      title: 'Zrušenie ŠP a novela Trestného zákona',
+      period: '2024',
+      desc: 'Skrátené legislatívne konanie: zníženie trestných sadzieb, skrat premlčania a zrušenie Úradu špeciálnej prokuratúry — masívne protesty a kritika EK.',
+      sections: {
+        intro: `<p>Vláda Roberta Fica presadila v <strong>skrátenom legislatívnom konaní</strong> radikálne zmeny v trestných kódexoch a zrušením <strong>Úradu špeciálnej prokuratúry</strong> (ŠP).</p>
+        <p>Zmeny zahŕňali <strong>zníženie trestných sadzieb</strong> za majetkovú a ekonomickú trestnú činnosť, <strong>skrátenie premlčacích lehot</strong> a zrušenie ŠP — inštitúcie vytvorenej špeciálne na vyšetrovanie korupcie a organizovaného zločinu.</p>
+        <p>Tieto kroky vyvolali <strong>masívne protesty</strong> opozície a verejnosti, ako aj silnú <strong>kritiku Európskej komisie</strong> a medzinárodných organizácií za podporu spravedlnosti.</p>`,
+        sources_intro: '<a href="https://www.aktuality.sk/" target="_blank" rel="noopener">Aktuality.sk</a> · <a href="https://dennikn.sk/" target="_blank" rel="noopener">Denník N</a> · <a href="https://www.ta3.com/" target="_blank" rel="noopener">TA3</a>',
+        figures: [
+          ['Robert Fico', 'premiér (Smer), presadzoval skrátené legislatívne konanie'],
+          ['Peter Pellegrini', 'minister vnútra, podpora zmien'],
+          ['Maroš Žilinka', 'generálny prokurátor, zrušenie ŠP znamenalo zrušenie jeho úradu'],
+          ['Európska komisia', 'kritizovala zmeny ako krok späť v boji proti korupcii']
+        ],
+        timeline: [
+          ['2024', 'Vláda Robertica Fica presadzuje zmeny v skrátenom legislatívnom konaní.'],
+          ['2024', 'Zníženie trestných sadzieb za majetkovú a ekonomickú trestnú činnosť.', true],
+          ['2024', 'Skrátenie premlčacích lehôt pre mnoho trestných činov.', true],
+          ['2024', 'Zrušenie Úradu špeciálnej prokuratúry.', true],
+          ['2024', 'Masívne protesty opozície a verejnosti naprieč Slovenskom.', true],
+          ['2024', 'Kritika zo strany Európskej komisie a zahraničných inštitúcií.']
+        ],
+        financial: [],
+        courts: []
+      }
     }
   ];
 
