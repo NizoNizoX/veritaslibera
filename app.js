@@ -512,6 +512,7 @@
   // ─── Helper: build article HTML ──────────────────────────
   function buildArticleHTML(caseData, showVideos) {
     const cs = caseData.sections;
+    const vids = cs.videoUrls || (caseData.videoUrls || []);
     let html = '';
 
     // Intro
@@ -537,8 +538,8 @@
     }
 
     // Videos (all cases with videoUrls)
-    if (showVideos && cs.videoUrls && cs.videoUrls.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${cs.slug === 'gorila' ? '🎬 Audionahrávky na YouTube' : '🎬 Videá a reportáže na YouTube'}</h2><p>${cs.slug === 'gorila' ? 'Originálne nahrávky kauzy dostupné na YouTube:' : 'Videozáznamy, reportáže a diskusie ku kauze:'}</p><div class="video-grid">${cs.videoUrls.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
+    if (showVideos && vids.length > 0) {
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${caseData.slug === 'gorila' ? '🎬 Audionahrávky na YouTube' : '🎬 Videá a reportáže na YouTube'}</h2><p>${caseData.slug === 'gorila' ? 'Originálne nahrávky kauzy dostupné na YouTube:' : 'Videozáznamy, reportáže a diskusie ku kauze:'}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
     }
 
     return html;
@@ -625,7 +626,7 @@
     }
 
     const app = document.getElementById('app');
-    const showVideos = !!(caseData.videoUrls && caseData.videoUrls.length);
+    const showVideos = !!((caseData.videoUrls && caseData.videoUrls.length) || (caseData.sections && caseData.sections.videoUrls && caseData.sections.videoUrls.length));
     const articleBody = buildArticleHTML(caseData, showVideos);
 
     const otherCases = CASES.filter(c => c.slug !== slug).slice(0, 5);
