@@ -63,6 +63,7 @@ cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.j
 Dvojprúdový; výstupom je VŽDY digest 5-10 kandidátov na schválenie človekom (brána kvality + legálna poistka), nikdy auto-publish:
 - **Prúd pozornosti**: most-read RSS vlajkových médií (iDNES, Seznam Zprávy, Deník N, Spiegel Meistgelesen, Corriere più letti…), Google Trends trending-now per krajina, Google News RSS. Rozhoduje **trvalosť** pokrytia (týždne), nie jednodňový spike.
 - **Prúd kvality**: OLAF tlačové správy, ECA špeciálne reporty, Eurojust výročné správy, národné Najvyššie kontrolné úrady, ICIJ databázy konzorcií (Panama/Pandora…), OCCRP, tlačovky prokuratúr a súdov.
+- **Prúd migrácia** (od 18.12.2026): OLAF vyšetrovania Frontex, ECA audity azylového migračného fondu (AMIF), fondy EÚ na hranice, káuz okolo ubytovacích centier a prevádzačských sietí s inštitucionálnym rozmerom (nie denný migračný newsflow).
 - **Triage gates**: EÚ krajina · inštitucionálny rozmer (nie jednorázová kriminálka) · téma zapadá do taxonómie · ≥3 nezávislé seriózne zdroje · dedup kľúč = krajina + hlavné osoby/inštitúcia + spisová značka (kauzy majú 5 prezývok).
 - **Časový filter**: kauza má právny/verejný život po roku 2000 (žaloba, rozsudok, dopad) — NIE „začala po 2000" (inak vypadnú Sýkorovci, Fontána, nebankovky).
 - **Pilot CZ** (iDNES/Seznam Zprávy/NKÚ), jazyk originál + predgenerovaná EN.

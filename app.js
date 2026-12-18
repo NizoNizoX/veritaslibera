@@ -248,7 +248,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218q'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218r'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -289,10 +289,11 @@
   function setLang(l) {
     LANG = l; localStorage.setItem('vl-lang', l); updateLangBtn(); handleRoute();
   }
-  const IDX = { cat: null, q: '', country: null };
-  window.vlFilter = function (cat) { IDX.cat = (cat === '__all__' || IDX.cat === cat) ? null : cat; renderKauzyIndex(); };
-  window.vlCountry = function (code) { IDX.country = (code === '__all__' || IDX.country === code) ? null : code; IDX.cat = null; renderKauzyIndex(); };
-  window.vlSearch = function (q) { IDX.q = q; const s = document.activeElement; renderKauzyIndex(); if (s && s.id === 'kauza-search') { const el = document.getElementById('kauza-search'); el.focus(); el.setSelectionStart ? el.setSelectionStart(q.length) : el.setSelectionRange(q.length, q.length); } };
+  const IDX = { cat: null, q: '', country: null, page: 1 };
+  const PAGE_SIZE = 10;
+  window.vlFilter = function (cat) { IDX.cat = (cat === '__all__' || IDX.cat === cat) ? null : cat; IDX.page = 1; renderKauzyIndex(); };
+  window.vlCountry = function (code) { IDX.country = (code === '__all__' || IDX.country === code) ? null : code; IDX.cat = null; IDX.page = 1; renderKauzyIndex(); };
+  window.vlSearch = function (q) { IDX.q = q; IDX.page = 1; const s = document.activeElement; renderKauzyIndex(); if (s && s.id === 'kauza-search') { const el = document.getElementById('kauza-search'); el.focus(); el.setSelectionStart ? el.setSelectionStart(q.length) : el.setSelectionRange(q.length, q.length); } };
   // ───────────────────────────────────────────────────────────
 
 
@@ -310,7 +311,7 @@
     
     if (hash === '#/inbox') {
       renderInboxPage();
-    } else if (hash === '/kauzy' || hash === '#/kauzy') {
+    } else if (hash === '/kauzy' || hash === '#/kauzy' || hash === '#/' || hash === '' || hash === '#') {
       renderKauzyIndex();
     } else if (hash.startsWith('#/kauzy/')) {
       renderCaseArticle(hash);
@@ -447,7 +448,20 @@
       if (ca !== cb) return ca === 'SK' ? -1 : 1;
       return a.title.localeCompare(b.title);
     });
-    const cards = list.map(c => {
+    const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (IDX.page > totalPages) IDX.page = totalPages;
+    if (IDX.page < 1) IDX.page = 1;
+    const pageList = list.slice((IDX.page - 1) * PAGE_SIZE, IDX.page * PAGE_SIZE);
+    const pager = totalPages > 1 ? `<div class="pager">` +
+      `<button class="kchip${IDX.page === 1 ? ' disabled' : ''}" ${IDX.page > 1 ? "onclick='vlPage(" + (IDX.page - 1) + ")'" : 'disabled'}>←</button>` +
+      Array.from({ length: totalPages }, (_, i) => i + 1)
+        .filter(p => p === 1 || p === totalPages || Math.abs(p - IDX.page) <= 2)
+        .map((p, i, arr) => (i > 0 && p - arr[i - 1] > 1 ? '…' : '') + `<button class="kchip page-chip${p === IDX.page ? ' active' : ''}" onclick="vlPage(${p})">${p}</button>`)
+        .join('') +
+      `<button class="kchip${IDX.page === totalPages ? ' disabled' : ''}" ${IDX.page < totalPages ? "onclick='vlPage(" + (IDX.page + 1) + ")'" : 'disabled'}>→</button>` +
+      `</div>` : '';
+    window.vlPage = function (p) { IDX.page = p; renderKauzyIndex(); const g = document.querySelector('.kauzy-hero'); if (g) g.scrollIntoView({ behavior: 'smooth' }); };
+    const cards = pageList.map(c => {
       return `<div class="kauza-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
         <span class="case-emoji-large">${c.emoji}</span>
         <h3>${c.title}</h3>
@@ -468,8 +482,8 @@
         
         <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}</div>
         <div class="filter-bar chips-row">${chips}</div>
-        <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT})</p>
-        <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>
+        <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT}) · str. ${IDX.page}/${totalPages}</p>
+        <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>${pager}
         
         <div class="cta-row" style="margin-top:2rem;">
           <a href="#/" class="btn btn-secondary">← Domov</a>

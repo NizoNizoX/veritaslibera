@@ -436,3 +436,7 @@ strong, b { color: #fff; }
 .inbox-card { border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: rgba(255,255,255,.02); }
 .inbox-actions { display: flex; gap: .5rem; margin-top: .6rem; flex-wrap: wrap; }
 .inbox-actions .btn { font-size: .8rem; padding: .35rem .7rem; }
+
+.pager { display: flex; gap: .4rem; justify-content: center; align-items: center; margin: 1.4rem 0 .4rem; flex-wrap: wrap; }
+.pager .kchip.disabled { opacity: .35; pointer-events: none; }
+.pager .page-chip { min-width: 2.1rem; text-align: center; }
