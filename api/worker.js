@@ -6,12 +6,15 @@ export default {
     const url = new URL(request.url);
     const method = request.method;
 
+    const origin = request.headers.get('Origin') || '';
+    const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : '*';
     const corsHeaders = {
-      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Origin': allowOrigin,
       'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type',
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization',
       'Content-Type': 'application/json',
     };
+    if (allowOrigin !== '*') corsHeaders['Vary'] = 'Origin';
 
     if (method === 'OPTIONS') {
       return new Response(null, { headers: corsHeaders });
@@ -95,10 +98,105 @@ export default {
       return jsonResponse({ deleted: id }, corsHeaders);
     }
 
+    // ── POST /api/submit (public case suggestion → KV inbox) ─
+    if (url.pathname === '/api/submit' && method === 'POST') {
+      if (!env.INBOX) return jsonError('Inbox not configured', 503, corsHeaders);
+
+      let body;
+      try { body = await request.json(); } catch (_) { body = null; }
+      if (!body || typeof body !== 'object') {
+        return jsonResponse({ ok: false, error: 'invalid' }, corsHeaders);
+      }
+
+      // Honeypot: real users never fill the hidden "website" field.
+      // Answer 200 {ok:false} so the bot learns nothing.
+      if (typeof body.website === 'string' && body.website.trim() !== '') {
+        return jsonResponse({ ok: false, error: 'spam' }, corsHeaders);
+      }
+
+      const ip = request.headers.get('cf-connecting-ip') || 'local';
+      const rateKey = `rate:${ip}`;
+      const used = parseInt((await env.INBOX.get(rateKey)) || '0', 10) || 0;
+      if (used >= 3) {
+        return jsonResponse({ ok: false, error: 'limit' }, corsHeaders);
+      }
+      await env.INBOX.put(rateKey, String(used + 1), { expirationTtl: 3600 });
+
+      const title   = typeof body.title === 'string' ? body.title.trim() : '';
+      const desc    = typeof body.desc === 'string' ? body.desc.trim() : '';
+      const country = typeof body.country === 'string' ? body.country.trim() : '';
+      const sources = Array.isArray(body.sources)
+        ? body.sources.map(s => (typeof s === 'string' ? s.trim() : ''))
+        : [];
+      const contact = typeof body.contact === 'string' ? body.contact.trim() : '';
+
+      const valid =
+        title.length >= 3 && title.length <= 120 &&
+        desc.length >= 20 && desc.length <= 1500 &&
+        country.length >= 2 && country.length <= 8 &&
+        sources.length >= 3 && sources.length <= 10 &&
+        sources.every(isHttpUrl) &&
+        contact.length <= 80;
+      if (!valid) {
+        return jsonResponse({ ok: false, error: 'invalid' }, corsHeaders);
+      }
+
+      const record = {
+        ts: Date.now(),
+        ip,
+        status: 'novy',
+        title,
+        country,
+        desc,
+        sources,
+        contact,
+      };
+      const key = `inbox:${record.ts}-${hex4()}`;
+      await env.INBOX.put(key, JSON.stringify(record), { expirationTtl: 180 * 24 * 3600 });
+      return jsonResponse({ ok: true }, corsHeaders);
+    }
+
+    // ── GET /api/inbox (admin list of suggestions) ──────────
+    if (url.pathname === '/api/inbox' && method === 'GET') {
+      if (!env.ADMIN_TOKEN) return jsonError('Admin token not configured', 503, corsHeaders);
+      const auth = request.headers.get('Authorization') || '';
+      if (auth !== `Bearer ${env.ADMIN_TOKEN}`) {
+        return jsonError('Unauthorized', 401, corsHeaders);
+      }
+      if (!env.INBOX) return jsonError('Inbox not configured', 503, corsHeaders);
+
+      const entries = [];
+      let cursor;
+      do {
+        const list = await env.INBOX.list({ prefix: 'inbox:', cursor, limit: 100 });
+        const batch = env.INBOX.batch();
+        for (const key of list.keys) batch.get(key.name);
+        const results = await batch;
+        for (let i = 0; i < list.keys.length; i++) {
+          const raw = results[i];
+          if (!raw || !raw.ok || !raw.value) continue;
+          try {
+            entries.push({ id: list.keys[i].name, ...JSON.parse(raw.value) });
+          } catch (_) {}
+        }
+        cursor = list.list_complete ? undefined : list.cursor;
+      } while (cursor);
+
+      entries.sort((a, b) => (b.ts || 0) - (a.ts || 0) || (b.id > a.id ? 1 : -1));
+      return jsonResponse({ ok: true, count: entries.length, inbox: entries }, corsHeaders);
+    }
+
     // ── Not found ───────────────────────────────────────────
     return jsonResponse({ error: 'Not found' }, corsHeaders, 404);
   },
 };
+
+// Public origins allowed to call the API cross-origin.
+const ALLOWED_ORIGINS = [
+  'https://veritaslibera.eu',
+  'http://127.0.0.1:8792',
+  'https://nizonizox.github.io',
+];
 
 // ── Helpers ───────────────────────────────────────────────────
 
@@ -121,4 +219,19 @@ function uid(preferred) {
   if (preferred) return preferred;
   try { return crypto.randomUUID(); } catch (_) {}
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 9);
+}
+
+function isHttpUrl(s) {
+  if (typeof s !== 'string' || !/^https?:\/\//i.test(s)) return false;
+  try { new URL(s); return true; } catch (_) { return false; }
+}
+
+function hex4() {
+  try {
+    const b = new Uint8Array(2);
+    crypto.getRandomValues(b);
+    return [...b].map(x => x.toString(16).padStart(2, '0')).join('');
+  } catch (_) {
+    return Math.random().toString(16).slice(2, 6).padEnd(4, '0');
+  }
 }

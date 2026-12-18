@@ -8,14 +8,24 @@
 
   // ─── State ────────────────────────────────────────────────
   let isAdmin = false;
+  const SUBMIT_API = 'https://veritaslibera-web.milos-niznansky.workers.dev/api/submit';
 
   // ─── Case Data ────────────────────────────────────────────
   // Each case is a self-contained "unified article" with intro, figures, timeline, etc.
   // ─── Data + i18n layer ─────────────────────────────────────
-  let CASES = [];
+  let CASES_SK = [];
+  let CASES_CZ = [];
   let EN_BY_SLUG = {};
-  let LANG = localStorage.getItem('vl-lang') === 'en' ? 'en' : 'sk';
+  let CZ_EN_BY_SLUG = {};
+  let SK_CZ_BY_SLUG = {};
+  let CZ_ORIGINALS_BY_SLUG = {}; // Separate from CZ_EN for cz-mode lookup
+  let LANG = localStorage.getItem('vl-lang');
+  if (LANG !== 'cz' && LANG !== 'en') LANG = 'sk';
+  const LANGUAGE_ORDER = ['cz', 'sk_cz', 'sk', 'en']; // priority for slug lookup
   const CAT_EN = { 'Politika': 'Politics', 'Korupcia': 'Corruption', 'Organizovaný zločin': 'Organized crime', 'Podsvetie 90. rokov': '1990s underworld', 'Justícia': 'Justice', 'Nevyriešené prípady': 'Unsolved cases', 'Verejné financie': 'Public finances', 'Nebezpečné zbrane': 'Dangerous weapons' };
+  
+  // All cases (SK originals + CZ dossiers) for combined listing
+  let ALL_CASES = [];
   const UI = {
     sk: {
       heroTag: 'Overené fakty. Bez filtru.',
@@ -63,7 +73,18 @@
           <h2>Poznámka</h2>
           <p>Obsah je kurátorovaný — nie je používateľsky generovaný a nejde o právne poradenstvo. Stav faktov: december 2026.</p>
         </div>`,
-      homeBtn: 'Domov'
+      homeBtn: 'Domov',
+      suggestTitle: 'Navrhnúť kauzu',
+      suggestLead: 'Navrhni kauzu na overenie. Nezverejňujeme priamo — každý návrh spracujeme ako kauzu radaru: overíme zdroje a pridáme len preverený dossier.',
+      suggestName: 'Názov kauzy',
+      suggestCountry: 'Krajina (SK/CZ/EU)',
+      suggestDesc: 'Popis (20-1500 znakov)',
+      suggestSources: 'Odkazy na zdroje (aspoň 3, jeden na riadok)',
+      suggestContact: 'Kontakt (nepovinný)',
+      suggestBtn: 'Odoslať návrh',
+      suggestOk: 'Ďakujeme, návrh bol prijatý do radu na overenie.',
+      suggestErr: 'Návrh sa nepodarilo odoslať — skontroluj polia (min. 3 zdroje).',
+      suggestLimit: 'Zozná si denne 3 návrhy — skús neskôr.'
     },
     en: {
       heroTag: 'Verified facts. No filter.',
@@ -111,26 +132,143 @@
           <h2>Note</h2>
           <p>Content is curated — not user-generated — and is not legal advice. Facts as of: December 2026.</p>
         </div>`,
-      homeBtn: 'Home'
+      homeBtn: 'Home',
+      suggestTitle: 'Suggest a case',
+      suggestLead: 'Suggest a case for verification. We do not publish submissions directly — every suggestion goes through the radar process: we verify the sources and add only a verified dossier.',
+      suggestName: 'Case title',
+      suggestCountry: 'Country (SK/CZ/EU)',
+      suggestDesc: 'Description (20-1500 characters)',
+      suggestSources: 'Source links (at least 3, one per line)',
+      suggestContact: 'Contact (optional)',
+      suggestBtn: 'Send suggestion',
+      suggestOk: 'Thank you, your suggestion has been queued for verification.',
+      suggestErr: 'The suggestion could not be sent — check the fields (min. 3 sources).',
+      suggestLimit: 'You are limited to 3 suggestions per day — try again later.'
+    },
+    cz: {
+      heroTag: 'Ověřená fakta. Bez filtru.',
+      heroSub: 'Veřejný prostor pro ověřené kauzy s citovanými zdroji.<br/>Každé tvrzení má dohledatelný zdroj.',
+      ctaCases: '📚 Politické kauzy', ctaAbout: 'ℹ️ O projektu',
+      allcases: 'Všechny kauzy', viewAll: 'Zobrazit všechny kauzy →',
+      kauzySub: 'Kompletní přehled nejvýznamnějších politických, korupčních a kriminálních kauz na Slovensku a v Česku — každá s ověřeným dossierem a zdroji.',
+      searchPh: 'Hledat kauzu…', filterAll: 'Vše', read: 'Číst článek →',
+      intro: 'Úvod', figures: 'Klíčové postavy', timeline: 'Časová osa událostí',
+      financial: 'Finanční aspekty', courts: 'Soudní rozhodnutí',
+      videos: '🎬 Videa a reportáže na YouTube', videosAudio: '🎬 Odposlechy na YouTube',
+      videosIntro: 'Videozáznamy, reportáže a diskuse k kauze:',
+      videosAudioIntro: 'Původní nahrávky kauzy dostupné na YouTube:',
+      sources: 'Zdroje:', period: 'Období',
+      subtitle: 'Kompletní přehled kauzy — od počátků po současná soudní rozhodnutí.',
+      related: '📌 Další kauzy', author: 'Autor:', team: 'Kátorský tým Veritas Libera',
+      verified: 'Všechny informace mají dohledatelné zdroje. Aktualizace: prosinec 2026.',
+      nfTitle: 'Stránka nenalezena', nfBody: 'Hledaná kauza neexistuje nebo byla odstraněna.',
+      home: '← Domů', about: 'O projektu →', originals: 'Originál: slovenčina/čeština · Překlad: strojový',
+      aboutTitle: 'O projektu Veritas Libera',
+      aboutLead: 'Dotazovatelný archiv kauz veřejného zájmu — politika, korupce, organizovaný zločin, justice. Každé tvrzení má zdroj.',
+      aboutBody: `
+        <div class="about-section">
+          <h2>Co tu najdete</h2>
+          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Aktuálně <strong>68 kauz</strong> (SK + CZ).</p>
+        </div>
+        <div class="about-section">
+          <h2>Jak ověřujeme</h2>
+          <ul class="about-list">
+            <li><strong>Základem je archiv Spisovňa</strong> — ověřené dossierly citující TASR, SITA, SME, Denník N a noviny.sk; české kauzy z iDNES, Seznam Zpráv, Deník N a NKÚ.</li>
+            <li><strong>Každý fakt má zdroj</strong> — nic nevymýšlíme; sporná tvrzení uvádíme tak, jak je zdroj uvádí: „podle médií“, „podle žaloby“.</li>
+            <li><strong>Soudní fakta</strong> pocházejí z oznámení státních zastupitelství a rozsudků.</li>
+          </ul>
+        </div>
+        <div class="about-section">
+          <h2>Jazyky</h2>
+          <p>Obsah zachováváme v originálním jazyce; překlady jsou strojové a označené. Přepínač 🌐 v menu (SM/CZ/EN) si pamatujete.</p>
+        </div>
+        <div class="about-section">
+          <h2>Poznámka</h2>
+          <p>Obsah je kurátorovaný — není uživatelsky generovaný a nejde o právní poradenství. Stav faktů: prosinec 2026.</p>
+        </div>`,
+      homeBtn: 'Domů',
+      suggestTitle: 'Navrhnout kauzu',
+      suggestLead: 'Navrhněte kauzu k ověření. Nezveřejňujeme přímo — každý návrh zpracujeme jako kauzu radaru: ověříme zdroje a přidáme jen prověřený dossier.',
+      suggestName: 'Název kauzy', suggestCountry: 'Země (SK/CZ/EU)',
+      suggestDesc: 'Popis (20-1500 znaků)', suggestSources: 'Odkazy na zdroje (alespoň 3, jeden na řádek)',
+      suggestContact: 'Kontakt (nepovinný)', suggestBtn: 'Odeslat návrh',
+      suggestOk: 'Děkujeme, návrh byl přijat do fronty na ověření.',
+      suggestErr: 'Návrh se nepodařilo odeslat — zkontrolujte pole (min. 3 zdroje).',
+      suggestLimit: 'Za den můžete poslat 3 návrhy — zkuste později.'
     }
   };
+  
+  // Get the actual case data for current language
+  function langCase(c) {
+    if (LANG === 'en') {
+      return EN_BY_SLUG[c.slug] || CZ_EN_BY_SLUG[c.slug] || c;
+    }
+    if (LANG === 'cz') return CZ_ORIGINALS_BY_SLUG[c.slug] || c;
+    return SK_CZ_BY_SLUG[c.slug] || c;
+  }
+
+  function catLabel(cat) {
+    if (LANG === 'en') return CAT_EN[cat] || cat;
+    return cat;
+  }
+  
+  // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
-  function langCase(c) { return LANG === 'en' && EN_BY_SLUG[c.slug] ? EN_BY_SLUG[c.slug] : c; }
-  function catLabel(cat) { return LANG === 'en' ? (CAT_EN[cat] || cat) : cat; }
+  
+  // Czech/English UI snippets for case-level display
+  const LABELS = {
+    cz: { intro: 'Úvod', figures: 'Figury', timeline: 'Časová osa', financial: 'Finanční stránky', courts: 'Soudní procesy', sources: 'Zdroje', videos: 'Videa a záznamy', related: 'Související kauzy' },
+    en: { intro: 'Introduction', figures: 'Key Figures', timeline: 'Timeline', financial: 'Financial Trail', courts: 'Court Proceedings', sources: 'Sources', videos: 'Videos & Recordings', related: 'Related Cases' },
+    sk: { intro: 'Úvod', figures: 'Kľúčové figúry', timeline: 'Časová os', financial: 'Finančné stopy', courts: 'Sudné konania', sources: 'Zdroje', videos: 'Videá a nahrávky', related: 'Súvisiace kauzy' }
+  };
+  
+  function lbl(k) { return (LABELS[LANG] && LABELS[LANG][k]) || LABELS.sk[k]; }
+  
+
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218c'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218f'));
       const j = await r.json();
-      CASES = j.sk || [];
+      
+      // Load Slovak originals
+      CASES_SK = j.sk || [];
       EN_BY_SLUG = {};
       (j.en || []).forEach(c => { EN_BY_SLUG[c.slug] = c; });
+      
+      // Load Czech originals
+      CASES_CZ = j.cz || [];
+      CZ_EN_BY_SLUG = {};
+      SK_CZ_BY_SLUG = {};
+      CZ_ORIGINALS_BY_SLUG = {};
+      if (j.cz) {
+        (j.cz || []).forEach(c => { 
+          CZ_ORIGINALS_BY_SLUG[c.slug] = c;
+        });
+      }
+      if (j.sk_cz) {
+        (j.sk_cz || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
+      }
+
+      // Build CZ->EN map from EN dictionary (cases with country=CZ)
+      if (j.en) {
+        (j.en || []).forEach(c => {
+          if (c.country === 'CZ' && c.slug) {
+            CZ_EN_BY_SLUG[c.slug] = c;
+          }
+        });
+      }
+      
+      // Build combined list: all SK cases + all CZ cases
+      ALL_CASES = [...CASES_SK, ...CASES_CZ];
     } catch (e) { console.warn('cases.json load failed', e); }
   }
   function updateLangBtn() {
-    const b = document.getElementById('lang-toggle');
-    if (b) b.textContent = '🌐 ' + (LANG === 'sk' ? 'EN' : 'SK');
+    const sel = document.getElementById('lang-select');
+    if (sel) sel.value = LANG;
   }
-  function setLang(l) { LANG = l; localStorage.setItem('vl-lang', l); updateLangBtn(); handleRoute(); }
+  function setLang(l) {
+    LANG = l; localStorage.setItem('vl-lang', l); updateLangBtn(); handleRoute();
+  }
   const IDX = { cat: null, q: '' };
   window.vlFilter = function (cat) { IDX.cat = (cat === '__all__' || IDX.cat === cat) ? null : cat; renderKauzyIndex(); };
   window.vlSearch = function (q) { IDX.q = q; const s = document.activeElement; renderKauzyIndex(); if (s && s.id === 'kauza-search') { const el = document.getElementById('kauza-search'); el.focus(); el.setSelectionStart ? el.setSelectionStart(q.length) : el.setSelectionRange(q.length, q.length); } };
@@ -152,6 +290,8 @@
       renderCaseArticle(hash);
     } else if (hash === '#/about') {
       renderAboutPage();
+    } else if (hash === '#/navrh') {
+      renderSuggestPage();
     } else {
       renderHomePage();
     }
@@ -211,7 +351,7 @@
   // ─── Render Homepage ─────────────────────────────────────
   function renderHomePage() {
     const app = document.getElementById('app');
-    const featuredCases = CASES.slice(0, 4).map(langCase).map(c => 
+    const featuredCases = ALL_CASES.slice(0, 4).map(langCase).map(c => 
       `<div class="case-preview-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
         <span class="case-emoji">${c.emoji}</span>
         <h3>${c.title}</h3>
@@ -251,22 +391,34 @@
   function renderKauzyIndex() {
     const app = document.getElementById('app');
     
-    const cats = [...new Set(CASES.map(c => c.kategoria).filter(Boolean))];
+    // Count by country
+    const CAT_COUNTS = { sk: 0, cz: 0 };
+    ALL_CASES.forEach(c => { if (c.country === 'CZ') CAT_COUNTS.cz++; else CAT_COUNTS.sk++; });
+    
+    const cats = [...new Set(ALL_CASES.map(langCase).map(c => c.kategoria).filter(Boolean))];
     const chips = `<button class="kchip${IDX.cat ? '' : ' active'}" onclick="vlFilter('__all__')">${t('filterAll')}</button>` +
       cats.map(cat => `<button class="kchip${IDX.cat === cat ? ' active' : ''}" onclick="vlFilter('${cat}')">${catLabel(cat)}</button>`).join('');
-    let list = CASES.map(langCase);
+    let list = ALL_CASES.map(langCase);
     if (IDX.cat) list = list.filter(c => c.kategoria === IDX.cat);
     if (IDX.q) { const q = IDX.q.toLowerCase(); list = list.filter(c => (c.title + ' ' + c.desc).toLowerCase().includes(q)); }
-    const cards = list.map(c => `
-      <div class="kauza-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+    // Sort: SK first alphabetically, then CZ alphabetically
+    list.sort((a, b) => {
+      const ca = a.country || 'SK';
+      const cb = b.country || 'SK';
+      if (ca !== cb) return ca === 'SK' ? -1 : 1;
+      return a.title.localeCompare(b.title);
+    });
+    const cards = list.map(c => {
+      return `<div class="kauza-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
         <span class="case-emoji-large">${c.emoji}</span>
         <h3>${c.title}</h3>
         ${c.kategoria ? `<span class="kchip static">${catLabel(c.kategoria)}</span>` : ''}
         <span class="case-period">${c.period}</span>
         <p>${c.desc}</p>
         <span class="kauza-read-more">${t('read')}</span>
-      </div>
-    `).join('');
+        <span class="country-badge">${c.country === 'CZ' ? '🇨🇿 CZ' : '🇸🇰 SK'}</span>
+      </div>`;
+    }).join('');
 
     app.innerHTML = `
       <div class="page">
@@ -276,8 +428,8 @@
         </div>
         
         <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${chips}</div>
-        <p class="text-small kauzy-count">${list.length} / ${CASES.length}</p>
-        <div class="kauza-grid">${cards}</div>
+        <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CAT_COUNTS.sk} SK · ${CAT_COUNTS.cz} CZ)</p>
+        <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>
         
         <div class="cta-row" style="margin-top:2rem;">
           <a href="#/" class="btn btn-secondary">← Domov</a>
@@ -289,7 +441,7 @@
   // ─── Render Case Article ─────────────────────────────────
   function renderCaseArticle(hash) {
     const slug = hash.replace('#/kauzy/', '');
-    const found = CASES.find(c => c.slug === slug);
+    const found = ALL_CASES.find(c => c.slug === slug);
     if (!found) {
       renderNotFound();
       return;
@@ -300,7 +452,7 @@
     const showVideos = !!((caseData.videoUrls && caseData.videoUrls.length) || (caseData.sections && caseData.sections.videoUrls && caseData.sections.videoUrls.length));
     const articleBody = buildArticleHTML(caseData, showVideos);
 
-    const otherCases = CASES.filter(c => c.slug !== slug).slice(0, 5).map(langCase);
+    const otherCases = ALL_CASES.filter(c => c.slug !== slug).slice(0, 5).map(langCase);
 
     app.innerHTML = `
       <div class="page article-page">
@@ -375,6 +527,89 @@
     `;
   }
 
+  // ─── Suggest a Case ───────────────────────────────────────
+  function renderSuggestPage() {
+    const app = document.getElementById('app');
+    app.innerHTML = `
+      <div class="page">
+        <div class="about-hero">
+          <h1 class="heading-xl">➕ ${t('suggestTitle')}</h1>
+          <p class="hero-subtitle">${t('suggestLead')}</p>
+        </div>
+        <form id="suggest-form" class="admin-form" novalidate>
+          <div class="form-group">
+            <label for="suggest-title">${t('suggestName')}</label>
+            <input id="suggest-title" name="title" type="text" required minlength="3" maxlength="120"/>
+          </div>
+          <div class="form-group">
+            <label for="suggest-country">${t('suggestCountry')}</label>
+            <input id="suggest-country" name="country" type="text" required minlength="2" maxlength="8" placeholder="SK"/>
+          </div>
+          <div class="form-group">
+            <label for="suggest-desc">${t('suggestDesc')}</label>
+            <textarea id="suggest-desc" name="desc" rows="5" required minlength="20" maxlength="1500"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="suggest-sources">${t('suggestSources')}</label>
+            <textarea id="suggest-sources" name="sources" rows="5" required placeholder="https://...&#10;https://...&#10;https://..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="suggest-contact">${t('suggestContact')}</label>
+            <input id="suggest-contact" name="contact" type="text" maxlength="80" autocomplete="email"/>
+          </div>
+          <div class="form-group" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <label for="suggest-website">Website</label>
+            <input id="suggest-website" name="website" type="text" tabindex="-1" autocomplete="off"/>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="suggest-submit">${t('suggestBtn')}</button>
+          </div>
+          <p id="suggest-status" class="text-small" role="status" aria-live="polite" style="margin-top:1rem;"></p>
+        </form>
+        <div class="cta-row" style="margin-top:2rem;">
+          <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
+          <a href="#/" class="btn btn-secondary">${t('home')}</a>
+        </div>
+      </div>
+    `;
+
+    const form = document.getElementById('suggest-form');
+    const status = document.getElementById('suggest-status');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const els = form.elements;
+      const sources = (els.sources.value || '').split('\n').map(s => s.trim()).filter(Boolean);
+      const payload = {
+        title: (els.title.value || '').trim(),
+        country: (els.country.value || '').trim(),
+        desc: (els.desc.value || '').trim(),
+        sources,
+        contact: (els.contact.value || '').trim(),
+        website: els.website.value || '',
+      };
+      status.textContent = '';
+      try {
+        const res = await fetch(SUBMIT_API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        let data = null;
+        try { data = await res.json(); } catch (_) {}
+        if (data && data.ok === true) {
+          status.textContent = t('suggestOk');
+          form.reset();
+        } else if (data && data.error === 'limit') {
+          status.textContent = t('suggestLimit');
+        } else {
+          status.textContent = t('suggestErr');
+        }
+      } catch (_) {
+        status.textContent = t('suggestErr');
+      }
+    });
+  }
+
   // ─── Admin Login ──────────────────────────────────────────
   function renderAdminLogin() {
     const app = document.getElementById('app');
@@ -414,7 +649,7 @@
           
           <div class="admin-stats">
             <div class="stat-card">
-              <div class="stat-value">${CASES.length}</div>
+              <div class="stat-value">${ALL_CASES.length}</div>
               <div class="stat-label">Politických kauz</div>
             </div>
           </div>
@@ -438,8 +673,8 @@
   async function init() {
     await loadDB();
     updateLangBtn();
-    const lt = document.getElementById('lang-toggle');
-    if (lt) lt.addEventListener('click', () => setLang(LANG === 'sk' ? 'en' : 'sk'));
+    const sel = document.getElementById('lang-select');
+    if (sel) sel.addEventListener('change', () => setLang(sel.value));
     window.addEventListener('hashchange', handleRoute);
     handleRoute();
   }

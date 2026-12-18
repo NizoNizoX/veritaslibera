@@ -54,7 +54,7 @@ cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.j
    **NIKDY DashScope/Alibaba qwen modely** — texty s násilím/extrémizmom deterministicky odmietnu (`HTTP 400 data_inspection_failed`) uprostred práce. Toto zablokovalo 2 z 12 dávok pri buildu archívu.
    V prompte subagentovi: presná schéma sekcie 2, tvrdé pravidlá sekcie 3, výsledok zapísať SUBOROM (`write_file`), do odpovede len cesty + validačný riadok (nepchať JSON do kontextu — vie mať státisíce znakov).
 3. **Validácia** (skriptom, nie očami): title<=50, kategoria zo 8, period regex `\d{4}(–\d{4}|–)`, figures 3-6, timeline 6-10 s 1-3× true, financial 0-5, courts 0-5, intro>=2 `<p>`, správny prvý anchor, žiadne cudzie mesiace v SK (POZOR: validačný regex musí byť case-sensitive — `november/december/september/august` sú zhodné SK/EN, case-insensitive dáva false positive), oEmbed 200 pre každé video.
-4. **Záloha dát** (mimo repa, na PC Miloša): `C:\Users\nizo\veritaslibera-cases-master.json` (SK), `C:\Users\nizo\vk-cases\<slug>.json`, `C:\Users\nizo\vk-en\<slug>.json`. Stav 18.12.2026: 55 SK v masteri (54 spisovna + daniel-bombic) + 6 legacy inline bez EN → `cases.json` 61/55.
+4. **Záloha dát** (mimo repa, na PC Miloša): `C:\Users\nizo\veritaslibera-cases-master.json` (SK), `C:\Users\nizo\vk-cases\<slug>.json`, `C:\Users\nizo\vk-en\<slug>.json`. Stav 18.12.2026: 55 SK v masteri (54 spisovna + daniel-bombic) + 6 legacy inline bez EN + 7 CZ dossierov → `cases.json` sk:61 / en:62 / cz:7 / sk_cz:7 (spolu 68 kariet, 3jazykovy prepínac).
 5. **Rebuild `cases.json`**: `C:\Users\nizo\build_cases_json.py` (zlúči master + inline + vk-en) alebo append priamo do poľa.
 6. **Commit + push** (sekcia 6).
 
@@ -67,6 +67,18 @@ Dvojprúdový; výstupom je VŽDY digest 5-10 kandidátov na schválenie človek
 - **Časový filter**: kauza má právny/verejný život po roku 2000 (žaloba, rozsudok, dopad) — NIE „začala po 2000" (inak vypadnú Sýkorovci, Fontána, nebankovky).
 - **Pilot CZ** (iDNES/Seznam Zprávy/NKÚ), jazyk originál + predgenerovaná EN.
 - Cena: digest ~0,20 €, dossier 0,30-0,70 € (DeepSeek priamo).
+
+### Návrhy od verejnosti (inbox)
+
+Verejnosť posiela tip cez SPA `#/navrh` (POST `https://veritaslibera-web.milos-niznansky.workers.dev/api/submit`)
+alebo GitHub issue šablónu `.github/ISSUE_TEMPLATE/kauza-navrh.md`.
+- Úložisko: Worker KV binding **`INBOX`**, kľúč `inbox:<ts>-<hex>`, JSON `{ts, ip, status:"novy", title, country, desc, sources, contact}`; záznamy **vypršia po 180 dňoch**.
+- Ochrany: **rate limit 3/hod/IP** (`rate:<ip>`, TTL 3600 s, IP z `cf-connecting-ip`), **honeypot pole `website`** (vyplnené → `{ok:false,error:"spam"}`, nič sa neuloží), validácia title 3-120 / desc 20-1500 / country 2-8 / 3-10 http(s) URL / contact ≤80.
+- Týždenný triage:
+  `curl -s -H "Authorization: Bearer <ADMIN_TOKEN>" https://veritaslibera-web.milos-niznansky.workers.dev/api/inbox`
+  (bez `ADMIN_TOKEN` secretu → 503, zlý token → 401).
+- Stavy: `novy` → `overuje_sa` → `publikovana` | `zamietnuta` — status sa mení priamo prepísaním KV záznamu.
+- Publikácia **iba cez §4 pipeline**; návrh sa **nikdy nezverejňuje priamo do `cases.json` bez validácie**.
 
 ## 6. Deploy + verifikácia (po každej zmene)
 

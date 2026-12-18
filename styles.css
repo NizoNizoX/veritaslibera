@@ -350,6 +350,7 @@ strong, b { color: #fff; }
 .case-period { font-size: .8rem; color: var(--accent); font-weight: 600; display: inline-block; margin-bottom: .5rem; }
 .kauza-card p { color: var(--muted); font-size: .9rem; line-height: 1.6; margin-bottom: .75rem; }
 .kauza-read-more { color: var(--link); font-weight: 600; font-size: .9rem; }
+.country-badge { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid var(--border); border-radius: 4px; padding: 2px 8px; font-size: .75rem; color: var(--muted); margin-top: .25rem; }
 
 /* ── Case Preview Cards (homepage) ─────────────────────── */
 
@@ -407,6 +408,9 @@ strong, b { color: #fff; }
 /* ─── v2: chips, filter bar, lang toggle ─── */
 .lang-btn { border: 1px solid var(--border, #2a2f2a); background: transparent; color: inherit; border-radius: 999px; padding: 0.3rem 0.7rem; cursor: pointer; font: inherit; font-size: 0.85rem; }
 .lang-btn:hover { border-color: #34d399; color: #34d399; }
+.lang-select { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 0.3rem 0.7rem; cursor: pointer; font: inherit; font-size: 0.85rem; appearance: none; -webkit-appearance: none; padding-right: 1.5rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23a6e3a1'%3E%3Cpath d='M3 5l3 3 3-3z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.6rem center; }
+.lang-select option { background: var(--bg-card); color: var(--text); }
+.lang-select:hover { border-color: #34d399; }
 .filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1.2rem 0 0.4rem; }
 .search-box { flex: 1 1 220px; min-width: 180px; background: rgba(255,255,255,0.04); border: 1px solid var(--border, #2a2f2a); color: inherit; border-radius: 10px; padding: 0.55rem 0.85rem; font: inherit; }
 .search-box:focus { outline: none; border-color: #34d399; }
