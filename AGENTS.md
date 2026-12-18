@@ -105,6 +105,10 @@ a v browseri: `#/kauzy` súčet kariet, nová karta existuje, EN toggle drží p
 - Starý merge-bug (opravený): fixovací regex `January\s+(\d)` + `group(2)` orezal roky („December 2010" → „december 2"). Ak píšeš fix na dátumy, grabuj `\d{4}`.
 - Heslo admin panelu bolo verejne v zdrojaku (`admin123`) — panel je stiahnutý z menu; ak ho oživíš, autentizáciu rieš na Workeri, nie v JS.
 
-## 8. Rýchly kontext rozhodnutí (majiteľ, 18.12.2026)
+## 8. Aktualizácia existujúcich kariet
+
+Riadí ju [UPDATE-WORKFLOW.md](UPDATE-WORKFLOW.md) — invariant: staré položky sa nemenia, len append timeline + stav + overeno; diff validácia; schvaľovanie kolektívne raz týždenne.
+
+## 9. Rýchly kontext rozhodnutí (majiteľ, 18.12.2026)
 
 Vlastné dossierly (nie register odkazov) · originálny jazyk + predgenerovaná EN, online strojový preklad až neskôr cez Worker · radar s manuálnym schvaľovaním · po otestovaní SK verzie spustiť CZ · admin cez Worker+KV plánovať pred CZ.
