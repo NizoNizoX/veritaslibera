@@ -165,11 +165,12 @@
     } else if (currentRoute === '#/login-success') {
       isAdmin = true;
       renderAdminDashboard();
-    } else if (currentRoute === '#/feed') {
-      renderHomePage();
+    } else if (currentRoute === '#/gorila') {
+      renderGorilaFeed();
     } else if (currentRoute === '#/about') {
       renderAboutPage();
     } else {
+      // Default / homepage shows hero + links
       renderHomePage();
     }
     
