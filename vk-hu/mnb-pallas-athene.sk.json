@@ -1,0 +1,140 @@
+{
+  "slug": "mnb-pallas-athene",
+  "emoji": "🏦",
+  "title": "MNB-botrány: kde skončili miliardy nadácií",
+  "period": "2014–",
+  "desc": "Škandál okolo správcu majetku nadácií MNB: po trestnom oznámení štátneho kontrolného úradu prokuratúra vyšetruje podozrenie zo sprenevery a Györgya Matolcsyho v októbri 2026 vzali do väzby.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    [
+      "Yp52GEGqj-I",
+      "OBRAT v MNB-botrány – prehliadky v Matolcsyho kruhoch",
+      "Reportáž KlikkTV o prehliadkach spájaných s Matolcsyho kruhom a o obrate v prípade."
+    ],
+    [
+      "eoxnFGI7PL4",
+      "Začína sa vyšetrovanie MNB-botrány: György Matolcsy a Ádám Matolcsy…",
+      "Reportáž ATV Magyarország o štarte vyšetrovania a o osobách, ktoré majú byť vypočuté."
+    ],
+    [
+      "zxNxPB5umGc",
+      "Ako mali ľudia Ádáma Matolcsa vykradnúť miliardy MNB",
+      "Video kanála Bűnközelben o vyvedení majetku nadácií MNB mimo štruktúry."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Maďarská národná banka (Magyar Nemzeti Bank, MNB) založila v roku 2014 šesť nadácií pod názvom Pallas Athéné Alapítványok s celkovým majetkom <strong>266,4 mld. HUF</strong>. Na správu peňazí vznikla v roku 2015 firma <strong>Optima Befektetési Zrt.</strong> a v roku 2019 sa nadácie zlúčili do Pallas Athéné Domus Meriti Alapítvány (PADME). Podľa marcových správ úradu štátnej kontroly (Állami Számvevőszék, ÁSZ) z roku 2025 Optima cez zložitú sieť firiem a súkromných kapitálových fondov kúpila na úver podiely v poľskej GTC S.A. (62,61 percenta) a vo švajčiarskej Ultima Capital S.A. v celkovej nominálnej hodnote <strong>450 mld. HUF</strong>; za akcie GTC zaplatila 31-percentnú prémiu, takmer o <strong>60 mld. HUF</strong> viac než bola trhová cena.</p><p>Dňa 19. marca 2025 podal ÁSZ trestné oznámenie pre podozrenie z trestných činov proti majetku a porušeniu poriadku hospodárenia po kontrolách PADME a nadácie Neumann János Egyetemért Alapítvány. Po tom, čo Národný úrad pre vyšetrovanie trestných činov (Nemzeti Nyomozó Iroda) 10. februára 2025 nariadil vyšetrovanie, prevzala prípad v apríli 2026 prokuratúra a 5. mája 2026 Ústredná vyšetrovacia prokuratúra (Központi Nyomozó Főügyészség) oznámila, že sa vyšetruje pre zločin <strong>sprenevery spôsobujúcej mimoriadne značnú majetkovú ujmu</strong>. V centre trestného konania je zmluva z 28. februára 2025, ktorou mala Optima previesť právo disponovať s majetkom PADME na súkromný kapitálový fond Közép-Európai III spravovaný firmou Quartz Befektetési Alapkezelő; podľa prokuratúry šlo o predstieranú zmluvu, ktorú po nástupe Mihálya Vargu zrušili.</p><p>Dňa 23. októbra 2026 súd nariadil väzbu <strong>Györgya Matolcsyho</strong>, bývalého guvernéra MNB, ako aj Tamása Sándora a Mihálya Valkóa; druhostupňový súd to 5. novembra potvrdil a 23. novembra väzbu predĺžil do 23. februára 2027. Na syna bývalého guvernéra Ádáma Matolcsyho je vydaný medzinárodný zatykač. Parlamentný výbor na vyšetrovanie MNB-botrány 17. decembra 2026 vypočul Györgya Matolcsyho v ústave na výkon trestu; jeho desaťstranové vyhlásenie sa dostalo do výboru cez advokáta Pála Bátkiho. Rozsudok, ktorý by určil vinu, zatiaľ nebol vynesený.</p>",
+    "sources_intro": "<a href='https://hvg.hu/kkv/20260505_mnb-botrany-ugyeszseg-nyomozas-hutlen-kezeles-tordai-bence'>HVG – odpoveď prokuratúry o vyšetrovaní</a> · <a href='https://444.hu/2026/12/17/megkezdodott-matolcsy-gyorgy-meghallgatasa-a-bortonben'>444 – výsluch vo väzení</a> · <a href='https://nepszava.hu/3321606_mnb-botrany-allami-szamvevoszek-pallas-athene-domus-meriti-alapitvany-matolcsy-gyorgy-matolcsy-adam'>Népszava – prehliadka v ÁSZ</a> · <a href='https://hvg.hu/gazdasag/20250319_asz-mnb-alapitvany-matolcsy-gyorgy-feljelentes'>HVG – trestné oznámenie ÁSZ</a> · <a href='https://magyarnarancs.hu/belpol/asz-jelentestervezet-dragan-es-indokolatlanul-koltotte-a-penzt-az-mnb-alapitvanyok-vagyonkezeloje-275316'>Magyar Narancs – uniknutý návrh správy ÁSZ</a>",
+    "figures": [
+      [
+        "György Matolcsy",
+        "bývalý guvernér Magyar Nemzeti Bank, podozrivý v prípade, vo väzbe"
+      ],
+      [
+        "Ádám Matolcsy",
+        "syn bývalého guvernéra, podozrivý; je naňho vydaný medzinárodný zatykač"
+      ],
+      [
+        "Tamás Sándor",
+        "stály advokát firiem Ádáma Matolcsyho, podozrivý, vo väzbe"
+      ],
+      [
+        "Mihály Valkó",
+        "konateľ jednej z firiem spájaných s Ádámom Matolcsym a Istvánom Szárazom, podozrivý"
+      ],
+      [
+        "Attila Csőszi",
+        "poslanec strany Tisza, predseda parlamentného výboru na vyšetrovanie MNB-botrány"
+      ],
+      [
+        "Bence Tordai",
+        "nezávislý poslanec, ktorý sa prokuratúry písomne pýtal na stav vyšetrovania"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "MNB zakladá šesť nadácií Pallas Athéné s celkovým majetkom 266,4 mld. HUF",
+        null
+      ],
+      [
+        "2015",
+        "Na správu majetku nadácií vzniká Optima Befektetési Zrt.",
+        null
+      ],
+      [
+        "2019",
+        "Nadácie sa zlúčia do Pallas Athéné Domus Meriti Alapítvány (PADME)",
+        null
+      ],
+      [
+        "10. február 2025",
+        "Nemzeti Nyomozó Iroda nariaďuje vyšetrovanie v kauze nadácií MNB",
+        null
+      ],
+      [
+        "28. február 2025",
+        "Optima podpisuje zmluvu so súkromným kapitálovým fondom Közép-Európai III spravovaným firmou Quartz o prevedení práva disponovať s majetkom PADME",
+        null
+      ],
+      [
+        "19. marec 2025",
+        "ÁSZ podáva trestné oznámenie a zverejňuje svoje správy o PADME",
+        true
+      ],
+      [
+        "5. máj 2026",
+        "Központi Nyomozó Főügyészség oznamuje, že vyšetruje spreneveru spôsobujúcu mimoriadne značnú majetkovú ujmu",
+        null
+      ],
+      [
+        "26. august 2026",
+        "Začína pracovať parlamentný výbor na vyšetrovanie MNB-botrány",
+        null
+      ],
+      [
+        "23. október 2026",
+        "Súd nariaďuje väzbu Györgya Matolcsyho, Tamása Sándora a Mihálya Valkóa",
+        true
+      ],
+      [
+        "17. december 2026",
+        "Výbor vypočúva Györgya Matolcsyho v ústave na výkon trestu",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>266,4 mld. HUF</strong> – počiatočný majetok šiestich nadácií Pallas Athéné v roku 2014",
+      "<strong>450 mld. HUF</strong> nominálnej hodnoty – úhrn podielov Optimy v GTC (62,61 %) a Ultima Capital",
+      "<strong>60 mld. HUF</strong> – 31-percentná prémia zaplatená za akcie GTC nad ich trhovú cenu",
+      "<strong>150 mld. HUF</strong> – podľa ÁSZ takúto opravu hodnoty dlhopisu bolo v roku 2024 odôvodnené zaúčtovať",
+      "<strong>127,5 mld. HUF</strong> – dlhopisy upísané nadáciou Neumann János Egyetemért Alapítvány"
+    ],
+    "courts": [
+      [
+        "23. október 2026",
+        "Súd prvého stupňa nariaďuje mesačnú väzbu Györgya Matolcsyho, Tamása Sándora a Mihálya Valkóa",
+        true
+      ],
+      [
+        "5. november 2026",
+        "Fővárosi Törvényszék na druhom stupni potvrdzuje väzbu a zamieta odvolania",
+        null
+      ],
+      [
+        "23. november 2026",
+        "Budai Központi Kerületi Bíróság predlžuje väzbu o tri mesiace, do 23. februára 2027",
+        null
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

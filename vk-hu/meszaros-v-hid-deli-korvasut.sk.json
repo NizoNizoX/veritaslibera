@@ -1,0 +1,54 @@
+{
+  "slug": "meszaros-v-hid-deli-korvasut",
+  "emoji": "🚧",
+  "title": "Vyšetrovanie južnej železnice a V-Híd",
+  "period": "2024–",
+  "desc": "NAV vyšetruje podozrenie z rozpočtového podvodu v druhej etape budapeštianskej Južnej okružnej železnice, ktorej najväčším zhotoviteľom bol V-Híd Mészárosa Lőrinca. Paralelne BRFK vyšetruje pre nesprávne nakladanie s majetkom dodávky kameňa z firmy Orbána Győzőa.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["eb_ACZ3W654", "Práce na Južnej okružnej železnici sa pozastavujú, vyšetrujú pozemkové obchody Rákayovej firmy – Newscast", "Video HVG o pozastavení projektu a o vyšetrovaní."],
+    ["GU4PmUQ8x64", "57 miliárd zmizlo? Stavba Južnej okružnej železnice sa zastavila", "Video Magyar News Online o zastavenej stavbe a 57-miliardovej zálohovej platbe."],
+    ["YqB5PwFiCX4", "Pozastavujeme práce Mészárosovcov na Južnej okružnej železnici!", "Oznámenie Dávida Vitézyho o pozastavení stavebných prác."]
+  ],
+  "sections": {
+    "intro": "<p>Národný daňový a colný úrad (NAV) 30. októbra 2026 na dopyt portálu Telex uviedol, že jeho <strong>Kriminálne riaditeľstvo 19. októbra začalo vyšetrovanie</strong> pre podozrenie z rozpočtového podvodu spôsobujúceho mimoriadne značnú majetkovú ujmu, a to na základe trestného oznámenia Ministerstva dopravy a investícií. Konanie sa týka „stavebných prác na rozšírení kapacity železničnej trate Ferencváros – Kelenföld (Južná okružná železnica, II. etapa)“: v tomto projekte najväčšiu časť stavby získala firma <strong>V-Híd</strong> podnikateľa <strong>Mészárosa Lőrinca</strong> v hodnote 338 miliárd forintov.</p><p>Podľa vyšetrovania Európskeho dvora audítorov sa firma napojená na Mészárosa Lőrinca mohla vo verejnom obstarávaní dohodnúť s projektovou kanceláriou a získať dôverné informácie, ktoré jej zabezpečili nečistú konkurenčnú výhodu; dvor audítorov konštatoval konflikt záujmov a vo februári o ňom informoval Orbánovu vládu. V septembri Európska komisia signalizovala, že pre porušenia by projekt v tejto podobe stratil približne 320 miliárd forintov z fondov EÚ (HVG uvádza 360 miliárd). <strong>Dávid Vitézy</strong>, minister dopravy a investícií, 9. októbra oznámil, že vláda zastavuje stavbu Južnej okružnej železnice, vypovedá zmluvu s V-Hídom, vylučuje V-Híd z prebiehajúcich prác, žiada späť 57 miliárd forintov vyplatenej zálohy a vypíše nové verejné obstarávanie; Úrad pre hospodársku súťaž (GVH) v tejto veci začal konanie.</p><p>Kauza má druhú vetvu – podozrenia z <strong>nesprávneho nakladania s majetkom</strong> (maď. hűtlen kezelés) pri železničných investíciách: v roku 2024 generálny prokurátor Péter Polt posúdil písomný dotaz poslankyne DK <strong>Ágnes Vadai</strong> ako trestné oznámenie pre nesprávne nakladanie s majetkom, BRFK ho 6. augusta odmietla, ale Budapeštianska hlavná prokuratúra na podnet Úradu pre integritu označila odmietnutie za protizákonné a nariadila vyšetrovanie. Dňa 27. augusta 2026 BRFK potvrdila, že vyšetruje podozrenie z nesprávneho nakladania s majetkom, či kameň z firmy <strong>Orbána Győzőa</strong>, Dolomit Kft., nebol V-Hídu predaný za prehnané ceny. V ani jednom z prípadov zatiaľ nebol vyhlásený rozsudok o vine.</p>",
+    "sources_intro": "<a href='https://hvg.hu/itthon/20261030_deli-korvasut-nav-nyomozas-meszaros-lorinc-v-hid'>HVG: NAV nariadil vyšetrovanie v kauze Južnej okružnej železnice</a> · <a href='https://444.hu/2026/10/30/nyomozas-indult-a-deli-korvasut-ugyeben'>444: V kauze Južnej okružnej železnice sa začalo vyšetrovanie</a> · <a href='https://24.hu/belfold/2024/11/18/fovarosi-ugyeszseg-brfk-nyomozas-meszaros-lorinc-vasuti-beruhazasok/'>24.hu: Prokuratúra zasiahla, BRFK musí vyšetrovať</a> · <a href='https://444.hu/2026/08/27/hutlen-kezeles-gyanujaval-nyomoz-a-rendorseg-az-orban-gyozo-es-meszaros-lorinc-cege-kozott-kotott-szerzodesek-miatt'>444: Polícia vyšetruje pre podozrenie z nesprávneho nakladania s majetkom</a>",
+    "figures": [
+      ["Mészáros Lőrinc", "podnikateľ, vlastník V-Híd Zrt., najväčšieho zhotoviteľa projektu"],
+      ["Vitézy Dávid", "minister dopravy a investícií, ktorý projekt zastavil a podal trestné oznámenie"],
+      ["Orbán Győző", "otec predsedu vlády, napojený na banskú firmu Dolomit Kft. v Gánte"],
+      ["Vadai Ágnes", "poslankyňa DK, ktorej písomný dotaz spustil prípad z roku 2024"],
+      ["Polt Péter", "generálny prokurátor, ktorý poslanecký dotaz posúdil ako trestné oznámenie"],
+      ["Hadházy Ákos", "bývalý nezávislý poslanec, po jeho príspevku podala Transparency International trestné oznámenie"]
+    ],
+    "timeline": [
+      ["17. júl 2024", "Poslankyňa DK Ágnes Vadai podáva písomný dotaz generálnemu prokurátorovi Péterovi Poltovi o podozrivých okolnostiach železničných investícií Mészárosa Lőrinca; Polt dotaz posúdi ako trestné oznámenie pre nesprávne nakladanie s majetkom a postúpi ho BRFK.", false],
+      ["6. august 2024", "Hospodárska odbojová sekcia BRFK odmietne trestné oznámenie bez vecného skúmania s odôvodnením, že chýba trestný čin.", false],
+      ["18. november 2024", "Budapeštianska hlavná prokuratúra označí odmietnutie polície za protizákonné, zruší ho a nariadi vyšetrovanie; z rozhodnutia vyplýva, že BRFK už vedie konanie pre podozrenie z nesprávneho nakladania s majetkom spôsobujúceho mimoriadne značnú majetkovú ujmu v súvislosti so železničnými investíciami.", false],
+      ["február 2026", "Európsky dvor audítorov konštatuje konflikt záujmov vo verejnom obstarávaní Južnej okružnej železnice a informuje o tom Orbánovu vládu; podľa 444.hu problémy nahlásil už v januári, vláda ich však nezverejnila a nepodala trestné oznámenie.", false],
+      ["27. august 2026", "BRFK potvrdí, že vyšetruje podozrenie z nesprávneho nakladania s majetkom, či kameň napojený na firmu Orbána Győzőa Dolomit Kft. nebol V-Hídu predaný za prehnané ceny; vyšetrovanie sa začalo po trestnom oznámení Transparency International, ktoré nasledovalo po júnovom príspevku Ákosa Hadházysa.", false],
+      ["september 2026", "Európska komisia oznámi maďarskej vláde, že pre porušenia projekt v tejto podobe stratí finančné prostriedky EÚ.", false],
+      ["9. október 2026", "Dávid Vitézy oznámi, že vláda zastavuje stavbu Južnej okružnej železnice, vypovedá zmluvu s V-Hídom, vylučuje V-Híd z prebiehajúcich prác, žiada späť 57 miliárd forintov zálohy a vypisuje nové verejné obstarávanie.", true],
+      ["12. október 2026", "Úrad pre hospodársku súťaž (GVH) začína konanie v súvislosti s investíciou Južná okružná železnica.", false],
+      ["19. október 2026", "Kriminálne riaditeľstvo NAV začína vyšetrovanie na základe trestného oznámenia Ministerstva dopravy a investícií.", false],
+      ["30. október 2026", "NAV na dopyt Telexu uvedie, že vyšetruje podozrenie z rozpočtového podvodu spôsobujúceho mimoriadne značnú majetkovú ujmu v prípade Južnej okružnej železnice II. etapa.", true]
+    ],
+    "financial": [
+      "<strong>338 miliárd forintov</strong> – najväčšia časť stavby Južnej okružnej železnice II. etapa, ktorú získala firma Mészárosa Lőrinca V-Híd.",
+      "<strong>360 miliárd forintov</strong> – finančné prostriedky EÚ pridelené na projekt, ktoré sa podľa septembrového signálu Európskej komisie stiahnu (444.hu uvádza približne 320 miliárd).",
+      "<strong>57 miliárd forintov</strong> – vyplatená záloha, ktorú Dávid Vitézy žiada späť od V-Hídu.",
+      "<strong>50–100 miliárd forintov</strong> – škoda, ktorú podľa Vitézyho mohol utrpieť maďarský štát zastavením stavby.",
+      "<strong>101 miliárd forintov</strong> – záloha, ktorú V-Híd na Južnej okružnej železnici už dostal podľa prehľadu Szabad Európa, ktorý citoval 24.hu."
+    ],
+    "courts": [
+      ["júl 2024", "Generálny prokurátor Péter Polt posúdi písomný dotaz Ágnes Vadai ako trestné oznámenie pre nesprávne nakladanie s majetkom a postúpi ho BRFK", null],
+      ["november 2024", "Budapeštianska hlavná prokuratúra zruší odmietajúce rozhodnutie BRFK a nariadi vykonanie vyšetrovania", true]
+    ]
+  },
+  "country": "HU",
+  "themes": ["korupcia", "fondy_EÚ"],
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "stav": "behí"
+}

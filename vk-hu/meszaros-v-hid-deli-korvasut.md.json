@@ -1,0 +1,54 @@
+{
+  "slug": "meszaros-v-hid-deli-korvasut",
+  "emoji": "🚧",
+  "title": "Nyomozás a Déli körvasút és a V-Híd ügyében",
+  "period": "2024–",
+  "desc": "A NAV költségvetési csalás gyanúja miatt nyomoz a Déli körvasút II. ütemében, amelynek legnagyobb kivitelezője Mészáros Lőrinc V-Hídja volt. Külön szál a BRFK hűtlen kezelés miatti nyomozása az Orbán Győző cégéhez köthető kőszállítások miatt.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["eb_ACZ3W654", "Felfüggesztik a Déli Körvasút kivitelezését, nyomoznak Rákay cégének földügylete miatt – Newscast", "A HVG videója a beruházás felfüggesztéséről és a nyomozásról."],
+    ["GU4PmUQ8x64", "57 milliárd eltűnt? Leállt a Déli körvasút építése", "A Magyar News Online videója a leállított építésről és az 57 milliárdos előlegről."],
+    ["YqB5PwFiCX4", "Felfüggesztjük Mészárosék munkavégzését a Déli Körvasúton!", "Vitézy Dávid bejelentése a kivitelezés felfüggesztéséről."]
+  ],
+  "sections": {
+    "intro": "<p>A Nemzeti Adó- és Vámhivatal (NAV) 2026. október 30-án, a Telex megkeresésére közölte, hogy <strong>Bűnügyi Főigazgatósága október 19-én nyomozást indított</strong> „különösen jelentős vagyoni hátrányt okozó költségvetési csalás” gyanúja miatt, a Közlekedési és Beruházási Minisztérium feljelentése alapján. Az eljárás a „Ferencváros–Kelenföld vasútvonal kapacitásbővítésének építési munkái (Déli körvasút II. ütem)” tárgyában folyik: ebben a beruházásban a kivitelezés legnagyobb részét <strong>Mészáros Lőrinc</strong> cége, a <strong>V-Híd</strong> nyerte el 338 milliárd forint értékben.</p><p>Az Európai Számvevőszék vizsgálata szerint a Mészáros Lőrinchez köthető vállalat a közbeszerzés során összejátszhatott egy tervezőcéggel, és olyan bizalmas információkhoz jutott, amelyek tisztességtelen versenyelőnyt biztosítottak számára; a számvevőszék összeférhetetlenséget állapított meg, amiről februárban tájékoztatta az Orbán-kormányt. Szeptemberben az Európai Bizottság jelezte: a szabálytalanságok miatt a beruházás ebben a formában elveszíti a mintegy 320 milliárd forintos uniós támogatását (a HVG 360 milliárdról ír). Október 9-én <strong>Vitézy Dávid</strong> közlekedési és beruházási miniszter bejelentette: a kormány leállítja a Déli körvasút építését, felmondja a V-Híddal kötött szerződést, kizárja a V-Hídat a folyó munkákból, visszaköveteli az 57 milliárd forint kifizetett előleget, és új közbeszerzést ír ki; a Gazdasági Versenyhivatal eljárást indított az ügyben.</p><p>A kauza másik szála a vasúti beruházások körüli <strong>hűtlen kezelés</strong> gyanúja: 2024-ben <strong>Vadai Ágnes</strong> DK-s országgyűlési képviselő írásbeli kérdését Polt Péter legfőbb ügyész hűtlen kezelés miatti feljelentésként értékelte, a BRFK augusztus 6-án elutasította, a Fővárosi Főügyészség viszont az Integritás Hatóság felülbírálati indítványára törvénysértőnek találta az elutasítást, és elrendelte a nyomozást. 2026. augusztus 27-én a BRFK megerősítette: hűtlen kezelés gyanújával nyomoznak, hogy <strong>Orbán Győző</strong> cégének, a Dolomit Kft.-nek a köve túlárazva került-e a V-Hídhoz. Bűnösséget megállapító ítélet egyik ügyben sem született.</p>",
+    "sources_intro": "<a href='https://hvg.hu/itthon/20261030_deli-korvasut-nav-nyomozas-meszaros-lorinc-v-hid'>HVG: A NAV nyomozást rendelt el a Déli körvasút ügyében</a> · <a href='https://444.hu/2026/10/30/nyomozas-indult-a-deli-korvasut-ugyeben'>444: Nyomozás indult a Déli Körvasút ügyében</a> · <a href='https://24.hu/belfold/2024/11/18/fovarosi-ugyeszseg-brfk-nyomozas-meszaros-lorinc-vasuti-beruhazasok/'>24.hu: Az ügyészség közbeszólt, a BRFK-nak nyomozni kell</a> · <a href='https://444.hu/2026/08/27/hutlen-kezeles-gyanujaval-nyomoz-a-rendorseg-az-orban-gyozo-es-meszaros-lorinc-cege-kozott-kotott-szerzodesek-miatt'>444: Hűtlen kezelés gyanújával nyomoz a rendőrség</a>",
+    "figures": [
+      ["Mészáros Lőrinc", "üzletember, a V-Híd Zrt. tulajdonosa, a beruházás legnagyobb kivitelezője"],
+      ["Vitézy Dávid", "közlekedési és beruházási miniszter, a beruházás leállítója és a feljelentés benyújtója"],
+      ["Orbán Győző", "a miniszterelnök édesapja, a Dolomit Kft. gánti bányacégéhez köthető"],
+      ["Vadai Ágnes", "DK-s országgyűlési képviselő, írásbeli kérdésével a 2024-es ügyet kiváltotta"],
+      ["Polt Péter", "legfőbb ügyész, a képviselői kérdést hűtlen kezelés miatti feljelentésként értékelte"],
+      ["Hadházy Ákos", "volt független országgyűlési képviselő, posztja után a Transparency International feljelentést tett"]
+    ],
+    "timeline": [
+      ["2024. július 17.", "Vadai Ágnes DK-s képviselő írásbeli kérdéssel fordul Polt Péter legfőbb ügyészhez a Mészáros Lőrinc vasúti beruházásai körüli gyanús ügyekről; Polt a kérdést hűtlen kezelés miatti feljelentésként értékeli és a BRFK-hoz továbbítja.", false],
+      ["2024. augusztus 6.", "A BRFK Gazdasági Bűnözés Elleni Főosztálya bűncselekmény hiányára hivatkozva, érdemi vizsgálat nélkül elutasítja a feljelentést.", false],
+      ["2024. november 18.", "A Fővárosi Főügyészség törvénysértőnek találja a rendőrségi elutasítást, hatályon kívül helyezi és elrendeli a nyomozást; a határozatból kiderül, hogy a BRFK-n már folyik egy különösen nagy vagyoni hátrányt okozó hűtlen kezelés gyanúja miatti eljárás vasúti beruházások ügyében.", false],
+      ["2026. február", "Az Európai Számvevőszék összeférhetetlenséget állapít meg a Déli körvasút közbeszerzésében, és erről tájékoztatja az Orbán-kormányt; a 444.hu szerint a problémákat már januárban jelezte, a kormány azonban nem hozta nyilvánosságra és nem tett feljelentést.", false],
+      ["2026. augusztus 27.", "A BRFK megerősíti: hűtlen kezelés gyanújával nyomoznak, hogy az Orbán Győző cégéhez, a Dolomit Kft.-hez köthető követ túlárazva adták-e a V-Hídnak; a nyomozás a Transparency International feljelentése nyomán, Hadházy Ákos júniusi posztja után indult.", false],
+      ["2026. szeptember", "Az Európai Bizottság jelzi a magyar kormánynak, hogy a szabálytalanságok miatt a beruházás ebben a formában elveszíti uniós támogatását.", false],
+      ["2026. október 9.", "Vitézy Dávid bejelenti: a kormány leállítja a Déli körvasút építését, felmondja a V-Híddal kötött szerződést, kizárja a V-Hídat a folyó munkákból, visszaköveteli az 57 milliárd forint előleget és új közbeszerzést ír ki.", true],
+      ["2026. október 12.", "A Gazdasági Versenyhivatal eljárást indít a Déli körvasút beruházásával kapcsolatban.", false],
+      ["2026. október 19.", "A NAV Bűnügyi Főigazgatósága a Közlekedési és Beruházási Minisztérium feljelentése alapján megindítja a nyomozást.", false],
+      ["2026. október 30.", "A NAV a Telex megkeresésére közli: különösen jelentős vagyoni hátrányt okozó költségvetési csalás gyanúja miatt nyomoznak a Déli körvasút II. ütem ügyében.", true]
+    ],
+    "financial": [
+      "<strong>338 milliárd forint</strong> – a Déli körvasút II. ütem kivitelezésének legnagyobb része, amelyet Mészáros Lőrinc cége, a V-Híd nyert el.",
+      "<strong>360 milliárd forint</strong> – a beruházásra megítélt uniós támogatás, amelyet az Európai Bizottság szeptemberi jelzése szerint megvon (a 444.hu mintegy 320 milliárdról ír).",
+      "<strong>57 milliárd forint</strong> – kifizetett előleg, amelyet Vitézy Dávid visszakövetel a V-Hídtól.",
+      "<strong>50–100 milliárd forint</strong> – Vitézy szerint legalább ekkora kár érhette a magyar államot a leállítás miatt.",
+      "<strong>101 milliárd forint</strong> – előleg, amelyet a V-Híd a Déli Körvasút kapcsán már kapott a Szabad Európa összefoglalója szerint (24.hu)."
+    ],
+    "courts": [
+      ["2024. július", "Polt Péter legfőbb ügyész a Vadai Ágnes írásbeli kérdését hűtlen kezelés miatti feljelentésként értékeli és a BRFK-hoz továbbítja", null],
+      ["2024. november", "A Fővárosi Főügyészség hatályon kívül helyezi a BRFK elutasító határozatát és elrendeli a nyomozás lefolytatását", true]
+    ]
+  },
+  "country": "HU",
+  "themes": ["korupcia", "fondy_EÚ"],
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "stav": "behí"
+}

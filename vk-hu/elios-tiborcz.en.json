@@ -1,0 +1,54 @@
+{
+  "slug": "elios-tiborcz",
+  "emoji": "💡",
+  "title": "Elios case: the Tiborcz probe is reopened",
+  "period": "2015–",
+  "desc": "The affair around Elios Innovatív Zrt.'s EU-funded public lighting tenders and the role of Tiborcz István. The investigation was dropped in 2018 for lack of a criminal offence; on 3 December 2026 the Prosecutor General's Office had it reopened.",
+  "kategoria": "Korupcia",
+  "kategoria_sk": "Korupcia",
+  "videoUrls": [
+    ["j0-Br6rROGI", "The story of Tiborcz's first billions | The Elios case", "A Telex film on how Tiborcz István built his first fortune on public lighting tenders."],
+    ["N8Od6EZ2kTo", "Tiborcz's business in a new light, the State Audit Office examines Tavaszi szelet", "A HVG Videó report on the businesses around Tiborcz István and the Tavaszi szelet inquiry."]
+  ],
+  "sections": {
+    "intro": "<p><strong>The Elios case</strong> is the corruption suspicion surrounding Hungary's public lighting modernisation market and EU funds in the early 2010s; at its centre are <strong>Elios Innovatív Zrt.</strong> and its former owner <strong>Tiborcz István</strong>, son-in-law of former prime minister Viktor Orbán. The firm was founded in August 2009 as <strong>ES Holding Zrt.</strong> by the then 23-year-old Tiborcz and the 31-year-old <strong>Erdei Bálint</strong>; it later traded as E-OS and then Elios Innovatív, and the Közgép of Simicska Lajos also became a co-owner. Its first big contract came in 2010 in Hódmezővásárhely, during the mayoralty of Lázár János, and from 2012, in the EU-funded LED programme, it won tender after tender: by March 2015 it had taken <strong>71 percent</strong> of the HUF 5.7 billion of tenders closed.</p><p>The legality of those <strong>procurements</strong> was examined by OLAF and by the authorities: from 2013 Átlátszó and Direkt36 documented conflicts of interest and tender conditions that practically only Elios could meet. In January 2018 OLAF examined 35 investments – EUR 43.7 million, then more than HUF 13 billion – and identified an organised fraud mechanism in 17 of them; it recommended criminal measures and the withdrawal of the EU funding. The Hungarian investigation was closed twice: in 2016 and again on 6 November 2018, <strong>for lack of a criminal offence</strong>. No one has been charged. The government withdrew the disputed projects from the 2007–2013 KEOP closing settlement, so their cost fell on the Hungarian budget.</p><p>On <strong>3 December 2026</strong> the Prosecutor General's Office announced that, according to deputy prosecutor general <strong>Costopulos Orestis</strong> and prosecutor general Fejes Péter, the facts had not been sufficiently explored; the Pest County Chief Prosecutor's Office therefore annulled its order closing the case and ordered the investigation to continue, on suspicion of budget fraud causing particularly significant financial loss and other offences. The probe must also examine whether the government removed Elios's OLAF-disputed project from the KEOP closing settlement. On 15 December supervision of the investigation passed to the Budapest Chief Prosecutor's Office. Tiborcz's secretariat said through BDPST Zrt. that it took note of the decision.</p>",
+    "sources_intro": "<a href='https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business'>Telex: the probe is reopened</a> · <a href='https://atlatszo.hu/kozpenz/2026/12/03/ujraindult-a-nyomozas-az-elios-ugyben-amit-tiborcz-istvan-ketszer-is-meguszott-a-ner-idejen/'>Átlátszó: the Elios files</a> · <a href='https://www.direkt36.hu/tiborcz-istvan-es-az-elios-innovativ-zrt-sikerei-ledes-kozvilagitasi-kozbeszerzeseken/'>Direkt36: a free road to the billions</a> · <a href='https://444.hu/2018/11/06/buncselekmeny-hianyaban-megszuntette-az-eliosszal-szembeni-nyomozast-az-ugyeszseg'>444: no criminal offence</a> · <a href='https://atlatszo.hu/kozugy/2019/02/12/tovabbra-is-titkolja-az-elios-ugyrol-szolo-olaf-jelentest-a-kormany-es-az-ugyeszseg/'>Átlátszó: the OLAF report kept secret</a>",
+    "figures": [
+      ["Tiborcz István", "former owner of Elios, son-in-law of Viktor Orbán; board member from 2009 to January 2014"],
+      ["Orbán Viktor", "former prime minister, Tiborcz's father-in-law"],
+      ["Fejes Péter", "prosecutor general, participant in the press conference announcing the decision"],
+      ["Costopulos Orestis", "deputy prosecutor general for criminal law, who set out the grounds for resuming"],
+      ["Erdei Bálint", "co-founder of ES Holding in 2009, then aged 31"],
+      ["Lázár János", "mayor of Hódmezővásárhely in 2010, when the town hired Elios's predecessor"]
+    ],
+    "timeline": [
+      ["August 2009", "Tiborcz István and Erdei Bálint found ES Holding Zrt., the predecessor of Elios", null],
+      ["2010", "Hódmezővásárhely, the town of mayor Lázár János, hires ES Holding for LED public lighting; the job becomes the firm's reference", null],
+      ["October 2013", "Átlátszó's first investigative article: within three years Elios posted revenue above HUF 3 billion", null],
+      ["March 2015", "After a criminal complaint by LMP, an investigation opens into Elios's public lighting procurements", null],
+      ["2015", "Tiborcz sells his stake; it is bought by Paár Attila, owner of WHB Kft.", null],
+      ["12 January 2018", "OLAF examines 35 projects, identifies an organised fraud mechanism in 17 and recommends withdrawing the EU funding", true],
+      ["6 November 2018", "The National Investigation Bureau closes the investigation for lack of a criminal offence", true],
+      ["3 December 2026", "The Prosecutor General's Office has the closing order annulled; the investigation resumes and must also examine the KEOP settlement", true],
+      ["15 December 2026", "Supervision of the investigation passes from the Pest County to the Budapest Chief Prosecutor's Office", null]
+    ],
+    "financial": [
+      "<strong>EUR 43.7 million</strong> – total value of the 35 public lighting investments examined by OLAF (more than HUF 13 billion in 2018); it found an organised fraud mechanism in 17 cases",
+      "<strong>17</strong> – investments out of the 35 examined in which OLAF identified an organised fraud mechanism",
+      "<strong>HUF 8.8 billion</strong> – the EU envelope announced in October 2012 and distributed among 33 municipalities for LED public lighting",
+      "<strong>71 percent</strong> – Elios's share of the HUF 5.7 billion of tenders closed by March 2015 (about HUF 4.1 billion)",
+      "<strong>84 percent</strong> – by Átlátszó's 2018 calculation, the share of Elios's public procurement revenue paid by the European Union"
+    ],
+    "courts": [
+      ["2016", "The police close the first investigation", null],
+      ["6 November 2018", "The National Investigation Bureau closes the investigation for lack of a criminal offence", null],
+      ["3 December 2026", "The Prosecutor General's Office has the closing order annulled and orders the investigation to continue", true],
+      ["15 December 2026", "The Budapest Chief Prosecutor's Office takes over supervision of the investigation", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["korupcia", "fondy_EÚ"],
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "stav": "behí"
+}

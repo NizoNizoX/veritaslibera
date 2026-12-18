@@ -1,0 +1,55 @@
+{
+  "slug": "paks-ii",
+  "emoji": "⚛️",
+  "title": "Paks II: EU state aid approval annulled",
+  "period": "2014–",
+  "desc": "Two new units at Paks, financed by a Russian state loan and cleared by an EU state aid decision. On 11 September 2025 the Court of Justice annulled the Commission's 2017 approval; in December 2025 the case returned to the Commission.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["aOMfLgjvSmA", "Touted as 'the deal of the century', yet Orbán will find it very hard to come out well...", "Telex video on the business case and prospects of the Paks II investment."],
+    ["-jNQTZizex4", "The nuclear professor told the shocking truth about Paks II", "ATV Hungary interview on the technical questions of the Paks expansion."],
+    ["AZ0T8fuNk_8", "Jávor: Paks 2 will not survive the review", "KlikkTV talk on the EU review of Paks 2."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Paks II</strong> is the programme for two new units next to the Paks nuclear power station. On the basis of an intergovernmental agreement between Hungary and Russia, the construction was awarded <strong>directly, without a public tender</strong>, to Russia's <strong>Nizhny Novgorod Engineering (Atomenergoproekt)</strong>; Russia promised a <strong>€10 billion</strong> revolving credit facility and Hungary added a further <strong>€2.5 billion</strong> from its own budget. According to the 2014 contracts, both new units should already be operating today.</p><p>On <strong>6 March 2017</strong> the European Commission approved the investment aid Hungary intended to grant to the state-owned <strong>MVM Paks II</strong> (decision 2017/2112, SA.38454). Austria challenged the decision; the General Court <strong>dismissed the action on 30 November 2022</strong> (T-101/18), which Péter Szijjártó then called a great victory. On <strong>11 September 2025</strong>, however, the Court of Justice (Case C-59/23 P) set aside that judgment and <strong>annulled the Commission's approving decision</strong>: the Commission should also have examined whether the direct award complied with EU public procurement rules, and its reasoning was insufficient.</p><p>On <strong>29 December 2025</strong> Commission executive vice-president Teresa Ribera stated in writing that the approving decision had lost effect and that the procedure was back with the Commission, at the stage following a decision establishing the need for an examination. In December 2025 the state injected a further <strong>HUF 80 billion</strong>; according to Népszava, Paks II Zrt. closed 2025 with a <strong>HUF 75 million</strong> loss, its capital reserve grew by <strong>HUF 161 billion</strong>, and the State Audit Office (ÁSZ) found an unexplained <strong>HUF 180.6 billion</strong> gap in the Paks II capital increase of the 2027 budget.</p>",
+    "sources_intro": "<a href='https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250116en.pdf'>CURIA: the Court's judgment (press release 116/25)</a> · <a href='https://hu.euronews.com/2025/09/11/roszatom-eu-birosaga-megsemmisites-paks-ii-bizottsagi-jovahagyas'>Euronews: approval annulled</a> · <a href='https://hvg.hu/gazdasag/20251229_Az-Europai-Bizottsag-megerositette-ujra-vizsgaljak-a-Paks-II-allami-tamogatasat'>HVG: state aid examined again</a> · <a href='https://nepszava.hu/3323193_paks-ii-zrt-veszteseg-2025-paksi-bovites-orban-kormany-161-milliard-forint-tisza-kormany-atvilagitas'>Népszava: HUF 161 billion to the Russians</a> · <a href='https://magyarnemzet.hu/gazdasag/2026/11/boruln-rezsiterv-paks-asz-koltsegvetes-2027'>Magyar Nemzet: the ÁSZ's HUF 180.6 billion discrepancy</a>",
+    "figures": [
+      ["Teresa Ribera", "executive vice-president of the European Commission; answered Lakos Eszter's question in writing"],
+      ["Alexey Likhachev", "CEO of Rosatom; on 14 November 2023 he signed the expansion schedule with Péter Szijjártó"],
+      ["Péter Szijjártó", "minister of foreign affairs and trade"],
+      ["János Bóka", "minister responsible for EU affairs"],
+      ["Eszter Lakos", "Tisza MEP, she addressed a written question to the Commission"],
+      ["András Perger", "programme director of the Energiaklub Policy Institute"]
+    ],
+    "timeline": [
+      ["2014", "According to the 2014 contracts, both new units should already be operating today", null],
+      ["2015", "The Commission opens, then closes, an infringement procedure over the direct award", null],
+      ["6 March 2017", "The Commission approves the state aid (decision 2017/2112, SA.38454)", true],
+      ["30 November 2022", "The General Court dismisses Austria's action (T-101/18)", null],
+      ["February 2025", "The Advocate General proposes setting aside the General Court's judgment", null],
+      ["11 September 2025", "The Court of Justice (C-59/23 P) sets aside the judgment and annuls the Commission's decision", true],
+      ["December 2025", "The state injects a further HUF 80 billion; Energiaklub goes to court", null],
+      ["29 December 2025", "Vice-president Ribera: the approving decision has lost effect, the case is back with the Commission", true],
+      ["22 May 2026", "According to Népszava, Paks II Zrt. closed 2025 with a HUF 75 million loss and its capital reserve grew by HUF 161 billion", null],
+      ["November 2026", "The ÁSZ finds a HUF 180.6 billion unexplained discrepancy in the Paks capital increase of the 2027 budget", null]
+    ],
+    "financial": [
+      "<strong>€10 billion</strong> – the revolving credit facility provided by the Russian state; Hungary added a further €2.5 billion from its own budget",
+      "<strong>€12.5 billion</strong> – the turnkey price advertised as fixed 12 years ago; the Energiaklub expert would not rule out a doubling",
+      "<strong>HUF 161 billion</strong> – the growth of Paks II Zrt.'s capital reserve in 2025; according to Népszava, this was the claim of the Rosatom-owned main contractor ASE",
+      "<strong>HUF 80 billion</strong> – a further state capital injection made in December 2025, after the judgment; according to Energiaklub it may be unlawful",
+      "<strong>HUF 180.6 billion</strong> – according to the ÁSZ, the discrepancy between the HUF 175 billion allocation and the HUF 355.6 billion stated in the justification for the Paks capital increase in the 2027 budget"
+    ],
+    "courts": [
+      ["30 November 2022", "The General Court dismisses Austria's action against the Commission's 2017 approving decision (T-101/18)", null],
+      ["11 September 2025", "The Court of Justice (C-59/23 P) sets aside the General Court's judgment and annuls the Commission's decision", true],
+      ["2026", "Energiaklub goes to court over the HUF 80 billion capital injection of December 2025", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["energetika", "fondy_EÚ"],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

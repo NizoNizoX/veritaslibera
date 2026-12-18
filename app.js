@@ -50,7 +50,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>Čo tu nájdete</h2>
-          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Archív pokrýva Európu — <strong>{N} kauz</strong> zo Slovenska a Česka je live, ďalšie európske krajiny pribúdajú.</p>
+          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Archív pokrýva Európu — <strong>{N} kauz</strong> z krajín {C} je live, ďalšie európske krajiny pribúdajú.</p>
         </div>
         <div class="about-section">
           <h2>Ako overujeme</h2>
@@ -112,7 +112,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>What you will find</h2>
-          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. The archive covers Europe — <strong>{N} cases</strong> from Slovakia and Czechia are live, more European countries are being added.</p>
+          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. The archive covers Europe — <strong>{N} cases</strong> from {C} are live, more European countries are being added.</p>
         </div>
         <div class="about-section">
           <h2>How we verify</h2>
@@ -174,7 +174,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>Co tu najdete</h2>
-          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Archiv pokrývá Evropu — aktuálně <strong>{N} kauz</strong> ze Slovenska a Česka, další evropské země přibývají.</p>
+          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Archiv pokrývá Evropu — aktuálně <strong>{N} kauz</strong> ze zemí {C}, další evropské země přibývají.</p>
         </div>
         <div class="about-section">
           <h2>Jak ověřujeme</h2>
@@ -237,7 +237,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218m'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218n'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -246,7 +246,7 @@
       (j.en || []).forEach(c => { EN_BY_SLUG[c.slug] = c; });
       
       // Load Czech originals
-      CASES_CZ = j.cz || [];
+      CASES_CZ = [...(j.cz || []), ...(j.hu || [])];
       CZ_EN_BY_SLUG = {};
       SK_CZ_BY_SLUG = {};
       CZ_ORIGINALS_BY_SLUG = {};
@@ -255,14 +255,13 @@
           CZ_ORIGINALS_BY_SLUG[c.slug] = c;
         });
       }
-      if (j.sk_cz) {
-        (j.sk_cz || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
-      }
+      (j.sk_cz || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
+      (j.sk_hu || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
 
       // Build CZ->EN map from EN dictionary (cases with country=CZ)
       if (j.en) {
         (j.en || []).forEach(c => {
-          if (c.country === 'CZ' && c.slug) {
+          if ((c.country === 'CZ' || c.country === 'HU') && c.slug) {
             CZ_EN_BY_SLUG[c.slug] = c;
           }
         });
@@ -411,8 +410,9 @@
     const app = document.getElementById('app');
     
     // Count by country
-    const CAT_COUNTS = { sk: 0, cz: 0 };
-    ALL_CASES.forEach(c => { if (c.country === 'CZ') CAT_COUNTS.cz++; else CAT_COUNTS.sk++; });
+    const CC = {};
+    ALL_CASES.forEach(c => { const k = c.country || 'SK'; CC[k] = (CC[k] || 0) + 1; });
+    const CC_TEXT = Object.entries(CC).map(([k, v]) => v + ' ' + k).join(' · ');
     
     const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺' };
     const countryCodes = [...new Set(ALL_CASES.map(c => c.country || 'SK'))];
@@ -440,7 +440,7 @@
         <span class="case-period">${c.period}</span>
         <p>${c.desc}</p>
         <span class="kauza-read-more">${t('read')}</span>
-        <span class="country-badge">${c.country === 'CZ' ? '🇨🇿 CZ' : '🇸🇰 SK'}</span>
+        <span class="country-badge">${FLAGS[c.country || 'SK'] || '🏳️'} ${c.country || 'SK'}</span>
       </div>`;
     }).join('');
 
@@ -453,7 +453,7 @@
         
         <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}</div>
         <div class="filter-bar chips-row">${chips}</div>
-        <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CAT_COUNTS.sk} SK · ${CAT_COUNTS.cz} CZ)</p>
+        <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT})</p>
         <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>
         
         <div class="cta-row" style="margin-top:2rem;">
@@ -543,7 +543,7 @@
           <h1 class="heading-xl">${t('aboutTitle')}</h1>
           <p class="hero-subtitle">${t('aboutLead')}</p>
         </div>
-        ${t('aboutBody').replace('{N}', ALL_CASES.length)}
+        ${t('aboutBody').replace('{N}', ALL_CASES.length).replace('{C}', [...new Set(ALL_CASES.map(c => c.country || 'SK'))].join(', '))}
         <div class="cta-row" style="margin-top:2rem;">
           <a href="#/" class="btn btn-primary">${t('homeBtn')}</a>
           <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>

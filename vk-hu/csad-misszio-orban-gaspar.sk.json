@@ -1,0 +1,116 @@
+{
+  "slug": "csad-misszio-orban-gaspar",
+  "emoji": "🪖",
+  "title": "Vyšetrovanie čadskej misie Orbánovho syna",
+  "period": "2023–",
+  "desc": "Mestská vyšetrovacia prokuratúra vyšetruje pre zneužitie úradnej právomoci zlyhanú čadskú misiu spojenú so synom Orbána Viktora. Prípravy stáli približne 9 miliárd forint verejných prostriedkov.",
+  "kategoria": "Politika",
+  "kategoria_sk": "Politika",
+  "videoUrls": [
+    [
+      "WPQLXE-jQfc",
+      "Poslal by Orbán svojho syna do Čadu na Putinov príkaz?",
+      "Relácia KlikkTV o pozadí čadskej misie."
+    ],
+    [
+      "tHcUwG0BtOk",
+      "Mohla byť čadská misia horúčkovým snom Orbána Gáspára?",
+      "Relácia ATV Magyarország o protirečeniach okolo čadskej misie."
+    ],
+    [
+      "eSJYNDFe_bI",
+      "Orbán Gáspárovo africké dobrodružstvo: 4 miliardy forint zhltla zlyhaná...",
+      "Video HELÓ NAPLÓ o nákladoch zlyhanej čadskej misie."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Pre zneužitie úradnej právomoci a ďalší trestný čin vyšetruje <strong>Fővárosi Nyomozó Ügyészség</strong> (budapeštianska vyšetrovacia prokuratúra) plánovanú čadskú misiu – oznámila <strong>11. decembra 2026</strong> ústredná vyšetrovacia hlavná prokuratúra (Központi Nyomozó Főügyészség). V konaní zatiaľ nevypočuli žiadneho podozrivého, ďalšie podrobnosti prokuratúra neposkytla.</p><p>Plán vojenskej misie oznámil <strong>na jeseň 2023</strong> vtedajší minister obrany Szalay-Bobrovniczky Kristóf a parlament <strong>6. novembra 2023</strong> schválil misiu s najviac <strong>200 maďarskými vojakmi</strong>. Vláda odôvodnila maďarskú účasť potláčaním migrácie, bojom proti terorizmu a podporou stability regiónu. Misia sa nakoniec neuskutočnila: ratifikácia v čadskom parlamente sa nekonala a zmenili sa aj podmienky. Podľa zverejnených oficiálnych údajov sa na prípravy vynaložilo približne <strong>9 miliárd forint</strong> verejných prostriedkov, z toho takmer 5 miliárd v rámci programu Hungary Helps.</p><p><strong>Magyar Péter</strong> 4. decembra predstavil správu o misii; podľa neho odhalila závažné chyby a porušenia zákona a konštatovala, že <strong>Orbán Gáspár</strong> nemal skúsenosti ani vzdelanie potrebné na riadenie projektu. Sekretariát Orbána Viktora na to uviedol, že syn bývalého premiéra ako vojak plnil rozkaz. Podľa Fideszu myšlienka misie pochádzala od <strong>Ruszin-Szendiho Romulusza</strong>, čo súčasný minister obrany odmietol.</p>",
+    "sources_intro": "<a href='https://telex.hu/belfold/2026/12/11/hivatali-visszaeles-nyomozas-ugyeszseg-csadi-misszio'>Telex: Prokuratúra vyšetruje čadskú misiu pre zneužitie úradnej právomoci</a> · <a href='https://24.hu/belfold/2026/12/11/nyomozas-ugyeszseg-orban-gaspar-csad/'>24.hu: Vyšetrovanie čadskej misie, ktorá sa týka Orbána Gáspára</a> · <a href='https://hvg.hu/itthon/20261211_csadi-misszio-ugyeszseg-nyomozas-orban-gaspar'>HVG: Prokuratúra začala vyšetrovanie čadskej misie</a>",
+    "figures": [
+      [
+        "Orbán Gáspár",
+        "syn Orbána Viktora, kapitán; podľa zverejnenej správy a vyhlásenia Magyara Pétera skutočný vedúci čadského projektu"
+      ],
+      [
+        "Orbán Viktor",
+        "bývalý premiér; jeho sekretariát tvrdí, že jeho syn ako vojak plnil rozkaz"
+      ],
+      [
+        "Magyar Péter",
+        "premiér, predseda strany Tisza; 4. decembra predstavil správu o misii"
+      ],
+      [
+        "Szalay-Bobrovniczky Kristóf",
+        "bývalý minister obrany; na jeseň 2023 oznámil plán misie a odmietol verziu o Ruszin-Szendim"
+      ],
+      [
+        "Ruszin-Szendi Romulusz",
+        "bývalý náčelník generálneho štábu, súčasný minister obrany; podľa neho sa plánovanie presunulo zo štábu do Karmelity"
+      ],
+      [
+        "Fővárosi Nyomozó Ügyészség",
+        "prokuratúra, ktorá vedie vyšetrovanie, podľa oznámenia Központi Nyomozó Főügyészség"
+      ]
+    ],
+    "timeline": [
+      [
+        "apríl 2023",
+        "Ruszin-Szendiho Romulusza odvolávajú z funkcie náčelníka generálneho štábu",
+        null
+      ],
+      [
+        "jeseň 2023",
+        "Minister obrany Szalay-Bobrovniczky Kristóf oznamuje plán čadskej misie",
+        null
+      ],
+      [
+        "6. november 2023",
+        "Parlament schvaľuje misiu s najviac 200 maďarskými vojakmi",
+        true
+      ],
+      [
+        "jar 2024",
+        "Plánovaný termín štartu; misia sa neuskutoční, pretože ratifikácia v čadskom parlamente sa nekonala a podmienky sa zmenili",
+        null
+      ],
+      [
+        "4. december 2026",
+        "Magyar Péter predstavuje správu o misii: Orbán Gáspár nemá potrebné skúsenosti ani vzdelanie",
+        null
+      ],
+      [
+        "6. december 2026",
+        "Vyhlásenie Fideszu: myšlienka misie pochádza od Ruszin-Szendiho, Orbán Gáspár „ako vojak plnil rozkaz“",
+        null
+      ],
+      [
+        "10. december 2026",
+        "Výbor pre národnú bezpečnosť rokuje o správe k čadskej misii",
+        null
+      ],
+      [
+        "11. december 2026",
+        "Fővárosi Nyomozó Ügyészség začína vyšetrovanie pre zneužitie úradnej právomoci a ďalší trestný čin; podozrivých nevypočuli",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>približne 9 miliárd forint</strong> verejných prostriedkov na prípravu čadskej misie podľa zverejnených oficiálnych údajov",
+      "<strong>takmer 5 miliárd forint</strong> z toho v rámci programu Hungary Helps"
+    ],
+    "courts": [
+      [
+        "11. december 2026",
+        "Fővárosi Nyomozó Ügyészség začala vyšetrovanie pre zneužitie úradnej právomoci a ďalší trestný čin; podozrivých zatiaľ nevypočuli",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2023,
+  "rok_koniec": null,
+  "stav": "behí"
+}

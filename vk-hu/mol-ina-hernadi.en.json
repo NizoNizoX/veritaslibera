@@ -1,0 +1,141 @@
+{
+  "slug": "mol-ina-hernadi",
+  "emoji": "🛢️",
+  "title": "MOL–INA: Hernádi convicted in absentia",
+  "period": "2009–",
+  "desc": "MOL allegedly paid 10 million euros in bribes to win management rights over INA; Zsolt Hernádi was convicted in absentia in Croatia, but Hungary refuses to recognise the verdict.",
+  "kategoria": "Korupcia",
+  "kategoria_sk": "Korupcia",
+  "videoUrls": [
+    [
+      "AEBhaSOZ3kg",
+      "Croatia lost the 236-million-dollar case against MOL",
+      "Croatia's arbitration case against MOL, in which the corruption claim failed."
+    ],
+    [
+      "VwCTCNjNeUk",
+      "Could the new government quietly hand MOL's chief over to the Croatians?",
+      "Analysis of whether Zsolt Hernádi can be extradited under the Croatian arrest warrant."
+    ],
+    [
+      "jgnYVOlnOyU",
+      "Zsolt Hernádi: we are far beyond the point where the 480-forint…",
+      "Interview excerpt with Zsolt Hernádi on the fuel price cap."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>MOL Nyrt.</strong> bought 25 percent plus one share of the Croatian oil company <strong>INA</strong> in 2003, then a further 22.15 percent at the end of 2008, agreeing with the Croatian government to take over management. Croatia's anti-organised-crime prosecutor's office (<strong>USKOK</strong>) charged former prime minister <strong>Ivo Sanader</strong> in 2011 and <strong>Zsolt Hernádi</strong>, MOL's chairman-CEO, in 2013 with helping MOL obtain management rights over INA through a 10 million euro bribe.</p><p>According to the indictment, half of the money, <strong>5 million euros</strong>, arrived in June 2009 from two Cypriot companies (Hangarn Oil Products, Ceroma Holdings) at the Swiss company of Croatian businessman <strong>Robert Ježić</strong>, Xenoplast AG. Ježić was the prosecution's key witness: he testified that Sanader asked him to receive the money and that together with the other 5 million euros the sum was meant to be 10 million euros. The men who sent the money, <strong>Imre Fazakas</strong> and <strong>Mikhail Guzeriev</strong>, testified instead that the 5 million euros was for arranging the construction of an oil pipeline (lobbying, a property purchase advance) and had nothing to do with MOL. Hernádi and MOL denied the charges throughout.</p><p>The <strong>Zagreb County Court</strong> found Sanader and, in absentia, Hernádi guilty on 30 December 2019, and the Croatian Supreme Court upheld the verdict as final on 25 October 2021. Croatia's Constitutional Court rejected Hernádi's constitutional complaint in April 2023, and Interpol removed him from its international wanted list in November 2023, but the European arrest warrant remains in force, so MOL's chief cannot travel inside the Schengen area. A Hungarian court finally refused to recognise the Croatian judgments on 18 March 2026.</p>",
+    "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádi's final verdict and the three remaining proceedings</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Croatian court sentences Hernádi to two years</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Interpol no longer seeks Hernádi</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Budapest court refuses to recognise the Croatian ruling</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: MOL-INA topic page</a>",
+    "figures": [
+      [
+        "Zsolt Hernádi",
+        "chairman-CEO of MOL Nyrt., sentenced in absentia to two years in prison"
+      ],
+      [
+        "Ivo Sanader",
+        "former Croatian prime minister, sentenced to six years in prison"
+      ],
+      [
+        "Robert Ježić",
+        "Croatian businessman, key witness at the trial, owner of Xenoplast AG"
+      ],
+      [
+        "Maja Štampar Stipić",
+        "judge of the Zagreb County Court who delivered the first-instance verdict"
+      ],
+      [
+        "Imre Fazakas",
+        "Hungarian businessman, one of the senders of the money, testified it was for oil pipeline lobbying"
+      ]
+    ],
+    "timeline": [
+      [
+        "Late 2008",
+        "MOL buys a further 22.15 percent of INA and agrees with the Croatian government to take over management",
+        null
+      ],
+      [
+        "June 2009",
+        "5 million euros arrive from two Cypriot companies at Robert Ježić's Swiss company, Xenoplast AG",
+        true
+      ],
+      [
+        "July 2011",
+        "Hungary's Central Investigative Prosecutor's Office opens an investigation against unknown persons, later closed for lack of a crime",
+        null
+      ],
+      [
+        "2013",
+        "USKOK charges Hernádi, Interpol issues a wanted notice, a Hungarian court refuses to execute the European arrest warrant",
+        null
+      ],
+      [
+        "30 December 2019",
+        "The Zagreb County Court convicts Sanader and, in absentia, Hernádi at first instance",
+        true
+      ],
+      [
+        "25 October 2021",
+        "The Croatian Supreme Court upholds the verdict as final",
+        true
+      ],
+      [
+        "6 July 2022",
+        "The ICSID arbitration tribunal in Washington finds that MOL did not acquire INA through corruption",
+        null
+      ],
+      [
+        "April 2023",
+        "Croatia's Constitutional Court rejects Hernádi's constitutional complaint",
+        null
+      ],
+      [
+        "November 2023",
+        "Interpol reviews and withdraws the international wanted notice (made public in December 2024); the European arrest warrant stays in force",
+        null
+      ],
+      [
+        "18 March 2026",
+        "The Budapest Metropolitan Court refuses in a final order to recognise the Croatian judgments",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>10 million euros</strong> – the bribe alleged by the prosecution to secure MOL's management rights over INA",
+      "<strong>5 million euros</strong> – the sum that arrived in June 2009 from two Cypriot companies (Hangarn Oil Products, Ceroma Holdings) at Xenoplast AG",
+      "<strong>5 million euros</strong> – the other half, which according to the court was never paid; the total was meant to be 10 million euros",
+      "<strong>235 million dollars</strong> – compensation whose payment Croatia decided on in February 2023 after the arbitration award",
+      "<strong>5 million euros</strong> – asset forfeiture imposed on Sanader; the two defendants must also pay some 60,000 kuna in court costs"
+    ],
+    "courts": [
+      [
+        "30 December 2019",
+        "The Zagreb County Court finds Sanader and, in absentia, Hernádi guilty at first instance",
+        null
+      ],
+      [
+        "25 October 2021",
+        "The Croatian Supreme Court upholds the verdict as final: two years in prison for Hernádi",
+        true
+      ],
+      [
+        "April 2023",
+        "Croatia's Constitutional Court rejects Hernádi's complaint",
+        null
+      ],
+      [
+        "18 March 2026",
+        "The Budapest Metropolitan Court refuses to recognise the Croatian judgments",
+        null
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "korupcia",
+    "energetika"
+  ],
+  "rok_zaciatok": 2009,
+  "rok_koniec": null,
+  "stav": "behí"
+}

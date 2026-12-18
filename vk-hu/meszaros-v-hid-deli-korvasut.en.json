@@ -1,0 +1,135 @@
+{
+  "slug": "meszaros-v-hid-deli-korvasut",
+  "emoji": "🚧",
+  "title": "Probe into the Southern Railway and V-Híd",
+  "period": "2024–",
+  "desc": "Hungary's tax authority is investigating suspected budget fraud in phase II of the Southern Railway (Déli körvasút), whose largest contractor was Mészáros Lőrinc's V-Híd. A separate police probe concerns misappropriation in stone deliveries linked to Orbán Győző's company.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    [
+      "eb_ACZ3W654",
+      "Construction of the Southern Railway suspended, probe into Rákay company's land deals – Newscast",
+      "HVG video on the suspension of the project and the investigation."
+    ],
+    [
+      "GU4PmUQ8x64",
+      "57 billion missing? Construction of the Southern Railway halted",
+      "Magyar News Online video on the halted construction and the 57 billion forint advance."
+    ],
+    [
+      "YqB5PwFiCX4",
+      "We are suspending Mészáros's work on the Southern Railway!",
+      "Dávid Vitézy's announcement on the suspension of the construction work."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Hungary's National Tax and Customs Administration (NAV) said on 30 October 2026, answering a question from Telex, that its <strong>Criminal Directorate had launched an investigation on 19 October</strong> on suspicion of budget fraud causing particularly large financial loss, based on a criminal complaint by the Ministry of Transport and Investment. It concerns the \"construction works for the capacity expansion of the Ferencváros–Kelenföld line (Southern Railway, phase II)\": there the largest share of the work went to <strong>Mészáros Lőrinc</strong>'s company <strong>V-Híd</strong>, worth 338 billion forints.</p><p>According to the European Court of Auditors, the company linked to Mészáros Lőrinc may have colluded with a design firm in the public procurement and obtained confidential information that gave it an unfair competitive advantage; the Court found a conflict of interest and informed the Orbán government in February. In September the European Commission signalled that, due to the irregularities, the project in this form would lose roughly 320 billion forints of EU funding (HVG reports 360 billion). On 9 October <strong>Dávid Vitézy</strong>, the transport and investment minister, announced that the government was halting the construction of the Southern Railway, terminating the contract with V-Híd, excluding it from ongoing works, reclaiming the 57 billion forints advance and calling a new public tender; the competition authority (GVH) also opened a proceeding.</p><p>A second strand is suspicion of <strong>misappropriation</strong> around railway investments: in 2024 a written question by DK MP <strong>Ágnes Vadai</strong> was treated by Prosecutor General Péter Polt as a criminal complaint for misappropriation, the BRFK rejected it on 6 August, but the Budapest Chief Prosecution Office, on a petition by the Integrity Authority, found the rejection unlawful and ordered an investigation. On 27 August 2026 the BRFK confirmed that it is investigating, on suspicion of misappropriation, whether stone from <strong>Orbán Győző</strong>'s company, Dolomit Kft., was sold to V-Híd at overpriced rates. No verdict establishing guilt exists in either case.</p>",
+    "sources_intro": "<a href='https://hvg.hu/itthon/20261030_deli-korvasut-nav-nyomozas-meszaros-lorinc-v-hid'>HVG: NAV orders investigation into the Southern Railway case</a> · <a href='https://444.hu/2026/10/30/nyomozas-indult-a-deli-korvasut-ugyeben'>444: Investigation launched in the Southern Railway case</a> · <a href='https://24.hu/belfold/2024/11/18/fovarosi-ugyeszseg-brfk-nyomozas-meszaros-lorinc-vasuti-beruhazasok/'>24.hu: Prosecution steps in, BRFK must investigate</a> · <a href='https://444.hu/2026/08/27/hutlen-kezeles-gyanujaval-nyomoz-a-rendorseg-az-orban-gyozo-es-meszaros-lorinc-cege-kozott-kotott-szerzodesek-miatt'>444: Police investigate on suspicion of misappropriation</a>",
+    "figures": [
+      [
+        "Mészáros Lőrinc",
+        "businessman, owner of V-Híd Zrt., the largest contractor of the project"
+      ],
+      [
+        "Vitézy Dávid",
+        "transport and investment minister, who halted the project and filed the complaint"
+      ],
+      [
+        "Orbán Győző",
+        "the prime minister's father, linked to the Dolomit Kft. quarry company in Gánt"
+      ],
+      [
+        "Vadai Ágnes",
+        "DK member of parliament, whose written question triggered the 2024 case"
+      ],
+      [
+        "Polt Péter",
+        "prosecutor general, who treated the parliamentary question as a criminal complaint"
+      ],
+      [
+        "Hadházy Ákos",
+        "former independent MP, whose post led Transparency International to file a complaint"
+      ]
+    ],
+    "timeline": [
+      [
+        "17 July 2024",
+        "DK MP Ágnes Vadai submits a written question to Prosecutor General Péter Polt about suspicious matters surrounding Mészáros Lőrinc's railway investments; Polt treats the question as a criminal complaint for misappropriation and forwards it to the BRFK.",
+        false
+      ],
+      [
+        "6 August 2024",
+        "The BRFK's Economic Crime Division rejects the complaint without substantive examination, citing the absence of a criminal offence.",
+        false
+      ],
+      [
+        "18 November 2024",
+        "The Budapest Chief Prosecution Office finds the police rejection unlawful, annuls it and orders an investigation; the decision reveals that the BRFK is already running a proceeding on suspicion of misappropriation causing particularly significant financial loss in connection with railway investments.",
+        false
+      ],
+      [
+        "February 2026",
+        "The European Court of Auditors finds a conflict of interest in the Southern Railway public procurement and informs the Orbán government about it; according to 444.hu it had flagged the problems as early as January, but the government did not make them public and did not file a complaint.",
+        false
+      ],
+      [
+        "27 August 2026",
+        "The BRFK confirms that it is investigating, on suspicion of misappropriation, whether stone linked to Orbán Győző's company Dolomit Kft. was sold to V-Híd at overpriced rates; the investigation began after Transparency International filed a complaint following Ákos Hadházy's June post.",
+        false
+      ],
+      [
+        "September 2026",
+        "The European Commission signals to the Hungarian government that, due to the irregularities, the project in this form will lose its EU funding.",
+        false
+      ],
+      [
+        "9 October 2026",
+        "Dávid Vitézy announces that the government is halting the construction of the Southern Railway, terminating the contract with V-Híd, excluding V-Híd from the ongoing works, reclaiming the 57 billion forint advance and calling a new public tender.",
+        true
+      ],
+      [
+        "12 October 2026",
+        "The Competition Authority (GVH) opens a proceeding concerning the Southern Railway investment.",
+        false
+      ],
+      [
+        "19 October 2026",
+        "NAV's Criminal Directorate launches the investigation on the basis of the Ministry of Transport and Investment's complaint.",
+        false
+      ],
+      [
+        "30 October 2026",
+        "NAV tells Telex that it is investigating suspected budget fraud causing particularly significant financial loss in the Southern Railway phase II case.",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>338 billion forints</strong> – the largest share of the construction of the Southern Railway phase II, won by Mészáros Lőrinc's company V-Híd.",
+      "<strong>360 billion forints</strong> – the EU funding awarded for the project, which the European Commission's September signal says will be withdrawn (444.hu puts it at roughly 320 billion).",
+      "<strong>57 billion forints</strong> – the advance already paid, which Dávid Vitézy is reclaiming from V-Híd.",
+      "<strong>50–100 billion forints</strong> – the damage the Hungarian state may have suffered from the halt, according to Vitézy.",
+      "<strong>101 billion forints</strong> – the advance V-Híd had already received for the Southern Railway, according to a Szabad Európa summary cited by 24.hu."
+    ],
+    "courts": [
+      [
+        "July 2024",
+        "Prosecutor General Péter Polt treats Ágnes Vadai's written question as a criminal complaint for misappropriation and forwards it to the BRFK",
+        null
+      ],
+      [
+        "November 2024",
+        "The Budapest Chief Prosecution Office annuls the BRFK's rejecting decision and orders the conduct of an investigation",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "korupcia",
+    "fondy_EÚ"
+  ],
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "stav": "behí"
+}

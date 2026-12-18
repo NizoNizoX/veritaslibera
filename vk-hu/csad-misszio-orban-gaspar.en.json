@@ -1,0 +1,116 @@
+{
+  "slug": "csad-misszio-orban-gaspar",
+  "emoji": "🪖",
+  "title": "Prosecutors probe Orbán son's Chad mission",
+  "period": "2023–",
+  "desc": "Budapest's investigating prosecution office is looking into abuse of official authority over the failed Chad military mission linked to Orbán Viktor's son Gáspár. Preparations cost about HUF 9 billion in public money.",
+  "kategoria": "Politika",
+  "kategoria_sk": "Politika",
+  "videoUrls": [
+    [
+      "WPQLXE-jQfc",
+      "Did Orbán send his son to Chad on Putin's orders?",
+      "KlikkTV programme on the background of the Chad mission."
+    ],
+    [
+      "tHcUwG0BtOk",
+      "Was the Chad mission a fever dream of Orbán Gáspár?",
+      "ATV Magyarország programme on the contradictions surrounding the Chad mission."
+    ],
+    [
+      "eSJYNDFe_bI",
+      "Orbán Gáspár's African adventure: 4 billion forints went on the failed...",
+      "HELÓ NAPLÓ video on the costs of the failed Chad mission."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>The <strong>Fővárosi Nyomozó Ügyészség</strong>, Budapest's investigating prosecution office, is conducting an investigation into abuse of office and other crimes over the planned Chad mission, the Központi Nyomozó Főügyészség announced on <strong>11 December 2026</strong>. No suspect has been interrogated in the proceedings so far, and the prosecution service gave no further details.</p><p>The plan for the military mission was announced in <strong>autumn 2023</strong> by then defence minister Szalay-Bobrovniczky Kristóf, and on <strong>6 November 2023</strong> parliament approved the mission planned with up to <strong>200 Hungarian soldiers</strong>. The government justified Hungarian participation by curbing migration, fighting terrorism and supporting stability in the region. In the end the mission never happened: ratification by Chad's parliament failed to materialise and conditions changed. According to official figures that have become public, about <strong>HUF 9 billion</strong> of public money was spent on preparations, nearly HUF 5 billion of it under the Hungary Helps programme.</p><p><strong>Magyar Péter</strong> presented the report on the mission on 4 December; according to him it revealed serious errors and breaches of the law, and found that <strong>Orbán Gáspár</strong> lacked the experience and qualifications needed to run the project. Orbán Viktor's secretariat responded that the former prime minister's son, as a soldier, was carrying out an order. Fidesz says the idea for the mission came from <strong>Ruszin-Szendi Romulusz</strong>, which the current defence minister rejected.</p>",
+    "sources_intro": "<a href='https://telex.hu/belfold/2026/12/11/hivatali-visszaeles-nyomozas-ugyeszseg-csadi-misszio'>Telex: Prosecution investigates Chad mission over abuse of office</a> · <a href='https://24.hu/belfold/2026/12/11/nyomozas-ugyeszseg-orban-gaspar-csad/'>24.hu: Investigation into the Chad mission affecting Orbán Gáspár</a> · <a href='https://hvg.hu/itthon/20261211_csadi-misszio-ugyeszseg-nyomozas-orban-gaspar'>HVG: Prosecution opens investigation into Chad mission</a>",
+    "figures": [
+      [
+        "Orbán Gáspár",
+        "Orbán Viktor's son, a captain; according to the published report and Magyar Péter, the de facto head of the Chad project"
+      ],
+      [
+        "Orbán Viktor",
+        "former prime minister; his secretariat says his son was carrying out orders as a soldier"
+      ],
+      [
+        "Magyar Péter",
+        "prime minister, chairman of the Tisza Party; presented the report on the mission on 4 December"
+      ],
+      [
+        "Szalay-Bobrovniczky Kristóf",
+        "former defence minister; announced the mission plan in autumn 2023 and rejected the Ruszin-Szendi version"
+      ],
+      [
+        "Ruszin-Szendi Romulusz",
+        "former chief of staff, defence minister in the Tisza government; says planning moved from the general staff to the Karmelita"
+      ],
+      [
+        "Fővárosi Nyomozó Ügyészség",
+        "the prosecution office conducting the investigation, according to the Központi Nyomozó Főügyészség"
+      ]
+    ],
+    "timeline": [
+      [
+        "April 2023",
+        "Ruszin-Szendi Romulusz is dismissed as chief of staff",
+        null
+      ],
+      [
+        "Autumn 2023",
+        "Defence minister Szalay-Bobrovniczky Kristóf announces plans for the Chad mission",
+        null
+      ],
+      [
+        "6 November 2023",
+        "Parliament approves the mission planned with up to 200 Hungarian soldiers",
+        true
+      ],
+      [
+        "Spring 2024",
+        "The planned start date; the mission does not go ahead because ratification by Chad's parliament fails to materialise and conditions change",
+        null
+      ],
+      [
+        "4 December 2026",
+        "Magyar Péter presents the report on the mission: Orbán Gáspár lacks the necessary experience and qualifications",
+        null
+      ],
+      [
+        "6 December 2026",
+        "Fidesz statement: the idea for the mission came from Ruszin-Szendi and Orbán Gáspár „carried out an order as a soldier”",
+        null
+      ],
+      [
+        "10 December 2026",
+        "The National Security Committee discusses the report on the Chad mission",
+        null
+      ],
+      [
+        "11 December 2026",
+        "The Fővárosi Nyomozó Ügyészség launches an investigation into abuse of office and other crimes; no suspect interrogated yet",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>about HUF 9 billion</strong> of public money for preparing the Chad mission, according to official figures that have become public",
+      "<strong>nearly HUF 5 billion</strong> of that under the Hungary Helps programme"
+    ],
+    "courts": [
+      [
+        "11 December 2026",
+        "The Fővárosi Nyomozó Ügyészség opened an investigation into abuse of office and other crimes; no suspect interrogated so far",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2023,
+  "rok_koniec": null,
+  "stav": "behí"
+}

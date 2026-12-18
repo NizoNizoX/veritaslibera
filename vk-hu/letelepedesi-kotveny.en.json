@@ -1,0 +1,126 @@
+{
+  "slug": "letelepedesi-kotveny",
+  "emoji": "🛂",
+  "title": "Residence bonds: investigation 13 years later",
+  "period": "2013–",
+  "desc": "Hungary's 2013–2017 residence bond scheme gave 19,855 foreigners, mostly Chinese, residence permits through offshore intermediaries. After a Transparency International complaint, police opened an investigation in September 2026 into suspected breach of trust; the programme was initiated by Rogán Antal.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    [
+      "lsGfU6VldB4",
+      "Chinese moving in, the Hungarian state loses – and Rogán's lawyer friend's...",
+      "24.hu video on the winners of the residence bond programme and the threads leading to Rogán."
+    ],
+    [
+      "tuQRSocF1uk",
+      "GOLDEN VISA: police investigate the residence bonds",
+      "ATV report on the investigation ordered in September 2026."
+    ],
+    [
+      "ZlwC4GlD3x8",
+      "ROGÁN's world #2: The big residence bond business",
+      "Juhász Péter's video on the business background of the bond programme."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>On <strong>17 September 2026</strong> the Budapest Police Headquarters (BRFK) confirmed to 444 that it had ordered an investigation into the residency bonds. The case rests on a complaint by <strong>Transparency International Hungary</strong> alleging <strong>breach of trust causing particularly significant financial detriment</strong> (hűtlen kezelés). <strong>Ligeti Miklós</strong>, the organisation's legal director and since then a Constitutional Court judge, filed it in late July. The case reached the BRFK from the Prosecutor General's Office; in mid-August the police were still only ordering supplementary enquiries and have not said when the investigation began.</p><p><strong>Rogán Antal</strong> initiated the programme in autumn 2012 as chairman of parliament's economic committee. Under his proposal, from 2013 citizens outside the EU could obtain a residence permit by buying a five-year government bond for <strong>EUR 250 thousand</strong>, raised to <strong>EUR 300 thousand</strong> from 2015. Bonds could be subscribed only through eight intermediary firms licensed by the committee; only <strong>Arton Capital Hungary Kft.</strong> was registered in Hungary. Until the scheme was halted in 2017, 6621 bonds were sold and, with family members, <strong>19,855 foreigners</strong> obtained Hungarian residence permits and free movement in the Schengen area; most were Chinese (Ministry of the Interior).</p><p>According to Transparency, the intermediaries earned <strong>HUF 60 billion</strong> at the then exchange rate from the interest discount and a further <strong>HUF 102 billion</strong> from the EUR 40–60 thousand administrative fees paid by clients, and the organisation puts the damage at <strong>at least HUF 21 billion</strong>. The ÁKK, by contrast, cites over EUR 9.6 million in savings, though in 2022, the last year, the state repaid <strong>EUR 551.7 million</strong>. The only Hungarian intermediary, Arton Capital Hungary Kft., has been 100 percent owned since 2016 by <strong>Balogh Radosztina</strong>, Rogán's university classmate, who in November 2026 registered a flat in a Sofia apartment block instead of her Budapest address (Opten). The police gave no further details and named no suspect.</p>",
+    "sources_intro": "<a href='https://telex.hu/belfold/2026/09/17/nyomozas-letelepedesi-kotveny-transparency-international'>Telex – Police investigate the residence bonds</a> · <a href='https://444.hu/2026/09/17/nyomoz-a-rendorseg-a-letelepedesi-kotvenyek-miatt-miutan-a-transparency-hutlen-kezeles-gyanujaval-feljelentest-tett'>444 – Police investigate the residence bonds after Transparency's complaint</a> · <a href='https://kontroll.hu/cikk/belfold/2026/10/17/rogan-antal-talalmanya-a-nagy-letelepedesi-koetvenybiznisz'>Kontroll – Rogán Antal's invention: the big residence bond business</a> · <a href='https://hvg.hu/kkv/20261201_letelepedesi-kotveny-arton-capital-tulajdonos-szofia-bulgaria-koltozes'>HVG – Rogán's classmate, owner of Arton Capital, moved from Hungary to Sofia</a> · <a href='https://www.economx.hu/magyar-gazdasag/2026/03/31/arton-capital-letelepedesi-kotvenyek-rogan-antal-rendorseg-titkosszolgalat/'>Economx – An unsolved case nine years on</a>",
+    "figures": [
+      [
+        "Rogán Antal",
+        "Fidesz politician who initiated the scheme in autumn 2012 as chairman of parliament's economic committee"
+      ],
+      [
+        "Ligeti Miklós",
+        "legal director of Transparency International Hungary and author of the complaint; elected a Constitutional Court judge in September 2026"
+      ],
+      [
+        "Balogh Radosztina",
+        "100 percent owner of Arton Capital Hungary Kft. since 2016 and Rogán's university classmate"
+      ],
+      [
+        "Kosik Kristóf",
+        "lawyer who acted for Arton Capital; earlier worked for the District V municipality and for Habony Árpád"
+      ],
+      [
+        "BRFK",
+        "police body that ordered the investigation; it gave no details of the case"
+      ]
+    ],
+    "timeline": [
+      [
+        "autumn 2012",
+        "Rogán Antal, chairman of the economic committee, initiates the scheme: non-EU citizens were to obtain residence permits for EUR 250 thousand",
+        true
+      ],
+      [
+        "2013",
+        "The programme starts; bonds can be subscribed only through intermediary firms licensed by the economic committee",
+        null
+      ],
+      [
+        "2015",
+        "The subscription amount is raised to EUR 300 thousand",
+        null
+      ],
+      [
+        "late March 2017",
+        "The Government Debt Management Agency stops selling the bonds, citing cheaper financing",
+        null
+      ],
+      [
+        "7–8 April 2017",
+        "Arton Capital's office in Hajós utca is burgled; cash and servers holding client data are taken",
+        null
+      ],
+      [
+        "2018",
+        "The Central Investigative Prosecutor's Office rejects Transparency's complaint alleging abuse of office; earlier complaints by opposition parties were also rejected",
+        null
+      ],
+      [
+        "late July 2026",
+        "Ligeti Miklós files a complaint for Transparency alleging breach of trust causing particularly significant financial detriment",
+        true
+      ],
+      [
+        "17 September 2026",
+        "The BRFK confirms to 444 that it has ordered an investigation; it does not say when it began",
+        true
+      ],
+      [
+        "November 2026",
+        "Balogh Radosztina registers a flat in a Sofia apartment block instead of her Budapest address; the company register is updated on 27 November",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>EUR 250–300 thousand</strong> – the bond subscription amount: EUR 250 thousand in 2013, EUR 300 thousand from 2015, for a five-year term",
+      "<strong>HUF 162 billion</strong> – estimated combined profit of the eight intermediary firms: HUF 102 billion from the EUR 40–60 thousand administrative fees paid by clients and HUF 60 billion from the interest discount (Transparency calculation, Kontroll)",
+      "<strong>at least HUF 21 billion</strong> – the damage Transparency says the programme caused the state; Economx cites a loss of HUF 17.5–30 billion",
+      "<strong>EUR 1.844 billion</strong> nominal value of bonds sold up to 2017, of which the state received EUR 1.67 billion (HUF 519 billion at the then exchange rate) (Kontroll)",
+      "<strong>EUR 9.6 million</strong> in savings the ÁKK cited for 2013–2017, while in 2022, the final year, the state repaid EUR 551.7 million (444)"
+    ],
+    "courts": [
+      [
+        "2018",
+        "The Central Investigative Prosecutor's Office rejected Transparency's complaint over suspected abuse of office, citing the absence of a criminal offence",
+        null
+      ],
+      [
+        "17 September 2026",
+        "The BRFK ordered an investigation into breach of trust causing particularly significant financial detriment; it named no suspect",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "migrácia",
+    "korupcia"
+  ],
+  "rok_zaciatok": 2013,
+  "rok_koniec": null,
+  "stav": "behí"
+}

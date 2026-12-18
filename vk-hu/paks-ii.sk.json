@@ -1,0 +1,55 @@
+{
+  "slug": "paks-ii",
+  "emoji": "⚛️",
+  "title": "Paks II: zrušené schválenie štátnej pomoci EÚ",
+  "period": "2014–",
+  "desc": "Dva nové bloky pri elektrárni Paks s ruským štátnym úverom a s povolením štátnej pomoci od EÚ. Súdny dvor EÚ 11. septembra 2025 zrušil schválenie Komisie z roku 2017, konanie sa v decembri 2025 vrátilo Komisii.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["aOMfLgjvSmA", "„Začalo to ako obchod storočia“, no Orbán to bude mať veľmi ťažké...", "Video Telexu o ekonomickej bilancii a vyhliadkach investície Paks II."],
+    ["-jNQTZizex4", "Profesor jadrovej fyziky povedal o Paks II. otrasnú pravdu", "Rozhovor ATV Magyarország o odborných otázkach dostavby Pakšu."],
+    ["AZ0T8fuNk_8", "Jávor: Paks 2 neprežije preskúmanie", "Rozhovor KlikkTV o preskúmaní Paks 2 zo strany EÚ."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Paks II</strong> je program dvoch nových blokov pri jadrovej elektrárni Paks. Na základe maďarsko-ruskej medzivládnej dohody bol stavebný kontrakt zadaný <strong>priamo, bez verejného obstarávania</strong>, ruskej spoločnosti <strong>Nizhny Novgorod Engineering (Atomenergoproekt)</strong>; Rusko prisľúbilo <strong>10 miliárd eur</strong> revolvingového úverového rámca a Maďarsko pridalo ďalších <strong>2,5 miliardy eur</strong> z vlastného rozpočtu. Podľa zmlúv z roku 2014 mali oba nové bloky už dnes fungovať.</p><p>Dňa <strong>6. marca 2017</strong> Európska komisia schválila investičnú pomoc, ktorú malo Maďarsko poskytnúť štátnej spoločnosti <strong>MVM Paks II</strong> (rozhodnutie 2017/2112, SA.38454). Rakúsko toto rozhodnutie napadlo; Všeobecný súd <strong>30. novembra 2022</strong> žalobu zamietol (T-101/18), čo Péter Szijjártó vtedy nazval veľkým víťazstvom. Súdny dvor však <strong>11. septembra 2025</strong> v konaní C-59/23 P zrušil ten rozsudok a <strong>zrušil schvaľovacie rozhodnutie Komisie</strong>: Komisia mala preskúmať aj to, či priame zadanie obstojí v pravidlách EÚ o verejnom obstarávaní, a jej odôvodnenie nebolo dostatočné.</p><p>Dňa <strong>29. decembra 2025</strong> výkonná podpredsedníčka Komisie Teresa Ribera písomne uviedla, že schvaľovacie rozhodnutie stratilo účinnosť a že konanie je späť na Komisii, v štádiu po rozhodnutí, ktoré určuje potrebu preskúmania. V decembri 2025 štát poskytol ďalšiu <strong>kapitálovú injekciu 80 miliárd HUF</strong>; podľa Népszavy Paks II Zrt. ukončila rok 2025 so <strong>stratou 75 miliónov HUF</strong>, kapitálová rezerva vzrástla o <strong>161 miliárd HUF</strong> a Najvyšší kontrolný úrad (ÁSZ) našiel pri navýšení kapitálu Pakšu v rozpočte na rok 2027 <strong>180,6 miliardy HUF</strong> nevysvetleného rozdielu.</p>",
+    "sources_intro": "<a href='https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250116en.pdf'>CURIA: rozsudok Súdneho dvora (tlačová správa 116/25)</a> · <a href='https://hu.euronews.com/2025/09/11/roszatom-eu-birosaga-megsemmisites-paks-ii-bizottsagi-jovahagyas'>Euronews: schválenie zrušené</a> · <a href='https://hvg.hu/gazdasag/20251229_Az-Europai-Bizottsag-megerositette-ujra-vizsgaljak-a-Paks-II-allami-tamogatasat'>HVG: štátnu pomoc skúmajú znova</a> · <a href='https://nepszava.hu/3323193_paks-ii-zrt-veszteseg-2025-paksi-bovites-orban-kormany-161-milliard-forint-tisza-kormany-atvilagitas'>Népszava: 161 miliárd HUF pre Rusov</a> · <a href='https://magyarnemzet.hu/gazdasag/2026/11/boruln-rezsiterv-paks-asz-koltsegvetes-2027'>Magyar Nemzet: rozdiel 180,6 miliardy HUF podľa ÁSZ</a>",
+    "figures": [
+      ["Teresa Ribera", "výkonná podpredsedníčka Európskej komisie; písomne odpovedala na otázku Eszter Lakos"],
+      ["Alexey Likhachev", "generálny riaditeľ Rosatomu; 14. novembra 2023 podpísal s Péterom Szijjártóom harmonogram dostavby"],
+      ["Péter Szijjártó", "minister zahraničia a obchodu"],
+      ["János Bóka", "minister pre záležitosti EÚ"],
+      ["Eszter Lakos", "poslankyňa EP za Tiszu, ktorá podala Komisii písomnú otázku"],
+      ["András Perger", "programový riaditeľ politického inštitútu Energiaklub"]
+    ],
+    "timeline": [
+      ["2014", "Podľa zmlúv z roku 2014 mali oba nové bloky už dnes fungovať", null],
+      ["2015", "Komisia začína a následne uzatvára konanie o porušení práva pre priame zadanie", null],
+      ["6. marec 2017", "Komisia schvaľuje štátnu pomoc (rozhodnutie 2017/2112, SA.38454)", true],
+      ["30. november 2022", "Všeobecný súd zamieta žalobu Rakúska (T-101/18)", null],
+      ["február 2025", "Generálny advokát navrhuje zrušiť rozsudok Všeobecného súdu", null],
+      ["11. september 2025", "Súdny dvor (C-59/23 P) zrušuje rozsudok a zrušuje rozhodnutie Komisie", true],
+      ["december 2025", "Štát poskytuje ďalšiu kapitálovú injekciu 80 miliárd HUF; Energiaklub sa obracia na súd", null],
+      ["29. december 2025", "Podpredsedníčka Ribera: schvaľovacie rozhodnutie stratilo účinnosť, konanie je späť na Komisii", true],
+      ["22. máj 2026", "Podľa Népszavy Paks II Zrt. ukončila rok 2025 so stratou 75 miliónov HUF a kapitálová rezerva vzrástla o 161 miliárd HUF", null],
+      ["november 2026", "ÁSZ nachádza pri navýšení kapitálu Pakšu v rozpočte na rok 2027 nevysvetlený rozdiel 180,6 miliardy HUF", null]
+    ],
+    "financial": [
+      "<strong>10 miliárd eur</strong> – revolvingový úverový rámec poskytnutý ruským štátom; Maďarsko pridalo ďalších 2,5 miliardy eur z vlastného rozpočtu",
+      "<strong>12,5 miliardy eur</strong> – cena na kľúč, ktorá bola pred 12 rokmi vyhlasovaná za fixnú; expert Energiaklubu nevylučuje ani jej zdvojnásobenie",
+      "<strong>161 miliárd HUF</strong> – o toľko vzrástla kapitálová rezerva Paks II Zrt. v roku 2025; podľa Népszavy to bola požiadavka hlavného kontraktora ASE, ktorý patrí Rosatomu",
+      "<strong>80 miliárd HUF</strong> – ďalšia štátna kapitálová injekcia z decembra 2025, po rozsudku; podľa Energiaklubu môže byť protiprávna",
+      "<strong>180,6 miliardy HUF</strong> – podľa ÁSZ taký je rozdiel medzi rozpočtovou položkou 175 miliárd HUF a sumou 355,6 miliardy HUF uvedenou v odôvodnení navýšenia kapitálu Pakšu v rozpočte na rok 2027"
+    ],
+    "courts": [
+      ["30. november 2022", "Všeobecný súd zamieta žalobu Rakúska proti schvaľovaciemu rozhodnutiu Komisie z roku 2017 (T-101/18)", null],
+      ["11. september 2025", "Súdny dvor (C-59/23 P) zrušuje rozsudok Všeobecného súdu a zrušuje rozhodnutie Komisie", true],
+      ["2026", "Energiaklub sa obracia na súd pre kapitálovú injekciu 80 miliárd HUF z decembra 2025", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["energetika", "fondy_EÚ"],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

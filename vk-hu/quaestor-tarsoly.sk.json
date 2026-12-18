@@ -1,0 +1,55 @@
+{
+  "slug": "quaestor-tarsoly",
+  "emoji": "💸",
+  "title": "Quaestor: Tarsoly Csaba dostal 13 rokov",
+  "period": "2015–",
+  "desc": "Fiktívne dlhopisy skupiny Quaestor pripravili o peniaze približne 32 000 investorov; Tarsoly Csaba dostal v septembri 2024 prvostupňový trest 13 rokov, kauza je na odvolaní.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["dsX6uSVZc0M", "Prvého obžalovaného v kauze Quaestor odsúdili na 13 rokov väzenia", "Reportáž M1 Híradó o vyhlásení prvostupňového rozsudku v septembri 2024."],
+    ["534Uj2rCMAE", "Kauza Quaestor: rozsudok v dlhopisovom podvode storočia", "Zhrnutie rozsudku v kauze Quaestor od ATV Magyarország."],
+    ["AJFvYYbgLwo", "Tarsoly Csaba, bývalý šéf Quaestoru, nastúpil do väzenia", "Reportáž i New(s) Magyarország o nástupe Tarsolyho Csabu do väzenia."]
+  ],
+  "sections": {
+    "intro": "<p>Skupina <strong>Quaestor</strong> poslala 11. marca 2015 svojim klientom list, v ktorom vyhlásila vlastný úpadok; prvé oznámenia ešte zvaľovali vinu na paniku na trhu cenných papierov po škandále Buda-Cash. V priebehu niekoľkých dní vyšlo najavo, že z 210 miliárd forintov vydaných dlhopisov nemalo podľa MNB <strong>150 miliárd krytie</strong> a že skupina roky predávala aj papiere, ktoré nikdy nevydala. Obžaloba uvádza škodu <strong>77 miliárd forintov</strong> a 755 poškodených v trestnoprávnom zmysle, počet poškodených investorov je približne <strong>32 000</strong>; ide o najväčší finančný podvod v dejinách krajiny a vyšetrovanie bolo nariadené v marci 2015.</p><p>Dňa 2. septembra 2024 senát Hlavného súdu v Budapešti (Fővárosi Törvényszék) pod vedením sudcu <strong>Steinera Gábora</strong> odsúdil <strong>Tarsolyho Csabu</strong>, bývalého šéfa skupiny, prvým stupňom na <strong>13 rokov väzenia</strong> za podvod spáchaný v zločineckej organizácii, spreneveru a falšovanie verejných listín; dostal aj desaťročný zákaz účasti na verejnom živote a nemôže byť podmienečne prepustený. Tretí obžalovaný Mayer Zsolt dostal 16 rokov. Tarsolyho manželku Tarsolyné Rónaszéki Eriku a štvrtého obžalovaného Kárpátiho Pétera súd oslobodil. Rozsudok nie je právoplatný: prokuratúra sa odvolala so žiadosťou o sprísnenie, obhajoba o zmiernenie.</p><p>Odvolacie konanie sa začalo 17. novembra 2026 na Hlavnom odvolacom súde v Budapešti (Fővárosi Ítélőtábla); súd vytýčil sedem pojednávacích dní a rozhodnutie sa očakáva koncom januára 2027. V inej kauze, v prípade soltvadkertskej sporiteľne, Tarsoly Csaba <strong>7. mája 2026</strong> nastúpil na výkon právoplatného 2-ročného trestu odňatia slobody – tento trest nepochádza z kauzy Quaestor. Náhrady poškodeným vybavoval Fond ochrany investorov (BEVA) a Fond náhrad poškodených Quaestoru podľa zákona č. XXXIX z roku 2015.</p>",
+    "sources_intro": "<a href='https://telex.hu/gazdasag/2024/09/02/quaestor-botrany-tarsoly-csaba-itelet'>Telex – Rozsudok v kauze Quaestor: súd poslal Tarsolyho Csabu na 13 rokov</a> · <a href='https://hvg.hu/gazdasag/20240902_itelet-a-quaestor-ugyben-tarsoly-csaba-fovarosi-torvenyszek-birosag'>HVG – Bývalého šéfa Quaestoru odsúdili prvým stupňom na 13 rokov</a> · <a href='https://24.hu/belfold/2024/09/02/tarsoly-csaba-13-ev-fegyhaz-quaestor-ugy-fovarosi-torvenyszek-elso-fok-itelet/'>24.hu – Tarsolyho Csabu odsúdili v kauze Quaestor na 13 rokov väzenia</a> · <a href='https://bva.hu/hu/befekteto-vedelem/kartalanitasok/quaestor/kozlemenyek/a-befekteto-vedelmi-alap-tajekoztatoja-a-quaestor-ertekpapir-zrt-f-a-ugyfelei-szamara/'>BEVA – informácie pre klientov QUAESTOR Értékpapír Zrt. „v likvidácii”</a>",
+    "figures": [
+      ["Tarsoly Csaba", "zakladateľ a bývalý šéf skupiny Quaestor, prvý obžalovaný; prvým stupňom odsúdený na 13 rokov väzenia"],
+      ["Mayer Zsolt", "tretí obžalovaný, riaditeľ spoločnosti; prvým stupňom odsúdený na 16 rokov väzenia"],
+      ["Steiner Gábor", "sudca Hlavného súdu v Budapešti, ktorý vyhlásil prvostupňový rozsudok"],
+      ["Tarsolyné Rónaszéki Erika", "druhá obžalovaná, manželka Tarsolyho Csabu; oslobodená"],
+      ["Kárpáti Péter", "štvrtý obžalovaný; oslobodený"],
+      ["Fond ochrany investorov (BEVA)", "fond, ktorý odškodňoval klientov skrachovaného obchodníka s cennými papiermi"]
+    ],
+    "timeline": [
+      ["11. marec 2015", "Skupina Quaestor vyhlási klientom vlastný úpadok; vyjde najavo, že predávala aj fiktívne dlhopisy.", true],
+      ["22. apríl 2015", "Hlavný súd v Budapešti nariaďuje likvidáciu QUAESTOR Értékpapír Zrt.", null],
+      ["6. máj – 5. jún 2015", "Začína proces náhrad: držitelia dlhopisov Quaestor mohli prihlásiť nároky v tomto období.", null],
+      ["12. jún 2016", "Začína prvostupňové trestné konanie na Hlavnom súde v Budapešti.", null],
+      ["2. september 2024", "Prvostupňový rozsudok: Tarsoly Csaba 13 rokov, Mayer Zsolt 16 rokov; dvoch obžalovaných oslobodili.", true],
+      ["september 2024", "Prokuratúra sa odvolala kvôli sprísneniu, Tarsoly a neoslobodení obžalovaní kvôli zmierneniu.", null],
+      ["7. máj 2026", "Tarsoly nastupuje na výkon právoplatného 2-ročného trestu v kauze soltvadkertskej sporiteľne.", null],
+      ["17. november 2026", "Začína odvolacie pojednávanie na Hlavnom odvolacom súde v Budapešti.", null]
+    ],
+    "financial": [
+      "<strong>77 miliárd forintov</strong> – škoda a súhrnná hodnota skutkov podľa obžaloby; 755 poškodených v trestnoprávnom zmysle",
+      "<strong>150 miliárd forintov</strong> – fiktívne dlhopisy bez krytia z 210-miliardového portfólia dlhopisov podľa MNB",
+      "<strong>32 000</strong> – poškodených klientov; napriek náhrade stratili celkovo približne sto miliárd forintov",
+      "<strong>6 004 200 forintov</strong> – strop náhrady z BEVA na jedného investora (do 1 milióna forintov 100 %, nad ním 90 %)",
+      "<strong>30 miliónov forintov</strong> – spoločný strop výplat BEVA a Fondu náhrad poškodených Quaestoru držiteľom dlhopisov"
+    ],
+    "courts": [
+      ["22. apríl 2015", "Hlavný súd v Budapešti nariaďuje likvidáciu QUAESTOR Értékpapír Zrt. (sp. zn. 38. Fpk. 01-15-001602/6.)", null],
+      ["začiatok 2016", "Hlavná prokuratúra v Budapešti podáva 1548-stranovú obžalobu na 11 obžalovaných, 5458 skutkov podvodu a sprenevery", null],
+      ["február 2024", "Prokuratúra predkladá 859-stranovú úpravu obžaloby", null],
+      ["2. september 2024", "Prvostupňový rozsudok: Tarsoly Csaba 13 rokov, Mayer Zsolt 16 rokov, dvaja obžalovaní oslobodení; rozsudok nie je právoplatný", true],
+      ["17. november 2026", "Začína odvolacie konanie na Hlavnom odvolacom súde v Budapešti", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["justícia"],
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "quaestor-tarsoly",
+  "emoji": "💸",
+  "title": "Quaestor: Tarsoly Csaba sentenced to 13 years",
+  "period": "2015–",
+  "desc": "The Quaestor group's fictitious bonds cost around 32,000 investors their money; Tarsoly Csaba was sentenced to 13 years in prison at first instance in September 2024, and the case is now on appeal.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    ["dsX6uSVZc0M", "13 years in prison for the first defendant in the Quaestor case", "M1 Híradó report on the announcement of the first-instance verdict in September 2024."],
+    ["534Uj2rCMAE", "Quaestor case: the verdict is in the bond fraud of the century", "ATV Magyarország's summary of the Quaestor verdict."],
+    ["AJFvYYbgLwo", "Tarsoly Csaba, former Quaestor chief, went to prison", "i New(s) Magyarország report on Tarsoly Csaba entering prison."]
+  ],
+  "sections": {
+    "intro": "<p>On 11 March 2015 the <strong>Quaestor group</strong> sent its clients a letter declaring its own insolvency (öncsőd); the first statements still blamed a securities-market panic after the Buda-Cash scandal. Within days it emerged that of the 210 billion forints of bonds the company had issued, <strong>150 billion had no cover</strong> according to the MNB, and that the group had for years sold papers it had never actually issued. The indictment cites <strong>77 billion forints</strong> of damage and 755 aggrieved parties in the criminal-law sense, while the number of victims is around <strong>32,000</strong>; the case is the largest financial fraud in the country's history, and the investigation was ordered in March 2015.</p><p>On 2 September 2024, in a panel chaired by judge <strong>Steiner Gábor</strong>, the Budapest Metropolitan Court (Fővárosi Törvényszék) sentenced <strong>Tarsoly Csaba</strong>, the group's former head, to <strong>13 years in prison</strong> at first instance for fraud committed in a criminal organisation, embezzlement and forgery of public documents; he was also banned from public affairs for ten years and cannot be released on parole. The third defendant, Mayer Zsolt, received 16 years. Tarsoly's wife, Tarsolyné Rónaszéki Erika, and the fourth defendant, Kárpáti Péter, were acquitted. The verdict is not final: the prosecution appealed for a harsher sentence and the defence for a lighter one.</p><p>The appeal hearing began on 17 November 2026 at the Budapest Metropolitan Court of Appeal (Fővárosi Ítélőtábla); the court scheduled seven hearing days, and a ruling is expected at the end of January 2027. In a separate case, the Soltvadkert savings-cooperative scandal, Tarsoly Csaba began serving a final 2-year prison sentence on <strong>7 May 2026</strong> – that sentence does not stem from the Quaestor case. Compensation for the victims was handled by the Investor Protection Fund (BEVA) and the Quaestor Victims' Compensation Fund under Act XXXIX of 2015.</p>",
+    "sources_intro": "<a href='https://telex.hu/gazdasag/2024/09/02/quaestor-botrany-tarsoly-csaba-itelet'>Telex – Quaestor verdict: court sentences Tarsoly Csaba to 13 years at first instance</a> · <a href='https://hvg.hu/gazdasag/20240902_itelet-a-quaestor-ugyben-tarsoly-csaba-fovarosi-torvenyszek-birosag'>HVG – Former Quaestor chief sentenced to 13 years at first instance</a> · <a href='https://24.hu/belfold/2024/09/02/tarsoly-csaba-13-ev-fegyhaz-quaestor-ugy-fovarosi-torvenyszek-elso-fok-itelet/'>24.hu – Tarsoly Csaba sentenced to 13 years in prison in the Quaestor case</a> · <a href='https://bva.hu/hu/befekteto-vedelem/kartalanitasok/quaestor/kozlemenyek/a-befekteto-vedelmi-alap-tajekoztatoja-a-quaestor-ertekpapir-zrt-f-a-ugyfelei-szamara/'>BEVA – information for clients of QUAESTOR Értékpapír Zrt. “in liquidation”</a>",
+    "figures": [
+      ["Tarsoly Csaba", "founder and former head of the Quaestor group, first defendant; sentenced to 13 years in prison at first instance"],
+      ["Mayer Zsolt", "third defendant, company manager; sentenced to 16 years in prison at first instance"],
+      ["Steiner Gábor", "judge of the Budapest Metropolitan Court, who delivered the first-instance verdict"],
+      ["Tarsolyné Rónaszéki Erika", "second defendant, Tarsoly Csaba's wife; acquitted"],
+      ["Kárpáti Péter", "fourth defendant; acquitted"],
+      ["Investor Protection Fund (BEVA)", "fund compensating clients of the brokerage firm in liquidation"]
+    ],
+    "timeline": [
+      ["11 March 2015", "The Quaestor group declares insolvency to its clients; it emerges that fictitious bonds were also sold.", true],
+      ["22 April 2015", "The Budapest Metropolitan Court orders the liquidation of QUAESTOR Értékpapír Zrt.", null],
+      ["6 May – 5 June 2015", "Compensation process starts: holders of Quaestor bonds may submit their claims in this period.", null],
+      ["12 June 2016", "The first-instance criminal trial opens at the Budapest Metropolitan Court.", null],
+      ["2 September 2024", "First-instance verdict: Tarsoly Csaba 13 years, Mayer Zsolt 16 years; two defendants acquitted.", true],
+      ["September 2024", "The prosecution appeals for a harsher sentence, Tarsoly and the non-acquitted defendants for a lighter one.", null],
+      ["7 May 2026", "Tarsoly begins serving the final 2-year prison sentence imposed in the Soltvadkert savings-cooperative case.", null],
+      ["17 November 2026", "The appeal hearing opens at the Budapest Metropolitan Court of Appeal.", null]
+    ],
+    "financial": [
+      "<strong>77 billion forints</strong> – the damage and aggregate value of the offences cited in the indictment; 755 aggrieved parties in the criminal-law sense",
+      "<strong>150 billion forints</strong> – fictitious bonds without cover out of the 210 billion bond portfolio, according to the MNB",
+      "<strong>32,000</strong> – victim clients; despite compensation they lost around a hundred billion forints in total",
+      "<strong>6,004,200 forints</strong> – the ceiling of BEVA compensation per investor (100% up to 1 million forints, 90% above that)",
+      "<strong>30 million forints</strong> – combined ceiling of BEVA and the Quaestor Victims' Compensation Fund payouts to bondholders"
+    ],
+    "courts": [
+      ["22 April 2015", "The Budapest Metropolitan Court orders the liquidation of QUAESTOR Értékpapír Zrt. (case no. 38. Fpk. 01-15-001602/6.)", null],
+      ["early 2016", "The Budapest Chief Prosecution Office files a 1,548-page indictment against 11 defendants on 5,458 counts of fraud and embezzlement", null],
+      ["February 2024", "The prosecution submits an 859-page amendment of the indictment", null],
+      ["2 September 2024", "First-instance verdict: Tarsoly Csaba 13 years, Mayer Zsolt 16 years, two defendants acquitted; not final", true],
+      ["17 November 2026", "The appeal procedure opens at the Budapest Metropolitan Court of Appeal", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["justícia"],
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "stav": "behí"
+}

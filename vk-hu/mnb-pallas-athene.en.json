@@ -1,0 +1,140 @@
+{
+  "slug": "mnb-pallas-athene",
+  "emoji": "🏦",
+  "title": "MNB scandal: the missing foundation billions",
+  "period": "2014–",
+  "desc": "The scandal around the asset manager of the MNB's foundations: after a complaint by the State Audit Office, prosecutors investigate suspected misappropriation of assets, and György Matolcsy was detained in October 2026.",
+  "kategoria": "Verejné financie",
+  "kategoria_sk": "Verejné financie",
+  "videoUrls": [
+    [
+      "Yp52GEGqj-I",
+      "TURNING POINT in the MNB scandal – raids on Matolcsy's circles",
+      "KlikkTV report on the raids linked to Matolcsy's circles and the turning point of the case."
+    ],
+    [
+      "eoxnFGI7PL4",
+      "The MNB scandal investigation begins: György Matolcsy and Ádám Matolcsy…",
+      "ATV Magyarország report on the start of the inquiry and the figures due to be questioned."
+    ],
+    [
+      "zxNxPB5umGc",
+      "How Ádám Matolcsy's circle allegedly drained the MNB's billions",
+      "Bűnközelben video on the siphoning off of the MNB foundations' assets."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In 2014 the Magyar Nemzeti Bank (MNB) set up six foundations called Pallas Athéné Alapítványok with a combined <strong>HUF 266.4 billion</strong> in assets. A separate company, <strong>Optima Befektetési Zrt.</strong>, was created in 2015 to manage the money, and in 2019 the foundations were merged into the Pallas Athéné Domus Meriti Alapítvány (PADME). According to the March 2025 reports of the State Audit Office (ÁSZ), Optima used a complex company web and private equity funds to buy, on credit, stakes in the Polish GTC S.A. (62.61 per cent) and in the Swiss Ultima Capital S.A. with a total nominal value of <strong>HUF 450 billion</strong>; for the GTC shares it paid a 31 per cent premium, almost <strong>HUF 60 billion</strong> above market price.</p><p>On 19 March 2025 the ÁSZ filed a criminal complaint over suspected crimes against property and against the order of financial management, after auditing PADME and the Neumann János Egyetemért Alapítvány. After the National Bureau of Criminal Investigation ordered an inquiry on 10 February 2025, the prosecution took over in April 2026 and stated on 5 May 2026 that the investigation concerned the felony of <strong>misappropriation causing particularly significant pecuniary disadvantage</strong>. At the centre of the criminal case is a contract of 28 February 2025 by which Optima would have transferred the right to dispose of PADME's assets to the Közép-Európai III private equity fund managed by Quartz Befektetési Alapkezelő; the prosecution says it was a sham contract, reversed after Mihály Varga took office.</p><p>On 23 October 2026 a court ordered the detention of <strong>György Matolcsy</strong>, the MNB's former governor, along with Tamás Sándor and Mihály Valkó; the second-instance court upheld this on 5 November, and on 23 November it was extended until 23 February 2027. An international arrest warrant is in force against the former governor's son, Ádám Matolcsy. On 17 December 2026 parliament's committee investigating the scandal questioned György Matolcsy inside the prison; his ten-page statement reached it through his lawyer, Pál Bátki. No verdict establishing guilt has been handed down.</p>",
+    "sources_intro": "<a href='https://hvg.hu/kkv/20260505_mnb-botrany-ugyeszseg-nyomozas-hutlen-kezeles-tordai-bence'>HVG – the prosecution's reply on the investigation</a> · <a href='https://444.hu/2026/12/17/megkezdodott-matolcsy-gyorgy-meghallgatasa-a-bortonben'>444 – the questioning in prison</a> · <a href='https://nepszava.hu/3321606_mnb-botrany-allami-szamvevoszek-pallas-athene-domus-meriti-alapitvany-matolcsy-gyorgy-matolcsy-adam'>Népszava – search at the State Audit Office</a> · <a href='https://hvg.hu/gazdasag/20250319_asz-mnb-alapitvany-matolcsy-gyorgy-feljelentes'>HVG – the ÁSZ criminal complaint</a> · <a href='https://magyarnarancs.hu/belpol/asz-jelentestervezet-dragan-es-indokolatlanul-koltotte-a-penzt-az-mnb-alapitvanyok-vagyonkezeloje-275316'>Magyar Narancs – the leaked draft ÁSZ report</a>",
+    "figures": [
+      [
+        "György Matolcsy",
+        "former governor of the Magyar Nemzeti Bank, suspect in the case, in detention"
+      ],
+      [
+        "Ádám Matolcsy",
+        "son of the former governor, suspect; an international arrest warrant is in force against him"
+      ],
+      [
+        "Tamás Sándor",
+        "permanent lawyer of Ádám Matolcsy's companies, suspect, in detention"
+      ],
+      [
+        "Mihály Valkó",
+        "chief executive of a company linked to Ádám Matolcsy and István Száraz, suspect"
+      ],
+      [
+        "Attila Csőszi",
+        "Tisza Party MP, chair of parliament's committee investigating the MNB scandal"
+      ],
+      [
+        "Bence Tordai",
+        "independent MP who asked the prosecution in writing about the state of the investigation"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "The MNB sets up six Pallas Athéné foundations with total assets of HUF 266.4 billion",
+        null
+      ],
+      [
+        "2015",
+        "Optima Befektetési Zrt. is set up to manage the foundations' assets",
+        null
+      ],
+      [
+        "2019",
+        "The foundations are merged into the Pallas Athéné Domus Meriti Alapítvány (PADME)",
+        null
+      ],
+      [
+        "10 February 2025",
+        "The National Bureau of Criminal Investigation orders an investigation into the MNB foundations",
+        null
+      ],
+      [
+        "28 February 2025",
+        "Optima signs a contract with the Közép-Európai III private equity fund managed by Quartz on transferring the right to dispose of PADME's assets",
+        null
+      ],
+      [
+        "19 March 2025",
+        "The ÁSZ files a criminal complaint and publishes its reports on PADME",
+        true
+      ],
+      [
+        "5 May 2026",
+        "The Central Investigating Prosecutor's Office says it is investigating misappropriation causing particularly significant pecuniary disadvantage",
+        null
+      ],
+      [
+        "26 August 2026",
+        "Parliament's committee investigating the MNB scandal starts work",
+        null
+      ],
+      [
+        "23 October 2026",
+        "A court orders the detention of György Matolcsy, Tamás Sándor and Mihály Valkó",
+        true
+      ],
+      [
+        "17 December 2026",
+        "The committee questions György Matolcsy inside the prison",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>HUF 266.4 billion</strong> – the initial assets of the six Pallas Athéné foundations in 2014",
+      "<strong>HUF 450 billion</strong> nominal value – the total of Optima's GTC (62.61%) and Ultima Capital holdings",
+      "<strong>HUF 60 billion</strong> – the 31 per cent premium paid for the GTC shares above their market price",
+      "<strong>HUF 150 billion</strong> – the write-down the ÁSZ considered justified in 2024 on the bond's book value",
+      "<strong>HUF 127.5 billion</strong> – the bonds subscribed by the Neumann János Egyetemért Alapítvány"
+    ],
+    "courts": [
+      [
+        "23 October 2026",
+        "A first-instance court orders the one-month detention of György Matolcsy, Tamás Sándor and Mihály Valkó",
+        true
+      ],
+      [
+        "5 November 2026",
+        "The Budapest High Court (Fővárosi Törvényszék), sitting at second instance, upholds the detention and rejects the appeals",
+        null
+      ],
+      [
+        "23 November 2026",
+        "The Buda Central District Court extends the detention by three months, until 23 February 2027",
+        null
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "fenyo-gyilkossag",
+  "emoji": "🔫",
+  "title": "Fenyő murder: Gyárfás and Portik sentenced",
+  "period": "1998–2025",
+  "desc": "Media entrepreneur János Fenyő was shot dead in Budapest in 1998. In 2025 the court ruled finally that Tamás Gyárfás and Tamás Portik were guilty as inciters; the gunman, Jozef Roháč, had been jailed for life earlier.",
+  "kategoria": "Podsvetie 90. rokov",
+  "kategoria_sk": "Podsvetie 90. rokov",
+  "videoUrls": [
+    [
+      "RgVpEu24XKc",
+      "Fenyő murder: Tamás Gyárfás sentenced to seven years, Portik to life",
+      "ATV report on the final appeal verdict of April 2025."
+    ],
+    [
+      "pdyg_W3R9oo",
+      "Fenyő murder: Gyárfás wants to be released, but the prosecution objects",
+      "ATV report on Gyárfás's bid for parole."
+    ],
+    [
+      "zZvaF1h-NvI",
+      "Final: both Gyárfás and Portik guilty in the Fenyő case",
+      "HÍR TV+ news report on the final ruling."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>János Fenyő</strong>, a media entrepreneur and head of the VICO media empire, was killed in Budapest at the corner of Margit körút and Margit utca on 11 February 1998. He was waiting in his car at a red light when the gunman jumped out of a Mitsubishi and opened fire with a silenced Agram 2000 submachine gun. Four of more than a dozen bullets hit him and he died at the scene.</p><p>The investigation was closed without result in 2002 and reopened in 2005 after the filmed testimony of Fenyő's psychologist, <strong>Tamás Perczel</strong>, became public. According to it, Gyárfás was the enemy of his patient, with whom he fought a \"deadly, bloody battle\" over the rights to the television programme Nap-kelte. In 2011 <strong>Jozef Roháč</strong> became a suspect because his DNA was found on a cap left at the scene; in 2017 he received life imprisonment for the Fenyő murder and the Aranykéz utca bombing. Gyárfás was ultimately charged thanks to the hours of secret recordings Portik made of their conversations between 2000 and 2004, which were found in the Farkasrét cemetery.</p><p>In February 2024 the Budapest City Court sentenced Tamás Gyárfás to seven years of fegyház (high-security imprisonment) as an accessory and Tamás Portik to life imprisonment as an inciter; Portik becomes eligible for parole after twenty years. On 10 April 2025 the Budapest Regional Court of Appeal upheld the length of the sentences in its final ruling but reclassified Gyárfás as an inciter and, citing the extreme passage of time and his advanced age, ordered his seven years to be served in a börtön (prison) rather than fegyház; he may be paroled after three-quarters of the sentence. <strong>Portik</strong>'s life sentence stood unchanged. The court lifted Gyárfás's nationwide criminal supervision, so the former swimming federation president walked free; his defence lawyer said they would seek a retrial.</p>",
+    "sources_intro": "<a href='https://24.hu/belfold/2025/04/10/gyarfas-tamas-fenyo-gyilkossag-portik-josef-rohac-itelet-jogeros/'>24.hu – report on the final verdict</a> · <a href='https://hungary.rferl.org/amp/fenyo-janos-gyilkossag-itelet-gyarfas-tamas-birosag/33380332.html'>Szabad Európa (RFE/RL) – summary</a> · <a href='https://jogaszvilag.hu/napi/fenyo-gyilkossag-jogerosen-lett-az-elsofoku-itelet/'>Jogászvilág – MTI summary</a>",
+    "figures": [
+      [
+        "János Fenyő",
+        "media entrepreneur, head of the VICO media empire; the victim of the murder"
+      ],
+      [
+        "Jozef Roháč",
+        "Slovak citizen, the shooter; sentenced to life imprisonment in 2017"
+      ],
+      [
+        "Tamás Portik",
+        "second defendant; sentenced finally to life imprisonment as an inciter"
+      ],
+      [
+        "Tamás Gyárfás",
+        "former owner of Nap Tv and former president of the Hungarian Swimming Association; sentenced finally to seven years in prison as an inciter"
+      ],
+      [
+        "Géza Rédai",
+        "presiding judge of the Budapest Regional Court of Appeal in the appeal proceedings"
+      ],
+      [
+        "Tamás Perczel",
+        "Fenyő's psychologist; the case was reopened after his testimony"
+      ]
+    ],
+    "timeline": [
+      [
+        "11 February 1998",
+        "János Fenyő is shot dead in his car on Margit körút in Budapest",
+        true
+      ],
+      [
+        "2000–2004",
+        "Tamás Portik secretly records his conversations with Gyárfás",
+        null
+      ],
+      [
+        "2002",
+        "The investigation is closed without result",
+        null
+      ],
+      [
+        "2005",
+        "The case is reopened after Perczel's testimony becomes public",
+        null
+      ],
+      [
+        "2011",
+        "Roháč becomes a suspect after his DNA is identified on a cap found at the scene",
+        null
+      ],
+      [
+        "2017",
+        "Roháč is sentenced to life imprisonment for the Fenyő murder and the Aranykéz utca bombing",
+        null
+      ],
+      [
+        "2018",
+        "Tamás Gyárfás and Tamás Portik are named as suspects",
+        null
+      ],
+      [
+        "2019",
+        "Charges are filed against Gyárfás and Portik",
+        null
+      ],
+      [
+        "February 2024",
+        "First-instance verdict: Gyárfás seven years, Portik life imprisonment",
+        null
+      ],
+      [
+        "10 April 2025",
+        "The Budapest Regional Court of Appeal delivers the final ruling",
+        true
+      ]
+    ],
+    "financial": [],
+    "courts": [
+      [
+        "2017",
+        "Jozef Roháč sentenced to life imprisonment for the Fenyő murder",
+        null
+      ],
+      [
+        "2019",
+        "Charges filed against Tamás Gyárfás and Tamás Portik",
+        null
+      ],
+      [
+        "February 2024",
+        "Budapest City Court: Gyárfás seven years as accessory, Portik life as inciter",
+        null
+      ],
+      [
+        "10 April 2025",
+        "Regional Court of Appeal: final ruling, Gyárfás seven years in prison as inciter, Portik life imprisonment",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "organizovaný_zločin"
+  ],
+  "rok_zaciatok": 1998,
+  "rok_koniec": 2025,
+  "stav": "uzavreté (právoplatné)"
+}

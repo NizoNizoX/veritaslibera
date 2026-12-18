@@ -1,0 +1,54 @@
+{
+  "slug": "elios-tiborcz",
+  "emoji": "💡",
+  "title": "Kauza Elios: vyšetrovanie Tiborcza sa obnovilo",
+  "period": "2015–",
+  "desc": "Aféra okolo tendrov Elios Innovatív Zrt. na verejné osvetlenie z fondov EÚ a úlohy Tiborcza Istvána. Vyšetrovanie v roku 2018 zastavili pre absenciu trestného činu, 3. decembra 2026 ho generálna prokuratúra obnovila.",
+  "kategoria": "Korupcia",
+  "kategoria_sk": "Korupcia",
+  "videoUrls": [
+    ["j0-Br6rROGI", "Príbeh prvých Tiborczových miliárd | Kauza Elios", "Film Telexu o tom, ako si Tiborcz István postavil prvý majetok na tendroch na verejné osvetlenie."],
+    ["N8Od6EZ2kTo", "Tiborczov biznis v novom svetle, NKÚ preveruje Tavaszi szelet", "Reportáž HVG Videó o biznise okolo Tiborcza Istvána a o preverovaní kauzy Tavaszi szelet."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Kauza Elios</strong> je korupčné podozrenie okolo maďarského trhu s obnovou verejného osvetlenia a fondov EÚ v prvej polovici 2010-tych rokov; v centre stoja <strong>Elios Innovatív Zrt.</strong> a jeho bývalý majiteľ <strong>Tiborcz István</strong>, zať bývalého premiéra Viktora Orbána. Firmu založili v auguste 2009 ako <strong>ES Holding Zrt.</strong> vtedy 23-ročný Tiborcz a 31-ročný <strong>Erdei Bálint</strong>; neskôr pôsobila ako E-OS a potom Elios Innovatív a spolumajiteľom sa stal aj Közgép napojený na Simicska Lajosa. Prvú veľkú zákazku získala v roku 2010 v Hódmezővásárhely, počas primátorovania Lázára Jánosa, a od roku 2012 v programe LED osvetlenia z eurofondov vyhrávala tender za tenderom: do marca 2015 získala <strong>71 percent</strong> z 5,7 miliardy forintov uzavretých tendrov.</p><p>Zákonnosť týchto <strong>zákaziek</strong> preverovali OLAF aj úrady: od roku 2013 Átlátszó a Direkt36 dokumentovali konflikty záujmov a podmienky tendrov nastavené tak, že im prakticky vedel vyhovieť len Elios. V januári 2018 OLAF preskúmal 35 investícií – 43,7 milióna eur, vtedy viac ako 13 miliárd forintov – a v 17 prípadoch identifikoval organizovaný podvodný mechanizmus; odporučil trestné opatrenia a odobratie podpory EÚ. Maďarské vyšetrovanie zatvorili dvakrát: v roku 2016 a potom 6. novembra 2018, <strong>pre absenciu trestného činu</strong>. Obvinený nebol nikto. Vláda sporné projekty vyňala zo záverečného zúčtovania KEOP na roky 2007–2013, takže ich náklady zaťažili maďarský rozpočet.</p><p>Dňa <strong>3. decembra 2026</strong> generálna prokuratúra oznámila, že podľa námestníka generálneho prokurátora <strong>Costopulosa Orestisa</strong> a generálneho prokurátora Fejesa Pétera nebol skutkový stav dostatočne objasnený, a preto Peštianska župná prokuratúra zrušila rozhodnutie o zastavení konania a nariadila pokračovanie vyšetrovania – pre podozrenie z rozpočtového podvodu s obzvlášť veľkou škodou a ďalších trestných činov. Vyšetrovanie musí preskúmať aj to, že vláda vyňala projekt Eliosu, ktorý OLAF spochybnil, zo záverečného zúčtovania KEOP. Od 15. decembra vyšetrovanie dozoruje Budapeštianska hlavná prokuratúra. Sekretariát Tiborcza odkázal cez BDPST Zrt., že rozhodnutie berie na vedomie.</p>",
+    "sources_intro": "<a href='https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business'>Telex: vyšetrovanie sa obnovilo</a> · <a href='https://atlatszo.hu/kozpenz/2026/12/03/ujraindult-a-nyomozas-az-elios-ugyben-amit-tiborcz-istvan-ketszer-is-meguszott-a-ner-idejen/'>Átlátszó: spisy Elios</a> · <a href='https://www.direkt36.hu/tiborcz-istvan-es-az-elios-innovativ-zrt-sikerei-ledes-kozvilagitasi-kozbeszerzeseken/'>Direkt36: voľná cesta k miliardám</a> · <a href='https://444.hu/2018/11/06/buncselekmeny-hianyaban-megszuntette-az-eliosszal-szembeni-nyomozast-az-ugyeszseg'>444: žiadny trestný čin</a> · <a href='https://atlatszo.hu/kozugy/2019/02/12/tovabbra-is-titkolja-az-elios-ugyrol-szolo-olaf-jelentest-a-kormany-es-az-ugyeszseg/'>Átlátszó: správa OLAF zostala utajená</a>",
+    "figures": [
+      ["Tiborcz István", "bývalý majiteľ Eliosu, zať Viktora Orbána; člen predstavenstva od roku 2009 do januára 2014"],
+      ["Orbán Viktor", "bývalý premiér, Tiborczov svokor"],
+      ["Fejes Péter", "generálny prokurátor, účastník tlačovej konferencie s oznámením rozhodnutia"],
+      ["Costopulos Orestis", "námestník generálneho prokurátora pre trestné právo, ktorý odôvodnil pokračovanie"],
+      ["Erdei Bálint", "spoluzakladateľ ES Holdingu v roku 2009, vtedy 31-ročný"],
+      ["Lázár János", "primátor Hódmezővásárhely v roku 2010, keď mesto zadal zákazku predchodcovi Eliosu"]
+    ],
+    "timeline": [
+      ["august 2009", "Tiborcz István a Erdei Bálint zakladajú ES Holding Zrt., predchodcu Eliosu", null],
+      ["2010", "Hódmezővásárhely, mesto primátora Lázára Jánosa, zadáva ES Holdingu LED verejné osvetlenie; práca sa stane referenciou firmy", null],
+      ["október 2013", "Prvý investigatívny článok Átlátszó: Elios za tri roky dosiahol tržby nad 3 miliardy forintov", null],
+      ["marec 2015", "Po trestnom oznámení LMP sa začína vyšetrovanie zákaziek Eliosu na verejné osvetlenie", null],
+      ["2015", "Tiborcz sa vzdáva svojho podielu; kupuje ho Paár Attila, majiteľ WHB Kft.", null],
+      ["12. január 2018", "OLAF preskúma 35 projektov, v 17 identifikuje organizovaný podvodný mechanizmus a odporučí odobrať podporu EÚ", true],
+      ["6. november 2018", "Národný vyšetrovací úrad zastaví vyšetrovanie pre absenciu trestného činu", true],
+      ["3. december 2026", "Generálna prokuratúra dá zrušiť uzatváracie rozhodnutie; vyšetrovanie pokračuje a preskúma aj zúčtovanie KEOP", true],
+      ["15. december 2026", "Dozor nad vyšetrovaním prechádza z Peštianskej župnej na Budapeštiansku hlavnú prokuratúru", null]
+    ],
+    "financial": [
+      "<strong>43,7 milióna eur</strong> – celková hodnota 35 investícií do verejného osvetlenia, ktoré skúmal OLAF (v roku 2018 viac ako 13 miliárd forintov); v 17 prípadoch našiel organizovaný podvodný mechanizmus",
+      "<strong>17</strong> – toľko investícií z 35 skúmaných, pri ktorých OLAF identifikoval organizovaný podvodný mechanizmus",
+      "<strong>8,8 miliardy forintov</strong> – balík z prostriedkov EÚ ohlásený v októbri 2012, rozdelený medzi 33 samospráv na LED osvetlenie",
+      "<strong>71 percent</strong> – podiel Eliosu zo 5,7 miliardy forintov tendrov uzavretých do marca 2015 (približne 4,1 miliardy forintov)",
+      "<strong>84 percent</strong> – podľa výpočtu Átlátszó z roku 2018 taký podiel príjmov Eliosu z verejných zákaziek platila Európska únia"
+    ],
+    "courts": [
+      ["2016", "Polícia zastavuje prvé vyšetrovanie", null],
+      ["6. november 2018", "Národný vyšetrovací úrad zastavuje vyšetrovanie pre absenciu trestného činu", null],
+      ["3. december 2026", "Generálna prokuratúra dá zrušiť uzatváracie rozhodnutie a nariadi pokračovanie vyšetrovania", true],
+      ["15. december 2026", "Dozor nad vyšetrovaním preberá Budapeštianska hlavná prokuratúra", null]
+    ]
+  },
+  "country": "HU",
+  "themes": ["korupcia", "fondy_EÚ"],
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "fenyo-gyilkossag",
+  "emoji": "🔫",
+  "title": "Fenyőho vražda: Gyárfás a Portik odsúdení",
+  "period": "1998–2025",
+  "desc": "Médiálneho podnikateľa Jánosa Fenyőa zastrelili v Budapešti v roku 1998. Súd v roku 2025 právoplatne rozhodol, že Tamás Gyárfás a Tamás Portik sú vinní ako podnecovatelia; strelca Jozefa Roháča odsúdili na doživotie už skôr.",
+  "kategoria": "Podsvetie 90. rokov",
+  "kategoria_sk": "Podsvetie 90. rokov",
+  "videoUrls": [
+    [
+      "RgVpEu24XKc",
+      "Fenyőho vražda: Tamása Gyárfása odsúdili na sedem rokov, Portika na doživotie",
+      "Reportáž ATV o právoplatnom odvolacom rozsudku z apríla 2025."
+    ],
+    [
+      "pdyg_W3R9oo",
+      "Fenyőho vražda: Gyárfás by už chcel na slobodu, prokuratúra mu to nedovolí",
+      "Reportáž ATV o žiadosti Gyárfása o podmienečné prepustenie."
+    ],
+    [
+      "zZvaF1h-NvI",
+      "Právoplatne: Gyárfás aj Portik sú vinní v Fenyőho prípade",
+      "Správy HÍR TV+ o právoplatnom rozsudku."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>János Fenyő</strong>, médiálny podnikateľ a hlava mediálneho impéria VICO, zomrel 11. februára 1998 v Budapešti na rohu ulíc Margit körút a Margit utca. Sedel v aute na červenej a útočník vyskočil z Mitsubishi a spustil paľbu zo samopalu Agram 2000 s tlmičom. Zo viac ako tucta výstrelov ho zasiahli štyri a zomrel na mieste.</p><p>Vyšetrovanie v roku 2002 bez výsledku uzavreli a v roku 2005 znovu otvorili po tom, čo sa zverejnila nakrútená výpoveď Fenyőovho psychológa <strong>Tamása Perczela</strong>. Podľa nej bol Gyárfás nepriateľom jeho pacienta, s ktorým zvádzali „smrteľný boj na život a na smrť“ o práva na televízny program Nap-kelte. V roku 2011 sa podozrivým stal <strong>Jozef Roháč</strong>, pretože jeho DNA našli na čiapke, ktorú páchateľ zanechal na mieste činu; v roku 2017 dostal doživotie za Fenyőho vraždu a výbuch v ulici Aranykéz. K obvineniu Gyárfása napokon viedli hodiny tajných nahrávok, ktoré Portik urobil z ich rozhovorov v rokoch 2000 až 2004 a ktoré našli na cintoríne Farkasrét.</p><p>Mestský súd v Budapešti v februári 2024 odsúdil Tamása Gyárfása ako pomocníka na sedem rokov fegyházu (najprísnejší väzenský režim) a Tamása Portika ako podnecovateľa na doživotný trest; Portik môže byť podmienečne prepustený po dvadsiatich rokoch. Odvolací súd v Budapešti 10. apríla 2025 právoplatným rozsudkom výšku trestov potvrdil, ale Gyárfása prekvalifikoval na podnecovateľa a pre extrémne plynutie času a jeho vysoký vek mu namiesto fegyházu uložil trest v börtöne (bežná väznica); podmienečne môže byť prepustený po troch štvrtinách trestu. <strong>Portikovo</strong> doživotie zostalo nezmenené. Súd zrušil Gyárfásov celoštátny trestný dohľad, takže bývalý predseda plaveckého zväzu odišiel zo súdu na slobodu; jeho obhajca oznámil, že budú žiadať obnovu konania.</p>",
+    "sources_intro": "<a href='https://24.hu/belfold/2025/04/10/gyarfas-tamas-fenyo-gyilkossag-portik-josef-rohac-itelet-jogeros/'>24.hu – správa o právoplatnom rozsudku</a> · <a href='https://hungary.rferl.org/amp/fenyo-janos-gyilkossag-itelet-gyarfas-tamas-birosag/33380332.html'>Szabad Európa (RFE/RL) – prehľad</a> · <a href='https://jogaszvilag.hu/napi/fenyo-gyilkossag-jogerosen-lett-az-elsofoku-itelet/'>Jogászvilág – sumár MTI</a>",
+    "figures": [
+      [
+        "János Fenyő",
+        "médiálny podnikateľ, hlava mediálneho impéria VICO; obeť vraždy"
+      ],
+      [
+        "Jozef Roháč",
+        "slovenský občan, strelec; v roku 2017 odsúdený na doživotie"
+      ],
+      [
+        "Tamás Portik",
+        "druhý obžalovaný; právoplatne odsúdený na doživotie ako podnecovateľ"
+      ],
+      [
+        "Tamás Gyárfás",
+        "bývalý majiteľ Nap Tv a bývalý predseda Maďarského plaveckého zväzu; právoplatne sedem rokov väzenia ako podnecovateľ"
+      ],
+      [
+        "Géza Rédai",
+        "predseda senátu Odvolacieho súdu v Budapešti v odvolacom konaní"
+      ],
+      [
+        "Tamás Perczel",
+        "Fenyőov psychológ; po jeho výpovedi prípad znovu otvorili"
+      ]
+    ],
+    "timeline": [
+      [
+        "11. február 1998",
+        "Jánosa Fenyőa zastrelia v aute na budapeštianskej ulici Margit körút",
+        true
+      ],
+      [
+        "2000–2004",
+        "Tamás Portik tajne nahráva svoje rozhovory s Gyárfásom",
+        null
+      ],
+      [
+        "2002",
+        "Vyšetrovanie bez výsledku uzavrú",
+        null
+      ],
+      [
+        "2005",
+        "Prípad znovu otvoria po zverejnení Perczelovej výpovede",
+        null
+      ],
+      [
+        "2011",
+        "Roháč sa stáva podozrivým, keď na mieste činu nájdu jeho DNA na čiapke",
+        null
+      ],
+      [
+        "2017",
+        "Roháča odsúdia na doživotie za Fenyőho vraždu a výbuch v ulici Aranykéz",
+        null
+      ],
+      [
+        "2018",
+        "Tamás Gyárfás a Tamás Portik sa stávajú podozrivými",
+        null
+      ],
+      [
+        "2019",
+        "Voči Gyárfásovi a Portikovi podajú obžalobu",
+        null
+      ],
+      [
+        "február 2024",
+        "Prvostupňový rozsudok: Gyárfás sedem rokov, Portik doživotie",
+        null
+      ],
+      [
+        "10. apríl 2025",
+        "Odvolací súd v Budapešti vyhlási právoplatný rozsudok",
+        true
+      ]
+    ],
+    "financial": [],
+    "courts": [
+      [
+        "2017",
+        "Jozefa Roháča odsúdia na doživotie za Fenyőho vraždu",
+        null
+      ],
+      [
+        "2019",
+        "Obžaloba na Tamása Gyárfása a Tamása Portika",
+        null
+      ],
+      [
+        "február 2024",
+        "Mestský súd v Budapešti: Gyárfás sedem rokov ako pomocník, Portik doživotie ako podnecovateľ",
+        null
+      ],
+      [
+        "10. apríl 2025",
+        "Odvolací súd: právoplatný rozsudok, Gyárfás sedem rokov väzenia ako podnecovateľ, Portik doživotie",
+        true
+      ]
+    ]
+  },
+  "country": "HU",
+  "themes": [
+    "organizovaný_zločin"
+  ],
+  "rok_zaciatok": 1998,
+  "rok_koniec": 2025,
+  "stav": "uzavreté (právoplatné)"
+}
