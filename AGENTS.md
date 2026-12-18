@@ -70,12 +70,12 @@ Dvojprúdový; výstupom je VŽDY digest 5-10 kandidátov na schválenie človek
 
 ### Návrhy od verejnosti (inbox)
 
-Verejnosť posiela tip cez SPA `#/navrh` (POST `https://veritaslibera-web.milos-niznansky.workers.dev/api/submit`)
+Verejnosť posiela tip cez SPA `#/navrh` (POST `https://vl-api.milos-niznansky.workers.dev/api/submit`)
 alebo GitHub issue šablónu `.github/ISSUE_TEMPLATE/kauza-navrh.md`.
 - Úložisko: Worker KV binding **`INBOX`**, kľúč `inbox:<ts>-<hex>`, JSON `{ts, ip, status:"novy", title, country, desc, sources, contact}`; záznamy **vypršia po 180 dňoch**.
 - Ochrany: **rate limit 3/hod/IP** (`rate:<ip>`, TTL 3600 s, IP z `cf-connecting-ip`), **honeypot pole `website`** (vyplnené → `{ok:false,error:"spam"}`, nič sa neuloží), validácia title 3-120 / desc 20-1500 / country 2-8 / 3-10 http(s) URL / contact ≤80.
 - Týždenný triage:
-  `curl -s -H "Authorization: Bearer <ADMIN_TOKEN>" https://veritaslibera-web.milos-niznansky.workers.dev/api/inbox`
+  `curl -s -H "Authorization: Bearer <ADMIN_TOKEN>" https://vl-api.milos-niznansky.workers.dev/api/inbox`
   (bez `ADMIN_TOKEN` secretu → 503, zlý token → 401).
 - Stavy: `novy` → `overuje_sa` → `publikovana` | `zamietnuta` — status sa mení priamo prepísaním KV záznamu.
 - Publikácia **iba cez §4 pipeline**; návrh sa **nikdy nezverejňuje priamo do `cases.json` bez validácie**.

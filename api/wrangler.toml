@@ -1,0 +1,10 @@
+name = "vl-api"
+main = "worker.js"
+compatibility_date = "2026-12-16"
+
+[[kv_namespaces]]
+binding = "INBOX"
+id = "0f43c5975e2b4e32bae4f3980c072ea7"
+
+# Secrets (never in this file): wrangler secret put ADMIN_TOKEN  [--name vl-api]
+# Legacy FACTS/ADMIN_PASSWORD bindings intentionally not mounted — facts routes are dead code.

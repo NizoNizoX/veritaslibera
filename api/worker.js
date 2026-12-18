@@ -3,6 +3,7 @@
 
 export default {
   async fetch(request, env) {
+    try {
     const url = new URL(request.url);
     const method = request.method;
 
@@ -168,16 +169,11 @@ export default {
       const entries = [];
       let cursor;
       do {
-        const list = await env.INBOX.list({ prefix: 'inbox:', cursor, limit: 100 });
-        const batch = env.INBOX.batch();
-        for (const key of list.keys) batch.get(key.name);
-        const results = await batch;
-        for (let i = 0; i < list.keys.length; i++) {
-          const raw = results[i];
-          if (!raw || !raw.ok || !raw.value) continue;
-          try {
-            entries.push({ id: list.keys[i].name, ...JSON.parse(raw.value) });
-          } catch (_) {}
+        const list = await env.INBOX.list({ prefix: 'inbox:', cursor });
+        for (const key of list.keys) {
+          const raw = await env.INBOX.get(key.name);
+          if (!raw) continue;
+          try { entries.push({ id: key.name, ...JSON.parse(raw) }); } catch (_) {}
         }
         cursor = list.list_complete ? undefined : list.cursor;
       } while (cursor);
@@ -188,6 +184,9 @@ export default {
 
     // ── Not found ───────────────────────────────────────────
     return jsonResponse({ error: 'Not found' }, corsHeaders, 404);
+    } catch (err) {
+      return new Response(JSON.stringify({ ok: false, crash: String(err && err.message || err) }), { status: 500, headers: { 'Content-Type': 'application/json' } });
+    }
   },
 };
 

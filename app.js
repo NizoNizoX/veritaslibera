@@ -8,7 +8,7 @@
 
   // ─── State ────────────────────────────────────────────────
   let isAdmin = false;
-  const SUBMIT_API = 'https://veritaslibera-web.milos-niznansky.workers.dev/api/submit';
+  const SUBMIT_API = 'https://vl-api.milos-niznansky.workers.dev/api/submit';
 
   // ─── Case Data ────────────────────────────────────────────
   // Each case is a self-contained "unified article" with intro, figures, timeline, etc.
@@ -227,7 +227,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218f'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218g'));
       const j = await r.json();
       
       // Load Slovak originals
