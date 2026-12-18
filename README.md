@@ -1,84 +1,104 @@
-# Veritas Libera — Overené fakty. Dnes.
+# Veritas Libera — veritaslibera.eu
 
-Kurátorská platforma pre overené fakty s pozitívnym obsahom. Každý fakt má overiteľný zdroj.
+**Pravda bez cenzúry. Sloboda bez klamstiev.** Verejná platforma na overovanie tvrdení a dlhodobé sledovanie politických kauz na Slovensku.
 
-## Záměr
+Sesterská vizia projektu: `uncapped.eu` (dravá tvár pre širšie publikum — "Say It. Prove It.").
 
-Platforma publikuje **overené, kladné fakty** z rôznych oblastí: životné prostredie, technológie, zdravie, spoločnosť, veda, ekonomika. Na rozdiel od konvenčných platforiem tu nehrozia používateľské tvrdenia ani debaty — obsah je kurátorovaný zo spoľahlivých primárnych zdrojov.
+## Aktuálny stav (december 2026)
 
-## Architektúra
+Web je **čisto statická SPA** — bez build stepu, bez backendu, bez API volaní.
+Obsah je inline v `app.js` (pole `CASES`), stránka beží na GitHub Pages za Cloudflare.
 
+### Obsah
+
+- **11 politických kauz** ako články: Gorila, Nástenkový tender, Sasanka, Kauza CT,
+  Váhostav, Bašternák/Bonaparte, Vražda J. Kuciaka a M. Kušnírovej, KTAG,
+  Pandemické obstarávania, Vojna v polícii (§363), Zrušenie ŠP + novela Trestného zákona.
+- Každá kauza má: úvod, kľúčové postavy, časovú os, finančné zložky, súdne rozhodnutia,
+  zdroje (externé odkazy) a sekciu **🎬 Videá a reportáže na YouTube** (2–5 videí, všetky overené
+  cez YouTube oEmbed — verejné a embednuteľné).
+- Domovská stránka, index `/kauzy`, stránka „Ako to funguje" (`/about`).
+
+### Routy (hash routing)
+
+| Routa | Obsah |
+|-------|-------|
+| `#/` | Domovská stránka |
+| `#/kauzy` | Zoznam všetkých kauz |
+| `#/kauzy/<slug>` | Článok kauzy (slug napr. `gorila`, `kuciak`, `vojna-v-policii`) |
+| `#/about` | Princípy platformy |
+| `#/admin` | Len dekoratívny login — client-side heslo, **žiadne zabezpečenie**, bez write operácií |
+
+## Dátový model
+
+```js
+const CASES = [
+  {
+    slug: 'gorila',            // URL #/kauzy/<slug>
+    emoji: '🦍',
+    title: 'Kauza Gorila',
+    period: '2005–2025',
+    desc: '…',
+    videoUrls: [               // 2–5 záznamov; akceptované tu AJ v sections
+      ['<11znakové YT ID>', 'Názov videa', 'Krátky popis kontextu'],
+    ],
+    sections: {
+      intro, sources_intro,    // HTML reťazce
+      figures: [[meno, rola], …],
+      timeline: [[dátum, udalosť, highlight?], …],
+      financial: […],          // HTML items
+      courts: [[dátum, rozhodnutie], …],
+    }
+  },
+]
 ```
-┌──────────────┐    ┌──────────────────┐
-│  GitHub Pages │───▶│   Static SPA     │
-│  (files)      │    │  HTML/CSS/JS     │
-└──────────────┘    └───────┬──────────┘
-                            │  fetch()
-                    ┌───────▼──────────┐
-                    │ Workers KV API   │
-                    │ (optional/back)  │
-                    │ /api/facts       │
-                    │ /api/fact/:id    │
-                    └──────────────────┘
-```
 
-- **Frontend:** Vanilní JS, hash-routing (`#/feed`, `#/fact/:id`, `#/admin`, `#/about`)
-- **Hosting:** GitHub Pages (flat repo root)
-- **Backend:** Cloudflare Workers KV (persistentná vrstva nad localStorage)
-- **Štýl:** Editoriálny look, tmavá téma so zelenými akcentmi, Google Fonts (DM Serif Display + Inter)
+`buildArticleHTML(caseData, showVideos)` renderuje sekciu videí, ak má kauza
+`videoUrls` (na úrovni prípadu alebo v `sections`). Sekcia má vlastný nadpis pre
+Gorilu („Audionahrávky") a generický pre ostatné („Videá a reportáže").
 
-## Rýchly štart
-
-```bash
-# Lokálny development server
-npx wrangler dev --port 8787
-
-# Alebo len staticky: otvoriť index.html priamo v prehliadači
-# (localStorage funguje bez backendu)
-```
-
-## Deploy na GitHub Pages
-
-1. Pushnutie do main/master vetvy repozitára `NizoNizoX/veritaslibera`
-2. GitHub Actions alebo nastavenie Pages v Settings → Pages → Source: GitHub Actions / Push
-3. Konfigurovať CNAME (súbor `CNAME` už obsahuje `veritaslibera.eu`)
-4. DNS records smerejú A record na `185.199.108.153` (Cloudflare proxy)
-
-## Cloudflare Worker deploys
-
-```bash
-npx wrangler deploy api/worker.js
-```
-
-Pribudnúť treba binding na KV namespace (`FACTS`) a admin password env var.
-
-## Štruktúra súborov
+## Štruktúra repozitára
 
 ```
 /
-├── index.html          # SPA shell (HTML5, meta tagy, OG/social)
-├── styles.css          # Kompletne nový dizajn (dark theme + green)
-├── app.js              # Router + všetky stránky + storage layer
-├── api/worker.js       # Cloudflare Workers KV REST API
-├── README.md           # Tento súbor
-└── CNAME               # veritaslibera.eu
+├── index.html          # SPA shell + <script src="app.js?v=…">
+├── app.js              # CASES + router + renderovacie funkcie (jediný zdroj obsahu)
+├── styles.css          # editoriálny dark theme (DM Serif Display + Inter)
+├── CNAME               # veritaslibera.eu
+├── api/worker.js       # ⚠️ LEGACY — Cloudflare Workers KV API, frontend ho nepoužíva
+└── data/facts.json     # ⚠️ LEGACY — počiatočný dataset tvrdení, v app.js sa nenachádza
 ```
 
-Jeden level — žiadne podadresáre! GitHub Pages vyžaduje flat štruktúru.
+## Vývoj
 
-## Admin panel
+```bash
+# stiahnutie
+git clone https://github.com/NizoNizoX/veritaslibera.git
+# lokálny náhľad (čokoľvek, čo obsluží statické súbory)
+python -m http.server 8000
+# kontrola syntaxe JS
+node --check app.js
+```
 
-Heslo: `vl2026` (MVP placeholder — zmeniť v `app.js` konštante `ADMIN_PASSWORD_HASH`).
+Nová kauza: pridaj objekt do `CASES` (vrátane `videoUrls`) a do indexu sa dostane
+automaticky. Pred pridaním YouTube videa **over cez oEmbed**, je verejné a
+embednuteľné:
 
-Funkcie:
-- Pridať fakt (text, kategória, zdroje, featured flag)
-- Upraviť existujúci fakt
-- Odstrániť fakt
-- Dashboard so statistikami
+```bash
+curl -s "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json"
+```
 
-## Vývojová poznámka
+## Deploy
 
-- Všetko je čisto client-side (žiadny build step)
-- API fallback: Ak je dostupný Cloudflare Worker API → použije ho, inak localStorage
-- Hash routing: `#/`, `#/feed`, `#/fact/{id}`, `#/admin`, `#/about`
-- Testovacie fakty sa seed-nu automaticky pri prvom spustení
+1. Push na `main` → GitHub Pages (Source: branch `main`, root) automaticky.
+2. Doména: `veritaslibera.eu` (CNAME → GitHub Pages), DNS spravuje Cloudflare
+   (nameservery `nathan.ns.cloudflare.com` / `sue.ns.cloudflare.com`, free plán).
+3. ⚠️ Cloudflare edge cache DRŽÍ staré `app.js`. Preto je odkaz versionovaný
+   (`app.js?v=YYYYMMDDx` v `index.html`) — **pri každej zmene `app.js`
+   zvýš verziu**, inak web bude vyzerať neaktualizovaný aj keď je deploy OK.
+
+## Známe opomiania / TODO
+
+- `api/worker.js` + KV backend (persistentné tvrdenia, challenge/defense flow) — nenasadený.
+- `#/fact/…` routa bola odstránená (mŕtva).
+- Admin heslo je plaintext v JS — pri reálnom backende presunúť na server.

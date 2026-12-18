@@ -476,9 +476,7 @@
   function handleRoute() {
     const hash = window.location.hash || '#/';
     
-    if (hash.startsWith('#/fact/')) {
-      renderFactDetail();
-    } else if (hash === '#/admin') {
+    if (hash === '#/admin') {
       renderAdminLogin();
     } else if (hash === '#/login-success') {
       isAdmin = true;
