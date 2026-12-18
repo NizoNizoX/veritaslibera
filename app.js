@@ -32,7 +32,7 @@
       heroSub: 'Verejný priestor pre overené kauzy s citovanými zdrojmi.<br/>Každé tvrdenie má overiteľný zdroj.',
       ctaCases: '📚 Politické kauzy', ctaAbout: 'ℹ️ O projekte',
       allcases: 'Všetky kauzy', viewAll: 'Zobraziť všetky kauzy →',
-      kauzySub: 'Kompletný prehľad najvýznamnejších politických, korupčných a kriminálnych kauz na Slovensku a v Česku — každá s overeným dossierom a zdrojmi.',
+      kauzySub: 'Dotazovateľný archív kauz verejného zájmu z celej Európy — politika, korupcia, organizovaný zločin, justícia. Každá kauza má overený dossier a zdroje.',
       searchPh: 'Hľadať kauzu…', filterAll: 'Všetko', read: 'Čítať článok →',
       intro: 'Úvod', figures: 'Kľúčové postavy', timeline: 'Časová os udalostí',
       financial: 'Finančné aspekty', courts: 'Súdne rozhodnutia',
@@ -46,17 +46,18 @@
       nfTitle: 'Stránka nenájdená', nfBody: 'Hľadaná kauza neexistuje alebo bola odstránená.',
       home: '← Domov', about: 'O projekte →', originals: 'Originál: slovenčina · Preklad: strojový (EN)',
       aboutTitle: 'O projekte Veritas Libera',
-      aboutLead: 'Dotazovateľný archív slovenských verejných kauz — politika, korupcia, organizovaný zločin, justícia. Každé tvrdenie má zdroj.',
+      aboutLead: 'Dotazovateľný archív európskych kauz verejného zájmu — politika, korupcia, organizovaný zločin, justícia. Každé tvrdenie má zdroj.',
       aboutBody: `
         <div class="about-section">
           <h2>Čo tu nájdete</h2>
-          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Aktuálne <strong>{N}  kauz</strong>.</p>
+          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Archív pokrýva Európu — <strong>{N} kauz</strong> zo Slovenska a Česka je live, ďalšie európske krajiny pribúdajú.</p>
         </div>
         <div class="about-section">
           <h2>Ako overujeme</h2>
           <ul class="about-list">
-            <li><strong>Základ tvorí archív Spisovňa</strong> — overené dossierly, ktoré citujú TASR, SITA, SME, Denník N a noviny.sk.</li>
-            <li><strong>Každý fakt má zdroj</strong> — nič nevymýšľame; ak kauza nie je v archíve, spracúvame ju z domácej quality žurnalistiky (Denník N, TASR, Reportér…).</li>
+            <li><strong>Slovenský základ tvorí archív Spisovňa</strong> — overené dossierly citujúce TASR, SITA, SME, Denník N a noviny.sk; české kauzy z iDNES, Seznam Zpráv, Deník N a NKÚ.</li>
+            <li><strong>Pre každú krajinu používame domáce quality médiá</strong> a inštitucionálne zdroje (Eurojust, OLAF, EÚ dvor audítorov, národné kontrolné úrady, ICIJ).</li>
+            <li><strong>Každý fakt má zdroj</strong> — nič nevymýšľame.</li>
             <li><strong>Prirozená atribúcia</strong> — sporné tvrdenia uvádzame tak, ako ich zdroje: „podľa médií“, „podľa obžaloby“.</li>
             <li><strong>Súdne fakty</strong> pochádzajú z oznámení prokuratúry a rozsudkov, nie z dohadov.</li>
           </ul>
@@ -67,7 +68,7 @@
         </div>
         <div class="about-section">
           <h2>Smer</h2>
-          <p>Archív sa pripravuje na kauzy z celej EÚ: ako prvá Česko, radar nových kauz z inštitucionálnych zdrojov (OLAF, EÚ dvor audítorov, Eurojust, ICIJ, najčítanejšie médium krajín) a vyhľadávanie podľa krajiny, témy a stavu konania.</p>
+          <p>Archív je európsky projekt: po Slovensku a Česku postupne pribúdajú ďalšie krajiny EÚ. Nové kauzy vyhľadáva radar z inštitucionálnych zdrojov (OLAF, EÚ dvor audítorov, Eurojust, ICIJ) aj z najčítanejších médií danej krajiny; publikujeme len po overení.</p>
         </div>
         <div class="about-section">
           <h2>Poznámka</h2>
@@ -92,7 +93,7 @@
       heroSub: 'A public space for verified cases with cited sources.<br/>Every claim has a traceable source.',
       ctaCases: '📚 Political cases', ctaAbout: 'ℹ️ About',
       allcases: 'All cases', viewAll: 'View all cases →',
-      kauzySub: 'A complete overview of the most significant political, corruption and criminal cases in Slovakia and Czechia — each with a verified dossier and sources.',
+      kauzySub: 'A queryable archive of European cases of public interest — politics, corruption, organized crime, justice. Every case has a verified dossier and sources.',
       searchPh: 'Search cases…', filterAll: 'All', read: 'Read the case →',
       intro: 'Introduction', figures: 'Key figures', timeline: 'Timeline of events',
       financial: 'Financial aspects', courts: 'Court decisions',
@@ -110,13 +111,14 @@
       aboutBody: `
         <div class="about-section">
           <h2>What you will find</h2>
-          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. Currently <strong>{N} cases</strong>.</p>
+          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. The archive covers Europe — <strong>{N} cases</strong> from Slovakia and Czechia are live, more European countries are being added.</p>
         </div>
         <div class="about-section">
           <h2>How we verify</h2>
           <ul class="about-list">
-            <li><strong>The core is the Spisovňa archive</strong> — fact-checked dossiers citing TASR, SITA, SME, Denník N and noviny.sk.</li>
-            <li><strong>Every fact has a source</strong> — we invent nothing; when a case is missing from the archive, we build it from domestic quality journalism (Denník N, TASR, Reportér…).</li>
+            <li><strong>The Slovak core comes from the Spisovňa archive</strong> — fact-checked dossiers citing TASR, SITA, SME, Denník N and noviny.sk; Czech cases from iDNES, Seznam Zprávy, Deník N and the NKÚ.</li>
+            <li><strong>For every country we use domestic quality media</strong> and institutional sources (Eurojust, OLAF, European Court of Auditors, national audit offices, ICIJ).</li>
+            <li><strong>Every fact has a source</strong> — we invent nothing.</li>
             <li><strong>Attribution</strong> — contested claims are reported as their sources state them: "according to the media", "according to the prosecution".</li>
             <li><strong>Court facts</strong> come from prosecutor announcements and rulings, not speculation.</li>
           </ul>
@@ -127,7 +129,7 @@
         </div>
         <div class="about-section">
           <h2>Roadmap</h2>
-          <p>The archive is preparing for cases from across the EU: Czechia first, a radar of new cases from institutional sources (OLAF, European Court of Auditors, Eurojust, ICIJ, leading national media) and search by country, theme and status of proceedings.</p>
+          <p>The archive is a European project: after Slovakia and Czechia, further EU countries are being added. New cases are found by a radar built on institutional sources (OLAF, European Court of Auditors, Eurojust, ICIJ) and the most-read media of each country; we publish only after verification.</p>
         </div>
         <div class="about-section">
           <h2>Note</h2>
@@ -152,7 +154,7 @@
       heroSub: 'Veřejný prostor pro ověřené kauzy s citovanými zdroji.<br/>Každé tvrzení má dohledatelný zdroj.',
       ctaCases: '📚 Politické kauzy', ctaAbout: 'ℹ️ O projektu',
       allcases: 'Všechny kauzy', viewAll: 'Zobrazit všechny kauzy →',
-      kauzySub: 'Kompletní přehled nejvýznamnějších politických, korupčních a kriminálních kauz na Slovensku a v Česku — každá s ověřeným dossierem a zdroji.',
+      kauzySub: 'Dotazovatelný archiv kauz veřejného zájmu z celé Evropy — politika, korupce, organizovaný zločin, justice. Každá kauza má ověřený dossier a zdroje.',
       searchPh: 'Hledat kauzu…', filterAll: 'Vše', read: 'Číst článek →',
       intro: 'Úvod', figures: 'Klíčové postavy', timeline: 'Časová osa událostí',
       financial: 'Finanční aspekty', courts: 'Soudní rozhodnutí',
@@ -170,12 +172,13 @@
       aboutBody: `
         <div class="about-section">
           <h2>Co tu najdete</h2>
-          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Aktuálně <strong>{N} kauz</strong> (SK + CZ).</p>
+          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Archiv pokrývá Evropu — aktuálně <strong>{N} kauz</strong> ze Slovenska a Česka, další evropské země přibývají.</p>
         </div>
         <div class="about-section">
           <h2>Jak ověřujeme</h2>
           <ul class="about-list">
-            <li><strong>Základem je archiv Spisovňa</strong> — ověřené dossierly citující TASR, SITA, SME, Denník N a noviny.sk; české kauzy z iDNES, Seznam Zpráv, Deník N a NKÚ.</li>
+            <li><strong>Slovenský základ tvoří archiv Spisovňa</strong> — ověřené dossierly citující TASR, SITA, SME, Denník N a noviny.sk; české kauzy z iDNES, Seznam Zpráv, Deník N a NKÚ.</li>
+            <li><strong>Pro každou zemi používáme domácí quality média</strong> a institucionální zdroje (Eurojust, OLAF, Evropský účetní dvůr, nejvyšší kontrolní úřady, ICIJ).</li></li>
             <li><strong>Každý fakt má zdroj</strong> — nic nevymýšlíme; sporná tvrzení uvádíme tak, jak je zdroj uvádí: „podle médií“, „podle žaloby“.</li>
             <li><strong>Soudní fakta</strong> pocházejí z oznámení státních zastupitelství a rozsudků.</li>
           </ul>
@@ -231,7 +234,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218k'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218l'));
       const j = await r.json();
       
       // Load Slovak originals
