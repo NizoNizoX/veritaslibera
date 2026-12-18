@@ -75,6 +75,12 @@
       title: 'Nástenkový tender',
       period: '2006–2017',
       desc: 'Tender za 120 miliónov eur vypísaný len na nástenke ministerstva, vyhralo ho konzorcium firiem blízkych SNS.',
+      videoUrls: [
+        ["EbYbLbnoivg", "Nástenkový tender (MINISTRI)", "Reportáž Televízie JOJ k tendru za 120 miliónov eur, vypísanému len na nástenke ministerstva."],
+        ["qE-tpavW2K0", "Odsúdený exminister Janušek: Necítim zodpovednosť", "Rozhovor Denníka N s Mariánom Janušekom, odsúdeným na 12 rokov."],
+        ["fBDu5Fw-hrI", "Marián Leško: Ak budú Janušek a Štefanov odsúdení…", "Komentár novinára M. Leška (Trend) k verdiktu a role Ján Slotu."],
+        ["QBAbRH0VZ_s", "Nástenkový tender opäť v akcii — tentokrát za 57 miliónov", "Igor Matovič (2023) poukazuje na analogický model tendra."]
+      ],
       sections: {
         intro: `<p><strong>Kauza nástenkový tender</strong> je jedna z najkontroverznejších kauz prvej Ficovej vlády. Ministerstvo výstavby a regionálneho rozvoja (pod vedením SNS) vypísalo <strong>tender v hodnote približne 120 miliónov EUR</strong> (3,6 miliardy SKK) na informačné, poradenské a právne služby pri čerpaní eurofondov.</p>
         <p>Oznam o tendri sa mal objaviť len na <strong>malopribístupnej nástenke v uzavretej chodbe ministerstva</strong>. Súťaž nebola zverejnená vo Vestníku verejného obstarávania. Do tendra sa prihlásil jediný uchádzač — konzorcium firiem <strong>Zamedia a Avocat</strong> s belgickým partnerom European Consultants Organisation, blízke vtedajšiemu predsedovi SNS <strong>Jánovi Slotovi</strong>.</p>
@@ -111,6 +117,10 @@
       title: 'Kauza Sasanka',
       period: '2010–2012',
       desc: 'SMS komunikácia a videozáznamy z domu Mariana Kočnera medzi Richardom Sulíkom a Kočnerom o vládnom zákulisí.',
+      videoUrls: [
+        ["jTzf4opWy4c", "Tlačová beseda M. Kočnera o kauze Sasanka", "TA3, 28. 2. 2012 — Kočner reaguje na Sulíkove popretie komunikácie."],
+        ["vbx6W5h7aNc", "Ako Kočner ovládal Slovensko", "Dokumentárna séria ABY SI VEDEL o Kočnerových väzbách na politikov."]
+      ],
       sections: {
         intro: `<p><strong>Kauza Sasanka</strong> odhalila vzťahy medzi lídrom SaS <strong>Richardom Sulíkom</strong> a kontroverzným podnikateľom <strong>Marianom Kočnerom</strong>. Koncom januára 2012 sa na web dostali prepisy SMS správ z novembra 2010 a neskôr aj videozáznamy z Kočnerovho domu.</p>
         <p>Sulík v SMS správach preberal s Kočnerom záležitosti vládneho zákulia vrátane voľby generálneho prokurátora, situácie premiérky Radičovej a potenciálneho vymenenia Mikuláša Dzurindu. Kočner mal pomôcť Sulíkovi získať informácie o "zradcoch koalície".</p>
@@ -138,6 +148,11 @@
       title: 'Kauza CT',
       period: '2014',
       desc: 'Nákup CT prístroja pre piešťanskú nemocnicu za dvojnásobnú cenu, ktorý stál ministorku Zvolenskú, predsedu Pašku aj Zmajkovičovú.',
+      videoUrls: [
+        ["qaLFyebdDN4", "Eva Horváthová ku kauze nákupu CT v Piešťanoch", "Vyjadrenie bývalej štátnej tajomníčky rezortu zdravotníctva k obžalobe."],
+        ["5KgjSlkWOC0", "Paška sa pol hodinu skrýval pred novinármi", "Denník N — momentka, ako predseda NR SR unikal médiám počas kauzy CT."],
+        ["H9rpiwrFB6k", "Tim Robbed: Ľudia ako Pavol Paška nezomierajú…", "Diskusný komentár k smrti P. Pašku (2020), spojovaného s firmou z tendra."]
+      ],
       sections: {
         intro: `<p><strong>Kauza CT</strong> odhalila nákupy predraženého počítačového tomografu pre Nemocnicu Alexandra Wintera v Piešťanoch. Nemocnica si v roku 2012 vo verejnom obstarávaní vybrala CT prístroj od firmy Siemens za približne <strong>1 milión EUR</strong>, napokon ho však nekúpila.</p>
         <p>V marci 2014 bola opätovne otvorená súťaž. Tú vyhrala firma <strong>Medical Group</strong> za približne <strong>1,6 milióna EUR</strong> — teda o 600 000 EUR viac než predtým od Siemensa. Firma Medical Group mala v elektronickej aukcii len jedného konkurenta — nitriansku firmu Meditecona. Rozdiel v ponukách bol zhruba <strong>300 EUR</strong> (dve stotiny percenta).</p>
@@ -176,6 +191,11 @@
       title: 'Kauza Váhostav',
       period: '2014–2016',
       desc: 'Stavebná spoločnosť Váhostav získala veľké diaľničné zákazky a išla do reštrukturalizácie. Státisíce firiem prišli o peniaze.',
+      videoUrls: [
+        ["W3ElQQg_w2s", "Juraj Široký, kauza Váhostav – praktiky Cosa Nostry", "Tlačová beseda Richarda Sulíka k reštrukturalizácii a role Juraja Širokého."],
+        ["KKmxXI4XRK4", "Fico je zbabelec, zalezený v diere (kauza Váhostav)", "Igor Matovič (2015) kritizuje odkladanie pomoci oklamaným veriteľom."],
+        ["uImwlqkcA0w", "Marián Moravčík: Kauza Váhostav je už len politika", "Diskusia Braňo Závodský Naživo o štátnom odkupe pohľadávok cez SRS."]
+      ],
       sections: {
         intro: `<p><strong>Kauza Váhostav</strong> odhalila problematiku verejného obstarávania na Slovensku. Spoločnosť <strong>Váhostav – SK</strong> získala veľké štátne diaľničné zákazky, no v septembri <strong>2014</strong> sa dostala do reštrukturalizácie.</p>
         <p>Desiatky malých subdodávateľov a živnostníkov tak prišli o väčšinu peňazí za odvedenú prácu. Súd povolil reštrukturalizáciu a veriteľom hrozilo stratiť <strong>až 85 % pohľadávok</strong>.</p>
@@ -212,6 +232,11 @@
       title: 'Kauza Bašternák / Bonaparte',
       period: '2016–2020+',
       desc: 'Podnikateľ Bašternák postavil komplex Bonaparte, kde dlhodobo býval Robert Fico. Kauza sa týkala fiktívnych obchodov s vratkou DPH.',
+      videoUrls: [
+        ["bIkVs6HyG3g", "Ochrankári mafie?! Fico, Kaliňák, Bašternák, Bonaparte", "Reportáž a diskusia Martina Daňa ku kauze Bonaparte a vratkám DPH."],
+        ["IpJu1hEq0gY", "Igor Rattaj o oligarchoch, J&T a kauze Bašternák", "Rozhovor OSKISHOW o podnikateľských prepojeniach v kauze."],
+        ["1Lgzgz13ILw", "Robert Fico nie je slobodný, je v zajatí oligarchov", "Igor Matovič o Ficovom podnájme u Bašternáka a daňových praktikách."]
+      ],
       sections: {
         intro: `<p><strong>Kauza Bašternák</strong> nabrala politickú rovinu, keď sa ukázalo, že kontroverzný podnikateľ <strong>Ladislav Bašternák</strong> postavil luxusný bytový komplex <strong>Bonaparte</strong> v Bratislave, kde dlhodobo bývá vtedajší premiér <strong>Robert Fico</strong> v podnájme.</p>
         <p>Podozrenia sa týkali nákupu siedmich bytov v komplexe Five Stars Residence (postavenom Marianom Kočnerom) za neprimeranú cenu <strong>12 miliónov EUR</strong>. Firma BL 202 si následne uplatnila vratku DPH v hodnote <strong>2 miliónov EUR</strong> — štát ju vyplatil hoci existovali podozrenia z fiktívneho obchodu. Štát potom vyplatil ďalších <strong>6 miliónov EUR</strong> na vratkách DPH.</p>
@@ -252,6 +277,13 @@
       title: 'Vražda Jána Kuciaka a Martiny Kušnírovej',
       period: '2018–2023+',
       desc: 'Vražda investigatívneho novinára a jeho snúbenice, najväčšie protesty od roku 1989. Objavila sieť Kočnerových väzieb na politiku.',
+      videoUrls: [
+        ["AVP22QmG6OM", "Rozhodnutie Najvyššieho súdu SR vo veci vraždy Kuciaka", "Záznam verejného vyhlásenia rozsudku Najvyššieho súdu."],
+        ["8zMoQWpHQE8", "Súd rozhoduje o Marianovi Kočnerovi a Alene Zsuzsovej", "Priamy prenos Aktuality.sk z odvolacieho konania."],
+        ["-lb5UOnZkWI", "Kočner a nahrávka s vyhrážkami Jánovi Kuciakovi", "ICJW — momentka z pojednávania, keď sa v sieni ozvala táto nahrávka."],
+        ["BwlHz2JY_do", "Andruskó dostal 15 rokov", "SME — informácia o rozsudku pre Andruskóho."],
+        ["MshtIOvVT-0", "Mimoriadne štúdio TA3: Šesť rokov od vraždy Jána a Martiny", "Zhrnutie stavu kauzy šesť rokov od únosu."]
+      ],
       sections: {
         intro: `<p><strong>Vražda Jána Kuciaka a Martiny Kušnírovej</strong> je najmrasnejší zločin na novinárovi na modernom Slovensku a zároveň bod zlomu v politickej historie. Ján Kuciak bol investigatívny novinár pracujúci pre <strong>Denník N</strong>, Martina Kušnírová jeho snúbenica.</p>
         <p>Vrahovia ich zastrelili <strong>21. februára 2018</strong> vo Veľkej Mači v okrese Galanta. Marček strieľal, Szabó bol v aute ako odvádzáč. Obaja utrpeli smrtelné zranenia — Martinu Kušnírovú usmrtil streľbou do hlavy, Jána Kuciaka dvoma výstrelmi do hrude.</p>
@@ -297,6 +329,10 @@
       title: 'Daňová kauza KTAG',
       period: '2017–2024',
       desc: 'Prešovská firma Andreja Kisku krátila dane v súvislosti s nákladmi na jeho prezidentskú kampaň. Kiska je právoplatne odsúdený.',
+      videoUrls: [
+        ["eZXxwXAvfNs", "Kauza, v ktorej mal byť Fico oholený o milióny, je pochovaná", "Nadácia Zastavme korupciu — stav daňového prípadu KTAG."],
+        ["BNCRDAiiToI", "Lukratívny flek pre kozmetičku a koniec najslávnejšej dane", "360tka — súhrn kauzy KTAG a jej skonca bez obvinenia."]
+      ],
       sections: {
         intro: `<p><strong>Kauza KTAG</strong> sa týka daňového podvodu rodinnej firmy KTAG, s.r.o., Poprad, spojená s exprezidentom <strong>Andrejom Kiskom</strong>. Firma bola obvinená z neoprávneného uplatnenia nároku na vrátenie nadmerného odpočtu DPH v súvislosti s účtovaním nákladov na Kiskovu predvolebnú kampaň.</p>
         <p>Kauza prepukla v roku <strong>2017</strong>, keď anonym zverejnil dokumenty z Finančnej správy ohľadom daňovej kontroly v KTAG. Tie boli predmetom daňového tajomstva.</p>
@@ -333,6 +369,13 @@
       title: 'Pandemické verejné obstarávania',
       period: '2020–2022',
       desc: 'Nákupy antigénových testov cez firmy bez histórie, vakcíny Sputnik V bez súťaží, netransparentné podmienky.',
+      videoUrls: [
+        ["lEe4Z2wTgDM", "Matovič víta Sputnik V na košickom letisku", "Február 2021 — symbolický prilet ruskej vakcíny na Slovensko."],
+        ["LICMpybq608", "Matovič vysvetľoval Sputnik (úplná tlačovka)", "SME — takmer dvojhodinová tlačovka o okolnostiach nákupu a vrátenia vakcíny."],
+        ["hoLrtZwN39Q", "NKÚ SR: kontrola nákupu, skladovania a likvidácie vakcín", "Prednes výsledku kontroly NKÚ k pandemickej vakcinačnej stratégii."],
+        ["30OY7m97Gzs", "STVR: Pandémia covidu — tajné zmluvy, miliardové nákupy", "Diskusia Odpovede (2026) k netransparentným pandemickým obstarávaniam."],
+        ["o1BwOzvilzU", "NKÚ — kauza továrne na vakcíny v Malackách", "Richard Sulík o kontrole dotácií na plánovanú fabriku vakcín."]
+      ],
       sections: {
         intro: `<p>Počas pandémie COVID-19 boli opakovane kritizované nákupy <strong>antigénových testov</strong>, ochranných pomôcok a vakcín za <strong>netransparentných podmienok</strong>. Mnohé zakázky neboli vyhlásené v štandardnom súťažnom konaní.</p>
         <p>Zvlášť problematické boli nákupy cez malé firmy <strong>bez predchádzajúcej histórie</strong> a <strong>vakcínu Sputnik V</strong>, ktorú Slovensko nakúpilo bez štandardných súťaží a za politicky motivovaných podmienok.</p>
@@ -365,6 +408,11 @@
       title: 'Vojna v polícii a paragraf 363',
       period: '2020–2024',
       desc: 'Konflikt medzi NAKA a ŠP proti SIS a GP. Manipulácia so svedkami, účelové stíhania a masívne využívanie § 363 na zrušovanie obvinení.',
+      videoUrls: [
+        ["mUOhBn7VpEo", "Rozuzlenie bez rozuzlenia | Michal Aláč", "Kanal1 — rozhovor s bývalým riaditeľom SIS o kauze a jej zastavení."],
+        ["HkYz1ajskHc", "Rozuzlenie — krytie čurillovcov alebo zneužívanie SIS?", "Kanal1 — rozhovor s exšéfom SIS Vladimírom Pčolinským."],
+        ["nXMr6Dyfimw", "Vladimír Pčolinský: Podľa Klimenta sú všetci hlúpi…", "Rozhovor M. Šramovej o paragrafe 363 a vojne v polícii."]
+      ],
       sections: {
         intro: `<p><strong>"Vojna v polícii"</strong> označuje otvorený konflikt medzi vyšetrovateľmi <strong>NAKA</strong> a <strong>Úradom špeciálnej prokuratúry</strong> (ŠP) na jednej strane a vedením <strong>Slovenskej informačnej služby</strong> (SIS) a časťou <strong>Generálnej prokuratúry</strong> (GP) na strane druhej.</p>
         <p>Obe strany sa navzájom obviňovali z <strong>manipulácie svedkov</strong>, účelových stíhaní a politického ovplyvňovania vyšetrovania exponovaných kauz.</p>
@@ -394,6 +442,11 @@
       title: 'Zrušenie ŠP a novela Trestného zákona',
       period: '2024',
       desc: 'Skrátené legislatívne konanie: zníženie trestných sadzieb, skrat premlčania a zrušenie Úradu špeciálnej prokuratúry — masívne protesty a kritika EK.',
+      videoUrls: [
+        ["4y6CpSpD-vs", "Zastavme ich! Siedmy protest naživo z Námestia SNP", "Aktuality.sk — živý prenos proti zrušeniu ÚŠP a novele Trestného zákona."],
+        ["lTqbC_dMtlM", "Masívne protesty proti zmene trestných zákonov a rušeniu ÚŠP", "Martin Daňo — davová reportáž z protestných akcií."],
+        ["kXw8IRoB7SU", "Opozičný protest proti vládnej novele Trestného zákona", "HNtelevízia — reportáž z protestu."]
+      ],
       sections: {
         intro: `<p>Vláda Roberta Fica presadila v <strong>skrátenom legislatívnom konaní</strong> radikálne zmeny v trestných kódexoch a zrušením <strong>Úradu špeciálnej prokuratúry</strong> (ŠP).</p>
         <p>Zmeny zahŕňali <strong>zníženie trestných sadzieb</strong> za majetkovú a ekonomickú trestnú činnosť, <strong>skrátenie premlčacích lehot</strong> a zrušenie ŠP — inštitúcie vytvorenej špeciálne na vyšetrovanie korupcie a organizovaného zločinu.</p>
@@ -483,9 +536,9 @@
       html += `<section class="article-section fade-in-up"><h2 class="heading-md">Súdne rozhodnutia</h2><ul class="article-list">${cs.courts.map(c => `<li><strong>${c[0]}:</strong> ${c[1]}</li>`).join('')}</ul></section>`;
     }
 
-    // Videos (only for Gorila)
+    // Videos (all cases with videoUrls)
     if (showVideos && cs.videoUrls && cs.videoUrls.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">🎬 Audionahrávky na YouTube</h2><p>Originálne nahrávky kauzy dostupné na YouTube:</p><div class="video-grid">${cs.videoUrls.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${cs.slug === 'gorila' ? '🎬 Audionahrávky na YouTube' : '🎬 Videá a reportáže na YouTube'}</h2><p>${cs.slug === 'gorila' ? 'Originálne nahrávky kauzy dostupné na YouTube:' : 'Videozáznamy, reportáže a diskusie ku kauze:'}</p><div class="video-grid">${cs.videoUrls.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
     }
 
     return html;
@@ -572,7 +625,7 @@
     }
 
     const app = document.getElementById('app');
-    const showVideos = (slug === 'gorila');
+    const showVideos = !!(caseData.videoUrls && caseData.videoUrls.length);
     const articleBody = buildArticleHTML(caseData, showVideos);
 
     const otherCases = CASES.filter(c => c.slug !== slug).slice(0, 5);
