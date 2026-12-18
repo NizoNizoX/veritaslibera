@@ -1,0 +1,54 @@
+{
+  "slug": "qatargate",
+  "emoji": "💶",
+  "title": "Qatargate: Gulf cash for influence in Brussels",
+  "period": "2022–",
+  "desc": "In December 2022 Belgian police raided the European Parliament and charged Vice-President Eva Kaili and former MEP Pier Antonio Panzeri with corruption, money laundering and criminal organisation on behalf of Qatar and Morocco. The case has still not gone to trial: in February 2026 the appeal court upheld the investigation, and a European arrest warrant now targets former Commissioner Dimitris Avramopoulos.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "BE",
+  "videoUrls": [
+    ["DYt25GmRF8w", "CNN-News18", "Report on the raids and the Kaili affair in the European Parliament"],
+    ["oKAfmyc0a5o", "EU Debates", "Debate on the political cost of the scandal for the European Parliament"]
+  ],
+  "sections": {
+    "intro": "<p>On <strong>9 December 2022</strong> Belgian federal police searched 16 homes in and around Brussels and detained several people, including Greek European Parliament Vice-President <strong>Eva Kaili</strong>, her partner <strong>Francesco Giorgi</strong>, former Italian MEP <strong>Pier Antonio Panzeri</strong> and <strong>Luca Visentini</strong>, general secretary of the International Trade Union Confederation. The federal prosecutor's office listed the offences as criminal organisation, corruption and money laundering. According to media reports, a Gulf state — Qatar — and Morocco were suspected of sending money and gifts to officials with 'a significant political and/or strategic position' in the Parliament to influence its decisions; both countries deny it. About <strong>€600,000</strong> in cash was seized in the raids, and a later tally put the total for the whole case at around <strong>€1.5 million</strong>.</p><p><strong>Panzeri</strong> agreed a plea deal with the federal prosecutor as early as <strong>January 2023</strong>: he admitted 'criminal responsibility', accepted one year in prison, a fine and the confiscation of €1 million, and undertook to explain how the network worked and who he says he bribed. Belgian MEP <strong>Marc Tarabella</strong> and Italian MEP <strong>Andrea Cozzolino</strong> were arrested and charged in February 2023; both deny the allegations. Visentini was released without charge after two days but said he had received about €50,000 from Panzeri's NGO Fight Impunity for his campaign; he was dismissed as ITUC general secretary in March 2023. In early 2025 former Belgian MEP <strong>Marie Arena</strong> was charged with belonging to a criminal organisation, which she denies.</p><p>The case was bogged down for more than three years over the lawfulness of the procedure. Investigating judge <strong>Michel Claise</strong> withdrew in June 2023 amid conflict-of-interest questions, and in September 2023 the defence won a review of how evidence was gathered. On <strong>18 February 2026</strong> the Brussels indictment chamber, in a ruling of about a hundred pages, rejected all the defendants' objections: parliamentary immunity had not been breached, the State Security Service acted lawfully and media leaks were not grounds for inadmissibility. The investigation could therefore resume, but no trial date has been set: in June 2026 a European arrest warrant was issued for former European Commissioner <strong>Dimitris Avramopoulos</strong>, and the Greek parliament lifted his immunity on <strong>17 September 2026</strong>. In late November 2026 Kaili asked for the investigating judge in the case to be recused. In a separate file, Eva Kaili is being pursued by the European Public Prosecutor's Office over fake parliamentary assistant expenses (€120,000 to €150,000), and Parliament lifted her immunity on 6 February 2024.</p>",
+    "sources_intro": "<a href='https://www.lesoir.be/729940/article/2026-02-19/les-inculpes-dans-le-qatargate-ne-sont-pas-parvenus-faire-derailler-lenquete'>Le Soir — the indictment chamber's ruling (19 February 2026)</a> · <a href='https://www.lesoir.be/785348/article/2026-11-27/qatargate-eva-kaili-veut-faire-recuser-la-juge-dinstruction'>Le Soir — Kaili seeks to recuse the investigating judge (27 November 2026)</a> · <a href='https://www.reuters.com/world/greek-parliament-lifts-immunity-ex-commissioner-amid-qatargate-probe-2026-09-17'>Reuters — Greek parliament lifts Avramopoulos's immunity (17 September 2026)</a> · <a href='https://www.politico.eu/article/qatargate-probe-continue-judges-dismiss-claims-mishandle/'>POLITICO — probe can continue after judges dismiss defence claims (20 February 2026)</a> · <a href='https://www.ftm.eu/newsletters/newsletter-cc'>Follow the Money — Qatargate 1–0 Belgiangate (25 February 2026)</a> · <a href='https://www.lalibre.be/dernieres-depeches/2026/02/20/enquete-pour-corruption-au-parlement-europeen-qatargate-la-chambre-des-mises-en-accusation-valide-la-poursuite-de-la-procedure-Q6WMSG66YRH4VFPMHCAGNA2EDQ/'>La Libre — court validates continuation of proceedings (20 February 2026)</a> · <a href='https://crimecases.in/post/qatargate-bribery-scandal-at-the-european-parliament'>CrimeCases — the Qatargate case file</a> · <a href='https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament'>Wikipedia — Qatar corruption scandal at the European Parliament</a>",
+    "figures": [
+      ["Eva Kaili", "Greek Vice-President of the European Parliament until December 2022, charged with corruption, money laundering and belonging to a criminal organisation; she denies everything and did not stand for re-election in 2024; also targeted by a separate EPPO investigation into assistant expenses"],
+      ["Pier Antonio Panzeri", "former Italian MEP, chaired the Maghreb delegation; founder of the NGO Fight Impunity; signed a plea deal in January 2023 with one year in prison, a fine and the confiscation of €1 million"],
+      ["Francesco Giorgi", "former parliamentary assistant and Kaili's partner; one of four people charged in December 2022; admitted his role and recorded a conversation with a police inspector on the case"],
+      ["Marc Tarabella", "Belgian MEP arrested and charged in February 2023, denies the allegations; his lawyer had sought the recusal of investigating judge Michel Claise"],
+      ["Marie Arena", "former Belgian MEP, resigned as Parliament human rights chief in January 2023 after failing to declare free flights and accommodation from Qatar; charged in early 2025 with belonging to a criminal organisation, she denies it"],
+      ["Dimitris Avramopoulos", "former European Commissioner for Migration (2014-2019) and New Democracy MP; honorary board member of Fight Impunity in 2020-2021; European arrest warrant issued in June 2026 over public corruption, money laundering and participation in a criminal group; immunity lifted on 17 September 2026, he denies wrongdoing"]
+    ],
+    "timeline": [
+      ["9 December 2022", "Sixteen searches in and around Brussels; Eva Kaili is arrested in the act, her father Alexandros is detained with a suitcase of cash; about €600,000 seized", true],
+      ["January 2023", "Pier Antonio Panzeri signs a plea deal: one year in prison, a fine and confiscation of €1 million in return for explaining the network", true],
+      ["February 2023", "Marc Tarabella and Andrea Cozzolino are arrested and charged; Kaili's lawyers denounce her prison isolation", null],
+      ["June 2023", "Investigating judge Michel Claise withdraws from the case after conflict-of-interest allegations involving his son and Marie Arena's son", null],
+      ["September 2023", "The defence wins a review of the lawfulness of the investigation; the indictment chamber hearing is eventually held in December 2025 with more than 20 parties", null],
+      ["6 February 2024", "The European Parliament unanimously lifts Eva Kaili's immunity in the EPPO file on assistant expenses (€120,000 to €150,000), separate from Qatargate", null],
+      ["early 2025", "Former MEP Marie Arena is charged with belonging to a criminal organisation", null],
+      ["18 February 2026", "The indictment chamber rejects the defendants' procedural objections: immunity was not breached, the State Security Service acted lawfully, the investigation continues", true],
+      ["17 September 2026", "Greek parliament lifts Dimitris Avramopoulos's immunity by 264 votes to 266; he says he will appear voluntarily before the Belgian authorities", null],
+      ["27 November 2026", "Eva Kaili seeks the recusal of the case's investigating judge; the request is to be argued in early December before the Brussels appeal court", null]
+    ],
+    "financial": [
+      "<strong>about €600,000</strong> – cash seized in the raids of 9 December 2022; a later tally cited around €1.5 million across the whole case",
+      "<strong>€1 million</strong> – confiscation provided for in Pier Antonio Panzeri's plea deal, alongside one year in prison and a fine",
+      "<strong>€120,000 to €150,000</strong> – sums the European Public Prosecutor's Office suspects Eva Kaili of misusing through fake parliamentary assistant expenses between 2014 and 2020",
+      "<strong>€280,000</strong> – cash found at the home of Marie Arena's son in the July 2023 searches (Le Soir), with no link to a foreign state established; she has not been charged over it",
+      "<strong>about €50,000</strong> – sum Luca Visentini acknowledged receiving from the NGO Fight Impunity to fund his campaign for the ITUC leadership"
+    ],
+    "courts": [
+      ["January 2023", "Pier Antonio Panzeri's plea deal with the federal prosecutor: one year in prison, a fine and confiscation of €1 million in exchange for statements about the network", true],
+      ["18 February 2026", "Brussels indictment chamber: the procedure was lawful, the immunities of Eva Kaili, Marc Tarabella and Andrea Cozzolino were not breached, and the investigation may continue", true],
+      ["27 November 2026", "Eva Kaili files a request to recuse the investigating judge, to be argued in early December before the 17th chamber of the Brussels Court of Appeal", null]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 2022,
+  "rok_koniec": null,
+  "stav": "behí"
+}

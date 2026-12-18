@@ -233,8 +233,17 @@
   
   // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
-  function artMode(c) { return LANG === 'orig' ? ((c && c.country === 'CZ') ? 'cz' : 'sk') : LANG; }
-  function ta(k, c) { const m = artMode(c); return (UI[m] && UI[m][k]) || UI.sk[k]; }
+  const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl' };
+  const UI_EXTRA = {
+    fr: { intro: 'Introduction', figures: 'Personnages clés', timeline: 'Chronologie', financial: 'Aspects financiers', courts: 'Décisions de justice', videos: '🎬 Vidéos et reportages (YouTube)', videosAudio: '🎬 Enregistrements (YouTube)', videosIntro: 'Enregistrements vidéo, reportages et débats sur l’affaire :', videosAudioIntro: 'Enregistrements originaux de l’affaire disponibles sur YouTube :', sources: 'Sources :', sourcesTitle: '📚 Sources et vérification', sourcesNote: 'Le dossier est établi à partir des sources primaires citées ; les affirmations contestées sont attribuées. État des faits : décembre 2026.', period: 'Période', related: '📌 Autres affaires', subtitle: 'Vue complète de l’affaire — des origines aux décisions de justice actuelles.' },
+    de: { intro: 'Einführung', figures: 'Schlüsselfiguren', timeline: 'Zeitleiste', financial: 'Finanzielle Aspekte', courts: 'Gerichtsentscheidungen', videos: '🎬 Videos und Berichte (YouTube)', videosAudio: '🎬 Mitschnitte (YouTube)', videosIntro: 'Videoaufnahmen, Berichte und Diskussionen zum Fall:', videosAudioIntro: 'Originalaufnahmen des Falls auf YouTube:', sources: 'Quellen:', sourcesTitle: '📚 Quellen und Überprüfung', sourcesNote: 'Der Fall basiert auf den genannten Primärquellen; strittige Aussagen sind zugeschrieben. Stand: Dezember 2026.', period: 'Zeitraum', related: '📌 Weitere Fälle', subtitle: 'Kompletter Überblick — von den Anfängen bis zu den aktuellen Gerichtsentscheidungen.' },
+    it: { intro: 'Introduzione', figures: 'Protagonisti', timeline: 'Cronologia', financial: 'Aspetti finanziari', courts: 'Sentenze', videos: '🎬 Video e reportage (YouTube)', videosAudio: '🎬 Registrazioni (YouTube)', videosIntro: 'Video, reportage e discussioni sul caso:', videosAudioIntro: 'Registrazioni originali del caso disponibili su YouTube:', sources: 'Fonti:', sourcesTitle: '📚 Fonti e verifica', sourcesNote: 'Il caso è costruito sulle fonti primarie citate; le affermazioni controverse sono attribuite. Aggiornamento: dicembre 2026.', period: 'Periodo', related: '📌 Altri casi', subtitle: 'Panoramica completa del caso — dalle origini alle attuali sentenze.' },
+    es: { intro: 'Introducción', figures: 'Figuras clave', timeline: 'Cronología', financial: 'Aspectos financieros', courts: 'Sentencias', videos: '🎬 Vídeos y reportajes (YouTube)', videosAudio: '🎬 Grabaciones (YouTube)', videosIntro: 'Vídeos, reportajes y debates sobre el caso:', videosAudioIntro: 'Grabaciones originales del caso disponibles en YouTube:', sources: 'Fuentes:', sourcesTitle: '📚 Fuentes y verificación', sourcesNote: 'El caso se construye a partir de las fuentes primarias citadas; las afirmaciones controvertidas se atribuyen. Estado: diciembre de 2026.', period: 'Periodo', related: '📌 Otros casos', subtitle: 'Visión completa del caso — desde los orígenes hasta las sentencias actuales.' },
+    da: { intro: 'Introduction', figures: 'Nøglepersoner', timeline: 'Tidslinje', financial: 'Økonomiske aspekter', courts: 'Domme', videos: '🎬 Videoer og reportager (YouTube)', videosAudio: '🎬 Optagelser (YouTube)', videosIntro: 'Videooptagelser, reportager og debat om sagen:', videosAudioIntro: 'Originale optagelser fra sagen på YouTube:', sources: 'Kilder:', sourcesTitle: '📚 Kilder og verifikation', sourcesNote: 'Sagen er bygget på de nævnte primærkilder; omtvistede påstande er tillagt. Status: december 2026.', period: 'Periode', related: '📌 Andre sager', subtitle: 'Fuld oversigt over sagen — fra start til de nuværende domme.' },
+    pl: { intro: 'Wstęp', figures: 'Kluczowe postacie', timeline: 'Oś czasu', financial: 'Aspekty finansowe', courts: 'Wyroki sądów', videos: '🎬 Filmy i reportaże (YouTube)', videosAudio: '🎬 Nagrania (YouTube)', videosIntro: 'Nagrania wideo, reportaże i dyskusje o sprawie:', videosAudioIntro: 'Oryginalne nagrania sprawy na YouTube:', sources: 'Źródła:', sourcesTitle: '📚 Źródła i weryfikacja', sourcesNote: 'Sprawa oparta na cytowanych źródłach pierwotnych; kontrowersyjne tezy są przypisywane. Stan: grudzień 2026.', period: 'Okres', related: '📌 Inne sprawy', subtitle: 'Pełny przegląd sprawy — od początków do obecnych wyroków.' },
+  };
+  function artMode(c) { return LANG === 'orig' ? (COUNTRY_LANG[(c && c.country) || 'SK'] || 'sk') : LANG; }
+  function ta(k, c) { const m = artMode(c); return (UI[m] && UI[m][k]) || (UI_EXTRA[m] && UI_EXTRA[m][k]) || UI.sk[k]; }
   
   // Czech/English UI snippets for case-level display
   const LABELS = {
@@ -248,7 +257,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218r'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218t'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -257,7 +266,7 @@
       (j.en || []).forEach(c => { EN_BY_SLUG[c.slug] = c; });
       
       // Load Czech originals
-      CASES_CZ = [...(j.cz || []), ...(j.hu || [])];
+      CASES_CZ = [...(j.cz || []), ...(j.hu || []), ...(j.eu || [])];
       CZ_EN_BY_SLUG = {};
       SK_CZ_BY_SLUG = {};
       CZ_ORIGINALS_BY_SLUG = {};
@@ -268,11 +277,12 @@
       }
       (j.sk_cz || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
       (j.sk_hu || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
+      (j.sk_eu || []).forEach(c => { SK_CZ_BY_SLUG[c.slug] = c; });
 
       // Build CZ->EN map from EN dictionary (cases with country=CZ)
       if (j.en) {
         (j.en || []).forEach(c => {
-          if ((c.country === 'CZ' || c.country === 'HU') && c.slug) {
+          if (c.country && c.country !== 'SK' && c.slug) {
             CZ_EN_BY_SLUG[c.slug] = c;
           }
         });
@@ -430,7 +440,7 @@
     ALL_CASES.forEach(c => { const k = c.country || 'SK'; CC[k] = (CC[k] || 0) + 1; });
     const CC_TEXT = Object.entries(CC).map(([k, v]) => v + ' ' + k).join(' · ');
     
-    const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺' };
+    const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺', DK: '🇩🇰', MT: '🇲🇹', MD: '🇲🇩', LV: '🇱🇻' };
     const countryCodes = [...new Set(ALL_CASES.map(c => c.country || 'SK'))];
     const cchips = `<button class="kchip cchip${IDX.country ? '' : ' active'}" onclick="vlCountry('__all__')">${t('allCountries')}</button>` +
       countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" onclick="vlCountry('${code}')">${FLAGS[code] || '🏳️'} ${code}</button>`).join('');

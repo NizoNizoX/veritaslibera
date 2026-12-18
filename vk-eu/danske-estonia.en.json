@@ -1,0 +1,56 @@
+{
+  "slug": "danske-estonia",
+  "emoji": "🏦",
+  "title": "Danske Bank: 200 billion euros through Estonia",
+  "period": "2007–",
+  "desc": "From 2007 to 2015 around €200 billion from foreign customers flowed through Danske Bank's Estonian branch, customers the bank itself calls suspicious. The bank has paid DKK 15.3 billion in settlements, and in May 2026 the Eastern High Court sentenced two people to nine and six years for channelling DKK 29 billion through Danish limited partnerships.",
+  "kategoria": "Organizovaný zločin",
+  "kategoria_en": "Organised crime",
+  "country": "DK",
+  "videoUrls": [
+    ["mStOmwG-0fg", "Fortune Forensics", "Analysis of the money flows and of how much of it was actually laundered"],
+    ["HLV2LmXsD-4", "The Quiet Auditor", "Review of the warnings and investigations inside Danske Bank"]
+  ],
+  "sections": {
+    "intro": "<p>Through Danske Bank's branch in Estonia – the former Sampo Bank – payments from non-resident customers, foreign clients linked among others to Russia and the Baltics, flowed from <strong>2007 to 2015</strong> to the tune of about <strong>€200 billion</strong> (roughly DKK 1,500 billion). The bank's own investigation, carried out by the law firm Bruun & Hjejle and presented on <strong>19 September 2018</strong>, covered some 15,000 customers and 9.5 million transactions. Its conclusion was that many customers appeared suspicious, that the branch paid too little attention to anti-money-laundering rules and operated too independently in practice, and that the group reacted too late and too slowly. The same day CEO <strong>Thomas Borgen</strong> resigned and the bank donated DKK 1.5 billion. On 3 May 2018 the Danish FSA had issued a decision on the bank's management and governance in the case of the Estonian branch.</p><p>The warnings had come earlier: in December 2013 <strong>Howard Wilkinson</strong>, the Briton who headed Danske Markets' business in the Baltics, reported his concerns about the customer relationships to head office in Copenhagen. The bank only closed the branch after orders from the authorities: in February 2019 the Estonian FSA prohibited Danske Bank from operating as a bank in Estonia, and on 1 October 2019 the bank left the country. Danske Bank has paid a total of <strong>DKK 15.3 billion</strong> (about $2.06 billion) to US and Danish authorities. On <strong>13 December 2022</strong> the bank pleaded guilty in the US to conspiracy to commit bank fraud and accepted a forfeiture of $2.06 billion, while the SEC settled parallel charges for $413 million over misleading investors between 2009 and 2016. In France the bank reached a settlement with the national financial prosecutor's office (PNF) in September 2024 over tax-fraud money laundering in 2007-2014. The case against the bank's own management, however, ended without charges: in April 2021 the authorities dropped all charges against Thomas Borgen, former CFO Henrik Ramlau-Hansen and Lars Mørch.</p><p>The criminal trials mainly concern the Danish limited partnerships (kommanditselskaber) used to channel money through the branch's accounts. On <strong>27 May 2026</strong> the Eastern High Court found 53-year-old <strong>Irene Ellert</strong> guilty of laundering <strong>DKK 29 billion</strong> through 40 limited partnerships and sentenced her to nine years in prison – the maximum under the rules then in force – while 60-year-old <strong>Arunas Macenas</strong> received six years for his role as a straw-man director. The city court had reached the same sentence for the woman in February 2024, but on a lower amount (DKK 26 billion) and without finding direct intent; the man then received seven years. A woman who chose to admit her role as early as 2022 was sentenced to eight years in a confession case. In Estonia prosecutors charged six former employees of the branch's foreign banking unit in April 2023 with laundering at least $1.6 billion and €6 million; the trial began at Harju County Court on 13 November 2023 and no verdict had been reported by November 2026. Shareholders are still fighting: 645 shareholders have brought 354 cases claiming about DKK 13.2 billion, and on 13 November 2025 the Supreme Court remanded the question of management's knowledge to the high court.</p>",
+    "sources_intro": "<a href='https://anklagemyndigheden.dk/da/dom-i-danmarkshistoriens-stoerste-sag-om-oekonomisk-kriminalitet'>Danish Prosecution Service — judgment in Denmark's largest economic crime case (27 May 2026)</a> · <a href='https://danskebank.com/investigations'>Danske Bank — the investigations into the Estonian branch</a> · <a href='https://jyllands-posten.dk/erhverv/ECE19333495/kvinde-hvidvaskede-milliarder-gennem-danske-bank/'>Jyllands-Posten — woman laundered billions through Danske Bank (27 May 2026)</a> · <a href='https://www.dr.dk/nyheder/seneste/kvinde-doemt-i-hvidvakssag-milliarder-gennem-danske-bank'>DR — woman convicted of laundering billions through Danske Bank (27 May 2026)</a> · <a href='https://cphpost.dk/2026-05-28/news/round-up/black-billions-were-sent-through-danske-bank/'>The Copenhagen Post — black billions were sent through Danske Bank (28 May 2026)</a> · <a href='https://www.reuters.com/world/europe/estonia-charges-six-ex-danske-bank-branch-staff-money-laundering-case-2023-04-17/'>Reuters — Estonia charges six former branch staff (17 April 2023)</a> · <a href='https://news.err.ee/1608950635/six-charged-with-money-laundering-activity-at-former-danske-bank-estonia'>ERR News — six charged with money laundering (17 April 2023)</a> · <a href='https://www.reuters.com/business/finance/danske-bank-reaches-settlement-france-after-money-laundering-probe-2024-09-18/'>Reuters — Danske Bank settles with France (18 September 2024)</a> · <a href='https://www.domstol.dk/media/q0di14yk/27428-anonymiseret-kendelse.pdf'>Supreme Court — ruling on the shareholder cases (13 November 2025)</a> · <a href='https://www.icij.org/investigations/fincen-files/inside-scandal-rocked-danske-estonia-and-the-shell-company-factories-that-served-it/'>ICIJ — inside Danske Estonia and the shell-company factories</a> · <a href='https://en.wikipedia.org/wiki/Danske_Bank_money_laundering_scandal'>Wikipedia — Danske Bank money laundering scandal</a>",
+    "figures": [
+      ["Thomas Borgen", "CEO 2013-2018; resigned on 19 September 2018 after the investigation; all criminal charges against him were dropped in April 2021, and in November 2022 he was acquitted in a civil suit brought by shareholders"],
+      ["Howard Wilkinson", "British; headed Danske Markets' business in the Baltics; reported his concerns to head office in December 2013 and testified before the Danish parliament and the European Parliament's TAX3 committee in November 2018"],
+      ["Aivar Rehe", "head of the Estonian branch 2007-2015; charged in May 2019 with neglecting his duties; found dead on 25 September 2019 after being reported missing"],
+      ["Irene Ellert", "53; administered 40 limited partnerships and was sentenced to nine years in prison – the maximum – for laundering DKK 29 billion"],
+      ["Arunas Macenas", "60; straw-man director in 38 companies, received six years in the high court against seven in the city court"],
+      ["Henrik Ramlau-Hansen", "former CFO; charged in May 2019 with failing to prevent the suspicious transactions, charges dropped in April 2021"]
+    ],
+    "timeline": [
+      ["December 2013", "Howard Wilkinson reports his concerns about the branch's customers and money-laundering controls to head office in Copenhagen", null],
+      ["19 September 2018", "Bruun & Hjejle's investigation is published; CEO Thomas Borgen resigns and the bank donates DKK 1.5 billion", true],
+      ["28 November 2018", "SØIK brings a preliminary charge against Danske Bank for breaching the Danish Anti-Money Laundering Act in the Estonian branch case", null],
+      ["May 2019", "Danish authorities charge Aivar Rehe and Henrik Ramlau-Hansen; Aivar Rehe is found dead on 25 September 2019", null],
+      ["April 2021", "All charges against Thomas Borgen, Henrik Ramlau-Hansen and Lars Mørch are dropped", null],
+      ["13 December 2022", "Danske Bank pleads guilty in the US to conspiracy to commit bank fraud and accepts a $2.06 billion forfeiture; DKK 15.3 billion in total to US and Danish authorities", true],
+      ["17 April 2023", "Estonia's state prosecutor charges six former employees of the branch's foreign banking unit with laundering at least $1.6 billion and €6 million", null],
+      ["13 November 2023", "The trial of the six opens at Harju County Court in Tallinn", null],
+      ["18 September 2024", "Danske Bank settles with France's national financial prosecutor (PNF) for €6.03 million", null],
+      ["27 May 2026", "The Eastern High Court sentences Irene Ellert to nine years and Arunas Macenas to six years for laundering DKK 29 billion through 40 limited partnerships", true]
+    ],
+    "financial": [
+      "<strong>about €200 billion</strong> (DKK 1,500 billion) – total payments from non-resident customers through the Estonian branch, 2007-2015",
+      "<strong>DKK 15.3 billion</strong> (about $2.06 billion) – paid to US and Danish authorities; including a $2.06 billion forfeiture and a $413 million SEC settlement in December 2022",
+      "<strong>DKK 29 billion</strong> – the amount in the K/S case, in which 40 limited partnerships were used from 2008 to 2016; the city court based itself on DKK 26 billion in February 2024",
+      "<strong>€6.03 million</strong> – French settlement in September 2024 (CJIP) over tax-fraud money laundering in 2007-2014",
+      "<strong>354 cases and about DKK 13.2 billion</strong> – claims brought by 645 shareholders against Danske Bank"
+    ],
+    "courts": [
+      ["13 December 2022", "US criminal court: Danske Bank pleads guilty to conspiracy to commit bank fraud and accepts a criminal forfeiture of $2.06 billion", true],
+      ["February 2024", "Copenhagen City Court: Irene Ellert sentenced to nine years, Arunas Macenas to seven years, for laundering DKK 26 billion", null],
+      ["18 September 2024", "French judicial settlement (CJIP) with the PNF: €6.03 million fine for money laundering of the proceeds of tax fraud", null],
+      ["13 November 2025", "Supreme Court: the question of management's knowledge of conditions at the Estonian branch is remanded to the high court", null],
+      ["27 May 2026", "Eastern High Court: Irene Ellert sentenced to nine years – the maximum – and Arunas Macenas to six years for laundering DKK 29 billion", true]
+    ]
+  },
+  "themes": ["bezpecnost"],
+  "rok_zaciatok": 2007,
+  "rok_koniec": null,
+  "stav": "behí"
+}

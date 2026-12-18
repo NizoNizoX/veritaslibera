@@ -1,0 +1,57 @@
+{
+  "slug": "capi-hnizdo",
+  "emoji": "🐦",
+  "title": "Čapí hnízdo: Nagyová convicted, Babiš shielded",
+  "period": "2015–",
+  "desc": "A CZK 50 million EU subsidy for small and medium-sized firms to build the Čapí hnízdo farm complex. After two acquittals, the Prague Municipal Court convicted Jana Nagyová in May 2026 and the Prague High Court upheld the sentence in August 2026. Andrej Babiš is shielded by parliamentary immunity and his prosecution is suspended.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    ["tVpOdjNstZk", "iFilm Fun", "Report on the Čapí hnízdo case and the subsidy for the congress complex."]
+  ],
+  "country": "CZ",
+  "sections": {
+    "intro": "<p>Farma Čapí hnízdo received a <strong>CZK 50 million subsidy</strong> in 2008 to build a congress complex near Benešov, a grant reserved for small and medium-sized enterprises. According to the indictment, Andrej Babiš arranged at the turn of 2007 and 2008 for the company to be deliberately moved out of the Agrofert group and sold to his children and his partner, and Jana Nagyová then filed the subsidy application. Paying out the grant allegedly caused the Regional Council of the Central Bohemia Region damage of <strong>CZK 49.9 million</strong>. Farma Čapí hnízdo was a joint-stock company so that anonymous shares could hide its owner; when anonymous shares were abolished in 2014 the firm returned to Agrofert, and the successor company returned the disputed subsidy in 2018.</p><p>Police had been dealing with the case since 2015. In August 2017 the Chamber of Deputies received the first request to lift the immunity of Babiš and the then ANO MP Jaroslav Faltýnek, voted for it on <strong>6 September 2017</strong>, and in early October 2017 the accused took over the decisions opening criminal proceedings; 11 people were originally charged. In May 2018 prosecutor Jaroslav Šaroch dropped the prosecution of Faltýnek and three others, and in 2019 he stopped the prosecution of all remaining defendants including Babiš; the then supreme prosecutor Pavel Zeman partially annulled that decision in early December 2019 and resumed the case. In March 2022 the Chamber of Deputies released Babiš again and Šaroch filed the indictment with the Prague Municipal Court. Judge <strong>Jan Šott</strong> acquitted both defendants on <strong>9 January 2023</strong>; the Prague High Court quashed the verdict in the autumn of 2023, the municipal court acquitted them for a second time on <strong>14 February 2024</strong>, and the appeal court rejected that too.</p><p>On <strong>23 June 2025</strong> the Prague High Court quashed the second acquittal and bound Judge Šott to find the defendants guilty: according to the senate of <strong>Eva Brázdilová</strong> they knew the company did not meet the small-enterprise criteria, and she said the evidence was extensive enough to form a 'complete chain of circumstantial evidence'. The European Parliament waived Nagyová's immunity on <strong>1 April 2025</strong>, whereas Babiš, elected to the Chamber of Deputies in the autumn of 2025, was not released by the MPs and his prosecution is suspended because of parliamentary immunity. Šott then convicted Nagyová on <strong>4 May 2026</strong>: a <strong>three-year suspended sentence</strong> with a five-year probation period and a <strong>CZK 500,000</strong> fine, although he said he would not have convicted her without the appeal court's binding instruction. The High Court dismissed her appeal on <strong>31 August 2026</strong>, making the sentence final, and called the fine symbolic; on <strong>8 December 2026</strong> Nagyová filed a dovolání (extraordinary appeal) to the Supreme Court.</p>",
+    "sources_intro": "<a href='https://msp.gov.cz/documents/d/vrchni-soud-v-praze/tiskova-zprava-3-to-34-2024' target='_blank' rel='noopener'>Prague High Court — information on the ruling of 23 June 2025 (file 3 To 34/2024)</a> · <a href='https://ct24.ceskatelevize.cz/clanek/domaci/pokracuje-jednani-v-kauze-capi-hnizdo-zaznit-by-mely-zaverecne-reci-362173' target='_blank' rel='noopener'>ČT24 — High Court quashes the acquittal (23 June 2025)</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-online-zacina-soud-kde-bude-chybet-babis-305254' target='_blank' rel='noopener'>Seznam Zprávy — live: the court hands down a sentence (4 May 2026)</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-online-vrchni-soud-opet-resi-capi-hnizdo-ceka-se-ze-potvrdi-verdikt-314091' target='_blank' rel='noopener'>Seznam Zprávy — live: Nagyová is guilty, sentence final (31 August 2026)</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-rozsudek-o-capim-hnizde-trest-za-podvod-je-symbolicky-pise-vrchni-soud-316664' target='_blank' rel='noopener'>Seznam Zprávy — judges' reasoning: the sentence is symbolic (2 October 2026)</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nagyova-podala-dovolani-proti-odsuzujicimu-rozsudku-v-kauze-capi-hnizdo-322420' target='_blank' rel='noopener'>Seznam Zprávy — Nagyová files a dovolání with the Supreme Court (8 December 2026)</a> · <a href='https://eur-lex.europa.eu/eli/C/2025/4371/oj/eng' target='_blank' rel='noopener'>European Parliament — decision to waive Nagyová's immunity (1 April 2025)</a> · <a href='https://psp.cz/eknih/2025ps/stenprot/011schuz/s011047.htm' target='_blank' rel='noopener'>Chamber of Deputies — plenary transcript on the resumption of proceedings and the immunity request (November 2025)</a>",
+    "figures": [
+      ["Andrej Babiš", "ANO leader and former prime minister; charged with aiding a subsidy fraud, prosecution suspended because of parliamentary immunity"],
+      ["Jana Nagyová", "former Agrofert manager, now an ANO MEP; finally convicted of subsidy fraud and damage to the EU's financial interests"],
+      ["Jan Šott", "judge of the Prague Municipal Court; acquitted both defendants twice, then convicted Nagyová while stating he would not have done so himself"],
+      ["Eva Brázdilová", "presiding judge of the appeal senate of the Prague High Court; bound the municipal court to find guilt and wrote the reasoning on the symbolic fine"],
+      ["Mojmír Frček", "state prosecutor who sought the annulment of the acquittal on appeal"],
+      ["Jaroslav Šaroch", "state prosecutor who filed the indictment in 2022 and had earlier stopped the prosecution in 2019"]
+    ],
+    "timeline": [
+      ["2007–2008", "According to the indictment Babiš arranged for Farma Čapí hnízdo to be moved out of Agrofert so that it ostensibly met the criteria for a subsidy for small and medium-sized enterprises", null],
+      ["2014", "Anonymous shares are abolished and Farma Čapí hnízdo returns to the Agrofert group", null],
+      ["6 September 2017", "The Chamber of Deputies votes to lift the immunity of Babiš and Faltýnek; in early October 2017 the accused take over the charging decisions, 11 people charged in total", true],
+      ["March 2022", "The Chamber of Deputies releases Babiš again and the prosecutor files the indictment with the Prague Municipal Court", null],
+      ["9 January 2023", "The Prague Municipal Court acquits Babiš and Nagyová for the first time", null],
+      ["1 April 2025", "The European Parliament waives Nagyová's immunity so that the High Court can continue hearing the appeal", null],
+      ["23 June 2025", "The Prague High Court quashes the acquittal of 14 February 2024 and binds the municipal court to find the defendants guilty", true],
+      ["4 May 2026", "The municipal court sentences Nagyová to a three-year suspended sentence with five years' probation and a CZK 500,000 fine; Babiš is protected by parliamentary immunity", true],
+      ["31 August 2026", "The High Court dismisses Nagyová's appeal; the sentence becomes final", null],
+      ["8 December 2026", "Nagyová files a dovolání with the Supreme Court", null]
+    ],
+    "financial": [
+      "<strong>almost CZK 50 million</strong> (49.997m) – the subsidy obtained without entitlement; the High Court said the defendants caused damage of that size, the money was later returned and the successor company repaid the subsidy in 2018",
+      "<strong>CZK 272 million</strong> – income of Farma Čapí hnízdo from advertising paid for by Agrofert group companies, according to the High Court's reasoning",
+      "<strong>CZK 500,000</strong> – the fine imposed on Nagyová; Brázdilová wrote that it is rather symbolic, as an MEP's monthly income exceeds CZK 250,000",
+      "<strong>3 years suspended, 5 years' probation</strong> – the sentence imposed by the municipal court and upheld by the High Court on 31 August 2026"
+    ],
+    "courts": [
+      ["9 January 2023", "The Prague Municipal Court acquits Babiš and Nagyová", null],
+      ["23 June 2025", "The Prague High Court (file 3 To 34/2024) quashes the acquittal of 14 February 2024 and returns the case; the municipal court is bound by the findings on guilt and by the legal assessment", true],
+      ["4 May 2026", "The Prague Municipal Court convicts Nagyová of subsidy fraud and damage to the EU's financial interests, sentencing her to three years suspended with five years' probation and a CZK 500,000 fine", true],
+      ["31 August 2026", "The Prague High Court dismisses Nagyová's appeal; the sentence is final. It could not impose a harsher penalty because the prosecutor had not appealed the first-instance sentence", null],
+      ["8 December 2026", "Nagyová files a dovolání with the Supreme Court", null]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "fondy_EÚ"
+  ],
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "stav": "behí"
+}

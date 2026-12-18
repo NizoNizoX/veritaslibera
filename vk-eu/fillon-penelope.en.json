@@ -1,0 +1,135 @@
+{
+  "slug": "fillon-penelope",
+  "emoji": "🗂️",
+  "title": "Penelopegate: Fillon's final conviction",
+  "period": "2012–2026",
+  "desc": "Fictitious parliamentary jobs attributed to François Fillon's wife during the 2017 presidential campaign: after three trials, the former prime minister was finally sentenced to four years in prison suspended, a 375,000 euro fine and five years of ineligibility.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    [
+      "OoMWu-3lHqc",
+      "FRANCE 24 English",
+      "Penelopegate explainer"
+    ]
+  ],
+  "country": "FR",
+  "sections": {
+    "intro": "<p>On <strong>25 January 2017</strong>, in the middle of the presidential campaign — in which <strong>François Fillon</strong>, winner of the centre-right primary, was the favourite — <em>Le Canard enchaîné</em> reported that his wife <strong>Penelope Fillon</strong> had been paid about <strong>500,000 euros gross</strong> as a parliamentary assistant to her husband and to his substitute <strong>Marc Joulaud</strong>, and <strong>100,000 euros gross</strong> as literary adviser to the <em>Revue des Deux Mondes</em> between May 2012 and December 2013. On 1 February 2017 the weekly raised the total of her parliamentary assistant salaries to more than <strong>831,000 euros gross</strong> (1988-1990, 1998-2007, 2012-2013) and revealed <strong>84,000 euros gross</strong> paid to two of the couple's children, Charles and Marie, as parliamentary assistants to Senator Fillon between 2005 and 2007.</p><p>The <strong>national financial prosecutor's office</strong> opened a preliminary investigation the day the story broke and a judicial investigation on 24 February 2017; François Fillon was placed under investigation on <strong>14 March 2017</strong> for misappropriation of public funds and for complicity in and receiving the proceeds of misappropriation and misuse of corporate assets. He refused to stand down and was eliminated in the first round on 23 April 2017. The affair fed into the <em>laws for trust in political life</em> of August 2017, which ban MPs from employing their spouse or children.</p><p>On <strong>29 June 2020</strong> the Paris criminal court sentenced François Fillon to five years in prison, two of them active, ten years of ineligibility and a 375,000 euro fine, Penelope Fillon to three years suspended and Marc Joulaud to three years suspended; on <strong>9 May 2022</strong> the Paris appeal court reduced the former prime minister's sentence to four years, one of them active, and gave his wife two years suspended. Penelope Fillon was therefore not acquitted: she was found guilty of complicity in and receiving the proceeds of misappropriation of public funds, and the couple was also convicted of complicity in receiving the proceeds of misuse of corporate assets over the job at the <em>Revue des Deux Mondes</em>. On <strong>24 April 2024</strong> the Court of Cassation made the guilt final and upheld the sentences of Penelope Fillon and Marc Joulaud, but quashed François Fillon's sentence and the damages, opening a third trial: on <strong>17 June 2025</strong> the Paris appeal court sentenced him to four years suspended, a 375,000 euro fine and five years of ineligibility. He then withdrew his last appeal, a decision recorded by the Court of Cassation on 9 January 2026 and reported on 16 February 2026, making his sentence final.</p>",
+    "sources_intro": "<a href='https://www.lefigaro.fr/actualite-france/emplois-fictifs-francois-fillon-se-desiste-de-son-pourvoi-en-cassation-sa-peine-devient-definitive-20260217' target='_blank' rel='noopener'>Le Figaro — Fillon drops his appeal, sentence final (Feb 2026)</a> · <a href='https://www.lemonde.fr/affaire-penelope-fillon/' target='_blank' rel='noopener'>Le Monde — dossier on the Fillon affair</a> · <a href='https://www.tf1info.fr/justice-faits-divers/emplois-fictifs-francois-fillon-condamne-a-4-ans-de-prison-avec-sursis-et-5-ans-d-ineligibilite-2377529.html' target='_blank' rel='noopener'>TF1 Info — June 2025 sentencing</a> · <a href='https://www.ouest-france.fr/politique/francois-fillon/emplois-fictifs-francois-fillon-se-desiste-de-son-pourvoi-sa-peine-devient-definitive-30efe510-0b5f-11f1-8d8f-93b36c1239ba' target='_blank' rel='noopener'>Ouest-France — appeal withdrawn (Feb 2026)</a> · <a href='https://www.france24.com/fr/info-en-continu/20250617-penelopegate-fran%C3%A7ois-fillon-fix%C3%A9-sur-sa-peine' target='_blank' rel='noopener'>France 24 — Fillon's sentence set (June 2025)</a> · <a href='https://fr.wikipedia.org/wiki/Affaire_Fillon' target='_blank' rel='noopener'>Wikipedia — Affaire Fillon</a>",
+    "figures": [
+      [
+        "François Fillon",
+        "former prime minister (2007-2012), 2017 presidential candidate, finally convicted"
+      ],
+      [
+        "Penelope Fillon",
+        "François Fillon's wife, sentenced to two years in prison suspended and a 375,000 euro fine"
+      ],
+      [
+        "Marc Joulaud",
+        "Fillon's substitute as MP, sentenced to three years in prison suspended"
+      ],
+      [
+        "Marc Ladreit de Lacharrière",
+        "owner of the Revue des Deux Mondes, sentenced in 2018 to eight months suspended and a 375,000 euro fine for misuse of corporate assets"
+      ],
+      [
+        "Parquet national financier",
+        "the prosecutor's office that opened the investigation behind the case"
+      ]
+    ],
+    "timeline": [
+      [
+        "25 January 2017",
+        "Le Canard enchaîné reveals Penelope Fillon's pay as a parliamentary assistant and literary adviser",
+        true
+      ],
+      [
+        "24 February 2017",
+        "The national financial prosecutor's office opens a judicial investigation",
+        null
+      ],
+      [
+        "14 March 2017",
+        "François Fillon is placed under investigation for misappropriation of public funds",
+        null
+      ],
+      [
+        "23 April 2017",
+        "Eliminated in the first round of the presidential election",
+        null
+      ],
+      [
+        "29 June 2020",
+        "The criminal court sentences François Fillon to five years, two of them active, and ten years of ineligibility",
+        true
+      ],
+      [
+        "9 May 2022",
+        "The appeal court sentences François Fillon to four years, one active, and Penelope Fillon to two years suspended",
+        null
+      ],
+      [
+        "24 April 2024",
+        "The Court of Cassation makes the guilt final and orders a new trial on François Fillon's sentence",
+        null
+      ],
+      [
+        "17 June 2025",
+        "Third trial: four years suspended, a 375,000 euro fine and five years of ineligibility",
+        true
+      ],
+      [
+        "23 October 2025",
+        "The ECtHR declares François Fillon's application inadmissible as manifestly ill-founded",
+        null
+      ],
+      [
+        "16 February 2026",
+        "The withdrawal of his appeal, recorded by the Court of Cassation on 9 January, is reported: the sentence becomes final",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>500,000 euros gross</strong> – the first estimate published by Le Canard enchaîné in January 2017",
+      "<strong>831,000 euros gross</strong> – total of her parliamentary assistant salaries after the 1 February 2017 revision",
+      "<strong>100,000 euros gross</strong> – paid by the Revue des Deux Mondes between May 2012 and December 2013",
+      "<strong>84,000 euros gross</strong> – paid to two of the couple's children in 2005-2007 as assistants to Senator Fillon",
+      "<strong>375,000 euro fine</strong> – fine imposed on each of the two Fillons"
+    ],
+    "courts": [
+      [
+        "29 June 2020",
+        "Paris criminal court: five years, two active, for François Fillon; three years suspended for Penelope Fillon",
+        null
+      ],
+      [
+        "9 May 2022",
+        "Paris appeal court: four years, one active, and ten years of ineligibility for François Fillon; two years suspended for his wife",
+        null
+      ],
+      [
+        "24 April 2024",
+        "Court of Cassation: guilt and the sentences of the other two convicted confirmed as final; François Fillon's sentence quashed and remitted",
+        true
+      ],
+      [
+        "17 June 2025",
+        "Paris appeal court (on remand): four years suspended, a 375,000 euro fine and five years of ineligibility",
+        null
+      ],
+      [
+        "16 February 2026",
+        "Withdrawal of the appeal recorded by the Court of Cassation on 9 January 2026: the 2025 sentence becomes final",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2012,
+  "rok_koniec": 2026,
+  "stav": "uzavreté (právoplatné)"
+}

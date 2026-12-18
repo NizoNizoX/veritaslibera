@@ -1,0 +1,119 @@
+{
+  "slug": "benalla",
+  "emoji": "🪖",
+  "title": "Benalla: the Élysée bodyguard convicted",
+  "period": "2018–2024",
+  "desc": "An Élysée fixer filmed beating protesters on 1 May 2018, Alexandre Benalla was finally convicted in 2024: three years in prison, one of them active, notably for violence and fraudulent use of diplomatic passports.",
+  "kategoria": "Politika",
+  "kategoria_en": "Politics",
+  "videoUrls": [],
+  "country": "FR",
+  "sections": {
+    "intro": "<p>On <strong>1 May 2018</strong>, on the Place de la Contrescarpe in Paris, <strong>Alexandre Benalla</strong>, the Élysée staffer responsible for coordinating the president's movements, was filmed wearing a police helmet and badge while hitting people in the demonstration, alongside <strong>Vincent Crase</strong>, a gendarmerie reservist employed by La République en marche. The Élysée was told on 2 May and gave him a fifteen-day suspension; the footage, circulating on social media, only became public on <strong>18 July 2018</strong>, when <em>Le Monde</em> identified him. A judicial investigation was opened and Benalla was placed under investigation on 22 July 2018.</p><p>The case gained a second strand when <em>Mediapart</em> revealed in December 2018 a security contract between Vincent Crase's company <strong>Mars</strong> and the Russian oligarch <strong>Iskandar Makhmudov</strong>, in which investigators see Benalla as the de facto manager; the contract sits at the heart of the corruption investigation opened by the national financial prosecutor's office on 8 February 2019. Alongside this come the diplomatic passports he kept after leaving the Élysée and used for missions abroad, including a trip to Chad, and the charges that he forged a document to obtain a service passport and illegally carried a weapon in 2017.</p><p>Tried from 13 September to 1 October 2021 over the 1 May violence, the passports and police surveillance footage, he was sentenced on <strong>5 November 2021</strong> to <strong>three years in prison, one of them active</strong>, to be served under electronic tagging, for group violence, usurping police functions, fraudulent use of diplomatic passports, forgery and illegal possession of a weapon; Vincent Crase received two years suspended, a 500 euro fine and a ten-year weapons ban. The Paris appeal court upheld the sentence on <strong>29 September 2023</strong>, and the Court of Cassation rejected Benalla's appeal on <strong>26 June 2024</strong>, making the conviction final. He will not go to prison, the active part having been made adjustable; according to franceinfo, three investigations were still targeting him at that point, including the one on the Russian contracts.</p>",
+    "sources_intro": "<a href='https://www.franceinfo.fr/politique/emmanuel-macron/agression-d-un-manifestant-par-un-collaborateur-de-l-elysee/alexandre-benalla-definitivement-condamne-pour-les-violences-du-1er-mai-2018-envers-des-manifestants_6627423.html' target='_blank' rel='noopener'>franceinfo — conviction made final (June 2024)</a> · <a href='https://www.lefigaro.fr/politique/affaire-benalla-l-ancien-garde-du-corps-definitivement-condamne-a-un-an-de-prison-ferme-20240626' target='_blank' rel='noopener'>Le Figaro — appeal rejected, one year active definitive</a> · <a href='https://www.lemonde.fr/les-decodeurs/article/2019/02/11/la-chronologie-complete-pour-comprendre-les-affaires-benalla_5422076_4355770.html' target='_blank' rel='noopener'>Le Monde — full chronology of the Benalla affairs</a> · <a href='https://www.lemonde.fr/affaire-benalla/' target='_blank' rel='noopener'>Le Monde — Benalla affair dossier</a> · <a href='https://www.liberation.fr/societe/police-justice/contrat-avec-un-oligarque-russe-alexandre-benalla-place-en-garde-a-vue-20211214_W5ELAV2LOJEC3MJ326CYHQYSOM/' target='_blank' rel='noopener'>Libération — police custody over the Russian contract (Dec 2021)</a> · <a href='https://fr.wikipedia.org/wiki/Affaires_Benalla' target='_blank' rel='noopener'>Wikipedia — Affaires Benalla</a>",
+    "figures": [
+      [
+        "Alexandre Benalla",
+        "former Élysée staffer, finally sentenced to three years in prison, one of them active"
+      ],
+      [
+        "Vincent Crase",
+        "former gendarmerie reservist, sentenced to two years suspended, owner of Mars"
+      ],
+      [
+        "Iskandar Makhmudov",
+        "Russian oligarch who signed the 980,000 euro security contract with Mars"
+      ],
+      [
+        "Laurent Simonin",
+        "senior police controller at the Paris police headquarters, given three months suspended"
+      ],
+      [
+        "Isabelle Prévost-Desprez",
+        "presiding judge who delivered the first-instance verdict"
+      ]
+    ],
+    "timeline": [
+      [
+        "1 May 2018",
+        "Benalla and Crase are filmed beating demonstrators on the Place de la Contrescarpe",
+        true
+      ],
+      [
+        "2 May 2018",
+        "The Élysée, informed, suspends Benalla for fifteen days",
+        null
+      ],
+      [
+        "18 July 2018",
+        "Le Monde identifies the Élysée staffer; the prosecutor opens a preliminary investigation the next day",
+        true
+      ],
+      [
+        "22 July 2018",
+        "Benalla is placed under investigation and under judicial supervision",
+        null
+      ],
+      [
+        "December 2018",
+        "Mediapart reveals the diplomatic passports he kept and the 980,000 euro contract with Makhmudov",
+        null
+      ],
+      [
+        "8 February 2019",
+        "The national financial prosecutor's office opens a corruption investigation into the Russian contract",
+        null
+      ],
+      [
+        "13 September 2021",
+        "Trial opens before the Paris criminal court",
+        null
+      ],
+      [
+        "5 November 2021",
+        "Sentenced to three years in prison, one of them active and served under electronic tagging",
+        true
+      ],
+      [
+        "29 September 2023",
+        "The Paris appeal court upholds the conviction",
+        null
+      ],
+      [
+        "26 June 2024",
+        "The Court of Cassation rejects the appeal: the conviction becomes final",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>980,000 euros</strong> – value of the contract signed on 6 June 2018 between Vincent Crase's Mars and Iskandar Makhmudov",
+      "<strong>2.2 million euros</strong> – total of the two security contracts with two Russian oligarchs, according to Mediapart",
+      "<strong>294,000 euros</strong> – first instalment paid on the Makhmudov contract, of which 172,200 euros went to the company Velours",
+      "<strong>12,474 euros</strong> – paid to Benalla by France Close Protection for a mission meant to stay confidential, per Le Monde's chronology",
+      "<strong>500 euro fine</strong> – penalty given to Vincent Crase, along with two years suspended and a ten-year weapons ban"
+    ],
+    "courts": [
+      [
+        "5 November 2021",
+        "Paris criminal court: three years in prison, one active, for group violence, usurping police functions and fraudulent use of diplomatic passports",
+        null
+      ],
+      [
+        "29 September 2023",
+        "Paris appeal court: sentence upheld, active part adjustable under electronic tagging",
+        null
+      ],
+      [
+        "26 June 2024",
+        "Court of Cassation: appeal rejected, conviction final",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2018,
+  "rok_koniec": 2024,
+  "stav": "uzavreté (právoplatné)"
+}

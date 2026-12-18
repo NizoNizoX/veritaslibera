@@ -1,0 +1,55 @@
+{
+  "slug": "cum-ex",
+  "emoji": "🧾",
+  "title": "Cum-Ex: the multibillion tax heist on dividends",
+  "period": "2001–",
+  "desc": "Banks, traders and advisers claimed refunds of capital gains tax around dividend dates that nobody had ever paid. The damage in Germany is estimated in the tens of billions of euros, Cologne prosecutors are investigating more than 1,700 suspects – and further verdicts became final in 2026.",
+  "kategoria": "Organizovaný zločin",
+  "kategoria_en": "Organised crime",
+  "country": "DE",
+  "videoUrls": [
+    ["Q2uRB73_ESc", "CORRECTIV", "Cum-Ex explained: how bankers emptied the state coffers with swapped shares"],
+    ["lrhUwG2zZFQ", "Crime Vault", "Documentary on the rise, exposure and prosecution of the Cum-Ex scheme"]
+  ],
+  "sections": {
+    "intro": "<p>In <strong>Cum-Ex</strong> trades, shares with (cum) and without (ex) dividend entitlement were shifted back and forth between banks, traders and investors around the dividend record date. In the end tax offices refunded withholding tax on dividends that had never been paid – sometimes several times over. Cologne public prosecutors, who led the investigations, last put the figure at more than <strong>1,700 suspects</strong>, over 30 prosecutors and around 120 investigations, of which only about 20 had been concluded. Only a change in the law taking effect on <strong>1 January 2012</strong> stopped the model. According to calculations by the Mannheim tax economist Christoph Spengel, such trades took place between 2000 and 2020 in Germany, the United States and at least ten other European countries; the loss in Germany for Cum-Ex and the related Cum-Cum is estimated at up to <strong>€36 billion</strong>, and worldwide at up to €150 billion. On <strong>28 July 2021</strong> the Federal Court of Justice ruled conclusively: Cum-Ex is criminal tax evasion.</p><p>The face of the scandal is <strong>Hanno Berger</strong>, a tax lawyer seen as the scheme's originator, who stayed in Switzerland for ten years. Bonn Regional Court sentenced him in December 2022 to eight years in prison and confiscation of €13.6 million; Wiesbaden Regional Court sentenced him in May 2023 to eight years and three months; the BGH upheld both verdicts. At the banks it took longer: <strong>M.M. Warburg</strong> already had €176 million confiscated in the first Cum-Ex verdict, while its long-serving head <strong>Christian Olearius</strong> was never convicted – Bonn Regional Court dropped his trial in June 2024 after 29 days of hearings because he was permanently unfit to stand trial. The BGH upheld that closure on 18 March 2026 but ordered another chamber to examine whether Olearius's personal proceeds – prosecutors cite €43.5 million – should be confiscated; according to the BGH the bank had obtained unjustified tax advantages of more than €161 million.</p><p>The cases continued through 2026. The crown witness <strong>Kai-Uwe Steck</strong>, a former partner of Berger, walked away with a suspended sentence: on 8 June 2026 the BGH rejected prosecutors' appeal against the Bonn judgment of one year and ten months, which is now final. Also final is the conviction of a fund manager who worked for US pension funds and other foreign funds (the 'Sheridan funds'), sentenced to three years and nine months. In July 2026 Bonn Regional Court concluded the first criminal trial of a former head of a Macquarie Bank branch: one year and eight months suspended and confiscation of €150,000, because the planned refunds of €319 million were never paid out and the court therefore treated it as an attempt. Macquarie had paid €100 million to prosecutors in 2016; according to Reuters around 100 former and current staff are still under investigation. In the tax administration, 353 suspected Cum-Ex cases worth €3.7 billion were still being processed as of 31 December 2024, while 188 cases involving €3.1 billion had been concluded with final effect.</p>",
+    "sources_intro": "<a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026049.html'>BGH — confiscation of €40m from Olearius must be examined again (18 March 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/202146.html'>BGH — first Cum-Ex landmark ruling becomes final (28 July 2021)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026126.html'>BGH — suspended sentence for Cum-Ex crown witness becomes final (13 July 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html'>BGH — conviction in the 'Sheridan funds' complex becomes final (18 August 2026)</a> · <a href='https://www.lto.de/recht/kanzleien-unternehmen/k/entscheidung-revision-cum-ex-kronzeuge-kai-uwe-steck-urteil-lg-bonn-62kls124-beschluss-bgh-1str3526'>LTO — crown witness Steck does not go to prison (8 July 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/olearius-cum-ex-vermoegen-bgh-100.html'>tagesschau — BGH ruling: Olearius's Cum-Ex gains can be confiscated (18 March 2026)</a> · <a href='https://correctiv.org/aktuelles/cumex-files/2021/07/28/bundesgerichtshof-cum-ex-steuerhinterziehung/'>CORRECTIV — CumEx Files: BGH rules that Cum-Ex is a crime (28 July 2021)</a> · <a href='https://www.zeit.de/wirtschaft/2024-11/hanno-berger-rechtskraeftig-verurteilt'>ZEIT — Hanno Berger's second verdict becomes final (November 2024)</a> · <a href='https://noah-news.com/german-court-condemns-former-macquarie-bank-manager-in-cum-ex-tax-scandal/'>Noah News — verdict against former Macquarie manager (16 July 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/cum-ex-faq-100.html'>tagesschau — Cum-Ex: where does the reckoning stand?</a> · <a href='https://dserver.bundestag.de/btd/21/027/2102720.pdf'>German Bundestag — motion on Cum-Ex and Cum-Cum, paper 21/2720</a>",
+    "figures": [
+      ["Hanno Berger", "tax lawyer and originator of the Cum-Ex trades; sentenced by Bonn Regional Court in 2022 to eight years and confiscation of €13.6 million and by Wiesbaden Regional Court in 2023 to eight years and three months; both verdicts are final"],
+      ["Christian Olearius", "long-serving head of Hamburg's Warburg Bank; his Bonn trial was dropped in June 2024 because he was permanently unfit to stand trial, and in 2026 the BGH left open whether his proceeds would be confiscated"],
+      ["Kai-Uwe Steck", "lawyer and former partner of Berger, crown witness for Cologne prosecutors; sentenced in 2025 to one year and ten months suspended, confirmed by the BGH in 2026"],
+      ["Anne Brorhilker", "senior Cologne prosecutor and head of the Cum-Ex investigations; resigned in April 2024 after twelve years and joined the citizens' movement Finanzwende; Tim Engel succeeded her as chief investigator"],
+      ["Christoph Spengel", "tax academic at the University of Mannheim; his estimates put the Cum-Cum loss at €28.5 billion and the loss from both schemes in Germany at up to €36 billion"]
+    ],
+    "timeline": [
+      ["January 2012", "A change in the law taking effect on 1 January 2012 closes the loophole; Cum-Ex trades are supposed to be effectively stopped", null],
+      ["October 2018", "CORRECTIV and 18 international media publish the CumEx Files: at least €55 billion of damage across Europe", null],
+      ["18 March 2020", "Bonn Regional Court hands two British traders suspended sentences and orders confiscation of €176 million from M.M. Warburg", true],
+      ["28 July 2021", "The BGH upholds the first Cum-Ex verdict as final: Cum-Ex is criminal tax evasion (1 StR 519/20)", true],
+      ["13 December 2022", "Bonn Regional Court sentences Hanno Berger to eight years in prison and confiscation of €13.6 million", true],
+      ["24 June 2024", "Bonn Regional Court drops the trial of Christian Olearius after 29 days of hearings because he is permanently unfit to stand trial", null],
+      ["3 June 2025", "Bonn Regional Court sentences crown witness Kai-Uwe Steck to one year and ten months suspended", null],
+      ["3 November 2025", "Bonn Regional Court sentences a fund manager in the 'Sheridan funds' complex to three years and nine months in prison", null],
+      ["18 March 2026", "The BGH upholds the closure of the Olearius trial but overturns the judgment where confiscation was not examined; another chamber must decide", null],
+      ["July 2026", "Bonn Regional Court sentences a former head of a Macquarie branch to one year and eight months suspended; days earlier the verdict against Steck becomes final", null]
+    ],
+    "financial": [
+      "<strong>€28.5 billion</strong> – estimated loss from Cum-Cum trades in Germany (Spengel 2021); for Cum-Ex alone estimates of around €7-10 billion are cited",
+      "<strong>up to €36 billion</strong> – newer estimate for Cum-Ex and Cum-Cum together in Germany; worldwide up to €150 billion for the years 2000 to 2020",
+      "<strong>at least €55 billion</strong> – the figure the 2018 CumEx Files investigation gave for the damage across Europe",
+      "<strong>€3.7 billion in 353 open suspects cases</strong> and 188 concluded cases worth €3.1 billion – the state of Cum-Ex casework in the tax administration as of 31 December 2024",
+      "<strong>€161 million</strong> – unjustified tax advantages of Warburg Bank according to the BGH (March 2026); prosecutors want to confiscate €43.5 million of Olearius's personal proceeds"
+    ],
+    "courts": [
+      ["18 March 2020", "Bonn Regional Court: suspended sentences for two British traders, confiscation of €176 million from M.M. Warburg", true],
+      ["28 July 2021", "BGH (1 StR 519/20): Cum-Ex trades are criminal tax evasion; the first verdict becomes final", true],
+      ["13 December 2022", "Bonn Regional Court: eight years in prison and confiscation of €13.6 million for Hanno Berger; upheld by the BGH in September 2023", true],
+      ["24 June 2024", "Bonn Regional Court: trial of Christian Olearius dropped; the BGH confirms this on 18 March 2026 but orders separate confiscation proceedings", null],
+      ["18 August 2026", "BGH (1 StR 305/26): the conviction of a fund manager in the 'Sheridan funds' complex to three years and nine months in prison becomes final", null]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 2001,
+  "rok_koniec": null,
+  "stav": "behí"
+}
