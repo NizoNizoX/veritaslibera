@@ -71,6 +71,10 @@
           <p>Archív je európsky projekt: po Slovensku a Česku postupne pribúdajú ďalšie krajiny EÚ. Nové kauzy vyhľadáva radar z inštitucionálnych zdrojov (OLAF, EÚ dvor audítorov, Eurojust, ICIJ) aj z najčítanejších médií danej krajiny; publikujeme len po overení.</p>
         </div>
         <div class="about-section">
+          <h2>Podporte archív</h2>
+          <p>Veritas Libera je bez reklám, bez plateného prístupu a bez politických sponzorov. Každá kauza stojí hodiny researchu, faktových kontrol a prekladov. Ak vám archív slúži, môžete ho podržať <a href="https://ko-fi.com/veritasliberaeu" target="_blank" rel="noopener">kávou na Ko-fi</a> — podpora nikdy neovplyvňuje obsah.</p>
+        </div>
+        <div class="about-section">
           <h2>Poznámka</h2>
           <p>Obsah je kurátorovaný — nie je používateľsky generovaný a nejde o právne poradenstvo. Stav faktov: december 2026.</p>
         </div>`,
@@ -133,6 +137,10 @@
           <p>The archive is a European project: after Slovakia and Czechia, further EU countries are being added. New cases are found by a radar built on institutional sources (OLAF, European Court of Auditors, Eurojust, ICIJ) and the most-read media of each country; we publish only after verification.</p>
         </div>
         <div class="about-section">
+          <h2>Support the archive</h2>
+          <p>Veritas Libera runs without ads, paywalls or political sponsors. Every case costs hours of research, fact-checking and translation. If the archive is useful to you, you can keep it going with <a href="https://ko-fi.com/veritasliberaeu" target="_blank" rel="noopener">a coffee on Ko-fi</a> — support never influences content.</p>
+        </div>
+        <div class="about-section">
           <h2>Note</h2>
           <p>Content is curated — not user-generated — and is not legal advice. Facts as of: December 2026.</p>
         </div>`,
@@ -190,6 +198,10 @@
           <p>Každá kauza existuje ve třech mutacích: <strong>Originál</strong> (slovensky nebo česky, jak ji napsala domácí média), <strong>English</strong> pro mezinárodního čtenáře a <strong>Slovensky</strong> — referenční verze archivu. Překlady jsou strojové, předgenerované a označené; volba jazyka se pamatuje.</p>
         </div>
         <div class="about-section">
+          <h2>Podpořte archiv</h2>
+          <p>Veritas Libera běží bez reklam, placeného přístupu a politických sponzorů. Každá kauza stojí hodiny rešerší, ověřování a překladů. Pokud vám archiv slouží, můžete ho podpořit <a href="https://ko-fi.com/veritasliberaeu" target="_blank" rel="noopener"> kávou na Ko-fi</a> — podpora nikdy neovlivňuje obsah.</p>
+        </div>
+        <div class="about-section">
           <h2>Poznámka</h2>
           <p>Obsah je kurátorovaný — není uživatelsky generovaný a nejde o právní poradenství. Stav faktů: prosinec 2026.</p>
         </div>`,
@@ -237,7 +249,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218o'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218p'));
       const j = await r.json();
       
       // Load Slovak originals
