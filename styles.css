@@ -403,3 +403,14 @@ strong, b { color: #fff; }
 .related-case-card:hover { transform: translateY(-2px); border-color: var(--accent); }
 .related-case-card h4 { color: #fff; font-size: .95rem; margin-bottom: .25rem; }
 .related-case-card .case-emoji { font-size: 1.5rem; display: block; margin-bottom: .5rem; }
+
+/* ─── v2: chips, filter bar, lang toggle ─── */
+.lang-btn { border: 1px solid var(--border, #2a2f2a); background: transparent; color: inherit; border-radius: 999px; padding: 0.3rem 0.7rem; cursor: pointer; font: inherit; font-size: 0.85rem; }
+.lang-btn:hover { border-color: #34d399; color: #34d399; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1.2rem 0 0.4rem; }
+.search-box { flex: 1 1 220px; min-width: 180px; background: rgba(255,255,255,0.04); border: 1px solid var(--border, #2a2f2a); color: inherit; border-radius: 10px; padding: 0.55rem 0.85rem; font: inherit; }
+.search-box:focus { outline: none; border-color: #34d399; }
+.kchip { background: rgba(52,211,153,0.08); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.35); border-radius: 999px; padding: 0.28rem 0.7rem; font-size: 0.78rem; cursor: pointer; }
+.kchip.active { background: #34d399; color: #04120b; border-color: #34d399; font-weight: 600; }
+.kchip.static { display: inline-block; cursor: default; margin: 0.2rem 0; }
+.kauzy-count { margin: 0.2rem 0 0.8rem; opacity: 0.7; }
