@@ -84,7 +84,8 @@
       suggestBtn: 'Odoslať návrh',
       suggestOk: 'Ďakujeme, návrh bol prijatý do radu na overenie.',
       suggestErr: 'Návrh sa nepodarilo odoslať — skontroluj polia (min. 3 zdroje).',
-      suggestLimit: 'Zozná si denne 3 návrhy — skús neskôr.'
+      suggestLimit: 'Z tohto pripojenia sú už 3 návrhy v rade — skús neskôr.',
+      suggestMissing: 'Chýba alebo je neplatné:', suggestFTitle: 'názov (3-120 znakov)', suggestFCountry: 'krajina (napr. SK)', suggestFDesc: 'popis (min. 20 znakov)', suggestFSources: 'zdroje (min. 3 platné URL)', suggestFContact: 'kontakt'
     },
     en: {
       heroTag: 'Verified facts. No filter.',
@@ -143,7 +144,8 @@
       suggestBtn: 'Send suggestion',
       suggestOk: 'Thank you, your suggestion has been queued for verification.',
       suggestErr: 'The suggestion could not be sent — check the fields (min. 3 sources).',
-      suggestLimit: 'You are limited to 3 suggestions per day — try again later.'
+      suggestLimit: 'There are already 3 suggestions queued from this connection — try again later.',
+      suggestMissing: 'Missing or invalid:', suggestFTitle: 'title (3-120 chars)', suggestFCountry: 'country (e.g. SK)', suggestFDesc: 'description (min. 20 chars)', suggestFSources: 'sources (min. 3 valid URLs)', suggestFContact: 'contact'
     },
     cz: {
       heroTag: 'Ověřená fakta. Bez filtru.',
@@ -194,7 +196,8 @@
       suggestContact: 'Kontakt (nepovinný)', suggestBtn: 'Odeslat návrh',
       suggestOk: 'Děkujeme, návrh byl přijat do fronty na ověření.',
       suggestErr: 'Návrh se nepodařilo odeslat — zkontrolujte pole (min. 3 zdroje).',
-      suggestLimit: 'Za den můžete poslat 3 návrhy — zkuste později.'
+      suggestLimit: 'Z tohoto připojení jsou už 3 návrhy ve frontě — zkuste to později.',
+      suggestMissing: 'Chybí nebo je neplatné:', suggestFTitle: 'název (3-120 znaků)', suggestFCountry: 'země (např. SK)', suggestFDesc: 'popis (min. 20 znaků)', suggestFSources: 'zdroje (min. 3 platné URL)', suggestFContact: 'kontakt'
     }
   };
   
@@ -228,7 +231,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218i'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218j'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -552,7 +555,7 @@
           </div>
           <div class="form-group">
             <label for="suggest-country">${t('suggestCountry')}</label>
-            <input id="suggest-country" name="country" type="text" required minlength="2" maxlength="8" placeholder="SK"/>
+            <input id="suggest-country" name="country" type="text" required minlength="2" maxlength="8" value="SK"/>
           </div>
           <div class="form-group">
             <label for="suggest-desc">${t('suggestDesc')}</label>
@@ -597,6 +600,12 @@
         website: els.website.value || '',
       };
       status.textContent = '';
+      const bad = [];
+      if (payload.title.length < 3 || payload.title.length > 120) bad.push(t('suggestFTitle'));
+      if (payload.desc.length < 20 || payload.desc.length > 1500) bad.push(t('suggestFDesc'));
+      if (payload.country.length < 2 || payload.country.length > 8) bad.push(t('suggestFCountry'));
+      if (payload.sources.length < 3 || !payload.sources.every(u => /^https?:\/\/.+/i.test(u))) bad.push(t('suggestFSources'));
+      if (bad.length) { status.textContent = t('suggestMissing') + ' ' + bad.join(', ') + '.'; return; }
       try {
         const res = await fetch(SUBMIT_API, {
           method: 'POST',
@@ -610,6 +619,9 @@
           form.reset();
         } else if (data && data.error === 'limit') {
           status.textContent = t('suggestLimit');
+        } else if (data && data.error === 'invalid' && Array.isArray(data.fields)) {
+          const L = { title: t('suggestFTitle'), desc: t('suggestFDesc'), country: t('suggestFCountry'), sources: t('suggestFSources'), contact: t('suggestFContact') };
+          status.textContent = t('suggestMissing') + ' ' + data.fields.map(f => L[f] || f).join(', ') + '.';
         } else {
           status.textContent = t('suggestErr');
         }

@@ -121,7 +121,6 @@ export default {
       if (used >= 3) {
         return jsonResponse({ ok: false, error: 'limit' }, corsHeaders);
       }
-      await env.INBOX.put(rateKey, String(used + 1), { expirationTtl: 3600 });
 
       const title   = typeof body.title === 'string' ? body.title.trim() : '';
       const desc    = typeof body.desc === 'string' ? body.desc.trim() : '';
@@ -131,15 +130,14 @@ export default {
         : [];
       const contact = typeof body.contact === 'string' ? body.contact.trim() : '';
 
-      const valid =
-        title.length >= 3 && title.length <= 120 &&
-        desc.length >= 20 && desc.length <= 1500 &&
-        country.length >= 2 && country.length <= 8 &&
-        sources.length >= 3 && sources.length <= 10 &&
-        sources.every(isHttpUrl) &&
-        contact.length <= 80;
-      if (!valid) {
-        return jsonResponse({ ok: false, error: 'invalid' }, corsHeaders);
+      const fields = [];
+      if (title.length < 3 || title.length > 120) fields.push('title');
+      if (desc.length < 20 || desc.length > 1500) fields.push('desc');
+      if (country.length < 2 || country.length > 8) fields.push('country');
+      if (sources.length < 3 || sources.length > 10 || !sources.every(isHttpUrl)) fields.push('sources');
+      if (contact.length > 80) fields.push('contact');
+      if (fields.length) {
+        return jsonResponse({ ok: false, error: 'invalid', fields }, corsHeaders);
       }
 
       const record = {
@@ -153,6 +151,7 @@ export default {
         contact,
       };
       const key = `inbox:${record.ts}-${hex4()}`;
+      await env.INBOX.put(rateKey, String(used + 1), { expirationTtl: 3600 });
       await env.INBOX.put(key, JSON.stringify(record), { expirationTtl: 180 * 24 * 3600 });
       return jsonResponse({ ok: true }, corsHeaders);
     }
