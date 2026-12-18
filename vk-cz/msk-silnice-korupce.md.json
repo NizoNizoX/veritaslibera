@@ -1,0 +1,43 @@
+{
+  "slug": "msk-silnice-korupce",
+  "emoji": "🛣️",
+  "title": "Korupce při zakázkách Moravskoslezského kraje",
+  "period": "2024–",
+  "desc": "Zásah NCOZ v budově krajského úřadu Moravskoslezského kraje a obvinění pěti lidí a jedné firmy kvůli manipulaci se zakázkami na čištění silnic a marketing. Část smluv byla financována z peněz Evropské unie, případ proto dozoruje Úřad evropského veřejného žalobce.",
+  "kategoria": "Korupce",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>Detektivové z <strong>Národní centrály proti organizovanému zločinu (NCOZ)</strong> obvinili v říjnu 2024 pět lidí a jednu firmu v souvislosti se zásahem v budově krajského úřadu <strong>Moravskoslezského kraje</strong>. Podle mluvčího NCOZ <strong>Jaroslava Ibeheje</strong> se případ týká veřejných zakázek malého rozsahu, které zadávalo <strong>Moravskoslezské energetické centrum</strong> a které podle policejních závěrů měly zahrnovat upřednostňování předem vybraných uchazečů, kteří za přidělení zakázek předávali úplatky.</p><p>Kauza se podle <strong>Úřadu evropského veřejného žalobce (EPPO)</strong> dotýká také zakázek <strong>Správy silnic Moravskoslezského kraje</strong>, konkrétně výběrových řízení na čištění komunikací. „Výběrové řízení bylo zmanipulováno tak, aby upřednostnilo předem vybrané uchazeče, kteří zaplatili úplatky,“ uvedl EPPO. Právě proto, že část marketingových smluv byla financována z peněz Evropské unie, případ dozoruje EPPO.</p><p>Pět obviněných je stíháno kvůli podezření ze spáchání čtyř trestných činů: zjednání výhody při zadání veřejné zakázky, zneužití pravomoci úřední osoby, přijetí úplatku a podplácení. Čtyřem z nich hrozí podle policie až osm let vězení; pátou obviněnou osobou je podle Seznam Zpráv bývalý náměstek hejtmana <strong>Jakub Unucka</strong>, jemuž v případě pravomocného rozsudku hrozí až deset let. Unucka kvůli obvinění pozastavil členství v ODS. Všichni obvinění jsou vyšetřováni na svobodě, žalobce neshledal důvody pro vazbu.</p>",
+    "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policiste-obvinili-z-korupce-byvaleho-namestka-hejtmana-262167'>Seznam Zprávy – Policisté obvinili z korupce bývalého náměstka hejtmana</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-politika-namestek-hejtmana-moravskoslezskeho-kraje-unucka-rezignuje-z-voleb-i-na-funkci-257829'>Seznam Zprávy – Náměstek hejtmana Moravskoslezského kraje Unucka rezignuje z voleb i na funkci</a>",
+    "figures": [
+      ["Jakub Unucka", "bývalý náměstek hejtmana Moravskoslezského kraje; obviněn ze zneužití pravomoci úřední osoby a přijetí úplatku, hrozí mu až 10 let vězení"],
+      ["Jaroslav Ibehej", "mluvčí Národní centrály proti organizovanému zločinu; potvrdil obvinění pěti lidí a jedné firmy"],
+      ["Jakub Skyva", "mluvčí ODS; oznámil, že Unucka kvůli obvinění pozastavil členství ve straně"],
+      ["Radek Nohl", "autor Seznam Zpráv; spolu s Vojtěchem Blažkem ověřil totožnost obviněného náměstka hejtmana"],
+      ["Vojtěch Blažek", "autor Seznam Zpráv, který se podílel na ověření identity obviněného bývalého náměstka hejtmana"]
+    ],
+    "timeline": [
+      ["15. srpna 2024", "Jakub Unucka podle Seznam Zpráv rezignuje z voleb i na funkci náměstka hejtmana Moravskoslezského kraje; v srpnu 2024 na pozici skončil", null],
+      ["7. října 2024", "Detektivové NCOZ zasahují na 14 místech Moravskoslezského kraje, mimo jiné v budově krajského úřadu; policie zadrží celkem osm lidí", true],
+      ["8. října 2024", "NCOZ oznamuje obvinění pěti lidí a jedné firmy ze čtyř trestných činů; tři ze zadržených obviněni nebyli", true],
+      ["8. října 2024", "EPPO potvrzuje, že případ dozoruje kvůli unijnímu financování části marketingových smluv; objem dotčených zakázek se podle Ibeheje pohybuje v řádech několika milionů korun", null],
+      ["8. října 2024", "Seznam Zprávy ověřily, že obviněným bývalým náměstkem hejtmana je Jakub Unucka; ODS mu pozastavila členství a jeho mobil je od pondělí nedostupný", true],
+      ["8. října 2024", "Policie obviněné propouští; všichni budou vyšetřováni na svobodě, žalobce neshledal důvody pro vazbu", null]
+    ],
+    "financial": [
+      "<strong>několik milionů Kč</strong> – objem veřejných zakázek, kterých se podle mluvčího NCOZ trestní řízení týká",
+      "<strong>až 10 let</strong> – trest odnětí svobody, který hrozí bývalému náměstkovi hejtmana v případě pravomocného rozsudku",
+      "<strong>až 8 let</strong> – trest, který podle policie hrozí dalším čtyřem obviněným osobám",
+      "<strong>4 trestné činy</strong> – zjednání výhody při zadání veřejné zakázky, zneužití pravomoci úřední osoby, přijetí úplatku a podplácení"
+    ],
+    "courts": [
+      ["8. října 2024", "Žalobce neshledal důvody pro vazbu; všichni obvinění jsou vyšetřováni na svobodě a policie je propustila", null],
+      ["od 8. října 2024", "Případ dozoruje Úřad evropského veřejného žalobce, protože část marketingových smluv byla financována z peněz Evropské unie", true]
+    ]
+  },
+  "country": "CZ",
+  "themes": ["korupce", "fondy_EU", "organizovany_zlocin", "politika"],
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "stav": "bežíci"
+}

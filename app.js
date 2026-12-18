@@ -20,8 +20,8 @@
   let SK_CZ_BY_SLUG = {};
   let CZ_ORIGINALS_BY_SLUG = {}; // Separate from CZ_EN for cz-mode lookup
   let LANG = localStorage.getItem('vl-lang');
-  if (LANG !== 'cz' && LANG !== 'en') LANG = 'sk';
-  const LANGUAGE_ORDER = ['cz', 'sk_cz', 'sk', 'en']; // priority for slug lookup
+  if (LANG === 'cz' || LANG === 'sk_cz') LANG = (LANG === 'cz') ? 'orig' : 'sk'; // legacy migration
+  if (LANG !== 'orig' && LANG !== 'en' && LANG !== 'sk') LANG = 'sk';
   const CAT_EN = { 'Politika': 'Politics', 'Korupcia': 'Corruption', 'Organizovaný zločin': 'Organized crime', 'Podsvetie 90. rokov': '1990s underworld', 'Justícia': 'Justice', 'Nevyriešené prípady': 'Unsolved cases', 'Verejné financie': 'Public finances', 'Nebezpečné zbrane': 'Dangerous weapons' };
   
   // All cases (SK originals + CZ dossiers) for combined listing
@@ -32,7 +32,7 @@
       heroSub: 'Verejný priestor pre overené kauzy s citovanými zdrojmi.<br/>Každé tvrdenie má overiteľný zdroj.',
       ctaCases: '📚 Politické kauzy', ctaAbout: 'ℹ️ O projekte',
       allcases: 'Všetky kauzy', viewAll: 'Zobraziť všetky kauzy →',
-      kauzySub: 'Kompletný prehľad najvýznamnejších politických, korupčných a kriminálnych kauz na Slovensku — každá s overeným dossierom a zdrojmi.',
+      kauzySub: 'Kompletný prehľad najvýznamnejších politických, korupčných a kriminálnych kauz na Slovensku a v Česku — každá s overeným dossierom a zdrojmi.',
       searchPh: 'Hľadať kauzu…', filterAll: 'Všetko', read: 'Čítať článok →',
       intro: 'Úvod', figures: 'Kľúčové postavy', timeline: 'Časová os udalostí',
       financial: 'Finančné aspekty', courts: 'Súdne rozhodnutia',
@@ -50,7 +50,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>Čo tu nájdete</h2>
-          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Aktuálne <strong>60 kauz</strong>.</p>
+          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Aktuálne <strong>{N}  kauz</strong>.</p>
         </div>
         <div class="about-section">
           <h2>Ako overujeme</h2>
@@ -63,7 +63,7 @@
         </div>
         <div class="about-section">
           <h2>Jazyky</h2>
-          <p>Obsah zachovávame v originálnom jazyku. Angličtina je strojový preklad — označený, predgenerovaný, prepínateľný cez 🌐 v menu. Voľba jazyka sa pamätá.</p>
+          <p>Každá kauza existuje v troch mutáciách: <strong>Originál</strong> (po slovensky alebo česky, tak ako ju napísali domáce médiá), <strong>English</strong> pre medzinárodného čitateľa a <strong>Slovensky</strong> — referenčná verzia archívu, lebo ho tvorí a platí slovenský kurátor. Preklady sú strojové, predgenerované a označené; voľba jazyka sa pamätá.</p>
         </div>
         <div class="about-section">
           <h2>Smer</h2>
@@ -91,7 +91,7 @@
       heroSub: 'A public space for verified cases with cited sources.<br/>Every claim has a traceable source.',
       ctaCases: '📚 Political cases', ctaAbout: 'ℹ️ About',
       allcases: 'All cases', viewAll: 'View all cases →',
-      kauzySub: 'A complete overview of the most significant political, corruption and criminal cases in Slovakia — each with a verified dossier and sources.',
+      kauzySub: 'A complete overview of the most significant political, corruption and criminal cases in Slovakia and Czechia — each with a verified dossier and sources.',
       searchPh: 'Search cases…', filterAll: 'All', read: 'Read the case →',
       intro: 'Introduction', figures: 'Key figures', timeline: 'Timeline of events',
       financial: 'Financial aspects', courts: 'Court decisions',
@@ -109,7 +109,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>What you will find</h2>
-          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. Currently <strong>60 cases</strong>.</p>
+          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. Currently <strong>{N} cases</strong>.</p>
         </div>
         <div class="about-section">
           <h2>How we verify</h2>
@@ -122,7 +122,7 @@
         </div>
         <div class="about-section">
           <h2>Languages</h2>
-          <p>Content stays in its original language. English is a machine translation — labelled, pre-generated, switchable via 🌐 in the menu. Your choice is remembered.</p>
+          <p>Every case exists in three mutations: <strong>Original</strong> (Slovak or Czech, as domestic media wrote it), <strong>English</strong> for the international reader, and <strong>Slovak</strong> — the archive's reference version, curated and funded by a Slovak curator. Translations are machine-generated, pre-computed and labelled; your choice is remembered.</p>
         </div>
         <div class="about-section">
           <h2>Roadmap</h2>
@@ -168,7 +168,7 @@
       aboutBody: `
         <div class="about-section">
           <h2>Co tu najdete</h2>
-          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Aktuálně <strong>68 kauz</strong> (SK + CZ).</p>
+          <p>Každá kauza je strukturovaný dossier: úvod, klíčové postavy, časová osa, finanční aspekty, soudní rozhodnutí, videa a reportáže a kompletní seznam zdrojů. Aktuálně <strong>{N} kauz</strong> (SK + CZ).</p>
         </div>
         <div class="about-section">
           <h2>Jak ověřujeme</h2>
@@ -180,7 +180,7 @@
         </div>
         <div class="about-section">
           <h2>Jazyky</h2>
-          <p>Obsah zachováváme v originálním jazyce; překlady jsou strojové a označené. Přepínač 🌐 v menu (SM/CZ/EN) si pamatujete.</p>
+          <p>Každá kauza existuje ve třech mutacích: <strong>Originál</strong> (slovensky nebo česky, jak ji napsala domácí média), <strong>English</strong> pro mezinárodního čtenáře a <strong>Slovensky</strong> — referenční verze archivu, kterou tvoří a financuje slovenský kurátor. Překlady jsou strojové, předgenerované a označené; volba jazyka se pamatuje.</p>
         </div>
         <div class="about-section">
           <h2>Poznámka</h2>
@@ -200,13 +200,12 @@
   
   // Get the actual case data for current language
   function langCase(c) {
-    if (LANG === 'en') {
-      return EN_BY_SLUG[c.slug] || CZ_EN_BY_SLUG[c.slug] || c;
-    }
-    if (LANG === 'cz') return CZ_ORIGINALS_BY_SLUG[c.slug] || c;
-    return SK_CZ_BY_SLUG[c.slug] || c;
+    if (LANG === 'en') return EN_BY_SLUG[c.slug] || CZ_EN_BY_SLUG[c.slug] || c;
+    if (LANG === 'sk') return SK_CZ_BY_SLUG[c.slug] || c;
+    return c; // orig: each case in its own language
   }
 
+  const CAT_CZ = { 'Politika': 'Politika', 'Korupcia': 'Korupce', 'Organizovaný zločin': 'Organizovaný zločin', 'Podsvetie 90. rokov': 'Podsvětí 90. let', 'Justícia': 'Justice', 'Nevyriešené prípady': 'Neobjasněné případy', 'Verejné financie': 'Veřejné finance', 'Nebezpečné zbrane': 'Nebezpečné zbraně' };
   function catLabel(cat) {
     if (LANG === 'en') return CAT_EN[cat] || cat;
     return cat;
@@ -214,6 +213,8 @@
   
   // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
+  function artMode(c) { return LANG === 'orig' ? ((c && c.country === 'CZ') ? 'cz' : 'sk') : LANG; }
+  function ta(k, c) { const m = artMode(c); return (UI[m] && UI[m][k]) || UI.sk[k]; }
   
   // Czech/English UI snippets for case-level display
   const LABELS = {
@@ -227,7 +228,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218g'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218i'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -278,6 +279,14 @@
   // ─── Router ───────────────────────────────────────────────
   function handleRoute() {
     const hash = window.location.hash || '#/';
+    if (hash !== handleRoute.lastHash) {
+      window.scrollTo(0, 0);
+      handleRoute.lastHash = hash;
+      handleRoute.navTs = Date.now();
+      [40, 150, 400, 900].forEach(ms => setTimeout(() => {
+        if (handleRoute.navTs && window.scrollY > 10) window.scrollTo(0, 0);
+      }, ms));
+    }
     
     if (hash === '#/admin') {
       renderAdminLogin();
@@ -319,30 +328,30 @@
     let html = '';
 
     // Intro
-    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${t('intro')}</h2>${cs.intro}<p class="text-small"><strong>${t('sources')}</strong> ${cs.sources_intro}</p></section>`;
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('intro', caseData)}</h2>${cs.intro}<p class="text-small"><strong>${ta('sources', caseData)}</strong> ${cs.sources_intro}</p></section>`;
 
     // Figures
-    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${t('figures')}</h2><ul class="article-list">${cs.figures.map(f => `<li><strong>${f[0]}</strong> — ${f[1]}</li>`).join('')}</ul></section>`;
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('figures', caseData)}</h2><ul class="article-list">${cs.figures.map(f => `<li><strong>${f[0]}</strong> — ${f[1]}</li>`).join('')}</ul></section>`;
 
     // Timeline
-    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${t('timeline')}</h2><div class="timeline">${cs.timeline.map(t => {
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('timeline', caseData)}</h2><div class="timeline">${cs.timeline.map(t => {
       const hlClass = t[2] ? ' highlight' : '';
       return `<div class="timeline-item${hlClass}"><div class="timeline-date">${t[0]}</div><p>${t[1]}</p></div>`;
     }).join('')}</div></section>`;
 
     // Financial
     if (cs.financial && cs.financial.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${t('financial')}</h2><ul class="article-list">${cs.financial.map(f => `<li>${f}</li>`).join('')}</ul></section>`;
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('financial', caseData)}</h2><ul class="article-list">${cs.financial.map(f => `<li>${f}</li>`).join('')}</ul></section>`;
     }
 
     // Court decisions
     if (cs.courts && cs.courts.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${t('courts')}</h2><ul class="article-list">${cs.courts.map(c => `<li><strong>${c[0]}:</strong> ${c[1]}</li>`).join('')}</ul></section>`;
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('courts', caseData)}</h2><ul class="article-list">${cs.courts.map(c => `<li><strong>${c[0]}:</strong> ${c[1]}</li>`).join('')}</ul></section>`;
     }
 
     // Videos (all cases with videoUrls)
     if (showVideos && vids.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${['gorila','kauza-gorila'].includes(caseData.slug) ? t('videosAudio') : t('videos')}</h2><p>${['gorila','kauza-gorila'].includes(caseData.slug) ? t('videosAudioIntro') : t('videosIntro')}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudio', caseData) : ta('videos', caseData)}</h2><p>${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudioIntro', caseData) : ta('videosIntro', caseData)}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
     }
 
     return html;
@@ -484,7 +493,7 @@
             <hr/>
             <div class="article-footer-content">
               <p class="text-large"><strong>${t('author')}</strong> ${t('team')}</p>
-              <p class="text-small">${t('verified')}</p>${LANG === 'en' ? `<p class="text-small text-muted">${t('originals')}</p>` : ''}
+              <p class="text-small">${t('verified')}</p>${(LANG === 'en' || (LANG === 'sk' && caseData.country === 'CZ') || (LANG === 'orig' && false)) ? `<p class="text-small text-muted">${(function(){ if (LANG === 'en') return ta('originals', caseData); var o = caseData.country === 'CZ' ? 'čeština' : 'slovenčina'; return 'Pôvodný text: ' + o + ' — strojovo preložené do slovenčiny.'; })()}</p>` : ''}
               <div class="cta-row" style="margin-top:1rem;">
                 <a href="#/" class="btn btn-secondary">${t('home')}</a>
                 <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
@@ -518,7 +527,7 @@
           <h1 class="heading-xl">${t('aboutTitle')}</h1>
           <p class="hero-subtitle">${t('aboutLead')}</p>
         </div>
-        ${t('aboutBody')}
+        ${t('aboutBody').replace('{N}', ALL_CASES.length)}
         <div class="cta-row" style="margin-top:2rem;">
           <a href="#/" class="btn btn-primary">${t('homeBtn')}</a>
           <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
@@ -670,7 +679,9 @@
   }
 
   // ─── Init ─────────────────────────────────────────────────
+  ['wheel', 'touchmove', 'keydown'].forEach(ev => window.addEventListener(ev, () => { handleRoute.navTs = 0; }, { passive: true }));
   async function init() {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     await loadDB();
     updateLangBtn();
     const sel = document.getElementById('lang-select');

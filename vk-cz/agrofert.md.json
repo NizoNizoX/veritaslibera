@@ -1,0 +1,44 @@
+{
+  "slug": "agrofert",
+  "emoji": "🌾",
+  "title": "Babišův střet zájmů a dotace Agrofertu",
+  "period": "2025–",
+  "desc": "Evropští žalobci prověřují politiky a úředníky, kteří navzdory možnému střetu zájmů Andreje Babiše umožnili vyplácení miliardových dotací Agrofertu. Trestní řízení EPPO bylo zahájeno 24. května 2026.",
+  "kategoria": "Politika",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>Politiky a úředníky, kteří přes možný střet zájmů <strong>Andreje Babiše</strong> umožňují vyplácení miliard <strong>Agrofertu</strong>, začali prověřovat evropští žalobci. Evropská pověřená žalobkyně <strong>Daniela Bártíková</strong> podle dokumentu, který získaly Seznam Zprávy, <strong>24. května 2026</strong> vydala rozhodnutí o zahájení trestního řízení a pověřila prověřováním <strong>NCOZ</strong>. Reagovala tak na stostránkové trestní oznámení, které v únoru podali opoziční Piráti na neznámého pachatele pro možné poškození finančních zájmů EU, zneužití pravomoci úřední osoby a porušení povinnosti při správě cizího majetku.</p><p>Premiér Babiš (ANO) tvrdí, že svůj střet zájmů vyřešil vložením Agrofertu do svěřenského fondu. K jeho názoru se přiklonil <strong>Státní zemědělský intervenční fond (SZIF)</strong>, který Agrofertu v dubnu odblokoval miliardové dotace, a navzdory soudním verdiktům odmítl vymáhat větší část ze zhruba <strong>sedmi miliard</strong>, které holding obdržel v době, kdy byl Babiš naposledy ve vládě. Ředitel SZIF <strong>Petr Dlouhý</strong> argumentuje posudky externích advokátních kanceláří, zejména AK Portos, jejíž zakladatel měl blízko k Babišovi.</p><p>Evropská komise však výslovně popřela, že by vyplácení dotací povolila – podle ní šlo jen o provozní e-mail o účetní technikálii. Nárokové dotace přitom pro Agrofert podle dřívějších účetních závěrek činí zhruba <strong>dvě miliardy ročně</strong>. Kauzu prověřuje také <strong>OLAF</strong> a kontrolní výbor Evropského parlamentu <strong>CONT</strong>; české Vrchní státní zastupitelství v Praze naopak s rozdělením věci nesouhlasí.</p>",
+    "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-kdo-a-proc-podepsal-dotace-agrofertu-evropska-zalobkyne-zahajila-trestni-rizeni-310535'>Seznam Zprávy – Kdo a proč podepsal dotace Agrofertu?</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-babisuv-mozny-stret-zajmu-zacal-proverovat-evropsky-urad-proti-podvodum-308824'>Seznam Zprávy – Střet zájmů začal prověřovat OLAF</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-eu-pozastavila-dotace-pro-firmy-spojene-s-babisem-platilo-by-je-cesko-306963'>Seznam Zprávy – EU pozastavila dotace firmám spojeným s Babišem</a>",
+    "figures": [
+      ["Andrej Babiš", "premiér (ANO); tvrdí, že střet zájmů vyřešil vložením Agrofertu do svěřenského fondu"],
+      ["Daniela Bártíková", "evropská pověřená žalobkyně; 24. 5. 2026 zahájila trestní řízení a pověřila NCOZ"],
+      ["Petr Dlouhý", "ředitel SZIF; v dubnu 2026 odblokoval zemědělské dotace Agrofertu"],
+      ["Zdeněk Štěpánek", "vrchní státní zástupce v Praze; nesouhlasí s rozdělením věci mezi EPPO a národní orgány"],
+      ["Alena Schillerová", "ministryně financí (ANO); tvrdila, že DG AGRI potvrdilo vyřešení střetu zájmů"]
+    ],
+    "timeline": [
+      ["prosinec 2025", "Babiš se vrací do čela vlády a tvrdí, že střet zájmů vyřešil vložením Agrofertu do svěřenského fondu", null],
+      ["únor 2026", "Opoziční Piráti podávají stostránkové trestní oznámení na neznámého pachatele", null],
+      ["duben 2026", "Ředitel SZIF Petr Dlouhý odblokuje Agrofertu zemědělské dotace i přes varování Bruselu", true],
+      ["24. května 2026", "Evropská pověřená žalobkyně Daniela Bártíková vydává rozhodnutí o zahájení trestního řízení a pověřuje NCOZ", true],
+      ["červen 2026", "Ministryně financí Schillerová tvrdí, že DG AGRI vyřešení střetu zájmů potvrdilo; Seznam Zprávy zjišťují, že šlo jen o provozní e-mail", null],
+      ["červenec 2026", "Komise výslovně popírá, že by vyplácení dotací povolila; výbor CONT žádá eurokomisaře Piotra Serafina o odpovědi", null],
+      ["14. července 2026", "Seznam Zprávy zveřejňují zjištění o trestním řízení; Vrchní státní zastupitelství v Praze nesouhlasí s postupem EPPO", null]
+    ],
+    "financial": [
+      "<strong>zhruba 7 miliard Kč</strong> – částka, kterou Agrofert obdržel v době, kdy byl Babiš naposledy ve vládě; SZIF odmítl větší část vymáhat",
+      "<strong>asi 2 miliardy Kč ročně</strong> – kolik Agrofert podle dřívějších účetních závěrek čerpá na nárokových dotacích",
+      "<strong>200 milionů Kč</strong> – nárokové dotace, které Komise podle SZIF proplatila za květen; podle Komise jde o staré žádosti za rok 2025 podané před Babišovým jmenováním premiérem",
+      "<strong>50 milionů Kč</strong> – dotace v kauze Čapí hnízdo, kterou OLAF v roce 2017 vyšetřoval a předal českým orgánům"
+    ],
+    "courts": [
+      ["2017", "OLAF vyšetřil kauzu Čapí hnízdo a předal ji českým orgánům s podezřením na dotační podvod", null],
+      ["červenec 2026", "Trestní řízení EPPO (zahájeno 24. 5. 2026) je zatím bez obvinění; Vrchní státní zastupitelství v Praze navrhuje společné řízení", null]
+    ]
+  },
+  "country": "CZ",
+  "themes": ["politika", "fondy_EU", "korupce"],
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "stav": "nevyresene"
+}
