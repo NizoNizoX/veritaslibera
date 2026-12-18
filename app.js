@@ -39,7 +39,7 @@
       videos: '🎬 Videá a reportáže na YouTube', videosAudio: '🎬 Audionahrávky na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskusie ku kauze:',
       videosAudioIntro: 'Originálne nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', period: 'Obdobie',
+      sources: 'Zdroje:', sourcesTitle: '📚 Zdroje a overenie', sourcesNote: 'Kauza spracovaná z uvedených primárnych zdrojov; sporné tvrdenia sú atribúované. Stav faktov: december 2026.', period: 'Obdobie',
       subtitle: 'Kompletný prehľad kauzy — od počiatkov po súčasné súdne rozhodnutia.',
       related: '📌 Ďalšie kauzy', author: 'Autor:', team: 'Kurátorský tím Veritas Libera',
       verified: 'Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: december 2026.',
@@ -101,7 +101,7 @@
       videos: '🎬 Videos & reports on YouTube', videosAudio: '🎬 Wiretap recordings on YouTube',
       videosIntro: 'Video recordings, reports and discussions about the case:',
       videosAudioIntro: 'Original wiretap recordings of the case available on YouTube:',
-      sources: 'Sources:', period: 'Period',
+      sources: 'Sources:', sourcesTitle: '📚 Sources & verification', sourcesNote: 'The case is built from the primary sources listed above; contested claims are attributed. Facts as of: December 2026.', period: 'Period',
       subtitle: 'A complete overview of the case — from its origins to the current court rulings.',
       related: '📌 More cases', author: 'Author:', team: 'The Veritas Libera curation team',
       verified: 'All information has verifiable sources. Last updated: December 2026.',
@@ -163,7 +163,7 @@
       videos: '🎬 Videa a reportáže na YouTube', videosAudio: '🎬 Odposlechy na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskuse k kauze:',
       videosAudioIntro: 'Původní nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', period: 'Období',
+      sources: 'Zdroje:', sourcesTitle: '📚 Zdroje a ověření', sourcesNote: 'Kauza je zpracována z uvedených primárních zdrojů; sporná tvrzení jsou atribována. Stav faktů: prosinec 2026.', period: 'Období',
       subtitle: 'Kompletní přehled kauzy — od počátků po současná soudní rozhodnutí.',
       related: '📌 Další kauzy', author: 'Autor:', team: 'Kátorský tým Veritas Libera',
       verified: 'Všechny informace mají dohledatelné zdroje. Aktualizace: prosinec 2026.',
@@ -237,7 +237,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218n'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218o'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -337,7 +337,7 @@
     let html = '';
 
     // Intro
-    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('intro', caseData)}</h2>${cs.intro}<p class="text-small"><strong>${ta('sources', caseData)}</strong> ${cs.sources_intro}</p></section>`;
+    html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('intro', caseData)}</h2>${cs.intro}</section>`;
 
     // Figures
     html += `<section class="article-section fade-in-up"><h2 class="heading-md">${ta('figures', caseData)}</h2><ul class="article-list">${cs.figures.map(f => `<li><strong>${f[0]}</strong> — ${f[1]}</li>`).join('')}</ul></section>`;
@@ -363,7 +363,14 @@
       html += `<section class="article-section fade-in-up"><h2 class="heading-md">${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudio', caseData) : ta('videos', caseData)}</h2><p>${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudioIntro', caseData) : ta('videosIntro', caseData)}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
     }
 
-    return html;
+      // ── Sources section (parsed anchors, styled list) ──
+    const anchors = (cs.sources_intro || '').match(/<a[^>]*>[\s\S]*?<\/a>/g) || [];
+    if (anchors.length) {
+      html += `<section class="article-section fade-in-up sources-section"><h2 class="heading-md">${ta('sourcesTitle', caseData)}</h2><ul class="sources-list">` +
+        anchors.map(a => `<li>${a}</li>`).join('') +
+        `</ul><p class="text-small text-muted">${ta('sourcesNote', caseData)}</p></section>`;
+    }
+  return html;
   }
 
   // ─── Render Homepage ─────────────────────────────────────
