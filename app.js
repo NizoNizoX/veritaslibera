@@ -34,7 +34,36 @@
       related: '📌 Ďalšie kauzy', author: 'Autor:', team: 'Kurátorský tím Veritas Libera',
       verified: 'Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: december 2026.',
       nfTitle: 'Stránka nenájdená', nfBody: 'Hľadaná kauza neexistuje alebo bola odstránená.',
-      home: '← Domov', about: 'O projekte →', originals: 'Originál: slovenčina · Preklad: strojový (EN)'
+      home: '← Domov', about: 'O projekte →', originals: 'Originál: slovenčina · Preklad: strojový (EN)',
+      aboutTitle: 'O projekte Veritas Libera',
+      aboutLead: 'Dotazovateľný archív slovenských verejných kauz — politika, korupcia, organizovaný zločin, justícia. Každé tvrdenie má zdroj.',
+      aboutBody: `
+        <div class="about-section">
+          <h2>Čo tu nájdete</h2>
+          <p>Každá kauza je štruktúrovaný dossier: úvod, kľúčové postavy, časová os, finančné aspekty, súdne rozhodnutia, videá a reportáže a kompletný zoznam zdrojov. Aktuálne <strong>60 kauz</strong>.</p>
+        </div>
+        <div class="about-section">
+          <h2>Ako overujeme</h2>
+          <ul class="about-list">
+            <li><strong>Základ tvorí archív Spisovňa</strong> — overené dossierly, ktoré citujú TASR, SITA, SME, Denník N a noviny.sk.</li>
+            <li><strong>Každý fakt má zdroj</strong> — nič nevymýšľame; ak kauza nie je v archíve, spracúvame ju z domácej quality žurnalistiky (Denník N, TASR, Reportér…).</li>
+            <li><strong>Prirozená atribúcia</strong> — sporné tvrdenia uvádzame tak, ako ich zdroje: „podľa médií“, „podľa obžaloby“.</li>
+            <li><strong>Súdne fakty</strong> pochádzajú z oznámení prokuratúry a rozsudkov, nie z dohadov.</li>
+          </ul>
+        </div>
+        <div class="about-section">
+          <h2>Jazyky</h2>
+          <p>Obsah zachovávame v originálnom jazyku. Angličtina je strojový preklad — označený, predgenerovaný, prepínateľný cez 🌐 v menu. Voľba jazyka sa pamätá.</p>
+        </div>
+        <div class="about-section">
+          <h2>Smer</h2>
+          <p>Archív sa pripravuje na kauzy z celej EÚ: ako prvá Česko, radar nových kauz z inštitucionálnych zdrojov (OLAF, EÚ dvor audítorov, Eurojust, ICIJ, najčítanejšie médium krajín) a vyhľadávanie podľa krajiny, témy a stavu konania.</p>
+        </div>
+        <div class="about-section">
+          <h2>Poznámka</h2>
+          <p>Obsah je kurátorovaný — nie je používateľsky generovaný a nejde o právne poradenstvo. Stav faktov: december 2026.</p>
+        </div>`,
+      homeBtn: 'Domov'
     },
     en: {
       heroTag: 'Verified facts. No filter.',
@@ -53,7 +82,36 @@
       related: '📌 More cases', author: 'Author:', team: 'The Veritas Libera curation team',
       verified: 'All information has verifiable sources. Last updated: December 2026.',
       nfTitle: 'Page not found', nfBody: 'The case you are looking for does not exist or was removed.',
-      home: '← Home', about: 'About →', originals: 'Original: Slovak · Translation: machine (EN)'
+      home: '← Home', about: 'About →', originals: 'Original: Slovak · Translation: machine (EN)',
+      aboutTitle: 'About Veritas Libera',
+      aboutLead: 'A queryable archive of Slovak cases of public interest — politics, corruption, organized crime, justice. Every claim has a source.',
+      aboutBody: `
+        <div class="about-section">
+          <h2>What you will find</h2>
+          <p>Each case is a structured dossier: introduction, key figures, timeline, financial aspects, court decisions, videos and coverage, and a full source list. Currently <strong>60 cases</strong>.</p>
+        </div>
+        <div class="about-section">
+          <h2>How we verify</h2>
+          <ul class="about-list">
+            <li><strong>The core is the Spisovňa archive</strong> — fact-checked dossiers citing TASR, SITA, SME, Denník N and noviny.sk.</li>
+            <li><strong>Every fact has a source</strong> — we invent nothing; when a case is missing from the archive, we build it from domestic quality journalism (Denník N, TASR, Reportér…).</li>
+            <li><strong>Attribution</strong> — contested claims are reported as their sources state them: "according to the media", "according to the prosecution".</li>
+            <li><strong>Court facts</strong> come from prosecutor announcements and rulings, not speculation.</li>
+          </ul>
+        </div>
+        <div class="about-section">
+          <h2>Languages</h2>
+          <p>Content stays in its original language. English is a machine translation — labelled, pre-generated, switchable via 🌐 in the menu. Your choice is remembered.</p>
+        </div>
+        <div class="about-section">
+          <h2>Roadmap</h2>
+          <p>The archive is preparing for cases from across the EU: Czechia first, a radar of new cases from institutional sources (OLAF, European Court of Auditors, Eurojust, ICIJ, leading national media) and search by country, theme and status of proceedings.</p>
+        </div>
+        <div class="about-section">
+          <h2>Note</h2>
+          <p>Content is curated — not user-generated — and is not legal advice. Facts as of: December 2026.</p>
+        </div>`,
+      homeBtn: 'Home'
     }
   };
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
@@ -61,7 +119,7 @@
   function catLabel(cat) { return LANG === 'en' ? (CAT_EN[cat] || cat) : cat; }
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218b'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218c'));
       const j = await r.json();
       CASES = j.sk || [];
       EN_BY_SLUG = {};
@@ -302,36 +360,16 @@
   // ─── About Page ───────────────────────────────────────────
   function renderAboutPage() {
     const app = document.getElementById('app');
-    
     app.innerHTML = `
       <div class="page">
         <div class="about-hero">
-          <h1 class="heading-xl">O projekte Veritas Libera</h1>
-          <p class="hero-subtitle">Verejný priestor pre overené fakty s pozitívnym obsahom.</p>
+          <h1 class="heading-xl">${t('aboutTitle')}</h1>
+          <p class="hero-subtitle">${t('aboutLead')}</p>
         </div>
-        
-        <div class="about-section">
-          <h2>Misia</h2>
-          <p>Veritas Libera je projekt zameraný na šírenie overených faktov a pravdivých informácií. Zakladáme sa na dôkladnom výskume, citovaní zdrojov a rešpekte k faktským dátam.</p>
-        </div>
-        
-        <div class="about-section">
-          <h2>Ako to funguje</h2>
-          <ul class="about-list">
-            <li><strong>Kurátor vyberá:</strong> Fakty nie sú používateľsky generované. Kurátori starostlivo vyberajú overené informácie zo spoľahlivých zdrojov.</li>
-            <li><strong>Overené zdroje:</strong> Každé tvrdenie má priamo odkaz na primárny zdroj.</li>
-            <li><strong>Pozitívny content:</strong> Zameriavame sa na riešenia, úspechy a konstruktívny pokrok.</li>
-          </ul>
-        </div>
-        
-        <div class="about-section">
-          <h2>Tím</h2>
-          <p>Veritas Libera je nezávislý projekt, ktorého cieľom je poskytnúť verejnosti prístup k overeným informáciám.</p>
-        </div>
-        
+        ${t('aboutBody')}
         <div class="cta-row" style="margin-top:2rem;">
-          <a href="#/" class="btn btn-primary">Domov</a>
-          <a href="#/kauzy" class="btn btn-secondary">Všetky kauzy →</a>
+          <a href="#/" class="btn btn-primary">${t('homeBtn')}</a>
+          <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
         </div>
       </div>
     `;
