@@ -156,6 +156,27 @@ export default {
       return jsonResponse({ ok: true }, corsHeaders);
     }
 
+    // ── POST /api/inbox/status (admin updates a suggestion's status) ──
+    if (url.pathname === '/api/inbox/status' && method === 'POST') {
+      if (!env.ADMIN_TOKEN) return jsonError('Admin token not configured', 503, corsHeaders);
+      const auth = request.headers.get('Authorization') || '';
+      if (auth !== `Bearer ${env.ADMIN_TOKEN}`) return jsonError('Unauthorized', 401, corsHeaders);
+      if (!env.INBOX) return jsonError('Inbox not configured', 503, corsHeaders);
+      let body; try { body = await request.json(); } catch (_) { body = null; }
+      const id = body && typeof body.id === 'string' ? body.id : '';
+      const status = body && typeof body.status === 'string' ? body.status : '';
+      if (!id.startsWith('inbox:') || !['novy', 'overuje_sa', 'zamietnuta', 'publikovana'].includes(status)) {
+        return jsonResponse({ ok: false, error: 'invalid' }, corsHeaders);
+      }
+      const raw = await env.INBOX.get(id);
+      if (!raw) return jsonResponse({ ok: false, error: 'not_found' }, corsHeaders);
+      let rec; try { rec = JSON.parse(raw); } catch (_) { rec = {}; }
+      rec.status = status; rec.updated = Date.now();
+      const ttlLeft = 180 * 24 * 3600;
+      await env.INBOX.put(id, JSON.stringify(rec), { expirationTtl: ttlLeft });
+      return jsonResponse({ ok: true }, corsHeaders);
+    }
+
     // ── GET /api/inbox (admin list of suggestions) ──────────
     if (url.pathname === '/api/inbox' && method === 'GET') {
       if (!env.ADMIN_TOKEN) return jsonError('Admin token not configured', 503, corsHeaders);

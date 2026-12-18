@@ -432,3 +432,7 @@ strong, b { color: #fff; }
 .kofi-link { color: #6ee7b7; text-decoration: none; }
 .kofi-link:hover { text-decoration: underline; }
 .about-section a { color: #6ee7b7; }
+
+.inbox-card { border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: rgba(255,255,255,.02); }
+.inbox-actions { display: flex; gap: .5rem; margin-top: .6rem; flex-wrap: wrap; }
+.inbox-actions .btn { font-size: .8rem; padding: .35rem .7rem; }

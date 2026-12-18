@@ -7,7 +7,6 @@
   'use strict';
 
   // ─── State ────────────────────────────────────────────────
-  let isAdmin = false;
   const SUBMIT_API = 'https://vl-api.milos-niznansky.workers.dev/api/submit';
 
   // ─── Case Data ────────────────────────────────────────────
@@ -249,7 +248,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218p'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218q'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -309,11 +308,8 @@
       }, ms));
     }
     
-    if (hash === '#/admin') {
-      renderAdminLogin();
-    } else if (hash === '#/login-success') {
-      isAdmin = true;
-      renderAdminDashboard();
+    if (hash === '#/inbox') {
+      renderInboxPage();
     } else if (hash === '/kauzy' || hash === '#/kauzy') {
       renderKauzyIndex();
     } else if (hash.startsWith('#/kauzy/')) {
@@ -664,62 +660,58 @@
   }
 
   // ─── Admin Login ──────────────────────────────────────────
-  function renderAdminLogin() {
+  function renderInboxPage() {
     const app = document.getElementById('app');
-    
-    app.innerHTML = `
-      <div class="admin-login">
-        <h1 class="heading-lg">🔐 Správa obsahu</h1>
-        <p class="text-subtitle">Prihlásenie do administračného panela</p>
-        <form id="admin-form">
-          <input type="password" id="admin-password" placeholder="Zadajte heslo..." required>
-          <button type="submit" class="btn btn-primary" style="margin-top:1rem;width:100%;">Prihlásiť sa</button>
-        </form>
-        <a href="#/" class="text-small">← Späť domov</a>
-      </div>
-    `;
-    
-    document.getElementById('admin-form').addEventListener('submit', e => {
-      e.preventDefault();
-      const pw = document.getElementById('admin-password').value;
-      if (pw === 'admin123') {
-        window.location.hash = '#/login-success';
-      } else {
-        alert('Nesprávne heslo');
-      }
-    });
-  }
-
-  // ─── Admin Dashboard ──────────────────────────────────────
-  function renderAdminDashboard() {
-    const app = document.getElementById('app');
-    
     app.innerHTML = `
       <div class="page">
-        <div class="admin-panel">
-          <h1 class="heading-lg">📊 Administrácia</h1>
-          <p class="text-subtitle">Správa faktov a obsahu</p>
-          
-          <div class="admin-stats">
-            <div class="stat-card">
-              <div class="stat-value">${ALL_CASES.length}</div>
-              <div class="stat-label">Politických kauz</div>
-            </div>
-          </div>
-          
-          <div class="cta-row" style="margin-top:2rem;">
-            <a href="#/" class="btn btn-secondary">← Domov</a>
-            <a href="#/kauzy" class="btn btn-secondary">Všetky kauzy</a>
-            <button class="btn btn-danger js-logout" id="logout-btn">Odhlásiť sa</button>
-          </div>
+        <div class="about-hero">
+          <h1 class="heading-xl">📥 Inbox návrhov</h1>
+          <p class="hero-subtitle">Skrytá triážna stránka. Zadaj admin token — návrhy sa menia na stav priamo v KV.</p>
         </div>
+        <div class="form-group" style="max-width:520px;">
+          <input id="inbox-token" type="password" placeholder="Admin token" autocomplete="off"/>
+          <button class="btn btn-primary" id="inbox-load" type="button">Načítať návrhy</button>
+        </div>
+        <div id="inbox-list"></div>
       </div>
     `;
-    
-    document.getElementById('logout-btn').addEventListener('click', () => {
-      isAdmin = false;
-      window.location.hash = '#/';
-    });
+    const load = async () => {
+      const tok = document.getElementById('inbox-token').value.trim();
+      const box = document.getElementById('inbox-list');
+      if (!tok) { box.textContent = 'Chýba token.'; return; }
+      box.textContent = 'Načítavam…';
+      try {
+        const r = await fetch(SUBMIT_API.replace('/api/submit', '/api/inbox'), { headers: { Authorization: 'Bearer ' + tok } });
+        const d = await r.json();
+        if (!d.ok) { box.textContent = 'Chyba: ' + (d.error || r.status); return; }
+        if (!d.inbox.length) { box.textContent = 'Inbox je prázdny.'; return; }
+        window.__inboxTok = tok;
+        box.innerHTML = d.inbox.map(i => `
+          <div class="inbox-card">
+            <div><strong>${(i.title || '').replace(/</g, '&lt;')}</strong> <span class="kchip static">${i.country || '?'}</span> <span class="kchip static">${i.status || 'novy'}</span></div>
+            <p class="text-small">${(i.desc || '').replace(/</g, '&lt;')}</p>
+            <p class="text-small">${(i.sources || []).map(u => `<a href="${u}" target="_blank" rel="noopener">${u.replace(/https?:\/\//,'').slice(0,60)}</a>`).join(' · ')}</p>
+            <p class="text-small text-muted">${i.contact ? 'Kontakt: ' + i.contact.replace(/</g, '&lt;') + ' · ' : ''}${new Date(i.ts).toLocaleString('sk-SK')}</p>
+            <div class="inbox-actions">
+              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','overuje_sa')">✓ overuje_sa</button>
+              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','zamietnuta')">✗ zamietnuta</button>
+              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','novy')">↺ novy</button>
+            </div>
+          </div>`).join('');
+      } catch (e) { box.textContent = 'Zlyhanie siete: ' + e; }
+    };
+    document.getElementById('inbox-load').addEventListener('click', load);
+    window.vlInboxStatus = async (id, status) => {
+      try {
+        const r = await fetch(SUBMIT_API.replace('/api/submit', '/api/inbox/status'), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + (window.__inboxTok || '') },
+          body: JSON.stringify({ id, status }),
+        });
+        const d = await r.json();
+        if (d.ok) load(); else alert('Chyba: ' + (d.error || r.status));
+      } catch (e) { alert('Zlyhanie: ' + e); }
+    };
   }
 
   // ─── Init ─────────────────────────────────────────────────
