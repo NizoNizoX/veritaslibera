@@ -75,6 +75,7 @@
           <p>Obsah je kurátorovaný — nie je používateľsky generovaný a nejde o právne poradenstvo. Stav faktov: december 2026.</p>
         </div>`,
       homeBtn: 'Domov',
+      allCountries: '🌍 Všetky krajiny',
       suggestTitle: 'Navrhnúť kauzu',
       suggestLead: 'Navrhni kauzu na overenie. Nezverejňujeme priamo — každý návrh spracujeme ako kauzu radaru: overíme zdroje a pridáme len preverený dossier.',
       suggestName: 'Názov kauzy',
@@ -136,6 +137,7 @@
           <p>Content is curated — not user-generated — and is not legal advice. Facts as of: December 2026.</p>
         </div>`,
       homeBtn: 'Home',
+      allCountries: '🌍 All countries',
       suggestTitle: 'Suggest a case',
       suggestLead: 'Suggest a case for verification. We do not publish submissions directly — every suggestion goes through the radar process: we verify the sources and add only a verified dossier.',
       suggestName: 'Case title',
@@ -192,6 +194,7 @@
           <p>Obsah je kurátorovaný — není uživatelsky generovaný a nejde o právní poradenství. Stav faktů: prosinec 2026.</p>
         </div>`,
       homeBtn: 'Domů',
+      allCountries: '🌍 Všechny země',
       suggestTitle: 'Navrhnout kauzu',
       suggestLead: 'Navrhněte kauzu k ověření. Nezveřejňujeme přímo — každý návrh zpracujeme jako kauzu radaru: ověříme zdroje a přidáme jen prověřený dossier.',
       suggestName: 'Název kauzy', suggestCountry: 'Země (SK/CZ/EU)',
@@ -234,7 +237,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218l'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218m'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -276,8 +279,9 @@
   function setLang(l) {
     LANG = l; localStorage.setItem('vl-lang', l); updateLangBtn(); handleRoute();
   }
-  const IDX = { cat: null, q: '' };
+  const IDX = { cat: null, q: '', country: null };
   window.vlFilter = function (cat) { IDX.cat = (cat === '__all__' || IDX.cat === cat) ? null : cat; renderKauzyIndex(); };
+  window.vlCountry = function (code) { IDX.country = (code === '__all__' || IDX.country === code) ? null : code; IDX.cat = null; renderKauzyIndex(); };
   window.vlSearch = function (q) { IDX.q = q; const s = document.activeElement; renderKauzyIndex(); if (s && s.id === 'kauza-search') { const el = document.getElementById('kauza-search'); el.focus(); el.setSelectionStart ? el.setSelectionStart(q.length) : el.setSelectionRange(q.length, q.length); } };
   // ───────────────────────────────────────────────────────────
 
@@ -410,10 +414,15 @@
     const CAT_COUNTS = { sk: 0, cz: 0 };
     ALL_CASES.forEach(c => { if (c.country === 'CZ') CAT_COUNTS.cz++; else CAT_COUNTS.sk++; });
     
+    const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺' };
+    const countryCodes = [...new Set(ALL_CASES.map(c => c.country || 'SK'))];
+    const cchips = `<button class="kchip cchip${IDX.country ? '' : ' active'}" onclick="vlCountry('__all__')">${t('allCountries')}</button>` +
+      countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" onclick="vlCountry('${code}')">${FLAGS[code] || '🏳️'} ${code}</button>`).join('');
     const cats = [...new Set(ALL_CASES.map(langCase).map(c => c.kategoria).filter(Boolean))];
     const chips = `<button class="kchip${IDX.cat ? '' : ' active'}" onclick="vlFilter('__all__')">${t('filterAll')}</button>` +
       cats.map(cat => `<button class="kchip${IDX.cat === cat ? ' active' : ''}" onclick="vlFilter('${cat}')">${catLabel(cat)}</button>`).join('');
     let list = ALL_CASES.map(langCase);
+    if (IDX.country) list = list.filter(c => (c.country || 'SK') === IDX.country);
     if (IDX.cat) list = list.filter(c => c.kategoria === IDX.cat);
     if (IDX.q) { const q = IDX.q.toLowerCase(); list = list.filter(c => (c.title + ' ' + c.desc).toLowerCase().includes(q)); }
     // Sort: SK first alphabetically, then CZ alphabetically
@@ -442,7 +451,8 @@
           <p class="hero-subtitle">${t('kauzySub')}</p>
         </div>
         
-        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${chips}</div>
+        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}</div>
+        <div class="filter-bar chips-row">${chips}</div>
         <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CAT_COUNTS.sk} SK · ${CAT_COUNTS.cz} CZ)</p>
         <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>
         
