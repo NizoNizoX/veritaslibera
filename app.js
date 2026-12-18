@@ -63,7 +63,7 @@
         </div>
         <div class="about-section">
           <h2>Jazyky</h2>
-          <p>Každá kauza existuje v troch mutáciách: <strong>Originál</strong> (po slovensky alebo česky, tak ako ju napísali domáce médiá), <strong>English</strong> pre medzinárodného čitateľa a <strong>Slovensky</strong> — referenčná verzia archívu, lebo ho tvorí a platí slovenský kurátor. Preklady sú strojové, predgenerované a označené; voľba jazyka sa pamätá.</p>
+          <p>Každá kauza existuje v troch mutáciách: <strong>Originál</strong> (po slovensky alebo česky, tak ako ju napísali domáce médiá), <strong>English</strong> pre medzinárodného čitateľa a <strong>Slovensky</strong> — referenčná verzia archívu. Preklady sú strojové, predgenerované a označené; voľba jazyka sa pamätá.</p>
         </div>
         <div class="about-section">
           <h2>Smer</h2>
@@ -123,7 +123,7 @@
         </div>
         <div class="about-section">
           <h2>Languages</h2>
-          <p>Every case exists in three mutations: <strong>Original</strong> (Slovak or Czech, as domestic media wrote it), <strong>English</strong> for the international reader, and <strong>Slovak</strong> — the archive's reference version, curated and funded by a Slovak curator. Translations are machine-generated, pre-computed and labelled; your choice is remembered.</p>
+          <p>Every case exists in three mutations: <strong>Original</strong> (Slovak or Czech, as domestic media wrote it), <strong>English</strong> for the international reader, and <strong>Slovak</strong> — the archive's reference version. Translations are machine-generated, pre-computed and labelled; your choice is remembered.</p>
         </div>
         <div class="about-section">
           <h2>Roadmap</h2>
@@ -182,7 +182,7 @@
         </div>
         <div class="about-section">
           <h2>Jazyky</h2>
-          <p>Každá kauza existuje ve třech mutacích: <strong>Originál</strong> (slovensky nebo česky, jak ji napsala domácí média), <strong>English</strong> pro mezinárodního čtenáře a <strong>Slovensky</strong> — referenční verze archivu, kterou tvoří a financuje slovenský kurátor. Překlady jsou strojové, předgenerované a označené; volba jazyka se pamatuje.</p>
+          <p>Každá kauza existuje ve třech mutacích: <strong>Originál</strong> (slovensky nebo česky, jak ji napsala domácí média), <strong>English</strong> pro mezinárodního čtenáře a <strong>Slovensky</strong> — referenční verze archivu. Překlady jsou strojové, předgenerované a označené; volba jazyka se pamatuje.</p>
         </div>
         <div class="about-section">
           <h2>Poznámka</h2>
@@ -231,7 +231,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218j'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218k'));
       const j = await r.json();
       
       // Load Slovak originals
