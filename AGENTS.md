@@ -105,6 +105,12 @@ a v browseri: `#/kauzy` súčet kariet, nová karta existuje, EN toggle drží p
 - Starý merge-bug (opravený): fixovací regex `January\s+(\d)` + `group(2)` orezal roky („December 2010" → „december 2"). Ak píšeš fix na dátumy, grabuj `\d{4}`.
 - Heslo admin panelu bolo verejne v zdrojaku (`admin123`) — panel je stiahnutý z menu; ak ho oživíš, autentizáciu rieš na Workeri, nie v JS.
 
+## 7b. Deploy realita (overene 18.12.2026)
+- Web sluzi CLOUDFLARE WORKERS (statik assets) s git-integraciou na repozitar — push na main = auto-build + deploy (do ~90s). Nie GitHub Pages.
+- Ucet MA DVE integracie na ten isty rep: worker  (starsi) + . Obe sluzia stranky. Kazdy PR spusti 2 Workers-Builds checky (noise, niekedy fail na branchoch bez produkcnneho prostredia).
+- UDRZBA: v CF dashboard Workers -> Settings -> Builds zrusit/odpojit duplicitnu integraciu (nechat jednu, idealne veritasliberaweb) a overit, ze domena veritaslibera.eu je routeovana na nu. Token v dd.txt nema DNS scope — list DNS records vracal prazdne.
+- Validacny PR gate: .github/workflows/validate-card-batch.yml (read-only permissions) — testovaci PR #1 potvrdil: pokazena_batch = 8 errors, zelena = 0.
+
 ## 8. Aktualizácia existujúcich kariet
 
 Riadí ju [UPDATE-WORKFLOW.md](UPDATE-WORKFLOW.md) — invariant: staré položky sa nemenia, len append timeline + stav + overeno; diff validácia; schvaľovanie kolektívne raz týždenne.
