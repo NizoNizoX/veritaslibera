@@ -1,0 +1,115 @@
+{
+  "slug": "afd-spendenskandal",
+  "emoji": "🪧",
+  "title": "AfD Donation Scandal: The Poster Affair",
+  "period": "2017–",
+  "desc": "Before the 2025 federal election, the AfD accepted a large donation in the form of posters. In 2026, the Berlin Administrative Court declared the donation inadmissible.",
+  "kategoria": "Politika",
+  "kategoria_en": "Politics",
+  "videoUrls": [
+    [
+      "OGUGCe6PLhI",
+      "tvberlin",
+      "rbb report on the court case over the AfD poster donation"
+    ],
+    [
+      "stxDHjs_xKo",
+      "Kronen Zeitung",
+      "Kronen Zeitung video on the Austrian background of the donation"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>In February 2025, the AfD reported an <strong>in-kind donation</strong> in the form of large posters: <strong>6,395 placements</strong> worth <strong>2,349,906.62 €</strong>. The donor was the Austrian citizen <strong>Gerhard Dingler</strong>, a former FPÖ state politician. The posters were yellow instead of blue and bore the slightly modified abbreviation “bürgerliche Alternative”.</p><p>On <strong>19 February 2025</strong>, media reported suspicion of a straw-man arrangement: according to Spiegel, ZDF and tagesschau, the actual financier was the German billionaire <strong>Henning Conle</strong>. The Austrian Financial Intelligence Unit informed the Bundestag administration that Dingler had shortly beforehand received a “gift” of <strong>2.6 million €</strong> from Conle; according to the Berlin Administrative Court, the amount was transferred on 24/27 December 2024.</p><p>On <strong>7 May 2026</strong>, the Berlin Administrative Court (VG 2 K 410/25) ruled that the poster donation was inadmissible and that the AfD could not successfully challenge the decision of the President of the Bundestag. Leave to appeal to the Berlin-Brandenburg Higher Administrative Court was granted.</p>",
+    "sources_intro": "<a href='https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php' target='_blank' rel='noopener'>VG Berlin — press release No. 25/2026: poster donation inadmissible (7 May 2026)</a> · <a href='https://www.tagesschau.de/inland/bundestagswahl/parteien/afd-spende-100.html' target='_blank' rel='noopener'>tagesschau — Illegal large donation to the AfD? (19 Feb 2025)</a> · <a href='https://www.zdfheute.de/politik/deutschland/afd-parteispendenaffaere-plakate-gerichtsprozess-100.html' target='_blank' rel='noopener'>ZDF — Who paid the €2.35 million?</a> · <a href='https://www.n-tv.de/politik/AfD-kassiert-Schlappe-im-Verfahren-um-Millionenspende-id30797626.html' target='_blank' rel='noopener'>n-tv — AfD loses fight over the million donation</a> · <a href='https://www.tagesschau.de/inland/innenpolitik/afd-spende-klage-rueckgabe-wahlplakate-bundeswahlkampf-100.html' target='_blank' rel='noopener'>tagesschau — AfD sues to get the donation back (31 Oct 2025)</a> · <a href='https://correctiv.org/themen/afd-leak/' target='_blank' rel='noopener'>CORRECTIV — Dossier: the AfD leak</a>",
+    "figures": [
+      [
+        "Henning Conle",
+        "German billionaire, according to Spiegel/ZDF the actual financier"
+      ],
+      [
+        "Gerhard Dingler",
+        "Austrian former FPÖ politician, official donor"
+      ],
+      [
+        "Julia Klöckner",
+        "President of the Bundestag, decision 2025"
+      ],
+      [
+        "Carsten Hütter",
+        "Treasurer of the AfD, “due diligence fulfilled”"
+      ],
+      [
+        "Bundestag administration / BfV",
+        "Institutions that examined the matter"
+      ]
+    ],
+    "timeline": [
+      [
+        "2017",
+        "Attempts at covert financing through associations and straw men; according to media, Conle was involved",
+        null
+      ],
+      [
+        "2020",
+        "Fine imposed by the Bundestag administration of around 400,000 €",
+        null
+      ],
+      [
+        "December 2024",
+        "Transfer of 2.6 million € with the reference “gift”, BfV documents",
+        null
+      ],
+      [
+        "February 2025",
+        "Poster campaign, AfD accepts the donation",
+        true
+      ],
+      [
+        "April 2025",
+        "AfD transfers around 2.35 million € “as a precaution” to the Bundestag administration",
+        null
+      ],
+      [
+        "August 2025",
+        "Decision by Bundestag President Klöckner",
+        null
+      ],
+      [
+        "October 2025",
+        "AfD sues for return of the funds",
+        null
+      ],
+      [
+        "May 2026",
+        "Berlin Administrative Court (VG Berlin): poster donation inadmissible, AfD’s lawsuit dismissed",
+        true
+      ],
+      [
+        "October 2026",
+        "Data leak at the AfD, CORRECTIV publishes analysis",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>2,349,906.62 €</strong> value of the poster donation",
+      "<strong>2.6 million €</strong> “gift” from Conle to Dingler",
+      "<strong>~400,000 €</strong> fine in 2020 in connection with the background from 2017",
+      "<strong>1.1 million €</strong> total fines of the AfD, as of August 2025"
+    ],
+    "courts": [
+      [
+        "7 May 2026",
+        "Berlin Administrative Court (VG Berlin): poster donation inadmissible, AfD’s lawsuit dismissed",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

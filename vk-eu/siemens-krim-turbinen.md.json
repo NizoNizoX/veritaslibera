@@ -1,0 +1,102 @@
+{
+  "slug": "siemens-krim-turbinen",
+  "emoji": "⚙️",
+  "title": "Siemens-Gasturbinen: das Krim-Embargo-Debakel",
+  "period": "2017–",
+  "desc": "Vier Siemens-Gasturbinen sollten nach Südrussland gehen, tauchten 2017 aber auf der annektierten Krim auf. 2026 sprach das LG Hamburg zwei ehemalige Mitarbeiter frei.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>Nach der Annexion der Krim 2014 verhängten EU und USA Sanktionen, darunter ein Verbot direkter Kontakte. <strong>2015</strong> lieferte ein Gemeinschaftsunternehmen von Siemens und der russischen Power Machines vier Gasturbinen an den russischen Staatskonzern Technopromexport (TPE) als Generalunternehmer; die Turbinen sollten laut den Angaben in das Kraftwerk GRES Taman im Süden Russlands gehen.</p><p>Zwischen <strong>November 2015 und Januar 2016</strong> wurden die Turbinen über den Hamburger Hafen nach St. Petersburg exportiert. Im <strong>Juni/Juli 2017</strong> wurden mindestens zwei Turbinen auf der besetzten Krim entdeckt. Am <strong>10. Juli 2017</strong> erstattete Siemens Strafanzeige gegen TPE und reichte in Moskau Klage ein; das Unternehmen erklärte, die Turbinen seien „gegen unseren Willen“ auf die Krim gelangt.</p><p>Die Staatsanwaltschaft Hamburg erhob Anklage gegen <strong>fünf Personen</strong>, darunter ehemalige und aktuelle Siemens-Mitarbeiter, einen Manager des Gemeinschaftsunternehmens und Vermittler. Laut Anklage kannten sie den geplanten sanktionswidrigen Transport, hielten Informationen in Genehmigungsverfahren zurück und nutzten interne Kontrollen zum Endverbleib nicht; als Motiv nennt die Anklage eigenen Vorteil aus Verkauf und Servicevertrag. Im <strong>Juli 2025</strong> begann die Hauptverhandlung vor dem LG Hamburg gegen zwei Angeklagte, die die Verteidigung als „Bauernopfer“ bezeichnete. Am <strong>7. Januar 2026</strong> sprach das Gericht beide frei: Es habe keine geheimen Absprachen gegeben, alle hätten dem russischen Partner vertraut; der Senatsvorsitzende sagte, rückblickend sei das naiv gewesen. An dem Geschäft seien Bundeswirtschaftsministerium, Auswärtiges Amt und Kanzleramt beteiligt gewesen, ohne Einwände.</p>",
+    "sources_intro": "<a href='https://dserver.bundestag.de/btd/18/136/1813639.pdf' target='_blank' rel='noopener'>Bundestag — Drucksache 18/13639: Antwort auf die Kleine Anfrage Turbinenlieferung Krim (2017)</a> · <a href='https://www.manager-magazin.de/unternehmen/energie/staatsanwaltschaft-erhebt-anklage-wegen-unerlaubten-exports-von-siemens-gasturbinen-a-19aa67ea-194b-4b3a-b4ff-e2d40bc62d3d' target='_blank' rel='noopener'>manager magazin — Anklage wegen unerlaubten Exports von Siemens-Gasturbinen</a> · <a href='https://www.ndr.de/nachrichten/hamburg/hamburg-freisprueche-im-prozess-um-turbinen-lieferung-auf-die-krim,prozess-274.html' target='_blank' rel='noopener'>NDR — Freisprüche im Hamburger Turbinen-Prozess (7. Januar 2026)</a> · <a href='https://www.derstandard.at/consent/tcf/story/2000061086638/siemens-turbinen-trotz-sanktionen-auf-der-krim-strafanzeige' target='_blank' rel='noopener'>DER STANDARD — Turbinen trotz Sanktionen auf der Krim: Strafanzeige (Juli 2017)</a> · <a href='https://www.wiwo.de/unternehmen/energie/geschaefte-mit-russland-verstoss-gegen-krim-embargo-gericht-spricht-ex-siemens-mitarbeiter-frei/100188673.html' target='_blank' rel='noopener'>WirtschaftsWoche — Gericht spricht Ex-Siemens-Mitarbeiter frei</a> · <a href='https://www.juve.de/verfahren/ehemalige-siemens-mitarbeiter-freigesprochen/' target='_blank' rel='noopener'>JUVE — Ehemalige Siemens-Mitarbeiter freigesprochen</a>",
+    "figures": [
+      [
+        "Siemens / Siemens JV Power Machines",
+        "Gemeinschaftsunternehmen, das die vier Gasturbinen lieferte"
+      ],
+      [
+        "Technopromexport (TPE)",
+        "russischer Staatskonzern und Generalunternehmer des Geschäfts"
+      ],
+      [
+        "Staatsanwaltschaft Hamburg",
+        "erhob Anklage gegen fünf Personen"
+      ],
+      [
+        "zwei ehemalige Mitarbeiter",
+        "Angeklagte im Verfahren vor dem LG Hamburg, am 7. Januar 2026 freigesprochen"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "Annexion der Krim; EU und USA verhängen Sanktionen, darunter ein Verbot direkter Kontakte",
+        null
+      ],
+      [
+        "2015",
+        "Gemeinschaftsunternehmen Siemens/Power Machines liefert vier Gasturbinen an TPE; vorgesehen für GRES Taman",
+        null
+      ],
+      [
+        "November 2015 – Januar 2016",
+        "Export der Turbinen über den Hamburger Hafen nach St. Petersburg",
+        null
+      ],
+      [
+        "Juni/Juli 2017",
+        "Mindestens zwei Turbinen werden auf der besetzten Krim entdeckt",
+        null
+      ],
+      [
+        "10. Juli 2017",
+        "Siemens erstattet Strafanzeige gegen TPE und reicht Klage in Moskau ein",
+        true
+      ],
+      [
+        "Juli 2017",
+        "Turbinen werden per Binnenschiff auf die Krim gebracht",
+        null
+      ],
+      [
+        "Oktober 2017",
+        "Bundestag: Drucksache 18/13639, Antwort der Bundesregierung zur Turbinenlieferung auf die Krim",
+        null
+      ],
+      [
+        "Juli 2025",
+        "Beginn der Hauptverhandlung vor dem LG Hamburg gegen zwei Angeklagte",
+        null
+      ],
+      [
+        "7. Januar 2026",
+        "LG Hamburg spricht die beiden Angeklagten frei",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>mehr als 111 Mio. €</strong> Kaufpreis für vier Turbinen laut Anklage"
+    ],
+    "courts": [
+      [
+        "7. Januar 2026",
+        "LG Hamburg: Freispruch für zwei ehemalige Mitarbeiter",
+        true
+      ],
+      [
+        "2017",
+        "Moskau: Klage von Siemens gegen TPE (laut manager magazin später verloren)",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "energetika",
+    "bezpecnost",
+    "korupcia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

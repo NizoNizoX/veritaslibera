@@ -1,0 +1,115 @@
+{
+  "slug": "scheuer-maut-prozess",
+  "emoji": "🛣️",
+  "title": "Pkw-Maut: Scheuerov proces a podmienečný trest",
+  "period": "2019–",
+  "desc": "Zlyhaný kontrakt na mýto pre osobné autá vedie k trestnému procesu proti bývalému ministrovi Andreasovi Scheuerovi. Krajský súd v Berlíne ho za nepravdivú výpoveď bez prísahy odsúdil na podmienečný trest.",
+  "kategoria": "Justícia",
+  "videoUrls": [
+    [
+      "vVsZwEJMb3s",
+      "tagesschau",
+      "Video tagesschau o rozsudku nad Scheuerom za krivú výpoveď"
+    ],
+    [
+      "G29MRO4swnw",
+      "WELT Nachrichtensender",
+      "Video WELT: exminister Scheuer s podmienečným trestom"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>Plánované mýto pre osobné autá zlyhalo <strong>2019</strong>, keď ho Súdny dvor EÚ vyhlásil za diskriminačné. V <strong>novembri 2021</strong> arbitrážny nález potvrdil nárok prevádzkovateľov CTS Eventim a Kapsch TrafficCom na odškodnenie; Spolková republika zaplatila <strong>243 mil. €</strong>. Prevádzkovatelia žiadali celkovo <strong>560 mil. €</strong>.</p><p>V centre trestného konania je otázka, či Scheuer pred vyšetrovacím výborom v <strong>októbri 2020</strong> nepravdivo vypovedal, že si nepamätá na „ponuku odkladu“ manažérov z <strong>29. novembra 2018</strong>. Podľa obžaloby ide o „nepravdivú výpoveď bez prísahy“ (sp. zn. <strong>538 KLs 16/25</strong>).</p><p>Dňa <strong>17. decembra 2026</strong> Krajský súd v Berlíne odsúdil Scheuera a bývalého štátneho tajomníka Gerharda Schulza na <strong>šesť mesiacov</strong> podmienečne. Obhajoba oznámila revíziu na Spolkový najvyšší súd; Scheuer napísal na X: „Rozsudok je nesprávny!“</p>",
+    "sources_intro": "<a href='https://www.hallo-muenchen.de/politik/urteil-gegen-andreas-scheuer-bewaehrung-nach-maut-aussage-zr-94643742.html' target='_blank' rel='noopener'>Münchner Merkur/hallo — rozsudok nad Scheuerom: podmienečné odňatie slobody (sp. zn. Krajský súd Berlín 538 KLs 16/25, 17. decembra 2026)</a> · <a href='https://www.mittelbayerische.de/nachrichten/tagesthemen/scheuer-verurteilt-vermeintlich-kleine-luege-22648706' target='_blank' rel='noopener'>Mittelbayerische — „zdánlivo malá loď“: Scheuer odsúdený (17. decembra 2026)</a> · <a href='https://www.radiosiegen.de/dpa/maut-prozess-staatsanwalt-fordert-geldstrafe-fuer-scheuer-2829376' target='_blank' rel='noopener'>dpa — mýtny proces: žalobca žiada peňažný trest (10. decembra 2026)</a> · <a href='https://www.abendzeitung-muenchen.de/politik/maut-prozess-scheuer-wegen-falschaussage-verurteilt-art-1180138' target='_blank' rel='noopener'>Abendzeitung — Scheuer odsúdený za krivú výpoveď</a> · <a href='https://www.tagesschau.de/inland/pkw-maut-schadenersatz-101.html' target='_blank' rel='noopener'>tagesschau — operátori majú nárok na odškodné</a> · <a href='https://orf.at/stories/3322878/' target='_blank' rel='noopener'>ORF.at — 243 mil. € odškodné: mýtne fiasko</a>",
+    "figures": [
+      [
+        "Andreas Scheuer",
+        "CSU, bývalý spolkový minister dopravy"
+      ],
+      [
+        "Gerhard Schulz",
+        "bývalý štátny tajomník, spoluobžalovaný"
+      ],
+      [
+        "Bernhard Mix",
+        "vrchný štátny zástupca"
+      ],
+      [
+        "Kapsch TrafficCom / CTS Eventim",
+        "prevádzkovatelia mýta (joint venture)"
+      ]
+    ],
+    "timeline": [
+      [
+        "29. novembra 2018",
+        "Manažéri Kapsch a CTS Eventim ponúkajú „ponuku odkladu“; podľa manažérov Scheuer odmieta.",
+        null
+      ],
+      [
+        "2019",
+        "Súdny dvor EÚ vyhlasuje mýto za diskriminačné.",
+        null
+      ],
+      [
+        "december 2019",
+        "Vyšetrovací výbor k mýtu začína pracovať; končí v lete 2021.",
+        null
+      ],
+      [
+        "október 2020",
+        "Scheuer a Schulz vypovedajú pred vyšetrovacím výborom, že si nepamätajú na ponuku odkladu.",
+        null
+      ],
+      [
+        "november 2021",
+        "Arbitrážny nález: prevádzkovatelia majú nárok na odškodnenie; zaplatí sa 243 mil. €.",
+        null
+      ],
+      [
+        "2025",
+        "Obžaloba na Krajskom súde v Berlíne (sp. zn. 538 KLs 16/25) pre „nepravdivú výpoveď bez prísahy“.",
+        null
+      ],
+      [
+        "10. decembra 2026",
+        "Záverečná reč: vrchný štátny zástupca Mix žiada peňažné tresty pre Scheuera a Schulza.",
+        null
+      ],
+      [
+        "17. decembra 2026",
+        "Krajský súd v Berlíne odsúdil Scheuera a Schulza na šesť mesiacov podmienečne; revízia oznámená.",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>243 mil. €</strong> — odškodné vyplatené prevádzkovateľom v roku 2021",
+      "<strong>560 mil. €</strong> — požiadavky prevádzkovateľov mýta",
+      "<strong>54 000 €</strong> — žiadaný peňažný trest pre Scheuera (180 denných sadzieb × 300 €)",
+      "<strong>32 400 €</strong> — žiadaný peňažný trest pre Schulza"
+    ],
+    "courts": [
+      [
+        "november 2021",
+        "Arbitrážny nález: nárok na odškodnenie (civilnoprávna časť).",
+        null
+      ],
+      [
+        "10. decembra 2026",
+        "Záverečná reč štátneho zastupiteľstva: žiadané peňažné tresty.",
+        null
+      ],
+      [
+        "17. decembra 2026",
+        "Krajský súd v Berlíne (538 KLs 16/25): Scheuer a Schulz po šesť mesiacov podmienečne za nepravdivú výpoveď; revízia oznámená.",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2019,
+  "rok_koniec": null,
+  "stav": "behí"
+}
