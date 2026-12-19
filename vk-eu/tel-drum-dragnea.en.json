@@ -1,0 +1,49 @@
+{
+  "slug": "tel-drum-dragnea",
+  "emoji": "🛣️",
+  "title": "Tel Drum: Dragnea's case and the SRI evidence",
+  "period": "2001–",
+  "desc": "Liviu Dragnea and the company Tel Drum were indicted on 17 October 2022 over an organised group that allegedly defrauded public and EU funds of some 20 million euros between 2001 and 2017. After more than four years in the preliminary chamber, the High Court definitively excluded evidence obtained by DNA with SRI under national security warrants.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "RO",
+  "sections": {
+    "intro": "<p>On <strong>17 October 2022</strong>, Liviu Dragnea — former leader of the PSD and of the Chamber of Deputies, previously president of Teleorman County Council —, the company <strong>Tel Drum</strong> and other people were indicted at the High Court of Cassation and Justice (case no. 28227/3/2022). According to DNA, Dragnea allegedly set up an organised criminal group comprising local government officials and business people; the group allegedly operated between <strong>2001 and 2017</strong> to fraudulently obtain money from contracts financed from national and European public funds, through abuse of office, EU funds fraud, tax evasion and the use of non-public information. The estimated damage is about <strong>20 million euros</strong>: almost <strong>6.4 million</strong> against the state budget and approximately <strong>13 million</strong> against the European Union. Dragnea is charged with setting up an organised criminal group, abuse of office and instigation to EU funds fraud.</p><p>The case spent more than four years in the preliminary chamber, although the Criminal Procedure Code sets a deadline of at most <strong>60 days</strong>. On <strong>20 May 2025</strong>, judge Lucia Rog found that interceptions and recordings authorised under national security warrants from 2007–2017 were unlawful and excluded the evidence and the corresponding transcripts. On <strong>1 October 2025</strong>, the High Court dismissed DNA's challenge and the decision became final (case no. 28227/3/2022/a1).</p><p>In a separate case concerning EU funds fraud, the Bucharest Court of Appeal ruled definitively in <strong>August 2024</strong> that two Tel Drum directors — Petre Pitiș, <strong>3 years</strong> suspended, and Mircea Vișan, <strong>2 years</strong> suspended — were guilty, acquitted a third director, and fined the company <strong>24,000 lei</strong> and banned it from public procurement for <strong>2 years</strong>; the damage was set at <strong>4,849,375 lei</strong>. Earlier, Dragnea had been finally sentenced to <strong>3 years and 6 months</strong> in prison in the case of fake hires at DGASPC Teleorman; he was released on parole on <strong>15 July 2021</strong> after serving <strong>2 years and 2 months</strong>. On <strong>27 November 2026</strong> his lawyers filed a request with the High Court for judicial rehabilitation.</p>",
+    "sources_intro": "<a href='https://www.g4media.ro/breaking-dosarul-tel-drum-al-lui-liviu-dragnea-inalta-curte-exclude-mai-multe-probe-obtinute-de-dna-cu-sri-pe-mandat-de-siguranta-nationala-decizia-e-definitiva-prejudiciul-din-dosar-este-de-apro.html' target='_blank' rel='noopener'>G4Media — High Court excludes SRI evidence in the Tel Drum case (October 2025)</a> · <a href='https://adevarul.ro/stiri-interne/evenimente/liviu-dragnea-scapa-de-probele-dna-in-dosarul-tel-2476325.html' target='_blank' rel='noopener'>Adevărul — the final decision of 1 October 2025 (2 October 2025)</a> · <a href='https://www.puterea.ro/inalta-curte-confirma-excluderea-probelor-sri-in-dosarul-tel-drum-liviu-dragnea-obtine-o-decizie-definitiva-favorabila' target='_blank' rel='noopener'>Puterea.ro — the charges and damage in the Tel Drum case (4 October 2025)</a> · <a href='https://www.gandul.ro/justitie/directorii-tel-drum-ai-lui-liviu-dragnea-au-fost-condamnati-definitiv-cu-suspendare-20279025' target='_blank' rel='noopener'>Gândul — Tel Drum directors finally convicted with suspended sentences (14 August 2024)</a> · <a href='https://www.gandul.ro/justitie/liviu-dragnea-cere-instantei-supreme-reabilitarea-judecatoreasca-dupa-ce-a-executat-doi-ani-si-doua-luni-de-inchisoare-21084080' target='_blank' rel='noopener'>Gândul — Dragnea seeks judicial rehabilitation (December 2026)</a>",
+    "figures": [
+      ["Liviu Dragnea", "former leader of the PSD and of the Chamber of Deputies, former president of Teleorman County Council; indicted in the Tel Drum case for setting up an organised criminal group, abuse of office and instigation to EU funds fraud"],
+      ["Tel Drum S.A.", "the Teleorman-based company controlled, according to DNA, by Liviu Dragnea; indicted in the main case and finally convicted in 2024 in a separate EU funds fraud case"],
+      ["Lucia Rog", "preliminary chamber judge at the High Court; by ruling no. 229 of 20 May 2025 she excluded evidence obtained with SRI under national security warrants"],
+      ["DNA", "the National Anti-Corruption Directorate; it sent the case to trial on 17 October 2022 and challenged the exclusion of evidence, a challenge dismissed definitively on 1 October 2025"],
+      ["Petre Pitiș and Mircea Vișan", "Tel Drum directors finally convicted with suspended sentences in 2024 in a separate EU funds fraud case"]
+    ],
+    "timeline": [
+      ["2001–2017", "The period in which, according to DNA, the criminal group allegedly acted to fraudulently obtain money from public and EU contracts", null],
+      ["17 October 2022", "Liviu Dragnea, the company Tel Drum and other people are indicted at the High Court; estimated damage: about 20 million euros", true],
+      ["14 August 2024", "The Bucharest Court of Appeal finally convicts two Tel Drum directors with suspended sentences in a separate case (damage of 4,849,375 lei)", null],
+      ["20 May 2025", "Judge Lucia Rog, preliminary chamber of the High Court: interceptions authorised under national security warrants are unlawful; the evidence is excluded", null],
+      ["1 October 2025", "The High Court dismisses DNA's challenge; the exclusion of the SRI evidence becomes final", true],
+      ["27 November 2026", "Liviu Dragnea's lawyers file a request for judicial rehabilitation with the High Court", null]
+    ],
+    "financial": [
+      "<strong>about 20 million euros</strong> — the estimated damage in the main case: almost 6.4 million against the state budget and approximately 13 million against the EU",
+      "<strong>4,849,375 lei</strong> — the damage established in the separate EU funds fraud case (a mobile asphalt plant, 2015 project)",
+      "<strong>24,000 lei</strong> — the criminal fine imposed on Tel Drum in the separate case; the company is also banned from public procurement for 2 years",
+      "<strong>3 years and 6 months</strong> — Dragnea's final sentence in the case of fake hires at DGASPC Teleorman, of which he served 2 years and 2 months"
+    ],
+    "courts": [
+      ["17 October 2022", "High Court, case no. 28227/3/2022: indictment of Liviu Dragnea, the company Tel Drum and other people", null],
+      ["14 August 2024", "Bucharest Court of Appeal: Petre Pitiș 3 years suspended, Mircea Vișan 2 years suspended; a third director acquitted", true],
+      ["20 May 2025", "High Court, preliminary chamber (ruling no. 229): exclusion of evidence obtained with SRI under national security warrants", true],
+      ["1 October 2025", "High Court: dismisses DNA's challenge (case no. 28227/3/2022/a1); the decision is final", true]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "fondy_EÚ"
+  ],
+  "rok_zaciatok": 2001,
+  "rok_koniec": null,
+  "stav": "behí"
+}

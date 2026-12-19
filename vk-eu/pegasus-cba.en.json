@@ -1,0 +1,131 @@
+{
+ "slug": "pegasus-cba",
+ "emoji": "🕵️",
+ "title": "Pegasus in Poland: surveillance and inquiry",
+ "period": "2017–",
+ "desc": "The CBA bought Pegasus in 2017 with money from the Justice Fund; in December 2021 it emerged that prosecutor Ewa Wrzosek, lawyer Roman Giertych and senator Krzysztof Brejza had been targeted. Special Team No. 3's investigation is ongoing — nine people face charges, and ABW experts confirmed the CBA did not have full control over the system.",
+ "kategoria": "Politika",
+ "kategoria_en": "Politics",
+ "videoUrls": [
+  [
+   "ZDcY0_0Ie0g",
+   "Settling the biggest scandals of the PiS years",
+   "TVN24's Czarno na białym report on the Pegasus affair."
+  ]
+ ],
+ "country": "PL",
+ "sections": {
+  "intro": "<p>In the autumn of <strong>2017</strong> the Central Anti-Corruption Bureau (CBA) bought the spyware <strong>Pegasus</strong> from Israel's NSO Group — through the company Matic, under a contract between the Ministry of Justice and the CBA dated <strong>29 September 2017</strong>, for which <strong>PLN 25 million</strong> was transferred from the Justice Fund. It was signed by then deputy justice minister Michał Woś and CBA chief Ernest Bejda. The affair erupted in <strong>December 2021</strong>, when the Associated Press and Citizen Lab researchers reported that prosecutor <strong>Ewa Wrzosek</strong>, lawyer <strong>Roman Giertych</strong> and Civic Coalition senator <strong>Krzysztof Brejza</strong> had been surveilled with Pegasus; according to Citizen Lab, Brejza's phone was attacked <strong>33 times</strong> between 26 April and 23 October 2019, during the election campaign.</p><p>According to information the Prosecutor General sent to the Sejm in April <strong>2024</strong>, the CBA, ABW and SKW ran operational surveillance with Pegasus against <strong>578 people</strong> in 2017–2022 (the highest number — 162 — in 2021). On <strong>18 March 2024</strong> the National Prosecutor's Office opened investigation 1001-23.Ds.1.2024, and on <strong>22 April 2024</strong> Prosecutor General Adam Bodnar set up Special Investigation Team No. 3. By <strong>1 December 2026</strong> charges had been brought against <strong>nine people</strong>, including former heads of the CBA, ABW, SKW and Police, while <strong>44 people</strong> had been granted victim status. Ten threads were split off from the main investigation; in eight of them the proceedings were discontinued and the courts upheld those decisions (five appeals).</p><p>Expert opinions by ABW, partly declassified and described on <strong>12 October 2026</strong>, show that the <strong>CBA did not have full control</strong> over the system: some modules remained under the vendor's control, data transmitted by the system left Polish territory, and NSO Group had the technical ability to access material from operations. The international strand is the application <strong>Brejza and Others v. Poland</strong> (no. 27830/23) at the ECtHR, communicated to Poland on 22 July 2024, and the complaint filed by <strong>Sieć Obywatelska Watchdog Polska</strong> in early November 2026 seeking access to information on the scale of surveillance (Article 10 of the Convention), lodged after domestic remedies were exhausted.</p>",
+  "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/pegasus' target='_blank' rel='noopener'>National Prosecutor's Office — Pegasus timeline</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/informacja-o-stanie-postepowan-dotyczacych-stosowania-systemu-pegasus' target='_blank' rel='noopener'>National Prosecutor's Office — status of proceedings (1 December 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/pegasus-opinia' target='_blank' rel='noopener'>National Prosecutor's Office — ABW expert opinions (12 October 2026)</a> · <a href='https://wiadomosci.onet.pl/kraj/kto-stoi-za-firma-matic-ktora-kupila-dla-cba-pegasusa/7gdzvk6' target='_blank' rel='noopener'>Onet — the Matic company and the 2017 purchase</a> · <a href='https://www.bankier.pl/wiadomosc/Afera-Pegasusa-i-Fundusz-Sprawiedliwosci-Resort-Bodnara-odtajnil-dokumenty-8923458.html' target='_blank' rel='noopener'>Bankier — declassified documents: PLN 25m from the Justice Fund</a> · <a href='https://siecobywatelska.pl/pegasus-skarzymy-polske-do-strasburga/' target='_blank' rel='noopener'>Sieć Obywatelska — complaint to the ECtHR (17 November 2026)</a> · <a href='https://oko.press/etpcz-pegasusa-w-polsce-brejza-i-trzaskowski' target='_blank' rel='noopener'>OKO.press — ECtHR takes up nine applicants' complaints (22 July 2024)</a> · <a href='https://www.newsweek.pl/polska/polityka/pegasusa-kupowali-ludzie-zwiazani-z-mo-i-sb/0ee8sx3' target='_blank' rel='noopener'>Newsweek — 33 attacks on Brejza's phone in 2019</a> · <a href='https://api.sejm.gov.pl/sejm/term10/proceedings/10/2024-04-24/transcripts/080' target='_blank' rel='noopener'>Sejm — Prosecutor General's information: 578 people (24 April 2024)</a>",
+  "figures": [
+   [
+    "Ewa Wrzosek",
+    "prosecutor; according to Citizen Lab and the Associated Press (December 2021) her phone was surveilled with Pegasus"
+   ],
+   [
+    "Roman Giertych",
+    "lawyer, now an MP for the Civic Coalition; surveilled with Pegasus; according to prosecutors material from the surveillance was unlawfully passed to a former deputy head of the CBA"
+   ],
+   [
+    "Krzysztof Brejza",
+    "Civic Coalition senator in 2019 and head of the party's election staff; his phone was attacked 33 times between 26 April and 23 October 2019"
+   ],
+   [
+    "Zbigniew Ziobro",
+    "justice minister and prosecutor general in 2015–2023; on 27 November 2026 a motion was filed to waive his immunity"
+   ],
+   [
+    "Ernest B. (Ernest Bejda)",
+    "former head of the CBA; on 17 December 2025 charged with failing in his duties by allowing Pegasus to be used without the required accreditation"
+   ],
+   [
+    "Adam Bodnar",
+    "prosecutor general; set up Special Investigation Team No. 3 of the National Prosecutor's Office on 22 April 2024"
+   ]
+  ],
+  "timeline": [
+   [
+    "29 September 2017",
+    "Contract between the Ministry of Justice and the CBA transferring PLN 25m from the Justice Fund for the purchase of Pegasus; signed by Michał Woś and Ernest Bejda",
+    true
+   ],
+   [
+    "December 2021",
+    "The Associated Press and Citizen Lab report that Roman Giertych, Ewa Wrzosek and Krzysztof Brejza were surveilled with Pegasus; Brejza's phone attacked 33 times in 2019",
+    true
+   ],
+   [
+    "18 March 2024",
+    "The National Prosecutor's Office opens investigation 1001-23.Ds.1.2024 into the legality of Pegasus use",
+    true
+   ],
+   [
+    "22 April 2024",
+    "By order no. 22/2024 Prosecutor General Adam Bodnar sets up Special Investigation Team No. 3",
+    null
+   ],
+   [
+    "22 July 2024",
+    "The ECtHR communicates the application Brejza and Others v. Poland (no. 27830/23) to the Polish authorities",
+    null
+   ],
+   [
+    "4 June 2025",
+    "First charges in the investigation: two former CBA officers",
+    null
+   ],
+   [
+    "12 June 2026",
+    "Charges against three CBA officers of the Warsaw Delegation, including former director Jarosław W.",
+    null
+   ],
+   [
+    "12 October 2026",
+    "Prosecutors publish the findings of ABW experts: the CBA lacked full control over the system and data left Poland",
+    null
+   ],
+   [
+    "early November 2026",
+    "Sieć Obywatelska Watchdog Polska files an ECtHR complaint after exhausting domestic remedies on access to information about Pegasus use",
+    null
+   ],
+   [
+    "1 December 2026",
+    "The National Prosecutor's Office reports: 9 suspects, 44 victims, three proceedings (1001-23.Ds.1.2024, Ds.9.2025, Ds.1.2026)",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>PLN 25 million</strong> — transferred from the Justice Fund for the CBA's purchase of Pegasus (contract of 29 September 2017)",
+   "<strong>578 people</strong> — operational surveillance with Pegasus run by the CBA, ABW and SKW in 2017–2022; 162 of them in 2021 alone",
+   "<strong>44 victims</strong> — 28 in the main investigation 1001-23.Ds.1.2024 and 16 in the split-off 1001-23.Ds.9.2025 (as of 18 December 2026)",
+   "<strong>236 witnesses, 265 volumes of public files and 600 volumes of classified files</strong> — the bulk of the material in the three proceedings of Special Team No. 3",
+   "<strong>33 times</strong> — attacks on Krzysztof Brejza's phone between 26 April and 23 October 2019, according to Citizen Lab"
+  ],
+  "courts": [
+   [
+    "22 July 2024",
+    "ECtHR communicates to the Polish authorities the application Brejza and Others v. Poland (no. 27830/23) on surveillance in 2015–2023; nine applicants, among them Rafał Trzaskowski",
+    true
+   ],
+   [
+    "5 November 2026",
+    "The Supreme Administrative Court partially quashes the provincial court's judgment and orders the justice minister to reconsider the information request (III OSK 558/26)",
+    null
+   ],
+   [
+    "1 December 2026",
+    "According to the National Prosecutor's Office, courts have so far heard five appeals against discontinuance decisions and upheld them",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "bezpecnost",
+  "justícia",
+  "digital"
+ ],
+ "rok_zaciatok": 2017,
+ "rok_koniec": null,
+ "stav": "behí"
+}

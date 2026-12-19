@@ -1,0 +1,50 @@
+{
+  "slug": "getback",
+  "emoji": "📉",
+  "title": "GetBack: obligacje za 2,5 mld zł i układ",
+  "period": "2018–",
+  "desc": "Windykacyjna GetBack SA wyemitowała obligacje o wartości 2,59 mld zł, które nabyło ponad 9 tys. osób. Po zawieszeniu obrotu w 2018 r. i układowej spłacie 25 proc. w ciągu 8 lat spółka straciła zezwolenie KNF, a w 2026 r. przed sądem stanęli m.in. sprzedawcy z Idea Banku.",
+  "kategoria": "Organizovaný zločin",
+  "videoUrls": [],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>GetBack S.A.</strong> powstała w marcu 2012 r., od czerwca 2016 r. należała do DNLD Holdings (grupa Abris Capital Partners), a w lipcu 2017 r. zadebiutowała na GPW. Spółka zajmowała się windykacją portfeli wierzytelności finansowanych z emisji obligacji, które oferowano klientom m.in. przez Idea Bank. <strong>16 kwietnia 2018 r.</strong> GetBack opublikował raport nr 39/2018 o zaawansowanych rozmowach z PKO BP i PFR o finansowaniu do 250 mln zł; obie instytucje zdementowały te informacje, obrót akcjami został zawieszony, a dzień później odwołano prezesa zarządu. 20 kwietnia 2018 r. KNF zawiadomiła prokuraturę o podejrzeniu przestępstwa m.in. manipulacji informacją.</p><p>Według KNF na 31 marca 2018 r. spółka wyemitowała obligacje o łącznej wartości <strong>2,59 mld zł</strong>, których posiadaczami było <strong>9 242</strong> podmioty (ponad 9 tys. osób). <strong>2 maja 2018 r.</strong> GetBack złożył wniosek o otwarcie przyspieszonego postępowania układowego; w styczniu 2019 r. wierzyciele przyjęli układ, a <strong>6 czerwca 2019 r.</strong> sąd go zatwierdził: niezabezpieczeni wierzyciele mają otrzymać <strong>25 proc.</strong> w ciągu <strong>8 lat</strong>, a spółka sprzedała część aktywów Hoist Finance za <strong>365 mln zł</strong>.</p><p><strong>30 października 2020 r.</strong> KNF cofnęła spółce zezwolenie na zarządzanie sekurytyzowanymi wierzytelnościami funduszu sekurytyzacyjnego (utrzymane decyzją z 27 lutego 2023 r.). <strong>24 marca 2026 r.</strong> Naczelny Sąd Administracyjny oddalił skargę kasacyjną Capitea SA (dawnej GetBack) i decyzja stała się prawomocna. W lipcu 2025 r. NIK oceniła nadzór KNF nad spółką jako nierzetelny i nieprawidłowy, wskazując, że afera GetBack nie została wyjaśniona, a pokrzywdzonych jest ponad 9 tys. osób. <strong>16 grudnia 2026 r.</strong> sąd w Łodzi wydał pierwszy wyrok wobec byłych pracowników Idea Banku, którzy sprzedawali obligacje GetBacku i powiązane fundusze Trigon Profit: kary bezwzględnego więzienia (do 4 lat) okazały się wyższe od wniosków prokuratury, a wyrok jest nieprawomocny.</p>",
+    "sources_intro": "<a href='https://www.nik.gov.pl/aktualnosci/nadzor-knf-nad-spolka-getback.html' target='_blank' rel='noopener'>NIK — nierzetelny i nieprawidłowy nadzór KNF nad spółką GetBack (8 lipca 2025)</a> · <a href='https://biznes.pap.pl/wiadomosci/firmy/capitea-sa-82026-oddalenie-skargi-kasacyjnej-dot-decyzji-knf-o-cofnieciu' target='_blank' rel='noopener'>PAP Biznes — NSA oddala skargę kasacyjną Capitea SA na decyzję KNF (24 marca 2026)</a> · <a href='https://polskieradio24.pl/artykul/2102077,afera-getback-dotyczy-25-mld-zl-i-ponad-9-tys-osob' target='_blank' rel='noopener'>Polskie Radio 24 — afera GetBack dotyczy 2,5 mld zł i ponad 9 tys. osób</a> · <a href='https://businessinsider.com.pl/wiadomosci/sad-zatwierdzil-uklad-getbacku-z-wierzycielami/34163xn' target='_blank' rel='noopener'>Business Insider — sąd zatwierdził układ GetBacku (6 czerwca 2019)</a> · <a href='https://www.money.pl/biznes/getback-sad-bardziej-surowy-dla-pracownikow-idea-banku-wprowadzanie-w-blad-7362872712792320a.html' target='_blank' rel='noopener'>Money.pl — sąd bardziej surowy dla pracowników Idea Banku (18 grudnia 2026)</a> · <a href='https://www.parkiet.com/wierzytelnosci/art20156751-getback-sad-zatwierdzil-uklad' target='_blank' rel='noopener'>Parkiet — GetBack: sąd zatwierdził układ (warunki spłaty)</a>",
+    "figures": [
+      ["GetBack S.A. (Capitea S.A.)", "spółka windykacyjna z GPW, powstała w marcu 2012 r.; obecnie działa pod nazwą Capitea"],
+      ["Konrad Kąkolewski", "prezes zarządu GetBack, odwołany 17 kwietnia 2018 r., dzień po zawieszeniu obrotu akcjami"],
+      ["Anna Paczuska", "członek zarządu GetBack w okresie publikacji raportu nr 39/2018"],
+      ["KNF", "Komisja Nadzoru Finansowego — w 2018 r. zawiadomiła prokuraturę, a w 2020 r. cofnęła spółce zezwolenie"],
+      ["NIK", "Najwyższa Izba Kontroli — w lipcu 2025 r. negatywnie oceniła nadzór KNF nad spółką"]
+    ],
+    "timeline": [
+      ["16 kwietnia 2018", "GetBack publikuje raport nr 39/2018 o rozmowach z PKO BP i PFR o finansowaniu do 250 mln zł; obie instytucje dementują, obrót akcjami zostaje zawieszony", true],
+      ["2 maja 2018", "Spółka składa wniosek o otwarcie przyspieszonego postępowania układowego", null],
+      ["22 stycznia 2019", "Zgromadzenie wierzycieli przyjmuje układ; do końca kwietnia spółka sprzedaje część aktywów Hoist Finance za 365 mln zł", null],
+      ["6 czerwca 2019", "Sąd zatwierdza układ: niezabezpieczeni wierzyciele mają otrzymać 25 proc. w ciągu 8 lat", true],
+      ["30 października 2020", "KNF cofa GetBack zezwolenie na zarządzanie sekurytyzowanymi wierzytelnościami funduszu sekurytyzacyjnego", null],
+      ["8 lipca 2025", "NIK negatywnie ocenia nadzór KNF nad GetBack; w sprawie jest ponad 9 tys. pokrzywdzonych", null],
+      ["24 marca 2026", "Naczelny Sąd Administracyjny oddala skargę kasacyjną Capitea SA (dawnej GetBack); decyzja KNF z 27 lutego 2023 r. jest prawomocna", true],
+      ["16 grudnia 2026", "Sąd w Łodzi wydaje pierwszy wyrok wobec byłych pracowników Idea Banku sprzedających obligacje GetBacku — kary wyższe od wniosków prokuratury, wyrok nieprawomocny", null]
+    ],
+    "financial": [
+      "<strong>2,59 mld zł</strong> — wartość wyemitowanych obligacji GetBack według KNF; posiadało je 9 242 podmioty",
+      "<strong>25 proc. w ciągu 8 lat</strong> — spłata dla wierzycieli niezabezpieczonych przyjęta w układzie",
+      "<strong>365 mln zł</strong> — kwota uzyskana ze sprzedaży części aktywów Hoist Finance",
+      "<strong>ponad 9 tys. pokrzywdzonych</strong> — liczba pokrzywdzonych według NIK",
+      "<strong>4 lata więzienia</strong> — najwyższa kara orzeczona 16 grudnia 2026 r. w Łodzi przy wniosku prokuratury 3 lata i 10 miesięcy"
+    ],
+    "courts": [
+      ["6 czerwca 2019", "Sąd zatwierdza układ GetBack z wierzycielami: 25 proc. w ciągu 8 lat, bez konwersji obligacji na akcje", true],
+      ["18 października 2023", "Wojewódzki Sąd Administracyjny w Warszawie utrzymuje decyzję KNF z 27 lutego 2023 r. o cofnięciu zezwolenia", null],
+      ["24 marca 2026", "Naczelny Sąd Administracyjny oddala skargę kasacyjną Capitea SA (II GSK 863/24); decyzja KNF jest prawomocna", true],
+      ["16 grudnia 2026", "Sąd w Łodzi: pierwszy wyrok wobec byłych pracowników Idea Banku — kary do 4 lat więzienia, wyrok nieprawomocny", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2018,
+  "rok_koniec": null,
+  "stav": "behí"
+}

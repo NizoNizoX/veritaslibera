@@ -1,0 +1,50 @@
+{
+  "slug": "getback",
+  "emoji": "📉",
+  "title": "GetBack: dlhopisy za 2,5 mld zlotých a dohoda",
+  "period": "2018–",
+  "desc": "Vymáhacia spoločnosť GetBack SA vydala dlhopisy v hodnote 2,59 mld zlotých, ktoré nadobudlo viac ako 9 tis. osôb. Po pozastavení obchodovania v roku 2018 a dohode o splatení 25 percent za 8 rokov spoločnosť stratila licenciu KNF a v roku 2026 sa pred súdom ocitli aj predajcovia z Idea Banku.",
+  "kategoria": "Organizovaný zločin",
+  "videoUrls": [],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>GetBack S.A.</strong> vznikla v marci 2012, od júna 2016 patrila DNLD Holdings (skupina Abris Capital Partners) a v júli 2017 debutovala na varšavskej burze. Spoločnosť sa zaoberala vymáhaním portfólií pohľadávok financovaných z emisií dlhopisov, ktoré sa klientom ponúkali okrem iného cez Idea Bank. <strong>16. apríla 2018</strong> GetBack zverejnil správu č. 39/2018 o pokročilých rozhovoroch s PKO BP a PFR o financovaní do 250 mil. zlotých; obe inštitúcie to popreli, obchodovanie s akciami bolo pozastavené a na druhý deň bol odvolaný predseda predstavenstva. 20. apríla 2018 KNF oznámila prokuratúre podozrenie z trestného činu, okrem iného manipulácie s informáciou.</p><p>Podľa KNF spoločnosť k 31. marcu 2018 vydala dlhopisy v celkovej hodnote <strong>2,59 mld zlotých</strong>, ktorých vlastníkmi bolo <strong>9 242</strong> subjektov (viac ako 9 tis. osôb). <strong>2. mája 2018</strong> GetBack požiadal o otvorenie zrýchleného vyrovnávacieho konania; v januári 2019 veritelia schválili vyrovnanie a <strong>6. júna 2019</strong> ho súd potvrdil: nezabezpečení veritelia majú dostať <strong>25 percent</strong> za <strong>8 rokov</strong> a spoločnosť predala časť aktív Hoist Finance za <strong>365 mil. zlotých</strong>.</p><p><strong>30. októbra 2020</strong> KNF spoločnosti odňala povolenie na správu sekuritizovaných pohľadávok sekuritizačného fondu (potvrdené rozhodnutím z 27. februára 2023). <strong>24. marca 2026</strong> Najvyšší správny súd zamietol kasačnú sťažnosť Capitea SA (bývalý GetBack) a rozhodnutie KNF sa stalo právoplatným. V júli 2025 NIK ohodnotila dohľad KNF nad spoločnosťou ako nespoľahlivý a nezákonný a uviedla, že aféra GetBack nie je objasnená a poškodených je viac ako 9 tis. osôb. <strong>16. decembra 2026</strong> súd v Lodži vyniesol prvý rozsudok nad bývalými zamestnancami Idea Banku, ktorí predávali dlhopisy GetBacku a súvisiace fondy Trigon Profit: nepodmienečné tresty (do 4 rokov) boli vyššie než návrhy prokuratúry a rozsudok nie je právoplatný.</p>",
+    "sources_intro": "<a href='https://www.nik.gov.pl/aktualnosci/nadzor-knf-nad-spolka-getback.html' target='_blank' rel='noopener'>NIK — nespoľahlivý a nezákonný dohľad KNF nad spoločnosťou GetBack (8. júla 2025)</a> · <a href='https://biznes.pap.pl/wiadomosci/firmy/capitea-sa-82026-oddalenie-skargi-kasacyjnej-dot-decyzji-knf-o-cofnieciu' target='_blank' rel='noopener'>PAP Biznes — Najvyšší správny súd zamietol kasačnú sťažnosť Capitea SA na rozhodnutie KNF (24. marca 2026)</a> · <a href='https://polskieradio24.pl/artykul/2102077,afera-getback-dotyczy-25-mld-zl-i-ponad-9-tys-osob' target='_blank' rel='noopener'>Polskie Radio 24 — aféra GetBack sa týka 2,5 mld zlotých a viac ako 9 tis. osôb</a> · <a href='https://businessinsider.com.pl/wiadomosci/sad-zatwierdzil-uklad-getbacku-z-wierzycielami/34163xn' target='_blank' rel='noopener'>Business Insider — súd potvrdil vyrovnanie GetBacku (6. júna 2019)</a> · <a href='https://www.money.pl/biznes/getback-sad-bardziej-surowy-dla-pracownikow-idea-banku-wprowadzanie-w-blad-7362872712792320a.html' target='_blank' rel='noopener'>Money.pl — súd prísnejší k zamestnancom Idea Banku (18. decembra 2026)</a> · <a href='https://www.parkiet.com/wierzytelnosci/art20156751-getback-sad-zatwierdzil-uklad' target='_blank' rel='noopener'>Parkiet — GetBack: súd potvrdil vyrovnanie (podmienky splácania)</a>",
+    "figures": [
+      ["GetBack S.A. (Capitea S.A.)", "vymáhacia spoločnosť na burze, založená v marci 2012; dnes pôsobí pod názvom Capitea"],
+      ["Konrad Kąkolewski", "predseda predstavenstva GetBack, odvolaný 17. apríla 2018, deň po pozastavení obchodovania s akciami"],
+      ["Anna Paczuska", "členka predstavenstva GetBack v čase zverejnenia správy č. 39/2018"],
+      ["KNF", "Poľský úrad pre finančný dohľad — v roku 2018 oznámil prípad prokuratúre a v roku 2020 spoločnosti odňal povolenie"],
+      ["NIK", "Najvyšší kontrolný úrad — v júli 2025 negatívne ohodnotil dohľad KNF nad spoločnosťou"]
+    ],
+    "timeline": [
+      ["16. apríla 2018", "GetBack zverejní správu č. 39/2018 o rokovaniach s PKO BP a PFR o financovaní do 250 mil. zlotých; obe inštitúcie to poprú a obchodovanie s akciami sa pozastaví", true],
+      ["2. mája 2018", "Spoločnosť podáva návrh na otvorenie zrýchleného vyrovnávacieho konania", null],
+      ["22. januára 2019", "Zhromaždenie veriteľov schvaľuje vyrovnanie; do konca apríla spoločnosť predá časť aktív Hoist Finance za 365 mil. zlotých", null],
+      ["6. júna 2019", "Súd potvrdzuje vyrovnanie: nezabezpečení veritelia majú dostať 25 percent za 8 rokov", true],
+      ["30. októbra 2020", "KNF odníma GetBacku povolenie na správu sekuritizovaných pohľadávok sekuritizačného fondu", null],
+      ["8. júla 2025", "NIK negatívne hodnotí dohľad KNF nad GetBackom; v kauze je viac ako 9 tis. poškodených", null],
+      ["24. marca 2026", "Najvyšší správny súd zamieta kasačnú sťažnosť Capitea SA (bývalý GetBack); rozhodnutie KNF z 27. februára 2023 je právoplatné", true],
+      ["16. decembra 2026", "Súd v Lodži vynesie prvý rozsudok nad bývalými zamestnancami Idea Banku, ktorí predávali dlhopisy GetBacku — tresty vyššie než návrhy prokuratúry, rozsudok nie je právoplatný", null]
+    ],
+    "financial": [
+      "<strong>2,59 mld zlotých</strong> — hodnota vydaných dlhopisov GetBack podľa KNF; vlastnilo ich 9 242 subjektov",
+      "<strong>25 percent za 8 rokov</strong> — splatenie pre nezabezpečených veriteľov prijaté vo vyrovnaní",
+      "<strong>365 mil. zlotých</strong> — suma získaná predajom časti aktív Hoist Finance",
+      "<strong>viac ako 9 tis. poškodených</strong> — počet poškodených podľa NIK",
+      "<strong>4 roky väzenia</strong> — najvyšší trest uložený 16. decembra 2026 v Lodži pri návrhu prokuratúry 3 roky a 10 mesiacov"
+    ],
+    "courts": [
+      ["6. júna 2019", "Súd potvrdzuje vyrovnanie GetBacku s veriteľmi: 25 percent za 8 rokov, bez konverzie dlhopisov na akcie", true],
+      ["18. októbra 2023", "Krajský správny súd vo Varšave potvrdzuje rozhodnutie KNF z 27. februára 2023 o odňatí povolenia", null],
+      ["24. marca 2026", "Najvyšší správny súd zamieta kasačnú sťažnosť Capitea SA (sp. zn. II GSK 863/24); rozhodnutie KNF je právoplatné", true],
+      ["16. decembra 2026", "Súd v Lodži: prvý rozsudok nad bývalými zamestnancami Idea Banku — tresty do 4 rokov väzenia, rozsudok nie je právoplatný", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2018,
+  "rok_koniec": null,
+  "stav": "behí"
+}

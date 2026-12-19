@@ -117,3 +117,14 @@ Riadí ju [UPDATE-WORKFLOW.md](UPDATE-WORKFLOW.md) — invariant: staré položk
 ## 9. Rýchly kontext rozhodnutí (majiteľ, 18.12.2026)
 
 Vlastné dossierly (nie register odkazov) · originálny jazyk + predgenerovaná EN, online strojový preklad až neskôr cez Worker · radar s manuálnym schvaľovaním · po otestovaní SK verzie spustiť CZ · admin cez Worker+KV plánovať pred CZ.
+
+## 10. Kolo3 PL/RO (19.12.2026) + RUNBOOK pre agentové session
+
+- Radar kolo3 = Poľsko (7) + Rumunsko (6): karty v `vk-eu/` (triplet md/en/sk) + sidecare `vk-dates/`.
+- Kompletných 9 z 13 (ziobro-fundusz, srebrna-dwie-wieze, microsoft-tariceanu, arafat-smurd,
+  pegasus-cba, afera-wizowa, amber-gold, colectiv, georgescu-potra); chýba mafia-paliwowa,
+  getback, tel-drum-dragnea, procana.
+- **`RUNBOOK-DEEPSEEK.md`** = plný self-contained postup pre samostatnú session na DeepSeek
+  (model gate, fact-briefy, mesačné mapy všetkých jazykov archívu, pravidlá, PR vs deploy).
+- Jazyková realita archívu: `.md.json` originál v jazyku karty (PL/RO/FR/DE/ES/IT/DA/EN — MT karty po EN,
+  BE po FR), `.sk.json` slovenčina, `.en.json` angličtina. Czech=orig jazyk CZ kariet, nie mutácia.

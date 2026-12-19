@@ -1,0 +1,54 @@
+{
+  "slug": "srebrna-dwie-wieze",
+  "emoji": "🏢",
+  "title": "Srebrna: vyšetrovanie dvoch veží umorili",
+  "period": "2017–",
+  "desc": "Okresná prokuratúra vo Varšave 25. júna 2026 umorila vyšetrovanie dvoch veží, ktoré plánovala spoločnosť Srebrna vo varšavskej štvrti Wola, vo všetkých troch líniách: údajné podvody na škodu Geralda Birgfellnera a vlákna okolo 50 a 100 tisíc zlotých pri rade Nadácie „Inštitút Lecha Kaczynského”. Právni zástupcovia rakúskeho podnikateľa umorzenie napadli; okresný súd má rozhodnúť, či ho mohli napadnúť aj v líni manažérskej korupcie.",
+  "kategoria": "Politika",
+  "videoUrls": [
+    ["AOJVWXKzopw", "SEKIELSKI", "Kaczyńského nahrávky a kauza Srebrna — materiál o zverejnených nahrávkach a spore okolo investície."]
+  ],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>Srebrna sp. z o.o.</strong> — spoločnosť patriaca Nadácii „Inštitút Lecha Kaczynského” — plánovala vo varšavskej štvrti Wola výstavbu dvoch výškových veží (tzv. dvoch veží). Prípravou investície sa zaoberal rakúsky podnikateľ <strong>Gerald Birgfellner</strong>. Koncom januára 2019 denník „Gazeta Wyborcza” zverejnil nahrávky rozhovorov z rokov 2017–2018, vrátane rozhovoru z 27. júla 2018 v sídle PiS, na ktorom sa zúčastnil <strong>Jarosław Kaczyński</strong>. Vo februári 2019 Birgfellner vypovedal v prokuratúre, že šéf PiS ho naviedol na odovzdanie <strong>50 tisíc zlotých</strong> v obálke kňazovi, ktorý sedel v rade nadácie. Podľa materiálov citovaných „GW” mala výstavbu financovať úverová linka od Bank Pekao SA do <strong>300 miliónov eur</strong> (približne 1,3 miliardy zlotých).</p><p>Prokuratúra v roku 2019 odmietla začať vyšetrovanie a v roku 2020 súd toto rozhodnutie potvrdil. Po zmene vlády sa kauza vrátila vďaka auditu Krajinskej prokuratúry: <strong>10. februára 2025</strong> Okresná prokuratúra vo Varšave začala vyšetrovanie údajného privedenia Birgfellnera do nevýhodného nakladania s majetkom najmenej vo výške <strong>1,3 milióna eur</strong>. <strong>10. júna 2026</strong> bol Jarosław Kaczyński vypočutý ako svedok. <strong>25. júna 2026</strong> prokuratúra umorila konanie v troch líniách — podvod na škodu Birgfellnera, prijatie 50 tisíc zlotých členom rady Nadácie a navádzanie na odovzdanie 100 tisíc zlotých úplatku — s tým, že čin nemá znaky trestného činu.</p><p>Dôvody umorenia Okresná prokuratúra vo Varšave zverejnila <strong>23. júla 2026</strong>. Právni zástupcovia Birgfellnera (advokáti Roman Giertych a Jacek Dubois) toto rozhodnutie napadli. Prokuratúra spochybnila ich právo podať sťažnosť v líni tzv. manažérskej korupcie; podľa zistení Niezalezna.pl sa spor objavil na Krajinskom súde vo Varšave a k <strong>27. novembru 2026</strong> ešte nebol určený termín pojednávania. Paralelne prebieha civilný spor o vrátenie 50 tisíc zlotých: 10. septembra 2019 okresný súd konštatoval, že k zmieru nedošlo, a advokáti ohlásili podanie žaloby.</p>",
+    "sources_intro": "<a href='https://www.rmf24.pl/fakty/polityka/news-sprawa-dwoch-wiez-warszawska-prokuratura-umorzyla-sledztwo,nIdn,1008125' target='_blank' rel='noopener'>RMF24 — umorenie vyšetrovania dvoch veží (30. júna 2026)</a> · <a href='https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/11269563,prokuratura-konczy-sprawe-dwoch-wiez.html' target='_blank' rel='noopener'>Gazeta Prawna — tri línie a história konania (jún 2026)</a> · <a href='https://www.gov.pl/web/po-warszawa/podstawy-umorzenia-sledztwa-w-sprawie-dwoch-wiez' target='_blank' rel='noopener'>Okresná prokuratúra vo Varšave — dôvody umorenia vyšetrovania (23. júla 2026)</a> · <a href='https://aferoteka.pl/sprawy/jaroslaw-kaczynski-dwie-wieze-srebrna' target='_blank' rel='noopener'>Aferoteka — kalendárium kauzy, aktualizácia 27. novembra 2026</a> · <a href='https://wiadomosci.onet.pl/kraj/tasmy-kaczynskiego-gazeta-wyborcza-publikuje-nagrania-o-srebrna-tower/z7djgrn' target='_blank' rel='noopener'>Onet — Kaczyńského nahrávky: rozhovor z 27. júla 2018 a úver Pekao (29. januára 2019)</a> · <a href='https://businessinsider.com.pl/wiadomosci/gerald-birgfellner-i-jaroslaw-kaczynski-sprawa-bez-ugody/wprw81z' target='_blank' rel='noopener'>Business Insider — k zmieru o 50 tisíc zlotých nedošlo (10. septembra 2019)</a>",
+    "figures": [
+      ["Jarosław Kaczyński", "šéf PiS a predseda rady Nadácie „Inštitút Lecha Kaczynského”; 10. júna 2026 vypočutý ako svedok"],
+      ["Gerald Birgfellner", "rakúsky podnikateľ, ktorý pripravoval investíciu Srebrnej; poškodený v líni podvodu"],
+      ["Srebrna sp. z o.o.", "spoločnosť patriaca Nadácii „Inštitút Lecha Kaczynského”, plánovaný investor dvoch veží vo Wole"],
+      ["Roman Giertych", "advokát Geralda Birgfellnera, ktorý podal sťažnosť proti umoreniu"],
+      ["Piotr Antoni Skiba", "hovorca Okresnej prokuratúry vo Varšave"],
+      ["Okresná prokuratúra vo Varšave", "viedla vyšetrovanie od februára 2025 a 25. júna 2026 ho v celom rozsahu umorila"]
+    ],
+    "timeline": [
+      ["29. januára 2019", "„Gazeta Wyborcza” zverejňuje prvý z materiálov o nahrávkach rozhovorov Jarosława Kaczyńského s Geraldom Birgfellnerom o investícii Srebrnej", true],
+      ["15. februára 2019", "Podľa „GW” Birgfellner vypovedá v prokuratúre, že Kaczyński ho naviedol na odovzdanie 50 tisíc zlotých kňazovi z rady nadácie", null],
+      ["21. októbra 2019", "Prokuratúra odmieta začať vyšetrovanie na základe oznámenia Birgfellnera", null],
+      ["7. februára 2020", "Krajinský súd vo Varšave potvrdzuje odmietnutie začať vyšetrovanie", null],
+      ["14. januára 2025", "Čiastočná správa tímu Krajinskej prokuratúry: skoršie konanie vyhodnotené ako predčasné", null],
+      ["10. februára 2025", "Okresná prokuratúra vo Varšave začína vyšetrovanie údajného privedenia Birgfellnera do nevýhodného nakladania s majetkom najmenej vo výške 1,3 milióna eur", true],
+      ["10. júna 2026", "Jarosław Kaczyński je vypočutý ako svedok v Okresnej prokuratúre vo Varšave; výsluch trvá mnoho hodín", null],
+      ["25. júna 2026", "Vyšetrovanie je umorené vo všetkých troch líniách, pretože čin nemá znaky trestného činu", true],
+      ["23. júla 2026", "Prokuratúra zverejňuje rozšírené oznámenie o dôvodoch umorenia", null],
+      ["27. novembra 2026", "Spor o rozsah sťažnosti právnych zástupcov Birgfellnera (vrátane línie manažérskej korupcie) čaká na rozhodnutie Krajinského súdu vo Varšave; termín neurčený", null]
+    ],
+    "financial": [
+      "<strong>1,3 milióna eur</strong> — suma, na ktorú mal byť Gerald Birgfellner privedený do nevýhodného nakladania s majetkom (obdobie máj 2017 – júl 2018)",
+      "<strong>50 tisíc zlotých</strong> — majetková výhoda, ktorú mal 7. februára 2018 prijať člen rady Nadácie „Inštitút Lecha Kaczynského”; zároveň suma, ktorú Birgfellner žiada vrátiť",
+      "<strong>100 tisíc zlotých</strong> — suma úplatku, na odovzdanie ktorého mal Kaczyński navádzať Birgfellnera vo februári 2018",
+      "<strong>do 300 miliónov eur (približne 1,3 mld zlotých)</strong> — úver od Bank Pekao SA, ktorý mal podľa „Gazeta Wyborcza” financovať výstavbu dvoch veží",
+      "<strong>15,5 milióna eur</strong> — preklenovací úver Pekao pre dve spoločnosti Nuneaton patriace Birgfellnerovi na prípravu investície (splatnosť 28. februára 2020, podľa „GW”)"
+    ],
+    "courts": [
+      ["10. septembra 2019", "Okresný súd pre Varšavu-Żoliborz: k zmieru vo veci vrátenia 50 tisíc zlotých nedošlo; právni zástupcovia Birgfellnera ohlásili žalobu", null],
+      ["7. februára 2020", "Krajinský súd vo Varšave nevyhovel sťažnostiam právnych zástupcov Birgfellnera a potvrdil odmietnutie začať vyšetrovanie z 21. októbra 2019", true],
+      ["27. novembra 2026", "Krajinský súd vo Varšave má rozhodnúť, či právni zástupcovia Birgfellnera mohli napadnúť umorenie aj v líni manažérskej korupcie; termín pojednávania neurčený", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "amber-gold",
+  "emoji": "🥇",
+  "title": "Amber Gold: 15 and 11.5 years for the pyramid",
+  "period": "2009–2022",
+  "desc": "Poland's largest modern financial pyramid: Amber Gold defrauded more than 18 thousand clients of nearly PLN 851 million. Marcin P. and Katarzyna P. were finally convicted in 2022; after Katarzyna P.'s conditional release her probation period was extended to 2028.",
+  "kategoria": "Organizovaný zločin",
+  "kategoria_en": "Organised crime",
+  "videoUrls": [],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>Amber Gold</strong> was supposed to invest the money entrusted to it in gold and other metals. The company operated from 2009, founded by the married couple <strong>Marcin and Katarzyna P.</strong>, and lured clients with interest rates from 6 per cent to as much as 16.5 per cent a year. In reality the money was not invested in metals — according to prosecutors and the court it went into other businesses, including almost <strong>PLN 300 million</strong> spent financing the OLT Express airline and into salaries — the P. couple paid themselves <strong>PLN 18.8 million</strong> from that source. According to the indictment, in 2009–2012 they defrauded more than <strong>18 thousand</strong> clients, causing them to dispose of property worth <strong>nearly PLN 851 million</strong>. On <strong>13 August 2012</strong> Amber Gold announced liquidation, and on 20 September 2012 the court declared the company bankrupt.</p><p>The trial began in March 2016. In <strong>October 2019</strong> the Regional Court in Gdańsk sentenced Marcin P. to 15 years in prison and Katarzyna P. to 12.5 years. On <strong>30 May 2022</strong> the Court of Appeal in Gdańsk issued a final ruling: it upheld 15 years for Marcin P. (and a PLN 159 thousand fine) and cut Katarzyna P.'s sentence by a year to <strong>11.5 years</strong> (PLN 67.5 thousand fine), crediting her with 8 years in detention. On <strong>15 May 2023</strong> the same court granted Katarzyna P. conditional early release with a probation period until 13 April 2026, curator supervision and an obligation to compensate the damage. In October 2024 the Supreme Court dismissed the defence cassation against Marcin P.'s conviction as manifestly unfounded.</p><p>In <strong>April 2026</strong> the court extended Katarzyna P.'s probation period to <strong>15 May 2028</strong> — because of the huge financial obligations she cannot pay within the original deadline; she pays about <strong>PLN 500 a month</strong>, mainly towards the fine. Separately, the case of Marcin P.'s former mother-in-law, <strong>Danuta J.-P.</strong>, charged with laundering more than <strong>PLN 1.5 million</strong> from Amber Gold, is pending: hearings set for 19 October and 23 November 2026 were cancelled, and the court has not set a new date. The case was also examined by a Sejm inquiry committee.</p>",
+    "sources_intro": "<a href='https://tvn24.pl/trojmiasto/amber-gold-prawomocny-wyrok-marcin-p-i-katarzyna-p-skazani-podtrzymane-wyroki-st5730249' target='_blank' rel='noopener'>TVN24 — final ruling of the Court of Appeal in Gdańsk (30 May 2022)</a> · <a href='https://www.zawszepomorze.pl/artykul/26244,katarzyna-p-splaca-dlugi-po-500-zl-miesiecznie-sad-wydluza-okres-proby' target='_blank' rel='noopener'>Zawsze Pomorze — court extends Katarzyna P.'s probation period (22 April 2026)</a> · <a href='https://www.zawszepomorze.pl/artykul/12569,amber-gold-katarzyna-p-na-wolnosci-marcin-p-nie-ubiega-sie-o-zwolnienie' target='_blank' rel='noopener'>Zawsze Pomorze — chronology of the Amber Gold case and conditional release (29 February 2024)</a> · <a href='https://informacje.wp.pl/wiadomosci/tesciowa-szefa-amber-gold-oskarzona-o-pranie-pieniedzy-proces-znow-sie-nie-rozpoczal-7354183998101536a' target='_blank' rel='noopener'>WP / Dziennik Bałtycki — trial of Marcin P.'s former mother-in-law (23 November 2026)</a> · <a href='https://radiogdansk.pl/wiadomosci/trojmiasto/2026/02/24/tworca-amber-gold-dostanie-675-tys-zl-rekompensaty-za-warunki-w-areszcie/' target='_blank' rel='noopener'>Radio Gdańsk — PLN 67,500 compensation for Marcin P. over detention conditions (24 February 2026)</a> · <a href='https://tvn24.pl/trojmiasto/amber-gold-katarzyna-p-wspoltworczyni-piramidy-finansowej-wyszla-z-wiezienia-sad-wyjasnia-swa-decyzje-prokuratura-komentuje-st5424462' target='_blank' rel='noopener'>TVN24 — Amber Gold in figures and the lifting of detention (23 September 2021)</a>",
+    "figures": [
+      ["Amber Gold", "a shadow-banking company from Gdańsk operating in 2009–2012 that was supposed to invest in gold and other metals"],
+      ["Marcin P.", "co-founder and president of Amber Gold, finally sentenced to 15 years in prison"],
+      ["Katarzyna P.", "co-creator of Amber Gold, finally sentenced to 11.5 years; conditionally released, probation extended to 15 May 2028"],
+      ["Danuta J.-P.", "Marcin P.'s former mother-in-law, charged with laundering more than PLN 1.5 million from Amber Gold; her trial was cancelled twice"],
+      ["Court of Appeal in Gdańsk", "the court that issued the final ruling in 2022 and granted Katarzyna P. conditional release in 2023"]
+    ],
+    "timeline": [
+      ["2009", "Amber Gold is founded; clients are lured with interest rates from 6 to 16.5 per cent a year", null],
+      ["13 August 2012", "The company announces liquidation without repaying clients' money or interest; on 20 September the court declares bankruptcy", true],
+      ["October 2019", "The Regional Court in Gdańsk sentences Marcin P. to 15 years and Katarzyna P. to 12.5 years in prison", null],
+      ["30 May 2022", "The Court of Appeal in Gdańsk, final ruling: Marcin P. 15 years, Katarzyna P. 11.5 years; she is credited with 8 years in detention", true],
+      ["15 May 2023", "The Court of Appeal in Gdańsk grants Katarzyna P. conditional early release with probation until 13 April 2026", true],
+      ["October 2024", "The Supreme Court dismisses the defence cassation against Marcin P.'s conviction as manifestly unfounded", null],
+      ["April 2026", "The court extends Katarzyna P.'s probation period to 15 May 2028; she pays about PLN 500 a month", null],
+      ["23 November 2026", "The trial of Marcin P.'s former mother-in-law (laundering over PLN 1.5 million) fails to start again; the court sets no new date", null]
+    ],
+    "financial": [
+      "<strong>more than 18 thousand clients and nearly PLN 851 million</strong> — the scale of the fraud in 2009–2012 according to the indictment",
+      "<strong>from 6 to 16.5 per cent a year</strong> — the interest rates offered to Amber Gold clients",
+      "<strong>nearly PLN 300 million</strong> — clients' money spent financing the OLT Express airline",
+      "<strong>PLN 18.8 million</strong> — salaries the P. couple paid themselves out of the company's money",
+      "<strong>PLN 67.5 thousand</strong> — the fine imposed on Katarzyna P.; the same amount (EUR 16 thousand) Marcin P. is to receive from Poland as compensation for detention conditions"
+    ],
+    "courts": [
+      ["October 2019", "Regional Court in Gdańsk: Marcin P. 15 years in prison, Katarzyna P. 12.5 years", null],
+      ["30 May 2022", "Court of Appeal in Gdańsk, final ruling: Marcin P. 15 years and PLN 159 thousand fine, Katarzyna P. 11.5 years and PLN 67.5 thousand fine; 8 years in detention credited", true],
+      ["9 February 2023", "Regional Court in Toruń refuses Katarzyna P. conditional early release", null],
+      ["15 May 2023", "Court of Appeal in Gdańsk grants Katarzyna P. conditional early release with probation until 13 April 2026", true],
+      ["October 2024", "Supreme Court dismisses the defence cassation against Marcin P.'s conviction as manifestly unfounded", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2009,
+  "rok_koniec": 2022,
+  "stav": "uzavreté (právoplatné)"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "mafia-paliwowa",
+  "emoji": "⛽",
+  "title": "Palivová mafia: karusel na DPH a colníci",
+  "period": "2013–",
+  "desc": "Vyšetrovanie organizovanej skupiny, ktorá v rokoch 2013–2018 obchodovala s palivom a fiktívne fakturovala transakcie. Białystocká vetva (faktúry za 1,3 mld zlotých) priniesla obvinenia pre 127 osôb, rzeszowská vetva vyústila do dvoch obžalôb na celkovo 41 osôb – vrátane 32 bývalých colníkov.",
+  "kategoria": "Organizovaný zločin",
+  "videoUrls": [
+    ["vScfTQLhvOM", "Superwizjer TVN", "Podcast Superwizjera o najväčšej palivovej mafii v Poľsku"]
+  ],
+  "country": "PL",
+  "sections": {
+    "intro": "<p>Vyšetrovanie takzvanej palivovej mafie vedie Centrálny protikorupčný úrad (CBA) v dvoch hlavných vetvách: białystockej pod dohľadom Krajskej prokuratúry v Białystoku a rzeszowskej pod dohľadom Podkarpatského mimorezortného oddelenia Národnej prokuratúry. Podľa zistení vyšetrovateľov skupina uvádzala na trh a potom fiktívne fakturovala tovary – motorovú naftu, mazací olej, benzín a repkový olej – a vystavovala faktúry o DPH a účtovnú dokumentáciu potvrdzujúcu nepravdu.</p><p>V białystockej vetve ide o nespoľahlivé faktúry v celkovej hodnote približne <strong>1,3 mld zlotých</strong> a o vystavenie štátnej pokladnice stratám na DPH okolo <strong>300 mil. zlotých</strong>. V novembri 2020 malo v tomto konaní obvinenia celkovo <strong>110 osôb</strong> a do júna 2021 už <strong>127</strong>. V rzeszowskej vetve, týkajúcej sa rokov 2013–2018, skupina používala nespoľahlivé faktúry v hodnote takmer <strong>100 mil. zlotých</strong> a vystavila štátnu pokladnicu stratám na DPH prevyšujúcim <strong>17 mil. zlotých</strong>. Mechanizmus stál okrem iného na procedúre Tax Free: colníci mali za majetkové výhody potvrdzovať nepravdu o údajnom vývoze tovaru mimo Európskej únie.</p><p><strong>30. apríla 2026</strong> Krajský súd v Przemyśli odsúdil <strong>13 obvinených</strong> z rzeszowskej vetvy, vrátane jedného zo spoluvedúcich skupiny. Tomu istému súdu prokuratúra následne poslala dva akty obžaloby: <strong>20. októbra 2026</strong> proti <strong>40 osobám</strong>, z toho <strong>32</strong> bývalým príslušníkom Colnej správy, a <strong>10. novembra 2026</strong> proti mužovi obvinenému zo spoluvedenia skupiny, ktorý sa skrýval v zahraničí a bol zadržaný v Prahe na základe európskeho zatykača. Celkovo oba akty pokrývajú <strong>41 osôb</strong>; <strong>15</strong> z nich, vrátane jedného zo spoluvedúcich, sa k obvineniam priznalo.</p>",
+    "sources_intro": "<a href='https://cba.gov.pl/pl/aktualnosci/5360,41-osob-przed-sadem-w-sprawie-gigantycznej-karuzeli-VAT.html' target='_blank' rel='noopener'>CBA — 41 osôb pred súdom v kauze gigantického karuselu na DPH (2. decembra 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/kolejne-akty-oskarzenia-w-sprawie-wyludzen-vat-wsrod-oskarzonych-32-bylych-funkcjonariuszy-sluzby-celnej' target='_blank' rel='noopener'>Národná prokuratúra — ďalšie obžaloby, medzi obvinenými 32 bývalých colníkov (2. decembra 2026)</a> · <a href='https://cba.gov.pl/pl/aktualnosci/4520,Uderzenie-CBA-w-mafie-paliwowa-fikcyjne-faktury-na-13-mld-zl.html' target='_blank' rel='noopener'>CBA — zásah proti palivovej mafii, fiktívne faktúry za 1,3 mld zlotých (19. novembra 2020)</a> · <a href='https://cba.gov.pl/pl/aktualnosci/4663,Zarzuty-za-udzial-w-tzw-mafii-paliwowej.html' target='_blank' rel='noopener'>CBA — obvinenia z účasti na tzv. palivovej mafii, 127 osôb (28. júna 2021)</a>",
+    "figures": [
+      ["Centrálny protikorupčný úrad", "vedie vyšetrovanie v białystockej vetve (pobočka v Lodži) a rzeszowskej vetve (pobočka v Rzeszówe)"],
+      ["Krajská prokuratúra v Białystoku", "dohliada na białystockú vetvu; v konaní bolo obvinených 127 osôb"],
+      ["Národná prokuratúra", "Podkarpatské mimorezortné oddelenie v Rzeszówe poslalo Krajskému súdu v Przemyśli dve obžaloby na celkovo 41 osôb"],
+      ["Colná správa", "32 bývalých príslušníkov obvinených z prijímania výhod za potvrdzovanie nepravdy v dokumentoch o vývoze tovaru v rámci procedúry Tax Free"],
+      ["Krajský súd v Przemyśli", "súd príslušný pre rzeszowskú vetvu; 30. apríla 2026 odsúdil 13 obvinených"]
+    ],
+    "timeline": [
+      ["2013", "Začiatok činnosti skupiny v rzeszowskej vetve – do roku 2018 používala nespoľahlivé faktúry za takmer 100 mil. zlotých", null],
+      ["19. novembra 2020", "CBA zadržala ďalšiu osobu v białystockej vetve: nespoľahlivé faktúry za približne 1,3 mld zlotých a daňové straty okolo 300 mil. zlotých; obvinenia už má 110 osôb", null],
+      ["28. júna 2021", "Počet osôb s obvineniami v białystockej vetve stúpol na 127", null],
+      ["30. apríla 2026", "Krajský súd v Przemyśli odsúdil 13 obvinených v rzeszowskej vetve, vrátane jedného zo spoluvedúcich skupiny", true],
+      ["20. októbra 2026", "Na Krajský súd v Przemyśli sa dostala obžaloba proti 40 osobám, z toho 32 bývalým príslušníkom Colnej správy", true],
+      ["10. novembra 2026", "Druhá obžaloba sa týka spoluvedúceho skupiny zadržaného v Prahe na základe európskeho zatykača; celkovo 41 obvinených", true],
+      ["2. decembra 2026", "CBA a Národná prokuratúra bilancujú vyšetrovanie: 15 obvinených sa priznalo, vrátane jedného zo spoluvedúcich", null]
+    ],
+    "financial": [
+      "<strong>1,3 mld zlotých</strong> — hodnota nespoľahlivých faktúr v białystockej vetve",
+      "<strong>približne 300 mil. zlotých</strong> — straty štátnej pokladnice na DPH v białystockej vetve",
+      "<strong>takmer 100 mil. zlotých</strong> — hodnota nespoľahlivých faktúr v rzeszowskej vetve (roky 2013–2018)",
+      "<strong>viac ako 17 mil. zlotých</strong> — vystavenie štátnej pokladnice stratám na DPH v rzeszowskej vetve",
+      "<strong>32 bývalých colníkov</strong> — obvinených v akte z 20. októbra 2026 z prijímania výhod za potvrdzovanie nepravdy v dokumentoch Tax Free"
+    ],
+    "courts": [
+      ["30. apríla 2026", "Krajský súd v Przemyśli odsúdil 13 obvinených v rzeszowskej vetve, vrátane jedného zo spoluvedúcich skupiny", true],
+      ["20. októbra 2026", "Obžaloba na Krajský súd v Przemyśli proti 40 osobám, z toho 32 bývalým príslušníkom Colnej správy", null],
+      ["10. novembra 2026", "Druhá obžaloba na Krajský súd v Przemyśli proti spoluvedúcemu skupiny zadržanému v Prahe na základe európskeho zatykača", null]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2013,
+  "rok_koniec": null,
+  "stav": "behí"
+}

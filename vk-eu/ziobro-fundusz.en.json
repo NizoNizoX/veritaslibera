@@ -1,0 +1,57 @@
+{
+  "slug": "ziobro-fundusz",
+  "emoji": "💰",
+  "title": "Ziobro and the Justice Fund affair",
+  "period": "2016–",
+  "desc": "The investigation into misuse of the Justice Fund covers 2016–2023, when Zbigniew Ziobro was justice minister. The former minister faces 26 charges, including leading an organised criminal group, and is wanted on an arrest warrant and by a US extradition request.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    ["BV89djCqi8g", "Kuba Wątły TV", "Ziobro and the Justice Fund."],
+    ["uC_wl6g3LuE", "Obserwator Życia", "Commentary on the scandal."]
+  ],
+  "country": "PL",
+  "sections": {
+    "intro": "<p>The <strong>Justice Fund</strong> – formally the Fund for Assistance to Crime Victims and Post-Penitentiary Assistance – was meant to support victims of crime and post-penitentiary programmes. Prosecutors are examining how its money was spent between <strong>1 January 2016</strong> and <strong>12 December 2023</strong>, when the justice ministry was led by <strong>Zbigniew Ziobro</strong>. On <strong>30 January 2024</strong> prosecutor general Adam Bodnar set up <strong>Investigative Team No. 2</strong> at the National Prosecutor's Office, and on <strong>19 February 2024</strong> an investigation was opened (case no. 1001-22.Ds.1.2024) into abuse of office in granting support to entities unconnected with the Fund's purposes. The case has many threads and its files already ran to <strong>1,200 volumes</strong>.</p><p>On <strong>4 February 2025</strong> the team filed the first indictment with the Regional Court in Warsaw against <strong>six people</strong>, including <strong>Fr Michał Olszewski</strong>, head of the Profeto Foundation, and two former Justice Ministry officials (Urszula D. and Karolina K.), on <strong>15 charges</strong> over the Profeto grant. The indictment ran to <strong>377 pages</strong> and the prosecutor sought to submit 2,078 pieces of evidence. According to investigators the foundation received <strong>more than PLN 66 million</strong> of a PLN 98 million grant even though it did not meet the formal and substantive requirements. The trial at the Regional Court in Warsaw began on <strong>21 January 2026</strong>; the defence challenged the impartiality of the trial judge and sought her recusal.</p><p>The central thread is the role of <strong>Zbigniew Ziobro</strong>, justice minister from 2015 to 2023. On <strong>28 October 2025</strong> a request to waive his immunity was sent to the Sejm, which consented on <strong>7 November 2025</strong> in 26 separate votes. The same day prosecutors issued an order to present him with <strong>26 charges</strong>, including setting up and leading an organised criminal group, exceeding his powers, hand-picking competition results and concealing documents. Ziobro did not appear: the Hungarian decision granting him international protection and asylum is dated <strong>22 December 2025</strong>, and on <strong>9 May 2026</strong> he flew from Milan to the United States. The District Court for Warsaw-Mokotów remanded him in custody on <strong>5 February 2026</strong> (final from 3 July 2026); prosecutors issued an arrest warrant and sought a European Arrest Warrant, which the regional court refused on <strong>13 July 2026</strong>, finding that he no longer stayed in the EU. On <strong>27 July 2026</strong> Poland sent the US authorities an extradition request covering <strong>19 of the 26 charges</strong>. In December 2026 prosecutors also charged five people in the thread concerning the Fund's media services.</p>",
+    "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/ekstradycjazz' target='_blank' rel='noopener'>National Prosecutor's Office — extradition request for Ziobro (27 July 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/wniosek-o-uchylenie-immunitetu-zz' target='_blank' rel='noopener'>National Prosecutor's Office — immunity waiver request (28 October 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/zarzuty-dla-pieciu-osob-w-sledztwie-dotyczacym-obslugi-medialnej-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>National Prosecutor's Office — charges against five people (11 December 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/fs/' target='_blank' rel='noopener'>National Prosecutor's Office — timeline of the Justice Fund investigation</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/lgzz' target='_blank' rel='noopener'>National Prosecutor's Office — arrest warrant for Ziobro (6 February 2026)</a> · <a href='https://wiadomosci.onet.pl/kraj/rusza-proces-ks-olszewskiego-chodzi-o-afere-w-funduszu-sprawiedliwosci/le61b9h' target='_blank' rel='noopener'>Onet / PAP — trial of Fr Olszewski begins (21 January 2026)</a> · <a href='https://opoka.org.pl/News/Polska/2026/ks-olszewski-i-urzednicy-oskarzeni-dotacje-funduszu' target='_blank' rel='noopener'>Opoka — indictment of Fr Olszewski and ministry officials</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/rok-dzialalnosci-zespolu-sledczego-nr-2-powolanego-w-prokuraturze-krajowej-ds-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>National Prosecutor's Office — first year of Investigative Team No. 2 (4 February 2025)</a> · <a href='https://bip.warszawa.so.gov.pl/artykul/1972/8687/komunikat-z-13-07-2026' target='_blank' rel='noopener'>Warsaw Regional Court — statement on the refused EAW (13 July 2026)</a>",
+    "figures": [
+      ["Zbigniew Ziobro", "justice minister 2015–2023 and MP; 26 charges, wanted on an arrest warrant, subject to a US extradition request"],
+      ["Fr Michał Olszewski", "head of the Profeto Foundation, the first defendant in the case; charged with participation in an organised criminal group and money laundering"],
+      ["Marcin Romanowski", "former deputy justice minister who oversaw the Fund, a suspect in the same investigation; prosecutors asked the US embassy whether he was on US soil"],
+      ["Adam Bodnar", "prosecutor general who set up Investigative Team No. 2 on 30 January 2024"],
+      ["Miłosz H.", "former member of the ministry's tender committee and external expert; remanded in custody on 10 December 2026 over the Fund's media services"]
+    ],
+    "timeline": [
+      ["19 February 2024", "Investigative Team No. 2 opens an investigation (case no. 1001-22.Ds.1.2024) into irregularities at the Justice Fund in 2016–2023", null],
+      ["4 February 2025", "First indictment: six people, including Fr Michał Olszewski and two former ministry officials, on 15 charges over a grant to the Profeto Foundation (377 pages)", null],
+      ["28 October 2025", "The prosecutor general files a request with the Sejm to waive Zbigniew Ziobro's immunity", null],
+      ["7 November 2025", "The Sejm consents in 26 votes; the same day prosecutors order 26 charges to be presented to Ziobro, including setting up and leading an organised criminal group", true],
+      ["22 December 2025", "The date on the document granting Ziobro international protection and asylum in Hungary; the same day Hungary's Official Gazette publishes an amendment blocking EAW execution for protected persons", true],
+      ["5 February 2026", "The District Court for Warsaw-Mokotów remands Ziobro in custody; on 6 February prosecutors issue an arrest warrant and on 10 February apply for a European Arrest Warrant", null],
+      ["9 May 2026", "Ziobro flies from Milan to the United States; on 11 May prosecutors ask the US embassy to establish where the suspects are staying", null],
+      ["13 July 2026", "The Regional Court in Warsaw refuses to issue the EAW (case VIII Kop 27/26) because the suspect no longer stays in the EU", null],
+      ["27 July 2026", "The US extradition request covers 19 of the 26 charges and is sent through diplomatic channels", true],
+      ["9–11 December 2026", "Five people are charged in the thread over the Justice Fund's media services; Miłosz H. is remanded in custody for three months", null]
+    ],
+    "financial": [
+      "<strong>over PLN 150 million</strong> – the sum prosecutors, as quoted by the media, say an organised group at the justice ministry misappropriated (Ziobro charges)",
+      "<strong>over PLN 66 million</strong> – the Justice Fund grant to the Profeto Foundation out of more than PLN 98 million awarded, although the indictment says the foundation did not meet the requirements",
+      "<strong>nearly PLN 7.5 million</strong> – the value of seven contracts for the Fund's media services in 2020–2022 awarded to I. sp. z o.o.",
+      "<strong>over PLN 1 million</strong> – the benefit prosecutors say Miłosz H. took for favouring that company in the tender; 35 artworks worth over PLN 275,000 were seized",
+      "<strong>about PLN 2.2 million</strong> – total value of asset freezes in the investigation after its first year (4 February 2025)"
+    ],
+    "courts": [
+      ["5 February 2026", "The District Court for Warsaw-Mokotów remands Ziobro in custody for three months from arrest (case XIV Kp 2905/25)", true],
+      ["3 July 2026", "The Regional Court in Warsaw dismisses the defence's complaints; the custody order becomes final (case IX Kz 262/26)", null],
+      ["13 July 2026", "The Regional Court refuses to issue the EAW for Ziobro; the ruling cannot be appealed", true],
+      ["10 December 2026", "The District Court for Warsaw-Mokotów remands Miłosz H. in custody for three months, with a PLN 250,000 bail option", null]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2016,
+  "rok_koniec": null,
+  "stav": "behí"
+}

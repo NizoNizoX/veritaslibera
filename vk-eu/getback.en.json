@@ -1,0 +1,51 @@
+{
+  "slug": "getback",
+  "emoji": "📉",
+  "title": "GetBack: PLN 2.5 billion in bonds and a deal",
+  "period": "2018–",
+  "desc": "The debt-collection company GetBack SA issued bonds worth PLN 2.59 billion bought by more than 9,000 people. After trading was suspended in 2018 and a deal to repay 25 per cent over 8 years, the company lost its KNF licence, and in 2026 former Idea Bank sales staff went on trial.",
+  "kategoria": "Organizovaný zločin",
+  "kategoria_en": "Organised crime",
+  "videoUrls": [],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>GetBack S.A.</strong> was founded in March 2012, was owned by DNLD Holdings (the Abris Capital Partners group) from June 2016, and debuted on the Warsaw Stock Exchange in July 2017. The company collected debt portfolios financed from bond issues offered to clients, among others through Idea Bank. On <strong>16 April 2018</strong> GetBack published report no. 39/2018 on advanced talks with PKO BP and PFR about financing of up to PLN 250 million; both institutions denied it, trading in the shares was suspended, and the next day the company's president was dismissed. On 20 April 2018 the KNF reported a suspected crime to prosecutors, including information manipulation.</p><p>According to the KNF, as of 31 March 2018 the company had issued bonds worth a total of <strong>PLN 2.59 billion</strong>, held by <strong>9,242</strong> entities (more than 9 thousand people). On <strong>2 May 2018</strong> GetBack applied to open accelerated arrangement proceedings; in January 2019 creditors adopted the arrangement and on <strong>6 June 2019</strong> the court approved it: unsecured creditors are to receive <strong>25 per cent</strong> over <strong>8 years</strong>, and the company sold part of its assets to Hoist Finance for <strong>PLN 365 million</strong>.</p><p>On <strong>30 October 2020</strong> the KNF revoked the company's licence to manage the securitised receivables of a securitisation fund (upheld by a decision of 27 February 2023). On <strong>24 March 2026</strong> the Supreme Administrative Court dismissed the cassation appeal of Capitea SA (formerly GetBack), making the KNF decision final. In July 2025 the Supreme Audit Office (NIK) assessed the KNF's supervision of the company as unreliable and irregular, noting that the GetBack affair has not been explained and that there are more than 9 thousand victims. On <strong>16 December 2026</strong> a court in Łódź issued the first verdict against former Idea Bank employees who sold GetBack bonds and related Trigon Profit funds: the prison sentences (up to 4 years) turned out higher than the prosecutor's requests, and the verdict is not final.</p>",
+    "sources_intro": "<a href='https://www.nik.gov.pl/aktualnosci/nadzor-knf-nad-spolka-getback.html' target='_blank' rel='noopener'>NIK — unreliable and irregular KNF supervision of GetBack (8 July 2025)</a> · <a href='https://biznes.pap.pl/wiadomosci/firmy/capitea-sa-82026-oddalenie-skargi-kasacyjnej-dot-decyzji-knf-o-cofnieciu' target='_blank' rel='noopener'>PAP Biznes — Supreme Administrative Court dismisses Capitea SA's cassation against the KNF decision (24 March 2026)</a> · <a href='https://polskieradio24.pl/artykul/2102077,afera-getback-dotyczy-25-mld-zl-i-ponad-9-tys-osob' target='_blank' rel='noopener'>Polskie Radio 24 — the GetBack affair involves 2.5 billion zlotys and more than 9 thousand people</a> · <a href='https://businessinsider.com.pl/wiadomosci/sad-zatwierdzil-uklad-getbacku-z-wierzycielami/34163xn' target='_blank' rel='noopener'>Business Insider — court approves the GetBack arrangement (6 June 2019)</a> · <a href='https://www.money.pl/biznes/getback-sad-bardziej-surowy-dla-pracownikow-idea-banku-wprowadzanie-w-blad-7362872712792320a.html' target='_blank' rel='noopener'>Money.pl — court harsher for Idea Bank employees (18 December 2026)</a> · <a href='https://www.parkiet.com/wierzytelnosci/art20156751-getback-sad-zatwierdzil-uklad' target='_blank' rel='noopener'>Parkiet — GetBack: court approves the arrangement (repayment terms)</a>",
+    "figures": [
+      ["GetBack S.A. (Capitea S.A.)", "a debt-collection company listed on the WSE, founded in March 2012; now operating as Capitea"],
+      ["Konrad Kąkolewski", "president of GetBack's management board, dismissed on 17 April 2018, a day after trading in the shares was suspended"],
+      ["Anna Paczuska", "member of GetBack's management board when report no. 39/2018 was published"],
+      ["KNF", "Poland's financial supervision authority — reported the case to prosecutors in 2018 and revoked the company's licence in 2020"],
+      ["NIK", "Supreme Audit Office — in July 2025 it negatively assessed the KNF's supervision of the company"]
+    ],
+    "timeline": [
+      ["16 April 2018", "GetBack publishes report no. 39/2018 on talks with PKO BP and PFR about financing of up to PLN 250 million; both deny it and trading in the shares is suspended", true],
+      ["2 May 2018", "The company applies to open accelerated arrangement proceedings", null],
+      ["22 January 2019", "Creditors adopt the arrangement; by the end of April the company sells part of its assets to Hoist Finance for PLN 365 million", null],
+      ["6 June 2019", "The court approves the arrangement: unsecured creditors are to receive 25 per cent over 8 years", true],
+      ["30 October 2020", "The KNF revokes GetBack's licence to manage securitised receivables of a securitisation fund", null],
+      ["8 July 2025", "NIK negatively assesses the KNF's supervision of GetBack; more than 9 thousand victims in the case", null],
+      ["24 March 2026", "The Supreme Administrative Court dismisses Capitea SA's (formerly GetBack) cassation; the KNF decision of 27 February 2023 becomes final", true],
+      ["16 December 2026", "A court in Łódź issues the first verdict against former Idea Bank employees who sold GetBack bonds — sentences higher than the prosecutor's requests, verdict not final", null]
+    ],
+    "financial": [
+      "<strong>PLN 2.59 billion</strong> — the value of GetBack bonds issued according to the KNF; they were held by 9,242 entities",
+      "<strong>25 per cent over 8 years</strong> — repayment for unsecured creditors adopted in the arrangement",
+      "<strong>PLN 365 million</strong> — the amount obtained from selling part of the assets to Hoist Finance",
+      "<strong>more than 9 thousand victims</strong> — the number of victims according to NIK",
+      "<strong>4 years in prison</strong> — the highest sentence imposed on 16 December 2026 in Łódź against a prosecutor's request of 3 years and 10 months"
+    ],
+    "courts": [
+      ["6 June 2019", "Court approves GetBack's arrangement with creditors: 25 per cent over 8 years, with no conversion of bonds into shares", true],
+      ["18 October 2023", "Regional Administrative Court in Warsaw upholds the KNF decision of 27 February 2023 revoking the licence", null],
+      ["24 March 2026", "Supreme Administrative Court dismisses Capitea SA's cassation (case II GSK 863/24); the KNF decision is final", true],
+      ["16 December 2026", "Court in Łódź: first verdict against former Idea Bank employees — sentences of up to 4 years, verdict not final", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2018,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "srebrna-dwie-wieze",
+  "emoji": "🏢",
+  "title": "Srebrna: two-towers probe dropped",
+  "period": "2017–",
+  "desc": "On 25 June 2026 the Warsaw Regional Prosecutor's Office discontinued its investigation into the two towers planned by the company Srebrna in the Wola district, closing all three strands: the alleged fraud against Gerald Birgfellner and the 50,000 and 100,000 zloty threads around the board of the Lech Kaczyński Institute foundation. The Austrian businessman's lawyers have challenged the decision; the district court must decide whether they were entitled to appeal it in the managerial-corruption strand.",
+  "kategoria": "Politika",
+  "kategoria_en": "Politics",
+  "videoUrls": [
+    ["AOJVWXKzopw", "SEKIELSKI", "The Kaczyński tapes and the Srebrna case — a report on the leaked recordings and the dispute over the investment."]
+  ],
+  "country": "PL",
+  "sections": {
+    "intro": "<p><strong>Srebrna sp. z o.o.</strong> — a company owned by the <strong>Lech Kaczyński Institute</strong> foundation — planned to build two high-rise towers (the so-called Two Towers) in Warsaw's Wola district. The preparatory work was handled by the Austrian businessman <strong>Gerald Birgfellner</strong>. In late January 2019 <em>Gazeta Wyborcza</em> published recordings of conversations from 2017–2018, including a meeting of 27 July 2018 at the PiS headquarters attended by <strong>Jarosław Kaczyński</strong>. In February 2019 Birgfellner told prosecutors that the PiS leader had urged him to hand <strong>50,000 zloty</strong> in an envelope to a priest sitting on the foundation's board. According to material cited by the newspaper, the construction was to be financed by up to <strong>EUR 300 million</strong> in credit from Bank Pekao SA (about PLN 1.3 billion).</p><p>Prosecutors refused to open an investigation in 2019 and a court upheld that decision in 2020. After the change of government the case returned through an audit by the National Public Prosecutor's Office: on <strong>10 February 2025</strong> the Warsaw Regional Prosecutor's Office opened an investigation into the bringing of Birgfellner to an unfavourable disposition of property worth no less than <strong>EUR 1.3 million</strong>. On <strong>10 June 2026</strong> Jarosław Kaczyński was questioned as a witness. On <strong>25 June 2026</strong> prosecutors discontinued the case in all three strands — fraud against Birgfellner, acceptance of 50,000 zloty by a member of the foundation's board, and incitement to give a 100,000 zloty bribe — finding that the acts did not contain the elements of a prohibited act.</p><p>The Warsaw Regional Prosecutor's Office published its grounds on <strong>23 July 2026</strong>. Birgfellner's lawyers (Roman Giertych and Jacek Dubois) challenged the decision. Prosecutors disputed their right to appeal in the strand of so-called managerial corruption; according to Niezalezna.pl the dispute was registered with the Warsaw District Court and as of <strong>27 November 2026</strong> no hearing date had been set. A separate civil dispute over the return of the 50,000 zloty is also unresolved: on 10 September 2019 a district court found that no settlement had been reached, and the lawyers announced they would file a claim.</p>",
+    "sources_intro": "<a href='https://www.rmf24.pl/fakty/polityka/news-sprawa-dwoch-wiez-warszawska-prokuratura-umorzyla-sledztwo,nIdn,1008125' target='_blank' rel='noopener'>RMF24 — two-towers investigation discontinued (30 June 2026)</a> · <a href='https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/11269563,prokuratura-konczy-sprawe-dwoch-wiez.html' target='_blank' rel='noopener'>Gazeta Prawna — the three strands and the history of the proceedings (June 2026)</a> · <a href='https://www.gov.pl/web/po-warszawa/podstawy-umorzenia-sledztwa-w-sprawie-dwoch-wiez' target='_blank' rel='noopener'>Warsaw Regional Prosecutor's Office — grounds for discontinuing the investigation (23 July 2026)</a> · <a href='https://aferoteka.pl/sprawy/jaroslaw-kaczynski-dwie-wieze-srebrna' target='_blank' rel='noopener'>Aferoteka — case chronology, updated 27 November 2026</a> · <a href='https://wiadomosci.onet.pl/kraj/tasmy-kaczynskiego-gazeta-wyborcza-publikuje-nagrania-o-srebrna-tower/z7djgrn' target='_blank' rel='noopener'>Onet — the Kaczyński tapes: the 27 July 2018 conversation and the Pekao loan (29 January 2019)</a> · <a href='https://businessinsider.com.pl/wiadomosci/gerald-birgfellner-i-jaroslaw-kaczynski-sprawa-bez-ugody/wprw81z' target='_blank' rel='noopener'>Business Insider — no settlement over the 50,000 zloty (10 September 2019)</a>",
+    "figures": [
+      ["Jarosław Kaczyński", "PiS leader and chairman of the council of the Lech Kaczyński Institute foundation; questioned as a witness on 10 June 2026"],
+      ["Gerald Birgfellner", "Austrian businessman who prepared the Srebrna investment; the alleged victim in the fraud strand"],
+      ["Srebrna sp. z o.o.", "company owned by the Lech Kaczyński Institute foundation, planned investor of the two towers in Wola"],
+      ["Roman Giertych", "lawyer for Gerald Birgfellner, who filed the complaint against the discontinuance"],
+      ["Piotr Antoni Skiba", "spokesman of the Warsaw Regional Prosecutor's Office"],
+      ["Warsaw Regional Prosecutor's Office", "ran the investigation from February 2025 and discontinued it entirely on 25 June 2026"]
+    ],
+    "timeline": [
+      ["29 January 2019", "Gazeta Wyborcza publishes the first of its stories on recordings of Jarosław Kaczyński's conversations with Gerald Birgfellner about the Srebrna investment", true],
+      ["15 February 2019", "According to Gazeta Wyborcza, Birgfellner tells prosecutors that Kaczyński urged him to give 50,000 zloty to a priest on the foundation's board", null],
+      ["21 October 2019", "Prosecutors refuse to open an investigation into Birgfellner's complaint", null],
+      ["7 February 2020", "The Warsaw District Court upholds the refusal to open an investigation", null],
+      ["14 January 2025", "Partial report of the National Public Prosecutor's Office team: the earlier handling is judged premature", null],
+      ["10 February 2025", "The Warsaw Regional Prosecutor's Office opens an investigation into the bringing of Birgfellner to an unfavourable disposition of property worth at least EUR 1.3 million", true],
+      ["10 June 2026", "Jarosław Kaczyński is questioned as a witness at the Warsaw Regional Prosecutor's Office; the hearing lasts many hours", null],
+      ["25 June 2026", "The investigation is discontinued in all three strands on the ground that the acts contain no elements of a prohibited act", true],
+      ["23 July 2026", "Prosecutors publish an expanded statement on the grounds for the discontinuance", null],
+      ["27 November 2026", "The dispute over the scope of the lawyers' complaint (including the managerial-corruption strand) awaits a ruling by the Warsaw District Court; no date set", null]
+    ],
+    "financial": [
+      "<strong>EUR 1.3 million</strong> — the sum Birgfellner was allegedly brought to dispose of unfavourably (May 2017 – July 2018)",
+      "<strong>PLN 50,000</strong> — the benefit a member of the Lech Kaczyński Institute foundation council allegedly received on 7 February 2018; also the sum Birgfellner seeks back",
+      "<strong>PLN 100,000</strong> — the bribe Kaczyński allegedly urged Birgfellner to pay in February 2018",
+      "<strong>up to EUR 300 million (about PLN 1.3 billion)</strong> — the Bank Pekao SA credit that, according to Gazeta Wyborcza, was to finance the two towers",
+      "<strong>EUR 15.5 million</strong> — Pekao bridging loan to two Nuneaton companies owned by Birgfellner for preparing the investment (repayment due 28 February 2020, per Gazeta Wyborcza)"
+    ],
+    "courts": [
+      ["10 September 2019", "Warsaw-Żoliborz District Court: no settlement was reached over the return of the 50,000 zloty; Birgfellner's lawyers announce a claim", null],
+      ["7 February 2020", "The Warsaw District Court dismisses the lawyers' complaints and upholds the refusal of 21 October 2019 to open an investigation", true],
+      ["27 November 2026", "The Warsaw District Court is to rule whether Birgfellner's lawyers were entitled to challenge the discontinuance also in the managerial-corruption strand; no hearing scheduled", null]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

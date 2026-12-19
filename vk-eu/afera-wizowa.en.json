@@ -1,0 +1,51 @@
+{
+  "slug": "afera-wizowa",
+  "emoji": "🛂",
+  "title": "Visa scandal: visas for bribes at the MFA",
+  "period": "2022–",
+  "desc": "A National Prosecutor's Office investigation into paid influence-peddling over visas at the Ministry of Foreign Affairs. By December 2025 two indictments covered 10 people — including Edgar K., former deputy minister Piotr Wawrzyk and two former directors of the MFA's Consular Department.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    ["OFQmnoISgEk", "Superwizjer TVN", "\"The visa scandal and a Thai massage\" – interview with the report's author in the TVN24 studio"],
+    ["hZSuRjh3Fks", "Wirtualna Polska", "Edgar K. implicates Wawrzyk before the parliamentary inquiry"]
+  ],
+  "country": "PL",
+  "sections": {
+    "intro": "<p>The National Prosecutor's Office opened its investigation into the so-called visa scandal on <strong>7 March 2023</strong> on the basis of material from the Central Anti-Corruption Bureau (CBA). It is run by the Lublin Regional Office of the National Prosecutor's Office's Department for Organised Crime and Corruption together with the CBA. According to the indictment, <strong>Edgar K.</strong> invoked his influence at the Ministry of Foreign Affairs and at Polish diplomatic missions and — using his acquaintance with state secretary <strong>Piotr Wawrzyk</strong> — brokered visas for foreigners in return for financial benefits. The case became public in September 2023; prosecutors said at the time that Edgar K. had passed on the data of at least <strong>607 foreigners</strong>, of whom at least <strong>358</strong> received visas, and that the value of the benefits he took exceeded the equivalent of <strong>PLN 500 thousand</strong>.</p><p>On <strong>14 August 2025</strong> the first indictment reached the District Court for Warsaw-Śródmieście — against <strong>6 people</strong> (Beata W., Saikat B., Anzhalika R., Filip P., Monika R. and Mariusz G.) — covering <strong>14 offences</strong> of paid protection under Article 230a § 1 of the Criminal Code, committed between March 2022 and 26 April 2023. They concerned passing Edgar K. benefits of between two and a dozen or so thousand zlotys for each visa; the data of <strong>364 foreigners</strong> went through Piotr W. and the MFA's Consular Department to missions in <strong>13 countries</strong>, mostly in Asia. On <strong>30 December 2025</strong> the prosecutor sent the court a second indictment against <strong>4 people</strong>: Edgar K. (9 offences of paid protection in 2022–2023; brokering for more than 600 foreigners, mainly citizens of India, Nepal, Thailand and the Philippines, for several hundred thousand zlotys), Piotr W. (abuse of office and disclosure of official information, from February 2022 to May 2023), and Marcin J. and Beata B., the former director and deputy director of the MFA's Consular Department. Wawrzyk did not plead guilty; according to prosecutors he took no financial benefit himself and acted, among other things, to secure a benefit of PLN 400–500 for each foreigner brought in.</p><p>In total, <strong>27 offences</strong> were charged against <strong>11 people</strong> in the investigation; after the second indictment one person still has suspect status and is wanted on an arrest warrant. The investigation continues and concerns mainly the legislative work on amendments to the Aliens Act and implementing regulations and the creation of the Visa Decision Centre in Łódź and the Consular Information Centre in Kielce. The parliamentary inquiry sent notifications to prosecutors, among others over the Poland.Business Harbour programme and supervision of consular activity; the notifications alone do not mean charges have been brought.</p>",
+    "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/drugi-akt-oskarzenia-w-sprawie-afery-wizowej' target='_blank' rel='noopener'>National Prosecutor's Office — second indictment in the visa scandal (30 December 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/pierwszy-akt-oskarzenia-afera-wizowa' target='_blank' rel='noopener'>National Prosecutor's Office — first indictment (14 August 2025)</a> · <a href='https://aferoteka.pl/sprawy/sprawa-wizowa-msz' target='_blank' rel='noopener'>Aferoteka — the visa case at the MFA (chronology)</a> · <a href='https://tvn24.pl/polska/afera-wizowa-o-co-chodzi-wizy-za-lapowki-dymisja-piotra-wawrzyka-sledztwo-prokuratury-i-cba-co-wiemy-st7343190' target='_blank' rel='noopener'>TVN24 — the visa scandal explained</a> · <a href='https://www.polsatnews.pl/wiadomosc/2025-12-30/byly-wiceszef-msz-z-aktem-oskarzenia-w-tle-afera-wizowa/' target='_blank' rel='noopener'>Polsat News — former deputy minister indicted (30 December 2025)</a>",
+    "figures": [
+      ["Piotr Wawrzyk", "deputy foreign minister 2018–2023; charged with abuse of office and disclosure of official information, did not plead guilty"],
+      ["Edgar K.", "businessman; according to investigators he invoked influence at the MFA and brokered visas; pleaded guilty to 9 offences of paid protection"],
+      ["Marcin J.", "former director of the MFA's Consular Department, charged with abuse of office (Article 231 § 2 of the Criminal Code)"],
+      ["Beata B.", "former deputy director of the MFA's Consular Department, charged with abuse of office"],
+      ["National Prosecutor's Office and CBA", "the Lublin Regional Office of the Department for Organised Crime and Corruption has run the investigation since 7 March 2023 together with the CBA"]
+    ],
+    "timeline": [
+      ["February 2022", "Start of the period covered by the charges against Piotr W. (deputy minister overseeing the consular division) — until May 2023", null],
+      ["7 March 2023", "The National Prosecutor's Office opens the visa scandal investigation on the basis of CBA material", null],
+      ["5 September 2023", "The case becomes public; deputy foreign minister Piotr Wawrzyk resigns", true],
+      ["September 2024", "Prosecutors say Edgar K. passed on the data of at least 607 foreigners, at least 358 received visas, and the value of benefits exceeded PLN 500 thousand", null],
+      ["14 August 2025", "First indictment to the District Court for Warsaw-Śródmieście: 6 people and 14 offences of paid protection in 2022–2023", true],
+      ["30 December 2025", "Second indictment: Edgar K., Piotr Wawrzyk, Marcin J. and Beata B.; 27 offences charged against 11 people in total", true]
+    ],
+    "financial": [
+      "<strong>364 foreigners</strong> — whose data was passed through Piotr W. and the MFA's Consular Department to missions in 13 countries (first indictment)",
+      "<strong>more than 600 people</strong> — foreigners whose visa applications Edgar K. took on according to the second indictment",
+      "<strong>between 2 and a dozen or so thousand zlotys</strong> — amounts paid for each visa obtained according to the first indictment",
+      "<strong>PLN 400–500 per foreigner</strong> — the benefit to be gained by Edgar K. that Piotr W. acted to secure, according to prosecutors",
+      "<strong>at least 358 visas and over PLN 500 thousand</strong> — prosecutors' findings from September 2024 (607 foreigners)"
+    ],
+    "courts": [
+      ["14 August 2025", "The National Prosecutor's Office files the first indictment with the District Court for Warsaw-Śródmieście against 6 people (14 offences under Article 230a § 1 of the Criminal Code)", null],
+      ["30 December 2025", "The National Prosecutor's Office files the second indictment with the District Court for Warsaw-Śródmieście against 4 people (Edgar K., Piotr W., Marcin J., Beata B.)", true]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "migrácia"
+  ],
+  "rok_zaciatok": 2022,
+  "rok_koniec": null,
+  "stav": "behí"
+}

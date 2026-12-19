@@ -1,0 +1,130 @@
+{
+ "slug": "pegasus-cba",
+ "emoji": "🕵️",
+ "title": "Pegasus w Polsce: inwigilacja i śledztwo",
+ "period": "2017–",
+ "desc": "CBA kupiło Pegasusa w 2017 r. za pieniądze Funduszu Sprawiedliwości; w grudniu 2021 r. ujawniono, że inwigilowani byli m.in. prokurator Ewa Wrzosek, mec. Roman Giertych i senator Krzysztof Brejza. Śledztwo Zespołu Śledczego nr 3 trwa — zarzuty ma 9 osób, a biegli ABW potwierdzili, że CBA nie miało pełnej kontroli nad systemem.",
+ "kategoria": "Politika",
+ "videoUrls": [
+  [
+   "ZDcY0_0Ie0g",
+   "Stan rozliczeń największych afer za rządów PiS",
+   "Materiał programu Czarno na białym TVN24 o aferze Pegasusa."
+  ]
+ ],
+ "country": "PL",
+ "sections": {
+  "intro": "<p>Jesienią <strong>2017 r.</strong> Centralne Biuro Antykorupcyjne kupiło od izraelskiej firmy NSO Group oprogramowanie szpiegowskie <strong>Pegasus</strong> — za pośrednictwem spółki Matic, na podstawie umowy Ministerstwa Sprawiedliwości z CBA z <strong>29 września 2017 r.</strong>, na którą <strong>25 mln zł</strong> przekazano z Funduszu Sprawiedliwości. Umowę podpisali ówczesny wiceminister sprawiedliwości Michał Woś i szef CBA Ernest Bejda. Sprawa wybuchła w <strong>grudniu 2021 r.</strong>, gdy agencja Associated Press i badacze z Citizen Lab podali, że Pegasusem inwigilowani byli prokurator <strong>Ewa Wrzosek</strong>, adwokat <strong>Roman Giertych</strong> i senator KO <strong>Krzysztof Brejza</strong>; według Citizen Lab telefon Brejzy atakowano <strong>33 razy</strong> między 26 kwietnia a 23 października 2019 r., w czasie kampanii wyborczej.</p><p>Według informacji Prokuratora Generalnego przekazanej Sejmowi w kwietniu <strong>2024 r.</strong> CBA, ABW i SKW stosowały kontrolę operacyjną z użyciem Pegasusa wobec <strong>578 osób</strong> w latach 2017–2022 (najwięcej — 162 — w 2021 r.). <strong>18 marca 2024 r.</strong> Prokuratura Krajowa wszczęła śledztwo (sygn. 1001-23.Ds.1.2024), a <strong>22 kwietnia 2024 r.</strong> prokurator generalny Adam Bodnar powołał Zespół Śledczy nr 3. Do <strong>1 grudnia 2026 r.</strong> zarzuty przedstawiono <strong>9 osobom</strong>, wśród nich byłym szefom CBA, ABW, SKW i Policji, a status pokrzywdzonego uzyskały <strong>44 osoby</strong>. Z głównego śledztwa wyłączono 10 wątków; w ośmiu zapadły postanowienia o umorzeniu, które sądy utrzymały w mocy (pięć zażaleń).</p><p>Opinie biegłych ABW, częściowo odtajnione i opisane <strong>12 października 2026 r.</strong>, wskazują, że <strong>CBA nie miało pełnej kontroli</strong> nad systemem: część modułów pozostawała pod kontrolą producenta, dane przesyłane przez system opuszczały terytorium Polski, a NSO Group miała techniczną możliwość dostępu do materiałów z kontroli operacyjnych. Wątek międzynarodowy to skarga <strong>Brejza i inni przeciwko Polsce</strong> (nr 27830/23) w ETPC, zakomunikowana Polsce 22 lipca 2024 r., oraz skarga <strong>Sieci Obywatelskiej Watchdog Polska</strong> z początku listopada 2026 r. o dostęp do informacji o skali inwigilacji (art. 10 Konwencji), złożona po wyczerpaniu drogi krajowej.</p>",
+  "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/pegasus' target='_blank' rel='noopener'>Prokuratura Krajowa — kalendarium sprawy Pegasusa</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/informacja-o-stanie-postepowan-dotyczacych-stosowania-systemu-pegasus' target='_blank' rel='noopener'>Prokuratura Krajowa — informacja o stanie postępowań (1 grudnia 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/pegasus-opinia' target='_blank' rel='noopener'>Prokuratura Krajowa — opinie biegłych ABW (12 października 2026)</a> · <a href='https://wiadomosci.onet.pl/kraj/kto-stoi-za-firma-matic-ktora-kupila-dla-cba-pegasusa/7gdzvk6' target='_blank' rel='noopener'>Onet — spółka Matic i zakup Pegasusa (jesień 2017)</a> · <a href='https://www.bankier.pl/wiadomosc/Afera-Pegasusa-i-Fundusz-Sprawiedliwosci-Resort-Bodnara-odtajnil-dokumenty-8923458.html' target='_blank' rel='noopener'>Bankier — odtajnione dokumenty: 25 mln zł z Funduszu Sprawiedliwości</a> · <a href='https://siecobywatelska.pl/pegasus-skarzymy-polske-do-strasburga/' target='_blank' rel='noopener'>Sieć Obywatelska — skarga do ETPC (17 listopada 2026)</a> · <a href='https://oko.press/etpcz-pegasusa-w-polsce-brejza-i-trzaskowski' target='_blank' rel='noopener'>OKO.press — ETPC przyjmuje skargi dziewięciu osób (22 lipca 2024)</a> · <a href='https://www.newsweek.pl/polska/polityka/pegasusa-kupowali-ludzie-zwiazani-z-mo-i-sb/0ee8sx3' target='_blank' rel='noopener'>Newsweek — 33 ataki na telefon Brejzy w 2019 r.</a> · <a href='https://api.sejm.gov.pl/sejm/term10/proceedings/10/2024-04-24/transcripts/080' target='_blank' rel='noopener'>Sejm — informacja Prokuratora Generalnego: 578 osób (24 kwietnia 2024)</a>",
+  "figures": [
+   [
+    "Ewa Wrzosek",
+    "prokurator; według Citizen Lab i Associated Press (grudzień 2021) jej telefon był inwigilowany Pegasusem"
+   ],
+   [
+    "Roman Giertych",
+    "adwokat, obecnie poseł KO; inwigilowany Pegasusem; według prokuratury materiały z kontroli przekazano bezprawnie byłemu zastępcy szefa CBA"
+   ],
+   [
+    "Krzysztof Brejza",
+    "senator KO w 2019 r., szef sztabu wyborczego KO; jego telefon atakowano 33 razy między 26 kwietnia a 23 października 2019 r."
+   ],
+   [
+    "Zbigniew Ziobro",
+    "minister sprawiedliwości i prokurator generalny w latach 2015–2023; 27 listopada 2026 r. skierowano wniosek o uchylenie mu immunitetu"
+   ],
+   [
+    "Ernest B. (Ernest Bejda)",
+    "były szef CBA; 17 grudnia 2025 r. usłyszał zarzut niedopełnienia obowiązków w związku z dopuszczeniem do używania Pegasusa bez wymaganej akredytacji"
+   ],
+   [
+    "Adam Bodnar",
+    "prokurator generalny; 22 kwietnia 2024 r. powołał Zespół Śledczy nr 3 Prokuratury Krajowej"
+   ]
+  ],
+  "timeline": [
+   [
+    "29 września 2017",
+    "Umowa między Ministerstwem Sprawiedliwości a CBA o przekazaniu 25 mln zł z Funduszu Sprawiedliwości na zakup Pegasusa; podpisali Michał Woś i Ernest Bejda",
+    true
+   ],
+   [
+    "grudzień 2021",
+    "Associated Press i Citizen Lab podają, że Pegasusem inwigilowani byli Roman Giertych, Ewa Wrzosek i Krzysztof Brejza; telefon Brejzy atakowano 33 razy w 2019 r.",
+    true
+   ],
+   [
+    "18 marca 2024",
+    "Prokuratura Krajowa wszczyna śledztwo 1001-23.Ds.1.2024 w sprawie legalności stosowania Pegasusa",
+    true
+   ],
+   [
+    "22 kwietnia 2024",
+    "Zarządzeniem nr 22/2024 prokurator generalny Adam Bodnar powołuje Zespół Śledczy nr 3",
+    null
+   ],
+   [
+    "22 lipca 2024",
+    "ETPC komunikuje polskim władzom skargę Brejza i inni przeciwko Polsce (nr 27830/23)",
+    null
+   ],
+   [
+    "4 czerwca 2025",
+    "Pierwsze zarzuty w śledztwie: dwóch byłych funkcjonariuszy CBA",
+    null
+   ],
+   [
+    "12 czerwca 2026",
+    "Zarzuty dla trzech funkcjonariuszy CBA Delegatury w Warszawie, w tym byłego dyrektora Jarosława W.",
+    null
+   ],
+   [
+    "12 października 2026",
+    "Prokuratura publikuje wnioski z opinii biegłych ABW: CBA nie miało pełnej kontroli nad systemem, dane opuszczały Polskę",
+    null
+   ],
+   [
+    "początek listopada 2026",
+    "Sieć Obywatelska Watchdog Polska składa skargę do ETPC po wyczerpaniu drogi krajowej w sprawie dostępu do informacji o stosowaniu Pegasusa",
+    null
+   ],
+   [
+    "1 grudnia 2026",
+    "Prokuratura Krajowa informuje: 9 podejrzanych, 44 pokrzywdzonych, trzy postępowania (1001-23.Ds.1.2024, Ds.9.2025, Ds.1.2026)",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>25 mln zł</strong> — kwota przekazana z Funduszu Sprawiedliwości na zakup Pegasusa dla CBA (umowa z 29 września 2017 r.)",
+   "<strong>578 osób</strong> — kontrola operacyjna z użyciem Pegasusa prowadzona przez CBA, ABW i SKW w latach 2017–2022; w 2021 r. objęto nią 162 osoby",
+   "<strong>44 pokrzywdzonych</strong> — 28 w głównym śledztwie 1001-23.Ds.1.2024 i 16 w wyłączonym 1001-23.Ds.9.2025 (stan na 18 grudnia 2026 r.)",
+   "<strong>236 świadków, 265 tomów akt jawnych i 600 tomów niejawnych</strong> — rozmiar materiału w trzech postępowaniach Zespołu Śledczego nr 3",
+   "<strong>33 razy</strong> — liczba ataków na telefon Krzysztofa Brejzy między 26 kwietnia a 23 października 2019 r., według Citizen Lab"
+  ],
+  "courts": [
+   [
+    "22 lipca 2024",
+    "ETPC komunikuje polskim władzom skargę Brejza i inni przeciwko Polsce (nr 27830/23) dotyczącą inwigilacji w latach 2015–2023; dziewięciu skarżących, wśród nich Rafał Trzaskowski",
+    true
+   ],
+   [
+    "5 listopada 2026",
+    "Naczelny Sąd Administracyjny uchyla w części wyrok WSA i zobowiązuje ministra sprawiedliwości do ponownego rozpoznania wniosku o informacje (III OSK 558/26)",
+    null
+   ],
+   [
+    "1 grudnia 2026",
+    "Według Prokuratury Krajowej sądy rozpoznały dotychczas pięć zażaleń na postanowienia o umorzeniu, utrzymując je w mocy",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "bezpecnost",
+  "justícia",
+  "digital"
+ ],
+ "rok_zaciatok": 2017,
+ "rok_koniec": null,
+ "stav": "behí"
+}
