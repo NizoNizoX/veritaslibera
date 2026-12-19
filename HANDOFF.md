@@ -11,6 +11,15 @@
   (hlavná; `_val/`, `build_*.py`, `sk_part*.json` sú len scratch, nechaj untracked)
 - **API inbox:** Worker `vl-api.milos-niznansky.workers.dev/api/submit`
   (CF acct `42d175dd20a6f76729960caa88a2f6e0`, KV ns `0f43c5975e2b4e32bae4f3980c072ea7`)
+- **Cloudflare (veritaslibera.eu, zone `af51c1fc03e175a04752ef760b2d2d33`, Free):** security headers
+  ruleset `06c34f9779f94eb98bd40dd560a99a7c` (fáza `http_response_headers_transform`) — CSP
+  (`default-src 'self'`, `frame-src youtube.com`, `connect-src workers.dev inbox`), XFO/XCTO/RP/PP/COOP/CORP,
+  HSTS override s includeSubDomains. Min TLS 1.2. CAA: pki.goog + letsencrypt.org.
+  DMARC `p=quarantine` (domain je receive-only cez Email Routing). DNSSEC: pending — DS
+  `2371 13 2 4463CE5A…AE4E3B` čaka na vloženie u registra .eu (inac signed status nepride).
+  REZERVOVANE vedome: COEP (rozbíja YouTube embeds), HSTS preload (nevratné, needs explicit go).
+  app.js nesmie obsahovať inline `onclick`/`oninput` — CSP `script-src 'self'` by ich zablokoval;
+  UI via data-* + delegácia (commit 20261219d). `.nojekyll` na root je nutný, inak Pages filtruje `.well-known/`.
 
 ## 2. Stav archívu (overené live)
 
