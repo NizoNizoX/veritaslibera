@@ -1,54 +1,136 @@
 {
-  "slug": "elios-tiborcz",
-  "emoji": "💡",
-  "title": "Elios-ügy: újraindult a Tiborcz-nyomozás",
-  "period": "2015–",
-  "desc": "Az Elios Innovatív Zrt. uniós forrású közvilágítási tenderjei és Tiborcz István szerepe körüli kauza. A nyomozást 2018-ban bűncselekmény hiányában megszüntették, 2026. december 3-án a Legfőbb Ügyészség újraindíttatta.",
-  "kategoria": "Korupcia",
-  "kategoria_sk": "Korupcia",
-  "videoUrls": [
-    ["j0-Br6rROGI", "Tiborcz első milliárdjainak története | Az Elios-ügy", "A Telex filmje arról, hogyan épült fel Tiborcz István első vagyona a közvilágítási tendereken."],
-    ["N8Od6EZ2kTo", "Új megvilágításban Tiborcz biznisze, az ÁSZ vizsgálja a Tavaszi szelet", "A HVG Videó riportja a Tiborcz István körüli üzletekről és a Tavaszi szelet vizsgálatáról."]
+ "slug": "elios-tiborcz",
+ "emoji": "💡",
+ "title": "Elios-ügy: újraindult a Tiborcz-nyomozás",
+ "period": "2015–",
+ "desc": "Az Elios Innovatív Zrt. uniós forrású közvilágítási tenderjei és Tiborcz István szerepe körüli kauza. A nyomozást 2018-ban bűncselekmény hiányában megszüntették, 2026. december 3-án a Legfőbb Ügyészség újraindíttatta.",
+ "kategoria": "Korupcia",
+ "kategoria_sk": "Korupcia",
+ "videoUrls": [
+  [
+   "j0-Br6rROGI",
+   "Tiborcz első milliárdjainak története | Az Elios-ügy",
+   "A Telex filmje arról, hogyan épült fel Tiborcz István első vagyona a közvilágítási tendereken."
   ],
-  "sections": {
-    "intro": "<p><strong>Az Elios-ügy</strong> a magyar közvilágítás-korszerűsítési piac és az uniós források körüli korrupciós gyanú a 2010-es évek első feléből; középpontjában az <strong>Elios Innovatív Zrt.</strong> és egykori tulajdonosa, <strong>Tiborcz István</strong> áll, Orbán Viktor volt miniszterelnök veje. A céget 2009 augusztusában <strong>ES Holding Zrt.</strong> néven alapította a 23 éves Tiborcz és a 31 éves <strong>Erdei Bálint</strong>; később E-OS, majd Elios Innovatív néven működött, és tulajdonosai közé a Simicska Lajoshoz köthető Közgép is bekerült. Az első nagy megbízást 2010-ben Hódmezővásárhelyen, Lázár János polgármestersége idején kapta, majd a 2012-től uniós pénzből indított LED-es programban sorra nyerte a tendereket: 2015 márciusáig az 5,7 milliárd forintnyi lezárt közbeszerzés <strong>71 százalékát</strong> vitte el.</p><p>A <strong>közbeszerzések</strong> szabályosságát az OLAF és a hatóságok is vizsgálták: 2013-tól az Átlátszó és a Direkt36 feltárta az összeférhetetlenségeket és azokat a pályázati feltételeket, amelyeknek gyakorlatilag csak az Elios tudott megfelelni. Az OLAF 2018 januárjában 35 beruházást – 43,7 millió euró, akkor több mint 13 milliárd forint – vizsgálva 17 esetben szervezett csalási mechanizmust azonosított, büntetőjogi intézkedéseket és az uniós támogatás megvonását javasolta. A magyar nyomozást kétszer zárták le: 2016-ban, majd 2018. november 6-án, <strong>bűncselekmény hiányában</strong>. Vádat senki ellen nem emeltek. A kormány a vitatott projekteket kivonta a 2007–2013-as ciklus KEOP záró elszámolásából, így azok finanszírozása a magyar költségvetést terhelte.</p><p><strong>2026. december 3-án</strong> a Legfőbb Ügyészség bejelentette: <strong>Costopulos Orestis</strong> büntetőjogi legfőbbügyész-helyettes és Fejes Péter legfőbb ügyész szerint a tényállás nem kellően felderített, ezért a Pest Megyei Főügyészség hatályon kívül helyezte az eljárást megszüntető határozatot, és elrendelte a nyomozás folytatását – különösen nagy vagyoni hátrányt okozó költségvetési csalás bűntette és más bűncselekmények gyanúja miatt. Vizsgálni kell azt is, hogy a kormány az Elios OLAF által vitatott projektjét kivonta a KEOP záró elszámolásából. December 15-én a nyomozás felügyelete a Fővárosi Főügyészséghez került. Tiborcz titkársága a BDPST Zrt.-n keresztül közölte: tudomásul veszik a döntést.</p>",
-    "sources_intro": "<a href='https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business'>Telex: újraindul a nyomozás</a> · <a href='https://atlatszo.hu/kozpenz/2026/12/03/ujraindult-a-nyomozas-az-elios-ugyben-amit-tiborcz-istvan-ketszer-is-meguszott-a-ner-idejen/'>Átlátszó: az Elios-akták</a> · <a href='https://www.direkt36.hu/tiborcz-istvan-es-az-elios-innovativ-zrt-sikerei-ledes-kozvilagitasi-kozbeszerzeseken/'>Direkt36: így kaptak szabad utat a milliárdokhoz</a> · <a href='https://444.hu/2018/11/06/buncselekmeny-hianyaban-megszuntette-az-eliosszal-szembeni-nyomozast-az-ugyeszseg'>444: bűncselekmény hiányában</a> · <a href='https://atlatszo.hu/kozugy/2019/02/12/tovabbra-is-titkolja-az-elios-ugyrol-szolo-olaf-jelentest-a-kormany-es-az-ugyeszseg/'>Átlátszó: az OLAF-jelentés titokban</a>",
-    "figures": [
-      ["Tiborcz István", "az Elios egykori tulajdonosa, Orbán Viktor veje; 2009 és 2014 januárja között az igazgatóság tagja"],
-      ["Orbán Viktor", "volt miniszterelnök, Tiborcz apósa"],
-      ["Fejes Péter", "legfőbb ügyész, a döntést bejelentő sajtótájékoztató résztvevője"],
-      ["Costopulos Orestis", "büntetőjogi legfőbbügyész-helyettes, a folytatás indoklásának előadója"],
-      ["Erdei Bálint", "az ES Holding társalapítója 2009-ben, akkor 31 éves"],
-      ["Lázár János", "Hódmezővásárhely polgármestere 2010-ben, amikor a város az Elios jogelődjét bízta meg"]
-    ],
-    "timeline": [
-      ["2009 augusztus", "Tiborcz István és Erdei Bálint megalapítja az ES Holding Zrt.-t, az Elios jogelődjét", null],
-      ["2010", "Hódmezővásárhely, Lázár János polgármester városa az ES Holdingot bízza meg a LED-es közvilágítással; ez lesz a cég referenciája", null],
-      ["2013 október", "Az Átlátszó első feltáró cikke: az Elios három év alatt 3 milliárd forint feletti árbevételt ért el", null],
-      ["2015 március", "Az LMP feljelentése után nyomozás indul az Elios közvilágítási közbeszerzései miatt", null],
-      ["2015", "Tiborcz megválik üzletrészétől; Paár Attila, a WHB Kft. tulajdonosa veszi meg", null],
-      ["2018. január 12.", "Az OLAF 35 projektet vizsgálva 17 esetben szervezett csalási mechanizmust azonosít, és az uniós támogatás megvonását javasolja", true],
-      ["2018. november 6.", "A Nemzeti Nyomozó Iroda bűncselekmény hiányában megszünteti a nyomozást", true],
-      ["2026. december 3.", "A Legfőbb Ügyészség eléri a lezáró határozat hatályon kívül helyezését; a nyomozás folytatódik, és a KEOP-elszámolás körülményeit is vizsgálni kell", true],
-      ["2026. december 15.", "A nyomozás felügyelete a Pest Megyei Főügyészségtől a Fővárosi Főügyészséghez kerül", null]
-    ],
-    "financial": [
-      "<strong>43,7 millió euró</strong> – az OLAF által vizsgált 35 közvilágítási beruházás összértéke (2018-ban több mint 13 milliárd forint); 17 esetben szervezett csalási mechanizmust találtak",
-      "<strong>17</strong> – ennyi beruházásnál azonosított szervezett csalási mechanizmust az OLAF a 35 vizsgáltból",
-      "<strong>8,8 milliárd forint</strong> – a 2012 októberében bejelentett uniós keret, amelyet 33 önkormányzat között osztottak ki LED-es közvilágításra",
-      "<strong>71 százalék</strong> – az Elios aránya az 5,7 milliárd forintnyi, 2015 márciusáig lezárt közbeszerzésből (mintegy 4,1 milliárd forint)",
-      "<strong>84 százalék</strong> – az Átlátszó 2018-as számítása szerint az Elios közbeszerzéses bevételeinek ekkora részét fizette az Európai Unió"
-    ],
-    "courts": [
-      ["2016", "A rendőrség megszünteti az első nyomozást", null],
-      ["2018. november 6.", "A Nemzeti Nyomozó Iroda bűncselekmény hiányában megszünteti a nyomozást", null],
-      ["2026. december 3.", "A Legfőbb Ügyészség hatályon kívül helyezteti a lezáró határozatot és elrendeli a nyomozás folytatását", true],
-      ["2026. december 15.", "A nyomozás felügyeletét a Fővárosi Főügyészség veszi át", null]
-    ]
-  },
-  "country": "HU",
-  "themes": ["korupcia", "fondy_EÚ"],
-  "rok_zaciatok": 2015,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "N8Od6EZ2kTo",
+   "Új megvilágításban Tiborcz biznisze, az ÁSZ vizsgálja a Tavaszi szelet",
+   "A HVG Videó riportja a Tiborcz István körüli üzletekről és a Tavaszi szelet vizsgálatáról."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>Az Elios-ügy</strong> a magyar közvilágítás-korszerűsítési piac és az uniós források körüli korrupciós gyanú a 2010-es évek első feléből; középpontjában az <strong>Elios Innovatív Zrt.</strong> és egykori tulajdonosa, <strong>Tiborcz István</strong> áll, Orbán Viktor volt miniszterelnök veje. A céget 2009 augusztusában <strong>ES Holding Zrt.</strong> néven alapította a 23 éves Tiborcz és a 31 éves <strong>Erdei Bálint</strong>; később E-OS, majd Elios Innovatív néven működött, és tulajdonosai közé a Simicska Lajoshoz köthető Közgép is bekerült. Az első nagy megbízást 2010-ben Hódmezővásárhelyen, Lázár János polgármestersége idején kapta, majd a 2012-től uniós pénzből indított LED-es programban sorra nyerte a tendereket: 2015 márciusáig az 5,7 milliárd forintnyi lezárt közbeszerzés <strong>71 százalékát</strong> vitte el.</p><p>A <strong>közbeszerzések</strong> szabályosságát az OLAF és a hatóságok is vizsgálták: 2013-tól az Átlátszó és a Direkt36 feltárta az összeférhetetlenségeket és azokat a pályázati feltételeket, amelyeknek gyakorlatilag csak az Elios tudott megfelelni. Az OLAF 2018 januárjában 35 beruházást – 43,7 millió euró, akkor több mint 13 milliárd forint – vizsgálva 17 esetben szervezett csalási mechanizmust azonosított, büntetőjogi intézkedéseket és az uniós támogatás megvonását javasolta. A magyar nyomozást kétszer zárták le: 2016-ban, majd 2018. november 6-án, <strong>bűncselekmény hiányában</strong>. Vádat senki ellen nem emeltek. A kormány a vitatott projekteket kivonta a 2007–2013-as ciklus KEOP záró elszámolásából, így azok finanszírozása a magyar költségvetést terhelte.</p><p><strong>2026. december 3-án</strong> a Legfőbb Ügyészség bejelentette: <strong>Costopulos Orestis</strong> büntetőjogi legfőbbügyész-helyettes és Fejes Péter legfőbb ügyész szerint a tényállás nem kellően felderített, ezért a Pest Megyei Főügyészség hatályon kívül helyezte az eljárást megszüntető határozatot, és elrendelte a nyomozás folytatását – különösen nagy vagyoni hátrányt okozó költségvetési csalás bűntette és más bűncselekmények gyanúja miatt. Vizsgálni kell azt is, hogy a kormány az Elios OLAF által vitatott projektjét kivonta a KEOP záró elszámolásából. December 15-én a nyomozás felügyelete a Fővárosi Főügyészséghez került. Tiborcz titkársága a BDPST Zrt.-n keresztül közölte: tudomásul veszik a döntést.</p>",
+  "sources_intro": "<a href='https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business'>Telex: újraindul a nyomozás</a> · <a href='https://atlatszo.hu/kozpenz/2026/12/03/ujraindult-a-nyomozas-az-elios-ugyben-amit-tiborcz-istvan-ketszer-is-meguszott-a-ner-idejen/'>Átlátszó: az Elios-akták</a> · <a href='https://www.direkt36.hu/tiborcz-istvan-es-az-elios-innovativ-zrt-sikerei-ledes-kozvilagitasi-kozbeszerzeseken/'>Direkt36: így kaptak szabad utat a milliárdokhoz</a> · <a href='https://444.hu/2018/11/06/buncselekmeny-hianyaban-megszuntette-az-eliosszal-szembeni-nyomozast-az-ugyeszseg'>444: bűncselekmény hiányában</a> · <a href='https://atlatszo.hu/kozugy/2019/02/12/tovabbra-is-titkolja-az-elios-ugyrol-szolo-olaf-jelentest-a-kormany-es-az-ugyeszseg/'>Átlátszó: az OLAF-jelentés titokban</a>",
+  "figures": [
+   [
+    "Tiborcz István",
+    "az Elios egykori tulajdonosa, Orbán Viktor veje; 2009 és 2014 januárja között az igazgatóság tagja"
+   ],
+   [
+    "Orbán Viktor",
+    "volt miniszterelnök, Tiborcz apósa"
+   ],
+   [
+    "Fejes Péter",
+    "legfőbb ügyész, a döntést bejelentő sajtótájékoztató résztvevője"
+   ],
+   [
+    "Costopulos Orestis",
+    "büntetőjogi legfőbbügyész-helyettes, a folytatás indoklásának előadója"
+   ],
+   [
+    "Erdei Bálint",
+    "az ES Holding társalapítója 2009-ben, akkor 31 éves"
+   ],
+   [
+    "Lázár János",
+    "Hódmezővásárhely polgármestere 2010-ben, amikor a város az Elios jogelődjét bízta meg"
+   ]
+  ],
+  "timeline": [
+   [
+    "2009 augusztus",
+    "Tiborcz István és Erdei Bálint megalapítja az ES Holding Zrt.-t, az Elios jogelődjét",
+    null
+   ],
+   [
+    "2010",
+    "Hódmezővásárhely, Lázár János polgármester városa az ES Holdingot bízza meg a LED-es közvilágítással; ez lesz a cég referenciája",
+    null
+   ],
+   [
+    "2013 október",
+    "Az Átlátszó első feltáró cikke: az Elios három év alatt 3 milliárd forint feletti árbevételt ért el",
+    null
+   ],
+   [
+    "2015 március",
+    "Az LMP feljelentése után nyomozás indul az Elios közvilágítási közbeszerzései miatt",
+    null
+   ],
+   [
+    "2015",
+    "Tiborcz megválik üzletrészétől; Paár Attila, a WHB Kft. tulajdonosa veszi meg",
+    null
+   ],
+   [
+    "2018. január 12.",
+    "Az OLAF 35 projektet vizsgálva 17 esetben szervezett csalási mechanizmust azonosít, és az uniós támogatás megvonását javasolja",
+    true
+   ],
+   [
+    "2018. november 6.",
+    "A Nemzeti Nyomozó Iroda bűncselekmény hiányában megszünteti a nyomozást",
+    true
+   ],
+   [
+    "2026. december 3.",
+    "A Legfőbb Ügyészség eléri a lezáró határozat hatályon kívül helyezését; a nyomozás folytatódik, és a KEOP-elszámolás körülményeit is vizsgálni kell",
+    true
+   ],
+   [
+    "2026. december 15.",
+    "A nyomozás felügyelete a Pest Megyei Főügyészségtől a Fővárosi Főügyészséghez kerül",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>43,7 millió euró</strong> – az OLAF által vizsgált 35 közvilágítási beruházás összértéke (2018-ban több mint 13 milliárd forint); 17 esetben szervezett csalási mechanizmust találtak",
+   "<strong>17</strong> – ennyi beruházásnál azonosított szervezett csalási mechanizmust az OLAF a 35 vizsgáltból",
+   "<strong>8,8 milliárd forint</strong> – a 2012 októberében bejelentett uniós keret, amelyet 33 önkormányzat között osztottak ki LED-es közvilágításra",
+   "<strong>71 százalék</strong> – az Elios aránya az 5,7 milliárd forintnyi, 2015 márciusáig lezárt közbeszerzésből (mintegy 4,1 milliárd forint)",
+   "<strong>84 százalék</strong> – az Átlátszó 2018-as számítása szerint az Elios közbeszerzéses bevételeinek ekkora részét fizette az Európai Unió"
+  ],
+  "courts": [
+   [
+    "2016",
+    "A rendőrség megszünteti az első nyomozást",
+    null
+   ],
+   [
+    "2018. november 6.",
+    "A Nemzeti Nyomozó Iroda bűncselekmény hiányában megszünteti a nyomozást",
+    null
+   ],
+   [
+    "2026. december 3.",
+    "A Legfőbb Ügyészség hatályon kívül helyezteti a lezáró határozatot és elrendeli a nyomozás folytatását",
+    true
+   ],
+   [
+    "2026. december 15.",
+    "A nyomozás felügyeletét a Fővárosi Főügyészség veszi át",
+    null
+   ]
+  ]
+ },
+ "country": "HU",
+ "themes": [
+  "korupcia",
+  "fondy_EÚ"
+ ],
+ "rok_zaciatok": 2015,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

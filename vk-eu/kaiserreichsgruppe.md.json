@@ -1,40 +1,96 @@
 {
-  "slug": "kaiserreichsgruppe",
-  "emoji": "🏴",
-  "title": "Kaiserreichsgruppe: BGH bestätigt Haft",
-  "period": "2022–2026",
-  "desc": "Die als „Kaiserreichsgruppe“ bezeichnete Vereinigung aus der Reichsbürgerszene plante einen gewaltsamen Umsturz und die Entführung des damaligen Bundesgesundheitsministers. Im Jahr 2026 bestätigte der Bundesgerichtshof die Haftstrafen gegen die Rädelsführer; das Urteil des Oberlandesgerichts Koblenz ist rechtskräftig.",
-  "kategoria": "Politika",
-  "country": "DE",
-  "themes": ["bezpecnost", "justícia"],
-  "stav": "uzavreté (právoplatné)",
-  "rok_zaciatok": 2022,
-  "rok_koniec": 2026,
-  "videoUrls": [
-    ["YVW0OCLstmI", "Kaiserreichsgruppe: BGH bestätigt Haftstrafen", "Bericht über die Entscheidung des Bundesgerichtshofs zu den Haftstrafen gegen die Rädelsführer der Kaiserreichsgruppe."],
-    ["Y_0SGET8G3c", "Reichsbürger-Prozess: Urteil gegen die Kaiserreichsgruppe", "Hintergrund zum Urteil des Oberlandesgerichts Koblenz und zu den Umsturzplänen der Gruppe."]
+ "slug": "kaiserreichsgruppe",
+ "emoji": "🏴",
+ "title": "Kaiserreichsgruppe: BGH bestätigt Haft",
+ "period": "2022–2026",
+ "desc": "Die als „Kaiserreichsgruppe“ bezeichnete Vereinigung aus der Reichsbürgerszene plante einen gewaltsamen Umsturz und die Entführung des damaligen Bundesgesundheitsministers. Im Jahr 2026 bestätigte der Bundesgerichtshof die Haftstrafen gegen die Rädelsführer; das Urteil des Oberlandesgerichts Koblenz ist rechtskräftig.",
+ "kategoria": "Politika",
+ "country": "DE",
+ "themes": [
+  "bezpecnost",
+  "justícia"
+ ],
+ "stav": "uzavreté (právoplatné)",
+ "rok_zaciatok": 2022,
+ "rok_koniec": 2026,
+ "videoUrls": [
+  [
+   "YVW0OCLstmI",
+   "Kaiserreichsgruppe: BGH bestätigt Haftstrafen",
+   "Bericht über die Entscheidung des Bundesgerichtshofs zu den Haftstrafen gegen die Rädelsführer der Kaiserreichsgruppe."
   ],
-  "sections": {
-    "intro": "<p>Der Bundesgerichtshof (BGH) hat mit Beschluss vom <strong>15. April 2026</strong> die Revisionen von <strong>vier Angeklagten</strong> gegen ihre Verurteilung durch das Oberlandesgericht Koblenz verworfen (Aktenzeichen <strong>3 StR 7/26</strong>). Damit ist das Urteil gegen die Führungspersonen der als „Kaiserreichsgruppe“ bezeichneten Vereinigung aus der Szene der sogenannten Reichsbürger insgesamt rechtskräftig.</p><p>Das Oberlandesgericht Koblenz hatte am <strong>6. März 2025</strong> drei Angeklagte als Rädelsführer einer terroristischen Vereinigung in Tateinheit mit mitgliedschaftlicher Beteiligung an einer terroristischen Vereinigung als Rädelsführer und mit Vorbereitung eines hochverräterischen Unternehmens gegen den Bund zu Freiheitsstrafen von fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren verurteilt, einen von ihnen zudem wegen weiterer Straftaten. Einen weiteren Angeklagten verurteilte es wegen mitgliedschaftlicher Beteiligung, wegen Vorbereitung eines hochverräterischen Unternehmens gegen den Bund und wegen Besitzes von Schusswaffen zu <strong>zwei Jahren und zehn Monaten</strong> Haft. Ein Mitangeklagter, der <strong>sechs Jahre und sechs Monate</strong> erhielt, legte kein Rechtsmittel ein.</p><p>Nach den Feststellungen des Oberlandesgerichts lehnten die Angeklagten und der Mitangeklagte — vier Männer und eine Frau — die Staats- und Verfassungsordnung der Bundesrepublik Deutschland ab und wollten sie mit Gewalt überwinden. Für <strong>Mai 2022</strong> waren eine Versammlung zur Absetzung der Bundesregierung, die anschließend im Fernsehen verkündet werden sollte, die gewaltsame Entführung des damaligen Bundesgesundheitsministers <strong>Karl Lauterbach</strong> und die Sprengung von Strommasten für einen mehrwöchigen bundesweiten Stromausfall geplant. Eine Fahrt mit einem Segelboot in die Gewässer der russischen Enklave Kaliningrad sollte russische Unterstützung für eine neue Regierung sichern; die Gruppe ging davon aus, die Reichsverfassung von <strong>1871</strong> gelte fort und sei die Basis eines wiedererrichteten Deutschen Reiches. Mitte <strong>April 2022</strong> wurde die Vereinigung durch einen polizeilichen Zugriff zerschlagen.</p>",
-    "sources_intro": "<a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — Pressemitteilung 073/2026 (15. April 2026)</a> · <a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/EN/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — englische Fassung der Pressemitteilung 073/2026</a> · <a href=\"https://www.deutschlandfunk.de/bundesgerichtshof-bestaetigt-haftstrafen-fuer-anfuehrer-von-sogenannter-kaiserreichsgruppe-104.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk — BGH bestätigt Haftstrafen (April 2026)</a> · <a href=\"https://www.aerzteblatt.de/news/umsturz-und-lauterbach-entfuhrung-bgh-bestatigt-haftstrafen-40e98029-9788-4279-89ee-4bc59fa8040e\" target=\"_blank\" rel=\"noopener\">Ärzteblatt — Umsturz und Lauterbach-Entführung: BGH bestätigt Haftstrafen</a> · <a href=\"https://xeitung-prod.berliner-zeitung.de/article/urteil-bestaetigt-reichsbuerger-anfuehrer-muessen-fuer-umsturzplaene-ins-gefaengnis-10033007\" target=\"_blank\" rel=\"noopener\">Berliner Zeitung — Urteil bestätigt: Reichsbürger-Anführer müssen ins Gefängnis</a>",
-    "figures": [
-      ["Karl Lauterbach", "damaliger Bundesgesundheitsminister; sollte nach den Feststellungen des Oberlandesgerichts gewaltsam entführt werden"],
-      ["Oberlandesgericht Koblenz", "verurteilte die Angeklagten am 6. März 2025; sein Urteil ist rechtskräftig"],
-      ["Bundesgerichtshof, 3. Strafsenat", "verwarf am 15. April 2026 die Revisionen von vier Angeklagten"],
-      ["Vereinigung „Kaiserreichsgruppe“", "Gruppe aus der Reichsbürgerszene, die einen gewaltsamen Umsturz plante"]
-    ],
-    "timeline": [
-      ["Mitte April 2022", "Polizeilicher Zugriff: Die Vereinigung wird zerschlagen; Mitglieder hatten bereits Maßnahmen zur Vorbereitung von Sprengstoffanschlägen getroffen und Kriegswaffen beschafft.", true],
-      ["Mai 2022", "Geplanter Umsturz: eine Versammlung zur Absetzung der Bundesregierung, die gewaltsame Entführung des damaligen Bundesgesundheitsministers und ein mehrwöchiger bundesweiter Stromausfall durch Sprengung von Strommasten.", null],
-      ["6. März 2025", "Das Oberlandesgericht Koblenz verurteilt drei Angeklagte als Rädelsführer zu fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren Haft.", null],
-      ["6. März 2025", "Ein weiterer Angeklagter erhält zwei Jahre und zehn Monate Haft; ein Mitangeklagter mit einer Strafe von sechs Jahren und sechs Monaten legt kein Rechtsmittel ein.", null],
-      ["15. April 2026", "Der Bundesgerichtshof verwirft die Revisionen von vier Angeklagten (3 StR 7/26); das Urteil ist rechtskräftig.", true],
-      ["27. April 2026", "Die Entscheidung wird öffentlich bekannt; Medien berichten über den Beschluss, den der BGH bereits am 15. April gefasst hat.", null]
-    ],
-    "financial": [],
-    "courts": [
-      ["6. März 2025", "Urteil des Oberlandesgerichts Koblenz (1 St 2 BJs 141/22): drei Rädelsführer einer terroristischen Vereinigung werden zu fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren Haft verurteilt, ein weiterer Angeklagter zu zwei Jahren und zehn Monaten.", null],
-      ["15. April 2026", "Beschluss des Bundesgerichtshofs (3 StR 7/26): Die Revisionen von vier Angeklagten werden verworfen, da der 3. Strafsenat keinen Rechtsfehler zum Nachteil der Angeklagten erkannt hat; das Urteil ist insgesamt rechtskräftig.", true]
-    ]
-  }
+  [
+   "Y_0SGET8G3c",
+   "Reichsbürger-Prozess: Urteil gegen die Kaiserreichsgruppe",
+   "Hintergrund zum Urteil des Oberlandesgerichts Koblenz und zu den Umsturzplänen der Gruppe."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Der Bundesgerichtshof (BGH) hat mit Beschluss vom <strong>15. April 2026</strong> die Revisionen von <strong>vier Angeklagten</strong> gegen ihre Verurteilung durch das Oberlandesgericht Koblenz verworfen (Aktenzeichen <strong>3 StR 7/26</strong>). Damit ist das Urteil gegen die Führungspersonen der als „Kaiserreichsgruppe“ bezeichneten Vereinigung aus der Szene der sogenannten Reichsbürger insgesamt rechtskräftig.</p><p>Das Oberlandesgericht Koblenz hatte am <strong>6. März 2025</strong> drei Angeklagte als Rädelsführer einer terroristischen Vereinigung in Tateinheit mit mitgliedschaftlicher Beteiligung an einer terroristischen Vereinigung als Rädelsführer und mit Vorbereitung eines hochverräterischen Unternehmens gegen den Bund zu Freiheitsstrafen von fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren verurteilt, einen von ihnen zudem wegen weiterer Straftaten. Einen weiteren Angeklagten verurteilte es wegen mitgliedschaftlicher Beteiligung, wegen Vorbereitung eines hochverräterischen Unternehmens gegen den Bund und wegen Besitzes von Schusswaffen zu <strong>zwei Jahren und zehn Monaten</strong> Haft. Ein Mitangeklagter, der <strong>sechs Jahre und sechs Monate</strong> erhielt, legte kein Rechtsmittel ein.</p><p>Nach den Feststellungen des Oberlandesgerichts lehnten die Angeklagten und der Mitangeklagte — vier Männer und eine Frau — die Staats- und Verfassungsordnung der Bundesrepublik Deutschland ab und wollten sie mit Gewalt überwinden. Für <strong>Mai 2022</strong> waren eine Versammlung zur Absetzung der Bundesregierung, die anschließend im Fernsehen verkündet werden sollte, die gewaltsame Entführung des damaligen Bundesgesundheitsministers <strong>Karl Lauterbach</strong> und die Sprengung von Strommasten für einen mehrwöchigen bundesweiten Stromausfall geplant. Eine Fahrt mit einem Segelboot in die Gewässer der russischen Enklave Kaliningrad sollte russische Unterstützung für eine neue Regierung sichern; die Gruppe ging davon aus, die Reichsverfassung von <strong>1871</strong> gelte fort und sei die Basis eines wiedererrichteten Deutschen Reiches. Mitte <strong>April 2022</strong> wurde die Vereinigung durch einen polizeilichen Zugriff zerschlagen.</p>",
+  "sources_intro": "<a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — Pressemitteilung 073/2026 (15. April 2026)</a> · <a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/EN/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — englische Fassung der Pressemitteilung 073/2026</a> · <a href=\"https://www.deutschlandfunk.de/bundesgerichtshof-bestaetigt-haftstrafen-fuer-anfuehrer-von-sogenannter-kaiserreichsgruppe-104.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk — BGH bestätigt Haftstrafen (April 2026)</a> · <a href=\"https://www.aerzteblatt.de/news/umsturz-und-lauterbach-entfuhrung-bgh-bestatigt-haftstrafen-40e98029-9788-4279-89ee-4bc59fa8040e\" target=\"_blank\" rel=\"noopener\">Ärzteblatt — Umsturz und Lauterbach-Entführung: BGH bestätigt Haftstrafen</a> · <a href=\"https://xeitung-prod.berliner-zeitung.de/article/urteil-bestaetigt-reichsbuerger-anfuehrer-muessen-fuer-umsturzplaene-ins-gefaengnis-10033007\" target=\"_blank\" rel=\"noopener\">Berliner Zeitung — Urteil bestätigt: Reichsbürger-Anführer müssen ins Gefängnis</a>",
+  "figures": [
+   [
+    "Karl Lauterbach",
+    "damaliger Bundesgesundheitsminister; sollte nach den Feststellungen des Oberlandesgerichts gewaltsam entführt werden"
+   ],
+   [
+    "Oberlandesgericht Koblenz",
+    "verurteilte die Angeklagten am 6. März 2025; sein Urteil ist rechtskräftig"
+   ],
+   [
+    "Bundesgerichtshof, 3. Strafsenat",
+    "verwarf am 15. April 2026 die Revisionen von vier Angeklagten"
+   ],
+   [
+    "Vereinigung „Kaiserreichsgruppe“",
+    "Gruppe aus der Reichsbürgerszene, die einen gewaltsamen Umsturz plante"
+   ]
+  ],
+  "timeline": [
+   [
+    "Mitte April 2022",
+    "Polizeilicher Zugriff: Die Vereinigung wird zerschlagen; Mitglieder hatten bereits Maßnahmen zur Vorbereitung von Sprengstoffanschlägen getroffen und Kriegswaffen beschafft.",
+    true
+   ],
+   [
+    "Mai 2022",
+    "Geplanter Umsturz: eine Versammlung zur Absetzung der Bundesregierung, die gewaltsame Entführung des damaligen Bundesgesundheitsministers und ein mehrwöchiger bundesweiter Stromausfall durch Sprengung von Strommasten.",
+    null
+   ],
+   [
+    "6. März 2025",
+    "Das Oberlandesgericht Koblenz verurteilt drei Angeklagte als Rädelsführer zu fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren Haft.",
+    null
+   ],
+   [
+    "6. März 2025",
+    "Ein weiterer Angeklagter erhält zwei Jahre und zehn Monate Haft; ein Mitangeklagter mit einer Strafe von sechs Jahren und sechs Monaten legt kein Rechtsmittel ein.",
+    null
+   ],
+   [
+    "15. April 2026",
+    "Der Bundesgerichtshof verwirft die Revisionen von vier Angeklagten (3 StR 7/26); das Urteil ist rechtskräftig.",
+    true
+   ],
+   [
+    "27. April 2026",
+    "Die Entscheidung wird öffentlich bekannt; Medien berichten über den Beschluss, den der BGH bereits am 15. April gefasst hat.",
+    null
+   ]
+  ],
+  "financial": [],
+  "courts": [
+   [
+    "6. März 2025",
+    "Urteil des Oberlandesgerichts Koblenz (1 St 2 BJs 141/22): drei Rädelsführer einer terroristischen Vereinigung werden zu fünf Jahren und neun Monaten, sieben Jahren und neun Monaten und acht Jahren Haft verurteilt, ein weiterer Angeklagter zu zwei Jahren und zehn Monaten.",
+    null
+   ],
+   [
+    "15. April 2026",
+    "Beschluss des Bundesgerichtshofs (3 StR 7/26): Die Revisionen von vier Angeklagten werden verworfen, da der 3. Strafsenat keinen Rechtsfehler zum Nachteil der Angeklagten erkannt hat; das Urteil ist insgesamt rechtskräftig.",
+    true
+   ]
+  ]
+ },
+ "overeno": "2026-12-19"
 }

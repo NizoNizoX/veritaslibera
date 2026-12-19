@@ -1,116 +1,117 @@
 {
-  "slug": "csad-misszio-orban-gaspar",
-  "emoji": "🪖",
-  "title": "Nyomozás a csádi misszió ügyében",
-  "period": "2023–",
-  "desc": "A Fővárosi Nyomozó Ügyészség hivatali visszaélés miatt nyomoz a meghiúsult csádi misszió ügyében, amely Orbán Gáspár nevéhez kötődik. Az előkészületek mintegy kilencmilliárd forint közpénzbe kerültek.",
-  "kategoria": "Politika",
-  "kategoria_sk": "Politika",
-  "videoUrls": [
-    [
-      "WPQLXE-jQfc",
-      "Putyin megrendelésére küldte volna Orbán a fiát Csádba?",
-      "A KlikkTV műsora a csádi misszió hátteréről."
-    ],
-    [
-      "tHcUwG0BtOk",
-      "Orbán Gáspár lázálma lehetett a csádi misszió?",
-      "Az ATV Magyarország műsora a csádi misszió körüli ellentmondásokról."
-    ],
-    [
-      "eSJYNDFe_bI",
-      "Orbán Gáspár afrikai kalandja: 4 milliárd forint ment el a meghiúsult...",
-      "A HELÓ NAPLÓ videója a meghiúsult csádi misszió költségeiről."
-    ]
+ "slug": "csad-misszio-orban-gaspar",
+ "emoji": "🪖",
+ "title": "Nyomozás a csádi misszió ügyében",
+ "period": "2023–",
+ "desc": "A Fővárosi Nyomozó Ügyészség hivatali visszaélés miatt nyomoz a meghiúsult csádi misszió ügyében, amely Orbán Gáspár nevéhez kötődik. Az előkészületek mintegy kilencmilliárd forint közpénzbe kerültek.",
+ "kategoria": "Politika",
+ "kategoria_sk": "Politika",
+ "videoUrls": [
+  [
+   "WPQLXE-jQfc",
+   "Putyin megrendelésére küldte volna Orbán a fiát Csádba?",
+   "A KlikkTV műsora a csádi misszió hátteréről."
   ],
-  "sections": {
-    "intro": "<p>Hivatali visszaélés bűntette és más bűncselekmény miatt folytat nyomozást a tervezett csádi misszió ügyében a <strong>Fővárosi Nyomozó Ügyészség</strong> – közölte a Központi Nyomozó Főügyészség <strong>2026. december 11-én</strong>. Az eljárásban egyelőre nem hallgattak ki gyanúsítottat, az ügyészség további részleteket nem közölt.</p><p>A katonai misszió tervét <strong>2023 őszén</strong> jelentette be Szalay-Bobrovniczky Kristóf akkori honvédelmi miniszter, az Országgyűlés pedig <strong>2023. november 6-án</strong> jóváhagyta a legfeljebb <strong>200 magyar katona</strong> részvételével tervezett küldetést. A kormány a migráció megfékezésével, a terrorizmus elleni küzdelemmel és a térség stabilitásának támogatásával indokolta a magyar szerepvállalást. A misszió végül nem valósult meg: a csádi parlamenti ratifikáció elmaradt, és a feltételek is megváltoztak. Az előkészületekre a nyilvánosságra került hivatalos adatok szerint mintegy <strong>kilencmilliárd forint</strong> közpénzt költöttek, ebből közel ötmilliárdot a Hungary Helps program keretében.</p><p><strong>Magyar Péter</strong> december 4-én számolt be a misszióról készült jelentésről; szerinte az súlyos hibákat és jogszabálysértéseket tárt fel, és megállapította, hogy <strong>Orbán Gáspár</strong> nem rendelkezett a projekt irányításához szükséges tapasztalattal és végzettséggel. Orbán Viktor titkársága erre azt közölte, hogy a volt miniszterelnök fia katonaként parancsot teljesített. A Fidesz szerint a misszió ötlete <strong>Ruszin-Szendi Romulusztól</strong> származott, amit a jelenlegi honvédelmi miniszter visszautasított.</p>",
-    "sources_intro": "<a href='https://telex.hu/belfold/2026/12/11/hivatali-visszaeles-nyomozas-ugyeszseg-csadi-misszio'>Telex: Hivatali visszaélés miatt nyomoz az ügyészség a csádi misszió ügyében</a> · <a href='https://24.hu/belfold/2026/12/11/nyomozas-ugyeszseg-orban-gaspar-csad/'>24.hu: Nyomoznak az Orbán Gáspárt érintő csádi misszió ügyében</a> · <a href='https://hvg.hu/itthon/20261211_csadi-misszio-ugyeszseg-nyomozas-orban-gaspar'>HVG: Nyomozást indított a csádi misszió ügyében az ügyészség</a>",
-    "figures": [
-      [
-        "Orbán Gáspár",
-        "Orbán Viktor fia, százados; a nyilvánosságra került jelentés és Magyar Péter szerint a csádi projekt tényleges vezetője"
-      ],
-      [
-        "Orbán Viktor",
-        "volt miniszterelnök; titkársága szerint fia katonaként parancsot teljesített"
-      ],
-      [
-        "Magyar Péter",
-        "miniszterelnök, a Tisza Párt elnöke; december 4-én ismertette a misszióról szóló jelentést"
-      ],
-      [
-        "Szalay-Bobrovniczky Kristóf",
-        "volt honvédelmi miniszter; 2023 őszén bejelentette a misszió tervét, a Ruszin-Szendi-verziót visszautasította"
-      ],
-      [
-        "Ruszin-Szendi Romulusz",
-        "volt vezérkari főnök, a Tisza-kormány honvédelmi minisztere; szerinte a tervezés a vezérkarból a Karmelitába került"
-      ],
-      [
-        "Fővárosi Nyomozó Ügyészség",
-        "a nyomozást folytató ügyészség a Központi Nyomozó Főügyészség tájékoztatása szerint"
-      ]
-    ],
-    "timeline": [
-      [
-        "2023. április",
-        "Ruszin-Szendi Romuluszt menesztik a vezérkari főnöki posztról",
-        null
-      ],
-      [
-        "2023. ősz",
-        "Szalay-Bobrovniczky Kristóf honvédelmi miniszter bejelenti a csádi misszió tervezését",
-        null
-      ],
-      [
-        "2023. november 6.",
-        "Az Országgyűlés jóváhagyja a legfeljebb 200 magyar katona részvételével tervezett missziót",
-        true
-      ],
-      [
-        "2024. tavasz",
-        "A tervezett indulás időpontja; a misszió a csádi parlamenti ratifikáció elmaradása és a megváltozott feltételek miatt nem valósul meg",
-        null
-      ],
-      [
-        "2026. december 4.",
-        "Magyar Péter ismerteti a misszióról készült jelentést: Orbán Gáspárnak nincs meg a szükséges tapasztalata és végzettsége",
-        null
-      ],
-      [
-        "2026. december 6.",
-        "A Fidesz közleménye: a misszió ötlete Ruszin-Szenditől ered, Orbán Gáspár „katonaként parancsot teljesített”",
-        null
-      ],
-      [
-        "2026. december 10.",
-        "A Nemzetbiztonsági Bizottság tárgyalja a csádi misszióról szóló jelentést",
-        null
-      ],
-      [
-        "2026. december 11.",
-        "A Fővárosi Nyomozó Ügyészség hivatali visszaélés bűntette és más bűncselekmény miatt nyomozást indít; gyanúsítottat nem hallgattak ki",
-        true
-      ]
-    ],
-    "financial": [
-      "<strong>mintegy 9 milliárd forint</strong> közpénz a csádi misszió előkészületeire a nyilvánosságra került hivatalos adatok szerint",
-      "<strong>közel 5 milliárd forint</strong> ebből a Hungary Helps program keretében"
-    ],
-    "courts": [
-      [
-        "2026. december 11.",
-        "A Fővárosi Nyomozó Ügyészség nyomozást indított hivatali visszaélés bűntette és más bűncselekmény miatt; gyanúsítottat egyelőre nem hallgattak ki",
-        true
-      ]
-    ]
-  },
-  "country": "HU",
-  "themes": [
-    "bezpecnost"
+  [
+   "tHcUwG0BtOk",
+   "Orbán Gáspár lázálma lehetett a csádi misszió?",
+   "Az ATV Magyarország műsora a csádi misszió körüli ellentmondásokról."
   ],
-  "rok_zaciatok": 2023,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "eSJYNDFe_bI",
+   "Orbán Gáspár afrikai kalandja: 4 milliárd forint ment el a meghiúsult...",
+   "A HELÓ NAPLÓ videója a meghiúsult csádi misszió költségeiről."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Hivatali visszaélés bűntette és más bűncselekmény miatt folytat nyomozást a tervezett csádi misszió ügyében a <strong>Fővárosi Nyomozó Ügyészség</strong> – közölte a Központi Nyomozó Főügyészség <strong>2026. december 11-én</strong>. Az eljárásban egyelőre nem hallgattak ki gyanúsítottat, az ügyészség további részleteket nem közölt.</p><p>A katonai misszió tervét <strong>2023 őszén</strong> jelentette be Szalay-Bobrovniczky Kristóf akkori honvédelmi miniszter, az Országgyűlés pedig <strong>2023. november 6-án</strong> jóváhagyta a legfeljebb <strong>200 magyar katona</strong> részvételével tervezett küldetést. A kormány a migráció megfékezésével, a terrorizmus elleni küzdelemmel és a térség stabilitásának támogatásával indokolta a magyar szerepvállalást. A misszió végül nem valósult meg: a csádi parlamenti ratifikáció elmaradt, és a feltételek is megváltoztak. Az előkészületekre a nyilvánosságra került hivatalos adatok szerint mintegy <strong>kilencmilliárd forint</strong> közpénzt költöttek, ebből közel ötmilliárdot a Hungary Helps program keretében.</p><p><strong>Magyar Péter</strong> december 4-én számolt be a misszióról készült jelentésről; szerinte az súlyos hibákat és jogszabálysértéseket tárt fel, és megállapította, hogy <strong>Orbán Gáspár</strong> nem rendelkezett a projekt irányításához szükséges tapasztalattal és végzettséggel. Orbán Viktor titkársága erre azt közölte, hogy a volt miniszterelnök fia katonaként parancsot teljesített. A Fidesz szerint a misszió ötlete <strong>Ruszin-Szendi Romulusztól</strong> származott, amit a jelenlegi honvédelmi miniszter visszautasított.</p>",
+  "sources_intro": "<a href='https://telex.hu/belfold/2026/12/11/hivatali-visszaeles-nyomozas-ugyeszseg-csadi-misszio'>Telex: Hivatali visszaélés miatt nyomoz az ügyészség a csádi misszió ügyében</a> · <a href='https://24.hu/belfold/2026/12/11/nyomozas-ugyeszseg-orban-gaspar-csad/'>24.hu: Nyomoznak az Orbán Gáspárt érintő csádi misszió ügyében</a> · <a href='https://hvg.hu/itthon/20261211_csadi-misszio-ugyeszseg-nyomozas-orban-gaspar'>HVG: Nyomozást indított a csádi misszió ügyében az ügyészség</a>",
+  "figures": [
+   [
+    "Orbán Gáspár",
+    "Orbán Viktor fia, százados; a nyilvánosságra került jelentés és Magyar Péter szerint a csádi projekt tényleges vezetője"
+   ],
+   [
+    "Orbán Viktor",
+    "volt miniszterelnök; titkársága szerint fia katonaként parancsot teljesített"
+   ],
+   [
+    "Magyar Péter",
+    "miniszterelnök, a Tisza Párt elnöke; december 4-én ismertette a misszióról szóló jelentést"
+   ],
+   [
+    "Szalay-Bobrovniczky Kristóf",
+    "volt honvédelmi miniszter; 2023 őszén bejelentette a misszió tervét, a Ruszin-Szendi-verziót visszautasította"
+   ],
+   [
+    "Ruszin-Szendi Romulusz",
+    "volt vezérkari főnök, a Tisza-kormány honvédelmi minisztere; szerinte a tervezés a vezérkarból a Karmelitába került"
+   ],
+   [
+    "Fővárosi Nyomozó Ügyészség",
+    "a nyomozást folytató ügyészség a Központi Nyomozó Főügyészség tájékoztatása szerint"
+   ]
+  ],
+  "timeline": [
+   [
+    "2023. április",
+    "Ruszin-Szendi Romuluszt menesztik a vezérkari főnöki posztról",
+    null
+   ],
+   [
+    "2023. ősz",
+    "Szalay-Bobrovniczky Kristóf honvédelmi miniszter bejelenti a csádi misszió tervezését",
+    null
+   ],
+   [
+    "2023. november 6.",
+    "Az Országgyűlés jóváhagyja a legfeljebb 200 magyar katona részvételével tervezett missziót",
+    true
+   ],
+   [
+    "2024. tavasz",
+    "A tervezett indulás időpontja; a misszió a csádi parlamenti ratifikáció elmaradása és a megváltozott feltételek miatt nem valósul meg",
+    null
+   ],
+   [
+    "2026. december 4.",
+    "Magyar Péter ismerteti a misszióról készült jelentést: Orbán Gáspárnak nincs meg a szükséges tapasztalata és végzettsége",
+    null
+   ],
+   [
+    "2026. december 6.",
+    "A Fidesz közleménye: a misszió ötlete Ruszin-Szenditől ered, Orbán Gáspár „katonaként parancsot teljesített”",
+    null
+   ],
+   [
+    "2026. december 10.",
+    "A Nemzetbiztonsági Bizottság tárgyalja a csádi misszióról szóló jelentést",
+    null
+   ],
+   [
+    "2026. december 11.",
+    "A Fővárosi Nyomozó Ügyészség hivatali visszaélés bűntette és más bűncselekmény miatt nyomozást indít; gyanúsítottat nem hallgattak ki",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>mintegy 9 milliárd forint</strong> közpénz a csádi misszió előkészületeire a nyilvánosságra került hivatalos adatok szerint",
+   "<strong>közel 5 milliárd forint</strong> ebből a Hungary Helps program keretében"
+  ],
+  "courts": [
+   [
+    "2026. december 11.",
+    "A Fővárosi Nyomozó Ügyészség nyomozást indított hivatali visszaélés bűntette és más bűncselekmény miatt; gyanúsítottat egyelőre nem hallgattak ki",
+    true
+   ]
+  ]
+ },
+ "country": "HU",
+ "themes": [
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2023,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

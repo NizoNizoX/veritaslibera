@@ -1,114 +1,115 @@
 {
-  "slug": "afd-spendenskandal",
-  "emoji": "🪧",
-  "title": "AfD-Spendenskandal: die Plakataffäre",
-  "period": "2017–",
-  "desc": "Die AfD nahm vor der Bundestagswahl 2025 eine Großspende in Form von Plakaten an. Das Verwaltungsgericht Berlin erklärte die Spende 2026 für unzulässig.",
-  "kategoria": "Politika",
-  "videoUrls": [
-    [
-      "OGUGCe6PLhI",
-      "tvberlin",
-      "rbb-Beitrag zum Gerichtsverfahren um die AfD-Plakatspende"
-    ],
-    [
-      "stxDHjs_xKo",
-      "Kronen Zeitung",
-      "Kronen-Zeitung-Video zum österreichischen Hintergrund der Spende"
-    ]
+ "slug": "afd-spendenskandal",
+ "emoji": "🪧",
+ "title": "AfD-Spendenskandal: die Plakataffäre",
+ "period": "2017–",
+ "desc": "Die AfD nahm vor der Bundestagswahl 2025 eine Großspende in Form von Plakaten an. Das Verwaltungsgericht Berlin erklärte die Spende 2026 für unzulässig.",
+ "kategoria": "Politika",
+ "videoUrls": [
+  [
+   "OGUGCe6PLhI",
+   "tvberlin",
+   "rbb-Beitrag zum Gerichtsverfahren um die AfD-Plakatspende"
   ],
-  "country": "DE",
-  "sections": {
-    "intro": "<p>Im Februar 2025 meldete die AfD einen <strong>Sachspende</strong> in Form von Großplakaten: <strong>6 395 Großflächen</strong> im Wert von <strong>2 349 906,62 €</strong>. Als Spender trat der österreichische Staatsbürger <strong>Gerhard Dingler</strong> auf, ein ehemaliger FPÖ-Landespolitiker. Die Plakate waren gelb statt blau und trugen die leicht veränderte Abkürzung „bürgerliche Alternative“.</p><p>Am <strong>19. Februar 2025</strong> berichteten Medien über den Verdacht einer Strohmann-Konstruktion: Tatsächlicher Finanzierer sei laut Spiegel, ZDF und tagesschau der deutsche Milliardär <strong>Henning Conle</strong>. Die österreichische Financial Intelligence Unit informierte die Bundestagsverwaltung, dass Dingler kurz zuvor eine „Schenkung“ von <strong>2,6 Mio. €</strong> von Conle erhalten habe; der Betrag wurde laut VG Berlin am 24./27. Dezember 2024 überwiesen.</p><p>Am <strong>7. Mai 2026</strong> entschied das Verwaltungsgericht Berlin (VG 2 K 410/25), dass die Plakatspende unzulässig war und die AfD sich gegen den Bescheid der Bundestagspräsidentin nicht erfolgreich wehren konnte. Die Berufung zum OVG Berlin-Brandenburg wurde zugelassen.</p>",
-    "sources_intro": "<a href='https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php' target='_blank' rel='noopener'>VG Berlin — PM Nr. 25/2026: Plakatspende unzulässig (7. Mai 2026)</a> · <a href='https://www.tagesschau.de/inland/bundestagswahl/parteien/afd-spende-100.html' target='_blank' rel='noopener'>tagesschau — Illegale Großspende für die AfD? (19. Februar 2025)</a> · <a href='https://www.zdfheute.de/politik/deutschland/afd-parteispendenaffaere-plakate-gerichtsprozess-100.html' target='_blank' rel='noopener'>ZDF — Wer zahlte die 2,35 Millionen Euro?</a> · <a href='https://www.n-tv.de/politik/AfD-kassiert-Schlappe-im-Verfahren-um-Millionenspende-id30797626.html' target='_blank' rel='noopener'>n-tv — AfD kassiert Schlappe im Verfahren um Millionenspende</a> · <a href='https://www.tagesschau.de/inland/innenpolitik/afd-spende-klage-rueckgabe-wahlplakate-bundeswahlkampf-100.html' target='_blank' rel='noopener'>tagesschau — AfD klagt auf Rückgabe (31. Oktober 2025)</a> · <a href='https://correctiv.org/themen/afd-leak/' target='_blank' rel='noopener'>CORRECTIV — Dossier: Der AfD-Leak</a>",
-    "figures": [
-      [
-        "Henning Conle",
-        "deutscher Milliardär, laut Spiegel/ZDF tatsächlicher Finanzierer"
-      ],
-      [
-        "Gerhard Dingler",
-        "österreichischer Ex-FPÖ-Politiker, offizieller Spender"
-      ],
-      [
-        "Julia Klöckner",
-        "Bundestagspräsidentin, Bescheid 2025"
-      ],
-      [
-        "Carsten Hütter",
-        "Schatzmeister der AfD, „Sorgfaltspflicht erfüllt“"
-      ],
-      [
-        "Bundestagsverwaltung / BfV",
-        "Institutionen, die den Vorgang prüften"
-      ]
-    ],
-    "timeline": [
-      [
-        "2017",
-        "Versuche verdeckter Finanzierung über Vereine und Strohmann, Conle laut Medien beteiligt",
-        null
-      ],
-      [
-        "2020",
-        "Strafgeld der Bundestagsverwaltung von rund 400 000 €",
-        null
-      ],
-      [
-        "Dezember 2024",
-        "Überweisung von 2,6 Mio. € mit Betreff „Schenkung“, BfV-Unterlagen",
-        null
-      ],
-      [
-        "Februar 2025",
-        "Plakatkampagne, AfD nimmt die Sachspende an",
-        true
-      ],
-      [
-        "April 2025",
-        "AfD überweist rund 2,35 Mio. € „vorsorglich“ an die Bundestagsverwaltung",
-        null
-      ],
-      [
-        "August 2025",
-        "Bescheid von Bundestagspräsidentin Klöckner",
-        null
-      ],
-      [
-        "Oktober 2025",
-        "AfD klagt auf Rückgabe der Gelder",
-        null
-      ],
-      [
-        "Mai 2026",
-        "VG Berlin: Plakatspende unzulässig, Klage der AfD abgewiesen",
-        true
-      ],
-      [
-        "Oktober 2026",
-        "Datenleck bei der AfD, CORRECTIV veröffentlicht Auswertung",
-        null
-      ]
-    ],
-    "financial": [
-      "<strong>2 349 906,62 €</strong> Wert der Plakat-Sachspende",
-      "<strong>2,6 Mio. €</strong> „Schenkung“ von Conle an Dingler",
-      "<strong>~400 000 €</strong> Strafgeld 2020 im Zusammenhang mit dem Hintergrund von 2017",
-      "<strong>1,1 Mio. €</strong> Summe der Bußgelder der AfD, Stand August 2025"
-    ],
-    "courts": [
-      [
-        "7. Mai 2026",
-        "VG Berlin: Plakatspende unzulässig, Klage der AfD abgewiesen",
-        true
-      ]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "bezpecnost"
+  [
+   "stxDHjs_xKo",
+   "Kronen Zeitung",
+   "Kronen-Zeitung-Video zum österreichischen Hintergrund der Spende"
+  ]
+ ],
+ "country": "DE",
+ "sections": {
+  "intro": "<p>Im Februar 2025 meldete die AfD einen <strong>Sachspende</strong> in Form von Großplakaten: <strong>6 395 Großflächen</strong> im Wert von <strong>2 349 906,62 €</strong>. Als Spender trat der österreichische Staatsbürger <strong>Gerhard Dingler</strong> auf, ein ehemaliger FPÖ-Landespolitiker. Die Plakate waren gelb statt blau und trugen die leicht veränderte Abkürzung „bürgerliche Alternative“.</p><p>Am <strong>19. Februar 2025</strong> berichteten Medien über den Verdacht einer Strohmann-Konstruktion: Tatsächlicher Finanzierer sei laut Spiegel, ZDF und tagesschau der deutsche Milliardär <strong>Henning Conle</strong>. Die österreichische Financial Intelligence Unit informierte die Bundestagsverwaltung, dass Dingler kurz zuvor eine „Schenkung“ von <strong>2,6 Mio. €</strong> von Conle erhalten habe; der Betrag wurde laut VG Berlin am 24./27. Dezember 2024 überwiesen.</p><p>Am <strong>7. Mai 2026</strong> entschied das Verwaltungsgericht Berlin (VG 2 K 410/25), dass die Plakatspende unzulässig war und die AfD sich gegen den Bescheid der Bundestagspräsidentin nicht erfolgreich wehren konnte. Die Berufung zum OVG Berlin-Brandenburg wurde zugelassen.</p>",
+  "sources_intro": "<a href='https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php' target='_blank' rel='noopener'>VG Berlin — PM Nr. 25/2026: Plakatspende unzulässig (7. Mai 2026)</a> · <a href='https://www.tagesschau.de/inland/bundestagswahl/parteien/afd-spende-100.html' target='_blank' rel='noopener'>tagesschau — Illegale Großspende für die AfD? (19. Februar 2025)</a> · <a href='https://www.zdfheute.de/politik/deutschland/afd-parteispendenaffaere-plakate-gerichtsprozess-100.html' target='_blank' rel='noopener'>ZDF — Wer zahlte die 2,35 Millionen Euro?</a> · <a href='https://www.n-tv.de/politik/AfD-kassiert-Schlappe-im-Verfahren-um-Millionenspende-id30797626.html' target='_blank' rel='noopener'>n-tv — AfD kassiert Schlappe im Verfahren um Millionenspende</a> · <a href='https://www.tagesschau.de/inland/innenpolitik/afd-spende-klage-rueckgabe-wahlplakate-bundeswahlkampf-100.html' target='_blank' rel='noopener'>tagesschau — AfD klagt auf Rückgabe (31. Oktober 2025)</a> · <a href='https://correctiv.org/themen/afd-leak/' target='_blank' rel='noopener'>CORRECTIV — Dossier: Der AfD-Leak</a>",
+  "figures": [
+   [
+    "Henning Conle",
+    "deutscher Milliardär, laut Spiegel/ZDF tatsächlicher Finanzierer"
+   ],
+   [
+    "Gerhard Dingler",
+    "österreichischer Ex-FPÖ-Politiker, offizieller Spender"
+   ],
+   [
+    "Julia Klöckner",
+    "Bundestagspräsidentin, Bescheid 2025"
+   ],
+   [
+    "Carsten Hütter",
+    "Schatzmeister der AfD, „Sorgfaltspflicht erfüllt“"
+   ],
+   [
+    "Bundestagsverwaltung / BfV",
+    "Institutionen, die den Vorgang prüften"
+   ]
   ],
-  "rok_zaciatok": 2017,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "2017",
+    "Versuche verdeckter Finanzierung über Vereine und Strohmann, Conle laut Medien beteiligt",
+    null
+   ],
+   [
+    "2020",
+    "Strafgeld der Bundestagsverwaltung von rund 400 000 €",
+    null
+   ],
+   [
+    "Dezember 2024",
+    "Überweisung von 2,6 Mio. € mit Betreff „Schenkung“, BfV-Unterlagen",
+    null
+   ],
+   [
+    "Februar 2025",
+    "Plakatkampagne, AfD nimmt die Sachspende an",
+    true
+   ],
+   [
+    "April 2025",
+    "AfD überweist rund 2,35 Mio. € „vorsorglich“ an die Bundestagsverwaltung",
+    null
+   ],
+   [
+    "August 2025",
+    "Bescheid von Bundestagspräsidentin Klöckner",
+    null
+   ],
+   [
+    "Oktober 2025",
+    "AfD klagt auf Rückgabe der Gelder",
+    null
+   ],
+   [
+    "Mai 2026",
+    "VG Berlin: Plakatspende unzulässig, Klage der AfD abgewiesen",
+    true
+   ],
+   [
+    "Oktober 2026",
+    "Datenleck bei der AfD, CORRECTIV veröffentlicht Auswertung",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>2 349 906,62 €</strong> Wert der Plakat-Sachspende",
+   "<strong>2,6 Mio. €</strong> „Schenkung“ von Conle an Dingler",
+   "<strong>~400 000 €</strong> Strafgeld 2020 im Zusammenhang mit dem Hintergrund von 2017",
+   "<strong>1,1 Mio. €</strong> Summe der Bußgelder der AfD, Stand August 2025"
+  ],
+  "courts": [
+   [
+    "7. Mai 2026",
+    "VG Berlin: Plakatspende unzulässig, Klage der AfD abgewiesen",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2017,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

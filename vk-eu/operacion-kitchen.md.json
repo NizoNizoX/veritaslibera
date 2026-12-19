@@ -6,34 +6,95 @@
  "desc": "El operativo secreto del Ministerio del Interior, pagado con fondos reservados, para retirar a Luis Bárcenas las pruebas que podían incriminar al PP en el caso Gürtel. La Audiencia Nacional condenó en diciembre de 2026 a dos exresponsables de Seguridad y a tres comisarios en una sentencia que no es firme.",
  "kategoria": "Politika",
  "country": "ES",
- "themes": ["korupcia", "justícia"],
+ "themes": [
+  "korupcia",
+  "justícia"
+ ],
  "stav": "behí",
  "rok_zaciatok": 2013,
  "rok_koniec": null,
  "videoUrls": [
-  ["zDpH5t6hpLk", "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por 'Kitchen'", "Vídeo de Europa Press sobre la lectura de la sentencia de la Sección Cuarta."],
-  ["DuCoLCAMDUE", "Fernández Díaz, condenado a 12 años de cárcel por conocer y consentir la trama Kitchen", "Vídeo de la Agencia EFE con los detalles del fallo."],
-  ["gDkvWENl6us", "El caso Kitchen destapó la operación del Gobierno de Rajoy contra Bárcenas | RTVE Noticias", "Resumen de RTVE Noticias sobre el origen y el alcance del operativo."]
+  [
+   "zDpH5t6hpLk",
+   "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por 'Kitchen'",
+   "Vídeo de Europa Press sobre la lectura de la sentencia de la Sección Cuarta."
+  ],
+  [
+   "DuCoLCAMDUE",
+   "Fernández Díaz, condenado a 12 años de cárcel por conocer y consentir la trama Kitchen",
+   "Vídeo de la Agencia EFE con los detalles del fallo."
+  ],
+  [
+   "gDkvWENl6us",
+   "El caso Kitchen destapó la operación del Gobierno de Rajoy contra Bárcenas | RTVE Noticias",
+   "Resumen de RTVE Noticias sobre el origen y el alcance del operativo."
+  ]
  ],
  "sections": {
   "intro": "<p>La <strong>Operación Kitchen</strong> fue el dispositivo que, según la <strong>Audiencia Nacional</strong>, puso en marcha la cúpula del <strong>Ministerio del Interior</strong> para obtener información y pruebas materiales en poder del entonces tesorero del <strong>Partido Popular</strong>, <strong>Luis Bárcenas</strong>, que pudieran resultar incriminatorias para el partido y sus máximos dirigentes en el marco del <strong>caso Gürtel</strong>. Arrancó en <strong>2013</strong>, a raíz de la información de <em>El País</em> sobre los llamados «papeles de Bárcenas», y se extendió hasta <strong>2015</strong>. A través de los comisarios <strong>José Manuel Villarejo</strong> y <strong>Andrés Gómez Gordo</strong> se contrató al chófer de la familia, <strong>Sergio Ríos</strong>, que cobraba <strong>2.000 euros mensuales</strong> con cargo a los fondos reservados del Ministerio entre julio de 2013 y septiembre de 2015, y que recibió además licencia de armas y una pistola.</p><p>El <strong>15 de diciembre de 2026</strong>, la Sección Cuarta de la Audiencia Nacional condenó al exministro del Interior <strong>Jorge Fernández Díaz</strong> y al exsecretario de Estado de Seguridad <strong>Francisco Martínez</strong> a <strong>12 años y 3 meses</strong> de cárcel por dos delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación de caudales públicos. Por los mismos delitos, los comisarios <strong>Eugenio Pino</strong>, José Manuel Villarejo y Andrés Gómez Gordo fueron condenados a <strong>11 años y 11 meses</strong>, y Sergio Ríos a <strong>9 años y 3 meses</strong>, con la agravante de abuso de confianza. Las <strong>481</strong> páginas de la sentencia fijan indemnizaciones conjuntas y solidarias de <strong>50.000</strong> euros a Bárcenas, <strong>25.000</strong> a su esposa, Rosalía Iglesias, y <strong>57.943</strong> a la Administración General del Estado, y aprecian la atenuante de dilaciones extraordinarias e indebidas.</p><p>La Sala absolvió a los acusados de organización criminal, grupo criminal, asociación ilícita, prevaricación, tráfico de influencias, cohecho, obstrucción a la justicia y coacciones, entre otros delitos, y extendió la absolución a cuatro mandos policiales. El tribunal considera probado que el exministro sabía a qué respondía la operación y consintió los pagos con fondos reservados, y descarta que los hechos se cometieran dentro de una estructura jerárquica. La sentencia no es firme: los dos exresponsables de Interior han anunciado que la recurrirán. Según <em>infoLibre</em>, el fallo cita <strong>32</strong> veces a Mariano Rajoy y una docena de veces a María Dolores de Cospedal, pero no atribuye a ninguno de los dos participación alguna en la planificación ni en la ejecución del operativo.</p>",
   "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--\" target=\"_blank\" rel=\"noopener\">CGPJ — sentencia de la Audiencia Nacional (15 diciembre 2026)</a> · <a href=\"https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — condena a Fernández Díaz (15 diciembre 2026)</a> · <a href=\"https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html\" target=\"_blank\" rel=\"noopener\">El País — la Audiencia Nacional condena a Fernández Díaz (15 diciembre 2026)</a> · <a href=\"https://efe.com/espana/2026-12-15/audiencia-nacional-condena12-anos-carcel-exministro-fernandez-diaz-kitchen/\" target=\"_blank\" rel=\"noopener\">EFE — condena por la operación Kitchen (15 diciembre 2026)</a> · <a href=\"https://www.infolibre.es/politica/tribunal-concluye-kitchen-buscaba-proteger-rajoy-no-valora-veracidad-declaracion_1_2242836.html\" target=\"_blank\" rel=\"noopener\">infoLibre — claves de la sentencia (diciembre 2026)</a>",
   "figures": [
-   ["Jorge Fernández Díaz", "Ministro del Interior entre 2011 y 2016; condenado a 12 años y 3 meses por la Operación Kitchen"],
-   ["Francisco Martínez", "Exsecretario de Estado de Seguridad y número dos del ministerio; condenado a 12 años y 3 meses"],
-   ["Eugenio Pino", "Comisario, director adjunto operativo (DAO) de la Policía Nacional; condenado a 11 años y 11 meses"],
-   ["José Manuel Villarejo", "Comisario que participó en la captación del chófer; condenado a 11 años y 11 meses"],
-   ["Andrés Gómez Gordo", "Comisario y exasesor de María Dolores de Cospedal; condenado a 11 años y 11 meses"],
-   ["Sergio Ríos", "Chófer de la familia Bárcenas; condenado a 9 años y 3 meses con la agravante de abuso de confianza"]
+   [
+    "Jorge Fernández Díaz",
+    "Ministro del Interior entre 2011 y 2016; condenado a 12 años y 3 meses por la Operación Kitchen"
+   ],
+   [
+    "Francisco Martínez",
+    "Exsecretario de Estado de Seguridad y número dos del ministerio; condenado a 12 años y 3 meses"
+   ],
+   [
+    "Eugenio Pino",
+    "Comisario, director adjunto operativo (DAO) de la Policía Nacional; condenado a 11 años y 11 meses"
+   ],
+   [
+    "José Manuel Villarejo",
+    "Comisario que participó en la captación del chófer; condenado a 11 años y 11 meses"
+   ],
+   [
+    "Andrés Gómez Gordo",
+    "Comisario y exasesor de María Dolores de Cospedal; condenado a 11 años y 11 meses"
+   ],
+   [
+    "Sergio Ríos",
+    "Chófer de la familia Bárcenas; condenado a 9 años y 3 meses con la agravante de abuso de confianza"
+   ]
   ],
   "timeline": [
-   ["2013", "El País publica los «papeles de Bárcenas»; desde la cúpula del Ministerio del Interior se pone en marcha la operación para obtener la información y las pruebas materiales del extesorero del PP", true],
-   ["julio de 2013", "El chófer Sergio Ríos empieza a cobrar 2.000 euros mensuales con cargo a los fondos reservados; le facilitan licencia de armas y una pistola", null],
-   ["2015", "Sergio Ríos aprueba las oposiciones para ingresar en el Cuerpo Nacional de Policía, lo que la Sala no da por acreditado como contraprestación, y los acusados introducen la investigación en el fichero policial GATI", null],
-   ["septiembre de 2015", "Último mes de los pagos a Sergio Ríos desde los fondos reservados; los hechos juzgados se sitúan entre 2013 y 2015", null],
-   ["abril de 2026", "Se celebran sesiones de la vista oral en la Audiencia Nacional; Mariano Rajoy declara como testigo el 23 de abril de 2026 y respalda la actuación de su cúpula de Interior", null],
-   ["28 de julio de 2026", "La magistrada Teresa Palacios declara el juicio visto para sentencia tras más de tres meses de sesiones", null],
-   ["15 de diciembre de 2026", "La Sección Cuarta condena a 12 años y 3 meses a Fernández Díaz y a Martínez, a 11 años y 11 meses a los comisarios y a 9 años y 3 meses a Sergio Ríos", true]
+   [
+    "2013",
+    "El País publica los «papeles de Bárcenas»; desde la cúpula del Ministerio del Interior se pone en marcha la operación para obtener la información y las pruebas materiales del extesorero del PP",
+    true
+   ],
+   [
+    "julio de 2013",
+    "El chófer Sergio Ríos empieza a cobrar 2.000 euros mensuales con cargo a los fondos reservados; le facilitan licencia de armas y una pistola",
+    null
+   ],
+   [
+    "2015",
+    "Sergio Ríos aprueba las oposiciones para ingresar en el Cuerpo Nacional de Policía, lo que la Sala no da por acreditado como contraprestación, y los acusados introducen la investigación en el fichero policial GATI",
+    null
+   ],
+   [
+    "septiembre de 2015",
+    "Último mes de los pagos a Sergio Ríos desde los fondos reservados; los hechos juzgados se sitúan entre 2013 y 2015",
+    null
+   ],
+   [
+    "abril de 2026",
+    "Se celebran sesiones de la vista oral en la Audiencia Nacional; Mariano Rajoy declara como testigo el 23 de abril de 2026 y respalda la actuación de su cúpula de Interior",
+    null
+   ],
+   [
+    "28 de julio de 2026",
+    "La magistrada Teresa Palacios declara el juicio visto para sentencia tras más de tres meses de sesiones",
+    null
+   ],
+   [
+    "15 de diciembre de 2026",
+    "La Sección Cuarta condena a 12 años y 3 meses a Fernández Díaz y a Martínez, a 11 años y 11 meses a los comisarios y a 9 años y 3 meses a Sergio Ríos",
+    true
+   ]
   ],
   "financial": [
    "<strong>2.000 euros</strong> mensuales para Sergio Ríos con cargo a los fondos reservados del Ministerio del Interior entre julio de 2013 y septiembre de 2015",
@@ -41,8 +102,17 @@
    "<strong>57.943 euros</strong> de indemnización a la Administración General del Estado, en conjunto y de forma solidaria"
   ],
   "courts": [
-   ["15 de diciembre de 2026", "La Audiencia Nacional condena a Fernández Díaz y a Martínez a 12 años y 3 meses, a los comisarios Pino, Villarejo y Gómez Gordo a 11 años y 11 meses y a Sergio Ríos a 9 años y 3 meses", true],
-   ["15 de diciembre de 2026", "La Sala absuelve a los acusados de organización criminal, grupo criminal, asociación ilícita, prevaricación, tráfico de influencias, cohecho, obstrucción a la justicia y coacciones, y a cuatro mandos policiales", null]
+   [
+    "15 de diciembre de 2026",
+    "La Audiencia Nacional condena a Fernández Díaz y a Martínez a 12 años y 3 meses, a los comisarios Pino, Villarejo y Gómez Gordo a 11 años y 11 meses y a Sergio Ríos a 9 años y 3 meses",
+    true
+   ],
+   [
+    "15 de diciembre de 2026",
+    "La Sala absuelve a los acusados de organización criminal, grupo criminal, asociación ilícita, prevaricación, tráfico de influencias, cohecho, obstrucción a la justicia y coacciones, y a cuatro mandos policiales",
+    null
+   ]
   ]
- }
+ },
+ "overeno": "2026-12-19"
 }

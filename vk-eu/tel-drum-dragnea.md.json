@@ -1,48 +1,104 @@
 {
-  "slug": "tel-drum-dragnea",
-  "emoji": "🛣️",
-  "title": "Tel Drum: dosarul lui Dragnea și probele SRI",
-  "period": "2001–",
-  "desc": "Liviu Dragnea și compania Tel Drum au fost trimiși în judecată pe 17 octombrie 2022 pentru un grup infracțional care ar fi fraudat fonduri publice și europene de circa 20 de milioane de euro între 2001 și 2017. După mai bine de patru ani în camera preliminară, Înalta Curte a exclus definitiv probele obținute de DNA cu SRI pe mandate de siguranță națională.",
-  "kategoria": "Korupcia",
-  "videoUrls": [],
-  "country": "RO",
-  "sections": {
-    "intro": "<p>Pe <strong>17 octombrie 2022</strong>, Liviu Dragnea — fost președinte al PSD și al Camerei Deputaților, anterior președinte al Consiliului Județean Teleorman —, compania <strong>Tel Drum</strong> și alte persoane au fost trimiși în judecată la Înalta Curte de Casație și Justiție (dosarul nr. 28227/3/2022). Potrivit DNA, Dragnea ar fi inițiat un grup infracțional organizat din care făceau parte funcționari din administrația locală și persoane din mediul de afaceri; grupul ar fi acționat în perioada <strong>2001–2017</strong> pentru a obține fraudulos sume din contractele finanțate din fonduri publice naționale și europene, prin abuz în serviciu, fraudare de fonduri europene, evaziune fiscală și folosirea de informații nedestinate publicității. Prejudiciul estimat este de aproximativ <strong>20 de milioane de euro</strong>: aproape <strong>6,4 milioane</strong> în dauna bugetului de stat și aproximativ <strong>13 milioane</strong> în dauna Uniunii Europene. Dragnea este acuzat de constituirea unui grup infracțional organizat, abuz în serviciu și instigare la fraudă cu fonduri europene.</p><p>Dosarul a rămas peste patru ani în camera preliminară, deși Codul de procedură penală prevede un termen de cel mult <strong>60 de zile</strong>. Pe <strong>20 mai 2025</strong>, judecătoarea Lucia Rog a constatat nelegalitatea interceptărilor și înregistrărilor autorizate prin mandate de siguranță națională din 2007–2017 și a exclus probele și notele de redare corespunzătoare. Pe <strong>1 octombrie 2025</strong>, Înalta Curte a respins contestația DNA, iar decizia a rămas definitivă (dosarul nr. 28227/3/2022/a1).</p><p>Într-un dosar separat privind fraude cu fonduri europene, Curtea de Apel București a condamnat definitiv, în <strong>august 2024</strong>, doi directori Tel Drum — Petre Pitiș la <strong>3 ani</strong> cu suspendare și Mircea Vișan la <strong>2 ani</strong> cu suspendare —, a achitat un al treilea director, iar compania a primit o amendă de <strong>24.000 de lei</strong> și interdicția de a participa la achiziții publice timp de <strong>2 ani</strong>; prejudiciul stabilit a fost de <strong>4.849.375 lei</strong>. Anterior, Dragnea fusese condamnat definitiv la <strong>3 ani și 6 luni</strong> de închisoare în dosarul angajărilor fictive de la DGASPC Teleorman; a fost eliberat condiționat la <strong>15 iulie 2021</strong>, după ce a executat <strong>2 ani și 2 luni</strong>. La <strong>27 noiembrie 2026</strong> apărătorii săi au depus la ÎCCJ o cerere de reabilitare judecătorească.</p>",
-    "sources_intro": "<a href='https://www.g4media.ro/breaking-dosarul-tel-drum-al-lui-liviu-dragnea-inalta-curte-exclude-mai-multe-probe-obtinute-de-dna-cu-sri-pe-mandat-de-siguranta-nationala-decizia-e-definitiva-prejudiciul-din-dosar-este-de-apro.html' target='_blank' rel='noopener'>G4Media — Înalta Curte exclude probele SRI în dosarul Tel Drum (octombrie 2025)</a> · <a href='https://adevarul.ro/stiri-interne/evenimente/liviu-dragnea-scapa-de-probele-dna-in-dosarul-tel-2476325.html' target='_blank' rel='noopener'>Adevărul — decizia definitivă din 1 octombrie 2025 (2 octombrie 2025)</a> · <a href='https://www.puterea.ro/inalta-curte-confirma-excluderea-probelor-sri-in-dosarul-tel-drum-liviu-dragnea-obtine-o-decizie-definitiva-favorabila' target='_blank' rel='noopener'>Puterea.ro — acuzațiile și prejudiciul din dosarul Tel Drum (4 octombrie 2025)</a> · <a href='https://www.gandul.ro/justitie/directorii-tel-drum-ai-lui-liviu-dragnea-au-fost-condamnati-definitiv-cu-suspendare-20279025' target='_blank' rel='noopener'>Gândul — directorii Tel Drum, condamnați definitiv cu suspendare (14 august 2024)</a> · <a href='https://www.gandul.ro/justitie/liviu-dragnea-cere-instantei-supreme-reabilitarea-judecatoreasca-dupa-ce-a-executat-doi-ani-si-doua-luni-de-inchisoare-21084080' target='_blank' rel='noopener'>Gândul — Dragnea cere reabilitarea judecătorească (decembrie 2026)</a>",
-    "figures": [
-      ["Liviu Dragnea", "fost președinte al PSD și al Camerei Deputaților, fost președinte al Consiliului Județean Teleorman; trimis în judecată în dosarul Tel Drum pentru constituirea unui grup infracțional organizat, abuz în serviciu și instigare la fraudă cu fonduri europene"],
-      ["Tel Drum S.A.", "compania din Teleorman controlată, potrivit DNA, de Liviu Dragnea; trimisă în judecată în dosarul principal și condamnată definitiv în 2024 într-un dosar separat de fraudă cu fonduri europene"],
-      ["Lucia Rog", "judecătoare de cameră preliminară la Înalta Curte; prin încheierea nr. 229 din 20 mai 2025 a exclus probele obținute cu SRI pe mandate de siguranță națională"],
-      ["DNA", "Direcția Națională Anticorupție; a dispus trimiterea în judecată la 17 octombrie 2022 și a contestat excluderea probelor, contestație respinsă definitiv la 1 octombrie 2025"],
-      ["Petre Pitiș și Mircea Vișan", "directori ai Tel Drum, condamnați definitiv cu suspendare în 2024 într-un dosar separat privind o fraudă cu fonduri europene"]
-    ],
-    "timeline": [
-      ["2001–2017", "Perioada în care, potrivit DNA, grupul infracțional ar fi acționat pentru a obține fraudulos bani din contracte publice și europene", null],
-      ["17 octombrie 2022", "Liviu Dragnea, compania Tel Drum și alte persoane sunt trimiși în judecată la ÎCCJ; prejudiciul estimat: aproximativ 20 de milioane de euro", true],
-      ["14 august 2024", "Curtea de Apel București condamnă definitiv cu suspendare doi directori Tel Drum într-un dosar separat (prejudiciu de 4.849.375 lei)", null],
-      ["20 mai 2025", "Judecătoarea Lucia Rog, camera preliminară a ÎCCJ: interceptările autorizate prin mandate de siguranță națională sunt nelegale; probele sunt excluse", null],
-      ["1 octombrie 2025", "Înalta Curte respinge contestația DNA; excluderea probelor SRI rămâne definitivă", true],
-      ["27 noiembrie 2026", "Apărătorii lui Liviu Dragnea depun la ÎCCJ cererea de reabilitare judecătorească", null]
-    ],
-    "financial": [
-      "<strong>aproximativ 20 de milioane de euro</strong> — prejudiciul estimat în dosarul principal: aproape 6,4 milioane în dauna bugetului de stat și aproximativ 13 milioane în dauna UE",
-      "<strong>4.849.375 lei</strong> — prejudiciul stabilit în dosarul separat privind frauda cu fonduri europene (stația mobilă de mixturi asfaltice, proiect 2015)",
-      "<strong>24.000 de lei</strong> — amenda penală aplicată companiei Tel Drum în dosarul separat; compania are și interdicția de a participa la achiziții publice timp de 2 ani",
-      "<strong>3 ani și 6 luni</strong> — pedeapsa definitivă a lui Dragnea în dosarul angajărilor fictive de la DGASPC Teleorman, din care a executat 2 ani și 2 luni"
-    ],
-    "courts": [
-      ["17 octombrie 2022", "ÎCCJ, dosarul nr. 28227/3/2022: trimiterea în judecată a lui Liviu Dragnea, a companiei Tel Drum și a altor persoane", null],
-      ["14 august 2024", "Curtea de Apel București: Petre Pitiș 3 ani cu suspendare, Mircea Vișan 2 ani cu suspendare; un al treilea director, achitat", true],
-      ["20 mai 2025", "ÎCCJ, camera preliminară (încheierea nr. 229): excluderea probelor obținute cu SRI pe mandate de siguranță națională", true],
-      ["1 octombrie 2025", "ÎCCJ: respinge contestația DNA (dosarul nr. 28227/3/2022/a1); decizia este definitivă", true]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "fondy_EÚ"
+ "slug": "tel-drum-dragnea",
+ "emoji": "🛣️",
+ "title": "Tel Drum: dosarul lui Dragnea și probele SRI",
+ "period": "2001–",
+ "desc": "Liviu Dragnea și compania Tel Drum au fost trimiși în judecată pe 17 octombrie 2022 pentru un grup infracțional care ar fi fraudat fonduri publice și europene de circa 20 de milioane de euro între 2001 și 2017. După mai bine de patru ani în camera preliminară, Înalta Curte a exclus definitiv probele obținute de DNA cu SRI pe mandate de siguranță națională.",
+ "kategoria": "Korupcia",
+ "videoUrls": [],
+ "country": "RO",
+ "sections": {
+  "intro": "<p>Pe <strong>17 octombrie 2022</strong>, Liviu Dragnea — fost președinte al PSD și al Camerei Deputaților, anterior președinte al Consiliului Județean Teleorman —, compania <strong>Tel Drum</strong> și alte persoane au fost trimiși în judecată la Înalta Curte de Casație și Justiție (dosarul nr. 28227/3/2022). Potrivit DNA, Dragnea ar fi inițiat un grup infracțional organizat din care făceau parte funcționari din administrația locală și persoane din mediul de afaceri; grupul ar fi acționat în perioada <strong>2001–2017</strong> pentru a obține fraudulos sume din contractele finanțate din fonduri publice naționale și europene, prin abuz în serviciu, fraudare de fonduri europene, evaziune fiscală și folosirea de informații nedestinate publicității. Prejudiciul estimat este de aproximativ <strong>20 de milioane de euro</strong>: aproape <strong>6,4 milioane</strong> în dauna bugetului de stat și aproximativ <strong>13 milioane</strong> în dauna Uniunii Europene. Dragnea este acuzat de constituirea unui grup infracțional organizat, abuz în serviciu și instigare la fraudă cu fonduri europene.</p><p>Dosarul a rămas peste patru ani în camera preliminară, deși Codul de procedură penală prevede un termen de cel mult <strong>60 de zile</strong>. Pe <strong>20 mai 2025</strong>, judecătoarea Lucia Rog a constatat nelegalitatea interceptărilor și înregistrărilor autorizate prin mandate de siguranță națională din 2007–2017 și a exclus probele și notele de redare corespunzătoare. Pe <strong>1 octombrie 2025</strong>, Înalta Curte a respins contestația DNA, iar decizia a rămas definitivă (dosarul nr. 28227/3/2022/a1).</p><p>Într-un dosar separat privind fraude cu fonduri europene, Curtea de Apel București a condamnat definitiv, în <strong>august 2024</strong>, doi directori Tel Drum — Petre Pitiș la <strong>3 ani</strong> cu suspendare și Mircea Vișan la <strong>2 ani</strong> cu suspendare —, a achitat un al treilea director, iar compania a primit o amendă de <strong>24.000 de lei</strong> și interdicția de a participa la achiziții publice timp de <strong>2 ani</strong>; prejudiciul stabilit a fost de <strong>4.849.375 lei</strong>. Anterior, Dragnea fusese condamnat definitiv la <strong>3 ani și 6 luni</strong> de închisoare în dosarul angajărilor fictive de la DGASPC Teleorman; a fost eliberat condiționat la <strong>15 iulie 2021</strong>, după ce a executat <strong>2 ani și 2 luni</strong>. La <strong>27 noiembrie 2026</strong> apărătorii săi au depus la ÎCCJ o cerere de reabilitare judecătorească.</p>",
+  "sources_intro": "<a href='https://www.g4media.ro/breaking-dosarul-tel-drum-al-lui-liviu-dragnea-inalta-curte-exclude-mai-multe-probe-obtinute-de-dna-cu-sri-pe-mandat-de-siguranta-nationala-decizia-e-definitiva-prejudiciul-din-dosar-este-de-apro.html' target='_blank' rel='noopener'>G4Media — Înalta Curte exclude probele SRI în dosarul Tel Drum (octombrie 2025)</a> · <a href='https://adevarul.ro/stiri-interne/evenimente/liviu-dragnea-scapa-de-probele-dna-in-dosarul-tel-2476325.html' target='_blank' rel='noopener'>Adevărul — decizia definitivă din 1 octombrie 2025 (2 octombrie 2025)</a> · <a href='https://www.puterea.ro/inalta-curte-confirma-excluderea-probelor-sri-in-dosarul-tel-drum-liviu-dragnea-obtine-o-decizie-definitiva-favorabila' target='_blank' rel='noopener'>Puterea.ro — acuzațiile și prejudiciul din dosarul Tel Drum (4 octombrie 2025)</a> · <a href='https://www.gandul.ro/justitie/directorii-tel-drum-ai-lui-liviu-dragnea-au-fost-condamnati-definitiv-cu-suspendare-20279025' target='_blank' rel='noopener'>Gândul — directorii Tel Drum, condamnați definitiv cu suspendare (14 august 2024)</a> · <a href='https://www.gandul.ro/justitie/liviu-dragnea-cere-instantei-supreme-reabilitarea-judecatoreasca-dupa-ce-a-executat-doi-ani-si-doua-luni-de-inchisoare-21084080' target='_blank' rel='noopener'>Gândul — Dragnea cere reabilitarea judecătorească (decembrie 2026)</a>",
+  "figures": [
+   [
+    "Liviu Dragnea",
+    "fost președinte al PSD și al Camerei Deputaților, fost președinte al Consiliului Județean Teleorman; trimis în judecată în dosarul Tel Drum pentru constituirea unui grup infracțional organizat, abuz în serviciu și instigare la fraudă cu fonduri europene"
+   ],
+   [
+    "Tel Drum S.A.",
+    "compania din Teleorman controlată, potrivit DNA, de Liviu Dragnea; trimisă în judecată în dosarul principal și condamnată definitiv în 2024 într-un dosar separat de fraudă cu fonduri europene"
+   ],
+   [
+    "Lucia Rog",
+    "judecătoare de cameră preliminară la Înalta Curte; prin încheierea nr. 229 din 20 mai 2025 a exclus probele obținute cu SRI pe mandate de siguranță națională"
+   ],
+   [
+    "DNA",
+    "Direcția Națională Anticorupție; a dispus trimiterea în judecată la 17 octombrie 2022 și a contestat excluderea probelor, contestație respinsă definitiv la 1 octombrie 2025"
+   ],
+   [
+    "Petre Pitiș și Mircea Vișan",
+    "directori ai Tel Drum, condamnați definitiv cu suspendare în 2024 într-un dosar separat privind o fraudă cu fonduri europene"
+   ]
   ],
-  "rok_zaciatok": 2001,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "2001–2017",
+    "Perioada în care, potrivit DNA, grupul infracțional ar fi acționat pentru a obține fraudulos bani din contracte publice și europene",
+    null
+   ],
+   [
+    "17 octombrie 2022",
+    "Liviu Dragnea, compania Tel Drum și alte persoane sunt trimiși în judecată la ÎCCJ; prejudiciul estimat: aproximativ 20 de milioane de euro",
+    true
+   ],
+   [
+    "14 august 2024",
+    "Curtea de Apel București condamnă definitiv cu suspendare doi directori Tel Drum într-un dosar separat (prejudiciu de 4.849.375 lei)",
+    null
+   ],
+   [
+    "20 mai 2025",
+    "Judecătoarea Lucia Rog, camera preliminară a ÎCCJ: interceptările autorizate prin mandate de siguranță națională sunt nelegale; probele sunt excluse",
+    null
+   ],
+   [
+    "1 octombrie 2025",
+    "Înalta Curte respinge contestația DNA; excluderea probelor SRI rămâne definitivă",
+    true
+   ],
+   [
+    "27 noiembrie 2026",
+    "Apărătorii lui Liviu Dragnea depun la ÎCCJ cererea de reabilitare judecătorească",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>aproximativ 20 de milioane de euro</strong> — prejudiciul estimat în dosarul principal: aproape 6,4 milioane în dauna bugetului de stat și aproximativ 13 milioane în dauna UE",
+   "<strong>4.849.375 lei</strong> — prejudiciul stabilit în dosarul separat privind frauda cu fonduri europene (stația mobilă de mixturi asfaltice, proiect 2015)",
+   "<strong>24.000 de lei</strong> — amenda penală aplicată companiei Tel Drum în dosarul separat; compania are și interdicția de a participa la achiziții publice timp de 2 ani",
+   "<strong>3 ani și 6 luni</strong> — pedeapsa definitivă a lui Dragnea în dosarul angajărilor fictive de la DGASPC Teleorman, din care a executat 2 ani și 2 luni"
+  ],
+  "courts": [
+   [
+    "17 octombrie 2022",
+    "ÎCCJ, dosarul nr. 28227/3/2022: trimiterea în judecată a lui Liviu Dragnea, a companiei Tel Drum și a altor persoane",
+    null
+   ],
+   [
+    "14 august 2024",
+    "Curtea de Apel București: Petre Pitiș 3 ani cu suspendare, Mircea Vișan 2 ani cu suspendare; un al treilea director, achitat",
+    true
+   ],
+   [
+    "20 mai 2025",
+    "ÎCCJ, camera preliminară (încheierea nr. 229): excluderea probelor obținute cu SRI pe mandate de siguranță națională",
+    true
+   ],
+   [
+    "1 octombrie 2025",
+    "ÎCCJ: respinge contestația DNA (dosarul nr. 28227/3/2022/a1); decizia este definitivă",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "fondy_EÚ"
+ ],
+ "rok_zaciatok": 2001,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

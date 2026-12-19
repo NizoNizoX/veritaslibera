@@ -1,52 +1,131 @@
 {
-  "slug": "mafia-capitale",
-  "emoji": "🏛️",
-  "title": "Mafia Capitale: il Mondo di Mezzo",
-  "period": "2014–2022",
-  "desc": "La rete nata dall'inchiesta della Procura di Roma del 2014 che, secondo i giudici, controllava appalti e servizi del Comune di Roma con tangenti e accordi illeciti. Nel 2022 la Cassazione conferma in via definitiva le condanne di Salvatore Buzzi e Massimo Carminati.",
-  "kategoria": "Organizovaný zločin",
-  "country": "IT",
-  "themes": ["korupcia", "organizovaný_zločin"],
-  "stav": "uzavreté (právoplatné)",
-  "rok_zaciatok": 2014,
-  "rok_koniec": 2022,
-  "videoUrls": [
-    ["HGkJuuvWNaA", "Mondo di Mezzo, la Cassazione conferma le condanne", "Video sulla sentenza con cui la Cassazione rende definitive le condanne di Salvatore Buzzi e Massimo Carminati."],
-    ["KPZwqxZ0FsI", "Mafia Capitale: la storia del Mondo di Mezzo", "Video di ricostruzione dell'inchiesta, dalle indagini del 2014 alle sentenze."],
-    ["RK2fIh23HWw", "Buzzi arrestato a Lamezia Terme dopo la sentenza", "Video sull'arresto di Salvatore Buzzi e sulla pena residua che deve ancora scontare."]
+ "slug": "mafia-capitale",
+ "emoji": "🏛️",
+ "title": "Mafia Capitale: il Mondo di Mezzo",
+ "period": "2014–2022",
+ "desc": "La rete nata dall'inchiesta della Procura di Roma del 2014 che, secondo i giudici, controllava appalti e servizi del Comune di Roma con tangenti e accordi illeciti. Nel 2022 la Cassazione conferma in via definitiva le condanne di Salvatore Buzzi e Massimo Carminati.",
+ "kategoria": "Organizovaný zločin",
+ "country": "IT",
+ "themes": [
+  "korupcia",
+  "organizovaný_zločin"
+ ],
+ "stav": "uzavreté (právoplatné)",
+ "rok_zaciatok": 2014,
+ "rok_koniec": 2022,
+ "videoUrls": [
+  [
+   "HGkJuuvWNaA",
+   "Mondo di Mezzo, la Cassazione conferma le condanne",
+   "Video sulla sentenza con cui la Cassazione rende definitive le condanne di Salvatore Buzzi e Massimo Carminati."
   ],
-  "sections": {
-    "intro": "<p>L'inchiesta <strong>«Mondo di Mezzo»</strong>, nota come <strong>Mafia Capitale</strong>, nasce da un'indagine della <strong>Procura di Roma</strong> del 2014 e dalla retata di <strong>37 persone</strong> il <strong>2 dicembre 2014</strong>. Secondo la ricostruzione dei giudici, il gruppo era diretto da <strong>Massimo Carminati</strong>, ex esponente della banda della Magliana e dei NAR, e da <strong>Salvatore Buzzi</strong>, il «ras delle cooperative», e puntava a condizionare gli appalti pubblici del Comune di Roma.</p><p>Il processo ha contato <strong>46 imputati</strong>, su oltre <strong>100 indagati</strong> iniziali e <strong>80</strong> raggiunti da misura cautelare. Il <strong>22 ottobre 2019</strong> la Corte di Cassazione ha escluso l'art. 416 bis c.p. (associazione mafiosa), derubricando i fatti in due associazioni a delinquere comuni dell'art. 416 c.p.: quella di Buzzi finalizzata alla corruzione, quella di Carminati alle estorsioni e ai reati di strada. Ha disposto quindi un <strong>appello bis</strong> per il solo riconteggio della pena.</p><p>Il <strong>9 marzo 2021</strong> la Corte d'Appello di Roma ha rideterminato le pene in <strong>10 anni</strong> per Carminati e <strong>12 anni e 10 mesi</strong> per Buzzi. Il <strong>29 settembre 2022</strong> la Cassazione ha respinto i ricorsi delle difese e reso definitive le condanne: Buzzi è stato arrestato nella notte a <strong>Lamezia Terme</strong> e deve scontare <strong>7 anni e 3 mesi</strong> di pena residua, mentre per Carminati si apre la possibilità dell'affidamento ai servizi sociali. Solo per l'ex amministratore delegato di Ama <strong>Franco Panzironi</strong> è stato disposto un terzo appello.</p>",
-    "sources_intro": "<a href=\"https://roma.corriere.it/notizie/cronaca/22_settembre_29/mondo-mezzo-cassazione-condanne-confermate-buzzi-carminati-750ef78c-4037-11ed-815f-9b7904035c1c.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — condanne definitive per Buzzi e Carminati (29 settembre 2022)</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/lazio/mondo-di-mezzo-cassazione-conferma-condanne-carminati-e-buzzi-_55410349-202202k.shtml\" target=\"_blank\" rel=\"noopener\">Tgcom24 — la Cassazione conferma le condanne (30 settembre 2022)</a> · <a href=\"https://sistemapenale.it/it/scheda/amarelli-visconti-cassazione-18125-2020-mafia-capitale\" target=\"_blank\" rel=\"noopener\">Sistema Penale — da mafia capitale a capitale corrotta (18 giugno 2020)</a> · <a href=\"https://roma.corriere.it/notizie/cronaca/19_ottobre_22/mafia-capitale-cassazione-non-fu-associazione-mafiosa-03319772-f4dc-11e9-bd4f-0986d8452d56.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — la Cassazione: «Non fu associazione mafiosa» (22 ottobre 2019)</a>",
-    "figures": [
-      ["Massimo Carminati", "Ex esponente della banda della Magliana e dei NAR; secondo la Cassazione a capo dell'associazione dedita a estorsioni e reati di strada. Pena definitiva: 10 anni."],
-      ["Salvatore Buzzi", "«Ras delle cooperative»; a capo dell'associazione finalizzata alla corruzione. Pena definitiva: 12 anni e 10 mesi; arrestato il 29 settembre 2022, deve scontare 7 anni e 3 mesi."],
-      ["Franco Panzironi", "Ex amministratore delegato di Ama; unico imputato per cui la Cassazione ha accolto il ricorso e disposto il terzo appello (pena di 3 anni e 6 mesi)."],
-      ["Lidia Giorgio", "Sostituto procuratore generale della Cassazione; in requisitoria ha chiesto di dichiarare inammissibili i ricorsi di Carminati e Buzzi e ha sostenuto la congruenza delle pene."],
-      ["Giuseppe Pignatone", "Procuratore di Roma all'epoca dell'indagine."]
-    ],
-    "timeline": [
-      ["2 dicembre 2014", "Prima retata dell'indagine «Mondo di Mezzo»: 37 persone arrestate su iniziativa della Procura di Roma.", null],
-      ["giugno 2015", "Seconda ondata di arresti: altre 44 persone.", null],
-      ["2017", "Primo grado: 41 condanne e 250 anni di pena complessiva; Buzzi 19 anni, Carminati 20 anni.", null],
-      ["settembre 2018", "Primo appello: Carminati 14 anni e mezzo, Buzzi 18 anni e 4 mesi.", null],
-      ["22 ottobre 2019", "La Cassazione esclude l'aggravante mafiosa (art. 416 bis) e riconosce due associazioni a delinquere comuni; disposto l'appello bis per rideterminare le pene.", true],
-      ["12 giugno 2020", "Depositate le motivazioni della sentenza n. 18125 della sesta sezione penale.", null],
-      ["9 marzo 2021", "L'appello bis ridetermina le pene: 10 anni a Carminati, 12 anni e 10 mesi a Buzzi.", null],
-      ["29 settembre 2022", "La Cassazione conferma le condanne in via definitiva; Buzzi è arrestato in Calabria con 7 anni e 3 mesi di pena residua; per Panzironi si apre l'appello ter.", true]
-    ],
-    "financial": [
-      "<strong>12 anni e 10 mesi</strong> di reclusione: pena definitiva per Salvatore Buzzi, fissata nell'appello bis del 9 marzo 2021 e confermata dalla Cassazione.",
-      "<strong>10 anni</strong> di reclusione: pena definitiva per Massimo Carminati.",
-      "<strong>7 anni e 3 mesi</strong>: pena residua che Buzzi deve ancora scontare dopo l'arresto del 29 settembre 2022.",
-      "<strong>250 anni</strong> di pena complessiva inflitti in primo grado nel 2017, con 41 condanne.",
-      "<strong>46</strong> imputati nel processo, su oltre 100 indagati iniziali e 80 raggiunti da misura cautelare."
-    ],
-    "courts": [
-      ["22 ottobre 2019", "Corte di Cassazione: esclusa l'associazione mafiosa (art. 416 bis c.p.), i fatti sono derubricati in due associazioni a delinquere comuni (art. 416 c.p.); pene da rideterminare.", true],
-      ["12 giugno 2020", "Depositate le motivazioni della sentenza n. 18125 (sesta sezione penale).", null],
-      ["9 marzo 2021", "Corte d'Appello di Roma, appello bis: 10 anni a Carminati, 12 anni e 10 mesi a Buzzi.", null],
-      ["29 settembre 2022", "Corte di Cassazione: ricorsi respinti e condanne confermate in via definitiva; accolto solo il ricorso di Panzironi, con rinvio a un terzo appello.", true]
-    ]
-  }
+  [
+   "KPZwqxZ0FsI",
+   "Mafia Capitale: la storia del Mondo di Mezzo",
+   "Video di ricostruzione dell'inchiesta, dalle indagini del 2014 alle sentenze."
+  ],
+  [
+   "RK2fIh23HWw",
+   "Buzzi arrestato a Lamezia Terme dopo la sentenza",
+   "Video sull'arresto di Salvatore Buzzi e sulla pena residua che deve ancora scontare."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>L'inchiesta <strong>«Mondo di Mezzo»</strong>, nota come <strong>Mafia Capitale</strong>, nasce da un'indagine della <strong>Procura di Roma</strong> del 2014 e dalla retata di <strong>37 persone</strong> il <strong>2 dicembre 2014</strong>. Secondo la ricostruzione dei giudici, il gruppo era diretto da <strong>Massimo Carminati</strong>, ex esponente della banda della Magliana e dei NAR, e da <strong>Salvatore Buzzi</strong>, il «ras delle cooperative», e puntava a condizionare gli appalti pubblici del Comune di Roma.</p><p>Il processo ha contato <strong>46 imputati</strong>, su oltre <strong>100 indagati</strong> iniziali e <strong>80</strong> raggiunti da misura cautelare. Il <strong>22 ottobre 2019</strong> la Corte di Cassazione ha escluso l'art. 416 bis c.p. (associazione mafiosa), derubricando i fatti in due associazioni a delinquere comuni dell'art. 416 c.p.: quella di Buzzi finalizzata alla corruzione, quella di Carminati alle estorsioni e ai reati di strada. Ha disposto quindi un <strong>appello bis</strong> per il solo riconteggio della pena.</p><p>Il <strong>9 marzo 2021</strong> la Corte d'Appello di Roma ha rideterminato le pene in <strong>10 anni</strong> per Carminati e <strong>12 anni e 10 mesi</strong> per Buzzi. Il <strong>29 settembre 2022</strong> la Cassazione ha respinto i ricorsi delle difese e reso definitive le condanne: Buzzi è stato arrestato nella notte a <strong>Lamezia Terme</strong> e deve scontare <strong>7 anni e 3 mesi</strong> di pena residua, mentre per Carminati si apre la possibilità dell'affidamento ai servizi sociali. Solo per l'ex amministratore delegato di Ama <strong>Franco Panzironi</strong> è stato disposto un terzo appello.</p>",
+  "sources_intro": "<a href=\"https://roma.corriere.it/notizie/cronaca/22_settembre_29/mondo-mezzo-cassazione-condanne-confermate-buzzi-carminati-750ef78c-4037-11ed-815f-9b7904035c1c.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — condanne definitive per Buzzi e Carminati (29 settembre 2022)</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/lazio/mondo-di-mezzo-cassazione-conferma-condanne-carminati-e-buzzi-_55410349-202202k.shtml\" target=\"_blank\" rel=\"noopener\">Tgcom24 — la Cassazione conferma le condanne (30 settembre 2022)</a> · <a href=\"https://sistemapenale.it/it/scheda/amarelli-visconti-cassazione-18125-2020-mafia-capitale\" target=\"_blank\" rel=\"noopener\">Sistema Penale — da mafia capitale a capitale corrotta (18 giugno 2020)</a> · <a href=\"https://roma.corriere.it/notizie/cronaca/19_ottobre_22/mafia-capitale-cassazione-non-fu-associazione-mafiosa-03319772-f4dc-11e9-bd4f-0986d8452d56.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — la Cassazione: «Non fu associazione mafiosa» (22 ottobre 2019)</a>",
+  "figures": [
+   [
+    "Massimo Carminati",
+    "Ex esponente della banda della Magliana e dei NAR; secondo la Cassazione a capo dell'associazione dedita a estorsioni e reati di strada. Pena definitiva: 10 anni."
+   ],
+   [
+    "Salvatore Buzzi",
+    "«Ras delle cooperative»; a capo dell'associazione finalizzata alla corruzione. Pena definitiva: 12 anni e 10 mesi; arrestato il 29 settembre 2022, deve scontare 7 anni e 3 mesi."
+   ],
+   [
+    "Franco Panzironi",
+    "Ex amministratore delegato di Ama; unico imputato per cui la Cassazione ha accolto il ricorso e disposto il terzo appello (pena di 3 anni e 6 mesi)."
+   ],
+   [
+    "Lidia Giorgio",
+    "Sostituto procuratore generale della Cassazione; in requisitoria ha chiesto di dichiarare inammissibili i ricorsi di Carminati e Buzzi e ha sostenuto la congruenza delle pene."
+   ],
+   [
+    "Giuseppe Pignatone",
+    "Procuratore di Roma all'epoca dell'indagine."
+   ]
+  ],
+  "timeline": [
+   [
+    "2 dicembre 2014",
+    "Prima retata dell'indagine «Mondo di Mezzo»: 37 persone arrestate su iniziativa della Procura di Roma.",
+    null
+   ],
+   [
+    "giugno 2015",
+    "Seconda ondata di arresti: altre 44 persone.",
+    null
+   ],
+   [
+    "2017",
+    "Primo grado: 41 condanne e 250 anni di pena complessiva; Buzzi 19 anni, Carminati 20 anni.",
+    null
+   ],
+   [
+    "settembre 2018",
+    "Primo appello: Carminati 14 anni e mezzo, Buzzi 18 anni e 4 mesi.",
+    null
+   ],
+   [
+    "22 ottobre 2019",
+    "La Cassazione esclude l'aggravante mafiosa (art. 416 bis) e riconosce due associazioni a delinquere comuni; disposto l'appello bis per rideterminare le pene.",
+    true
+   ],
+   [
+    "12 giugno 2020",
+    "Depositate le motivazioni della sentenza n. 18125 della sesta sezione penale.",
+    null
+   ],
+   [
+    "9 marzo 2021",
+    "L'appello bis ridetermina le pene: 10 anni a Carminati, 12 anni e 10 mesi a Buzzi.",
+    null
+   ],
+   [
+    "29 settembre 2022",
+    "La Cassazione conferma le condanne in via definitiva; Buzzi è arrestato in Calabria con 7 anni e 3 mesi di pena residua; per Panzironi si apre l'appello ter.",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>12 anni e 10 mesi</strong> di reclusione: pena definitiva per Salvatore Buzzi, fissata nell'appello bis del 9 marzo 2021 e confermata dalla Cassazione.",
+   "<strong>10 anni</strong> di reclusione: pena definitiva per Massimo Carminati.",
+   "<strong>7 anni e 3 mesi</strong>: pena residua che Buzzi deve ancora scontare dopo l'arresto del 29 settembre 2022.",
+   "<strong>250 anni</strong> di pena complessiva inflitti in primo grado nel 2017, con 41 condanne.",
+   "<strong>46</strong> imputati nel processo, su oltre 100 indagati iniziali e 80 raggiunti da misura cautelare."
+  ],
+  "courts": [
+   [
+    "22 ottobre 2019",
+    "Corte di Cassazione: esclusa l'associazione mafiosa (art. 416 bis c.p.), i fatti sono derubricati in due associazioni a delinquere comuni (art. 416 c.p.); pene da rideterminare.",
+    true
+   ],
+   [
+    "12 giugno 2020",
+    "Depositate le motivazioni della sentenza n. 18125 (sesta sezione penale).",
+    null
+   ],
+   [
+    "9 marzo 2021",
+    "Corte d'Appello di Roma, appello bis: 10 anni a Carminati, 12 anni e 10 mesi a Buzzi.",
+    null
+   ],
+   [
+    "29 settembre 2022",
+    "Corte di Cassazione: ricorsi respinti e condanne confermate in via definitiva; accolto solo il ricorso di Panzironi, con rinvio a un terzo appello.",
+    true
+   ]
+  ]
+ },
+ "overeno": "2026-12-19"
 }

@@ -1,118 +1,119 @@
 {
-  "slug": "benalla",
-  "emoji": "🪖",
-  "title": "Benalla: violences du 1er Mai et passeports",
-  "period": "2018–2024",
-  "desc": "Chargé de mission de l'Élysée filmé en train de frapper des manifestants le 1er Mai 2018, Alexandre Benalla a été définitivement condamné en 2024 à trois ans de prison dont un ferme, notamment pour violences et usage frauduleux de passeports diplomatiques.",
-  "kategoria": "Politika",
-  "videoUrls": [],
-  "country": "FR",
-  "sections": {
-    "intro": "<p>Le <strong>1er mai 2018</strong>, place de la Contrescarpe à Paris, <strong>Alexandre Benalla</strong>, chargé de mission à l'Élysée chargé de coordonner les déplacements du président, est filmé casqué et porteur d'un insigne des forces de l'ordre alors qu'il frappe des personnes du cortège, aux côtés de <strong>Vincent Crase</strong>, réserviste de la gendarmerie et salarié de La République en marche. L'Élysée est informée dès le 2 mai et le sanctionne par une mise à pied de quinze jours ; la scène, diffusée sur les réseaux sociaux, n'est médiatisée que le <strong>18 juillet 2018</strong>, quand <em>Le Monde</em> identifie l'agent. Une information judiciaire est ouverte et Benalla est mis en examen le 22 juillet 2018.</p><p>L'affaire prend un second volet avec la révélation, par <em>Mediapart</em> en décembre 2018, d'un contrat de sécurité entre la société <strong>Mars</strong> de Vincent Crase et l'oligarque russe <strong>Iskandar Makhmudov</strong>, dont les enquêteurs font de Benalla l'« animateur de fait » ; ce contrat est au cœur de l'enquête pour corruption ouverte par le parquet national financier le 8 février 2019. S'y ajoutent les passeports diplomatiques conservés après son départ de l'Élysée et utilisés pour des missions à l'étranger, dont un voyage au Tchad, et l'accusation d'avoir fabriqué un faux document pour obtenir un passeport de service ainsi que d'avoir porté illégalement une arme en 2017.</p><p>Jugé du 13 septembre au 1er octobre 2021 pour les violences du 1er Mai, l'usage des passeports et les images de vidéoprotection, il est condamné le <strong>5 novembre 2021</strong> à <strong>trois ans de prison, dont un an ferme</strong>, aménagé sous bracelet électronique, pour violences volontaires en réunion, immixtion dans la fonction de policier, usage frauduleux de passeports diplomatiques, faux et port d'arme illégal ; Vincent Crase écope de deux ans avec sursis, 500 euros d'amende et dix ans d'interdiction de port d'arme. La cour d'appel de Paris confirme la peine le <strong>29 septembre 2023</strong>, et la Cour de cassation rejette le pourvoi de l'ancien chargé de mission le <strong>26 juin 2024</strong>, rendant la condamnation définitive. Il n'ira pas en prison, la partie ferme ayant été aménagée ; selon franceinfo, trois enquêtes le visaient encore à cette date, dont celle sur les contrats russes.</p>",
-    "sources_intro": "<a href='https://www.franceinfo.fr/politique/emmanuel-macron/agression-d-un-manifestant-par-un-collaborateur-de-l-elysee/alexandre-benalla-definitivement-condamne-pour-les-violences-du-1er-mai-2018-envers-des-manifestants_6627423.html' target='_blank' rel='noopener'>franceinfo — condamnation définitive (juin 2024)</a> · <a href='https://www.lefigaro.fr/politique/affaire-benalla-l-ancien-garde-du-corps-definitivement-condamne-a-un-an-de-prison-ferme-20240626' target='_blank' rel='noopener'>Le Figaro — pourvoi rejeté, un an ferme définitif</a> · <a href='https://www.lemonde.fr/les-decodeurs/article/2019/02/11/la-chronologie-complete-pour-comprendre-les-affaires-benalla_5422076_4355770.html' target='_blank' rel='noopener'>Le Monde — chronologie complète des affaires Benalla</a> · <a href='https://www.lemonde.fr/affaire-benalla/' target='_blank' rel='noopener'>Le Monde — dossier « Affaire Benalla »</a> · <a href='https://www.liberation.fr/societe/police-justice/contrat-avec-un-oligarque-russe-alexandre-benalla-place-en-garde-a-vue-20211214_W5ELAV2LOJEC3MJ326CYHQYSOM/' target='_blank' rel='noopener'>Libération — garde à vue sur le contrat russe (déc 2021)</a> · <a href='https://fr.wikipedia.org/wiki/Affaires_Benalla' target='_blank' rel='noopener'>Wikipédia — Affaires Benalla</a>",
-    "figures": [
-      [
-        "Alexandre Benalla",
-        "ancien chargé de mission à l'Élysée, condamné définitivement à trois ans de prison dont un an ferme"
-      ],
-      [
-        "Vincent Crase",
-        "ex-réserviste de la gendarmerie, condamné à deux ans avec sursis, patron de la société Mars"
-      ],
-      [
-        "Iskandar Makhmudov",
-        "oligarque russe, signataire du contrat de sécurité de 980 000 euros avec la société Mars"
-      ],
-      [
-        "Laurent Simonin",
-        "contrôleur général de la préfecture de police, condamné à trois mois avec sursis"
-      ],
-      [
-        "Isabelle Prévost-Desprez",
-        "présidente du tribunal qui a prononcé la condamnation en première instance"
-      ]
-    ],
-    "timeline": [
-      [
-        "1er mai 2018",
-        "Benalla et Crase sont filmés frappant des manifestants place de la Contrescarpe",
-        true
-      ],
-      [
-        "2 mai 2018",
-        "L'Élysée, informée, le sanctionne par quinze jours de mise à pied",
-        null
-      ],
-      [
-        "18 juillet 2018",
-        "Le Monde identifie le chargé de mission ; le parquet ouvre une enquête préliminaire le lendemain",
-        true
-      ],
-      [
-        "22 juillet 2018",
-        "Benalla est mis en examen et placé sous contrôle judiciaire",
-        null
-      ],
-      [
-        "Décembre 2018",
-        "Mediapart révèle les passeports diplomatiques conservés et le contrat de 980 000 euros avec Makhmudov",
-        null
-      ],
-      [
-        "8 février 2019",
-        "Le parquet national financier ouvre une enquête pour corruption sur le contrat russe",
-        null
-      ],
-      [
-        "13 septembre 2021",
-        "Ouverture du procès devant le tribunal de Paris",
-        null
-      ],
-      [
-        "5 novembre 2021",
-        "Condamnation à trois ans de prison, dont un an ferme aménagé sous bracelet électronique",
-        true
-      ],
-      [
-        "29 septembre 2023",
-        "La cour d'appel de Paris confirme la condamnation",
-        null
-      ],
-      [
-        "26 juin 2024",
-        "La Cour de cassation rejette le pourvoi : la condamnation devient définitive",
-        null
-      ]
-    ],
-    "financial": [
-      "<strong>980 000 euros</strong> – montant du contrat signé le 6 juin 2018 entre la société Mars de Vincent Crase et Iskandar Makhmudov",
-      "<strong>2,2 millions d'euros</strong> – total des deux contrats de sécurité passés avec deux oligarques russes selon Mediapart",
-      "<strong>294 000 euros</strong> – première tranche versée sur le contrat Makhmudov, dont 172 200 euros reversés à la société Velours",
-      "<strong>12 474 euros</strong> – somme versée à Benalla par France Close Protection pour une « mission » qui devait rester confidentielle, selon la chronologie du Monde",
-      "<strong>500 euros d'amende</strong> – peine infligée à Vincent Crase, avec deux ans avec sursis et dix ans d'interdiction de port d'arme"
-    ],
-    "courts": [
-      [
-        "5 novembre 2021",
-        "Tribunal de Paris : trois ans de prison dont un an ferme aménagé pour violences volontaires en réunion, immixtion dans la fonction de policier et usage frauduleux de passeports diplomatiques",
-        null
-      ],
-      [
-        "29 septembre 2023",
-        "Cour d'appel de Paris : peine confirmée, partie ferme aménageable sous bracelet électronique",
-        null
-      ],
-      [
-        "26 juin 2024",
-        "Cour de cassation : pourvoi rejeté, condamnation définitive",
-        true
-      ]
-    ]
-  },
-  "themes": [
-    "bezpecnost"
+ "slug": "benalla",
+ "emoji": "🪖",
+ "title": "Benalla: violences du 1er Mai et passeports",
+ "period": "2018–2024",
+ "desc": "Chargé de mission de l'Élysée filmé en train de frapper des manifestants le 1er Mai 2018, Alexandre Benalla a été définitivement condamné en 2024 à trois ans de prison dont un ferme, notamment pour violences et usage frauduleux de passeports diplomatiques.",
+ "kategoria": "Politika",
+ "videoUrls": [],
+ "country": "FR",
+ "sections": {
+  "intro": "<p>Le <strong>1er mai 2018</strong>, place de la Contrescarpe à Paris, <strong>Alexandre Benalla</strong>, chargé de mission à l'Élysée chargé de coordonner les déplacements du président, est filmé casqué et porteur d'un insigne des forces de l'ordre alors qu'il frappe des personnes du cortège, aux côtés de <strong>Vincent Crase</strong>, réserviste de la gendarmerie et salarié de La République en marche. L'Élysée est informée dès le 2 mai et le sanctionne par une mise à pied de quinze jours ; la scène, diffusée sur les réseaux sociaux, n'est médiatisée que le <strong>18 juillet 2018</strong>, quand <em>Le Monde</em> identifie l'agent. Une information judiciaire est ouverte et Benalla est mis en examen le 22 juillet 2018.</p><p>L'affaire prend un second volet avec la révélation, par <em>Mediapart</em> en décembre 2018, d'un contrat de sécurité entre la société <strong>Mars</strong> de Vincent Crase et l'oligarque russe <strong>Iskandar Makhmudov</strong>, dont les enquêteurs font de Benalla l'« animateur de fait » ; ce contrat est au cœur de l'enquête pour corruption ouverte par le parquet national financier le 8 février 2019. S'y ajoutent les passeports diplomatiques conservés après son départ de l'Élysée et utilisés pour des missions à l'étranger, dont un voyage au Tchad, et l'accusation d'avoir fabriqué un faux document pour obtenir un passeport de service ainsi que d'avoir porté illégalement une arme en 2017.</p><p>Jugé du 13 septembre au 1er octobre 2021 pour les violences du 1er Mai, l'usage des passeports et les images de vidéoprotection, il est condamné le <strong>5 novembre 2021</strong> à <strong>trois ans de prison, dont un an ferme</strong>, aménagé sous bracelet électronique, pour violences volontaires en réunion, immixtion dans la fonction de policier, usage frauduleux de passeports diplomatiques, faux et port d'arme illégal ; Vincent Crase écope de deux ans avec sursis, 500 euros d'amende et dix ans d'interdiction de port d'arme. La cour d'appel de Paris confirme la peine le <strong>29 septembre 2023</strong>, et la Cour de cassation rejette le pourvoi de l'ancien chargé de mission le <strong>26 juin 2024</strong>, rendant la condamnation définitive. Il n'ira pas en prison, la partie ferme ayant été aménagée ; selon franceinfo, trois enquêtes le visaient encore à cette date, dont celle sur les contrats russes.</p>",
+  "sources_intro": "<a href='https://www.franceinfo.fr/politique/emmanuel-macron/agression-d-un-manifestant-par-un-collaborateur-de-l-elysee/alexandre-benalla-definitivement-condamne-pour-les-violences-du-1er-mai-2018-envers-des-manifestants_6627423.html' target='_blank' rel='noopener'>franceinfo — condamnation définitive (juin 2024)</a> · <a href='https://www.lefigaro.fr/politique/affaire-benalla-l-ancien-garde-du-corps-definitivement-condamne-a-un-an-de-prison-ferme-20240626' target='_blank' rel='noopener'>Le Figaro — pourvoi rejeté, un an ferme définitif</a> · <a href='https://www.lemonde.fr/les-decodeurs/article/2019/02/11/la-chronologie-complete-pour-comprendre-les-affaires-benalla_5422076_4355770.html' target='_blank' rel='noopener'>Le Monde — chronologie complète des affaires Benalla</a> · <a href='https://www.lemonde.fr/affaire-benalla/' target='_blank' rel='noopener'>Le Monde — dossier « Affaire Benalla »</a> · <a href='https://www.liberation.fr/societe/police-justice/contrat-avec-un-oligarque-russe-alexandre-benalla-place-en-garde-a-vue-20211214_W5ELAV2LOJEC3MJ326CYHQYSOM/' target='_blank' rel='noopener'>Libération — garde à vue sur le contrat russe (déc 2021)</a> · <a href='https://fr.wikipedia.org/wiki/Affaires_Benalla' target='_blank' rel='noopener'>Wikipédia — Affaires Benalla</a>",
+  "figures": [
+   [
+    "Alexandre Benalla",
+    "ancien chargé de mission à l'Élysée, condamné définitivement à trois ans de prison dont un an ferme"
+   ],
+   [
+    "Vincent Crase",
+    "ex-réserviste de la gendarmerie, condamné à deux ans avec sursis, patron de la société Mars"
+   ],
+   [
+    "Iskandar Makhmudov",
+    "oligarque russe, signataire du contrat de sécurité de 980 000 euros avec la société Mars"
+   ],
+   [
+    "Laurent Simonin",
+    "contrôleur général de la préfecture de police, condamné à trois mois avec sursis"
+   ],
+   [
+    "Isabelle Prévost-Desprez",
+    "présidente du tribunal qui a prononcé la condamnation en première instance"
+   ]
   ],
-  "rok_zaciatok": 2018,
-  "rok_koniec": 2024,
-  "stav": "uzavreté (právoplatné)"
+  "timeline": [
+   [
+    "1er mai 2018",
+    "Benalla et Crase sont filmés frappant des manifestants place de la Contrescarpe",
+    true
+   ],
+   [
+    "2 mai 2018",
+    "L'Élysée, informée, le sanctionne par quinze jours de mise à pied",
+    null
+   ],
+   [
+    "18 juillet 2018",
+    "Le Monde identifie le chargé de mission ; le parquet ouvre une enquête préliminaire le lendemain",
+    true
+   ],
+   [
+    "22 juillet 2018",
+    "Benalla est mis en examen et placé sous contrôle judiciaire",
+    null
+   ],
+   [
+    "Décembre 2018",
+    "Mediapart révèle les passeports diplomatiques conservés et le contrat de 980 000 euros avec Makhmudov",
+    null
+   ],
+   [
+    "8 février 2019",
+    "Le parquet national financier ouvre une enquête pour corruption sur le contrat russe",
+    null
+   ],
+   [
+    "13 septembre 2021",
+    "Ouverture du procès devant le tribunal de Paris",
+    null
+   ],
+   [
+    "5 novembre 2021",
+    "Condamnation à trois ans de prison, dont un an ferme aménagé sous bracelet électronique",
+    true
+   ],
+   [
+    "29 septembre 2023",
+    "La cour d'appel de Paris confirme la condamnation",
+    null
+   ],
+   [
+    "26 juin 2024",
+    "La Cour de cassation rejette le pourvoi : la condamnation devient définitive",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>980 000 euros</strong> – montant du contrat signé le 6 juin 2018 entre la société Mars de Vincent Crase et Iskandar Makhmudov",
+   "<strong>2,2 millions d'euros</strong> – total des deux contrats de sécurité passés avec deux oligarques russes selon Mediapart",
+   "<strong>294 000 euros</strong> – première tranche versée sur le contrat Makhmudov, dont 172 200 euros reversés à la société Velours",
+   "<strong>12 474 euros</strong> – somme versée à Benalla par France Close Protection pour une « mission » qui devait rester confidentielle, selon la chronologie du Monde",
+   "<strong>500 euros d'amende</strong> – peine infligée à Vincent Crase, avec deux ans avec sursis et dix ans d'interdiction de port d'arme"
+  ],
+  "courts": [
+   [
+    "5 novembre 2021",
+    "Tribunal de Paris : trois ans de prison dont un an ferme aménagé pour violences volontaires en réunion, immixtion dans la fonction de policier et usage frauduleux de passeports diplomatiques",
+    null
+   ],
+   [
+    "29 septembre 2023",
+    "Cour d'appel de Paris : peine confirmée, partie ferme aménageable sous bracelet électronique",
+    null
+   ],
+   [
+    "26 juin 2024",
+    "Cour de cassation : pourvoi rejeté, condamnation définitive",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2018,
+ "rok_koniec": 2024,
+ "stav": "uzavreté (právoplatné)",
+ "overeno": "2026-12-18"
 }

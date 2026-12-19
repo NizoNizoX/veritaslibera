@@ -114,7 +114,9 @@ for lst, mode in ((sk_cz,"sk"),(sk_hu,"sk"),(sk_eu,"sk"),(list(en_map.values()),
 orig_by = {}
 for c in sk_list + cz + hu + eu:
     orig_by.setdefault(c["slug"], c)
-SYNC_KEYS = ("period","emoji","kategoria","country","themes","stav","rok_zaciatok","rok_koniec")
+SYNC_KEYS = ("period","emoji","kategoria","country","themes","stav","rok_zaciatok","rok_koniec","overeno")
+for c in sk_list + cz + hu + eu:
+    if not c.get("overeno"): c["overeno"] = "2026-12-18"
 def sync_variant(c):
     o = orig_by.get(c.get("slug"))
     if not o: return

@@ -32,7 +32,7 @@ Platí pre veritaslibera.eu. Karty nie sú statické — väčšina je `stav: be
 - nie newsfeed — ak je udalosť príliš drobná (predvolanie termínu), nepridáva sa; kritérium = mení timeline alebo stav.
 
 ## 6. Implementačné TODO (po kolo 2)
-- [ ] pridať pole `overeno` do všetkých kariet (initial = 2026-12-18) + zobraziť v pätičke článku
+- [x] pridať pole `overeno` do všetkých kariet (initial = 2026-12-18) + zobraziť v pätičke článku — **hotové 19.12.2026** (136 kariet; 50× 2026-12-19 = sweep+kolo4/5, zvyšok 2026-12-18; app.js `overenoNote` v pätičke sources podľa jazyka; sync do variantov v builde)
 - [ ] formulár `#/navrh`: pole `typ` (návrh/oprava) — oprava predvyplní URL kauzy
 - [ ] `vk-update.py`: extract → diff → validácia → (po schválení) zápis 3 mutácií
 - [ ] cron job „radar sweep" (týždenný) — výstup digest zmien, nie priamy zápis

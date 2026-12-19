@@ -1,106 +1,107 @@
 {
-  "slug": "sanita-lombardia",
-  "emoji": "🏥",
-  "title": "Sanità Lombardia: il caso San Raffaele",
-  "period": "2025–",
-  "desc": "La notte del 5 dicembre 2025 tre reparti critici del San Raffaele passano alla cooperativa Auxilium Care e vanno in tilt per 48 ore. La Procura di Milano apre un'inchiesta conoscitiva; a luglio 2026 gli ispettori del ministero parlano di una coop ingaggiata senza il via libera del direttore sanitario.",
-  "kategoria": "Korupcia",
-  "country": "IT",
-  "themes": [
-    "zdravie_pandemia",
-    "korupcia"
+ "slug": "sanita-lombardia",
+ "emoji": "🏥",
+ "title": "Sanità Lombardia: il caso San Raffaele",
+ "period": "2025–",
+ "desc": "La notte del 5 dicembre 2025 tre reparti critici del San Raffaele passano alla cooperativa Auxilium Care e vanno in tilt per 48 ore. La Procura di Milano apre un'inchiesta conoscitiva; a luglio 2026 gli ispettori del ministero parlano di una coop ingaggiata senza il via libera del direttore sanitario.",
+ "kategoria": "Korupcia",
+ "country": "IT",
+ "themes": [
+  "zdravie_pandemia",
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2025,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "3b8Nqv3ZgZk",
+   "Ospedale San Raffaele: cronaca di un disastro annunciato (CUB Milano)",
+   "Video della CUB Milano sulle 48 ore di caos nel reparto Iceberg dopo l'affidamento dell'assistenza infermieristica alla cooperativa."
   ],
-  "stav": "behí",
-  "rok_zaciatok": 2025,
-  "rok_koniec": null,
-  "videoUrls": [
-    [
-      "3b8Nqv3ZgZk",
-      "Ospedale San Raffaele: cronaca di un disastro annunciato (CUB Milano)",
-      "Video della CUB Milano sulle 48 ore di caos nel reparto Iceberg dopo l'affidamento dell'assistenza infermieristica alla cooperativa."
-    ],
-    [
-      "Q3FQp4QhUws",
-      "Caos al San Raffaele: infermieri senza formazione, errori sui farmaci e pazienti a rischio (Alberto Molteni MD)",
-      "Il medico Alberto Molteni ricostruisce in video il caos al San Raffaele, tra infermieri della coop senza formazione ed errori sui farmaci."
-    ],
-    [
-      "PAVZONYE_Z0",
-      "Caos San Raffaele: il servizio di GoodMorning Milano",
-      "Segmento della trasmissione GoodMorning Milano dedicato al caos al San Raffaele."
-    ]
+  [
+   "Q3FQp4QhUws",
+   "Caos al San Raffaele: infermieri senza formazione, errori sui farmaci e pazienti a rischio (Alberto Molteni MD)",
+   "Il medico Alberto Molteni ricostruisce in video il caos al San Raffaele, tra infermieri della coop senza formazione ed errori sui farmaci."
   ],
-  "sections": {
-    "intro": "<p>Notte del <strong>5 dicembre 2025</strong>, ponte di Sant'Ambrogio: all'ospedale <strong>San Raffaele</strong> di Milano la cooperativa sociale <strong>Auxilium Care Scarl</strong> debutta nell'assistenza infermieristica in tre reparti d'area critica del padiglione Iceberg (Degenza 1 - Cure avanzate, Degenza 2 - Alta intensità e Admission room), tutti collegati al pronto soccorso. Ne seguono <strong>48 ore di caos</strong>: nelle mail interne dei dipendenti, citate da Il Giorno, un infermiere non sa attaccare una maschera per la Niv, una collega somministra in un'ora il dosaggio di un antiaritmico da dilazionare in dieci e poi abbandona il turno. I dipendenti del San Raffaele tamponano l'emergenza e, scrive il quotidiano, non si registrano vittime. La coop fa capo alla galassia <strong>Auxilium</strong> fondata dall'imprenditore lucano Angelo Chiorazzo, vicepresidente del Consiglio regionale della Basilicata.</p><p>Il <strong>13 dicembre 2025</strong> la <strong>Procura di Milano</strong> apre un'inchiesta conoscitiva, senza titolo di reato né indagati, dopo la trasmissione delle relazioni dei carabinieri del Nas e della Squadra Mobile. Il fascicolo è coordinato dalla procuratrice aggiunta <strong>Tiziana Siciliano</strong> e dal pm <strong>Paolo Filippini</strong>, del sesto Dipartimento; saranno ascoltati i lavoratori del San Raffaele e di Auxilium Care. Dai primi accertamenti dell'Ispettorato del Lavoro emergono possibili inadempienze contrattuali su rapporti di lavoro, formazione e abilitazioni. Secondo i tecnici dell'Ats Metropolitana la convenzione con la coop, stipulata nel <strong>novembre 2025</strong> dall'allora amministratore unico <strong>Francesco Galli</strong>, arrivò «dopo aver valutato più offerte e scelto la più bassa»; durante la sua gestione si erano dimessi dal solo Iceberg una ventina di infermieri.</p><p>Il <strong>28 luglio 2026</strong> sul tavolo di Filippini arriva la relazione degli ispettori del Ministero della Salute, dopo l'ispezione del 28 e 29 gennaio: la coop è stata ingaggiata senza il via libera del direttore sanitario <strong>Roberts Mazzuconi</strong>, la dotazione infermieristica era insufficiente da mesi e mancava formazione per il personale al debutto. Secondo Il Giorno, Galli è <strong>indagato</strong> per violazione della legge su appalti e subappalti, e sul piano penale l'ipotesi più probabile è la richiesta di archiviazione. L'Ats ha contestato al San Raffaele il mancato mantenimento di sei requisiti minimi organizzativi e, il <strong>21 gennaio 2026</strong>, una sanzione da 6 000 a 60 000 euro, pagata in forma ridotta a 12.036,3 euro. Sullo sfondo resta il dossier di MilanoToday sulla macchina degli appalti di Regione Lombardia e di Aria.</p>",
-    "sources_intro": "<a href='https://www.ilgiorno.it/milano/cronaca/ospedale-san-raffaele-procura-inchiesta-ddj9zlrp' target='_blank' rel='noopener'>Il Giorno — la Procura apre l'inchiesta (13 dicembre 2025)</a> · <a href='https://www.ilgiorno.it/milano/cronaca/caos-san-raffaele-inchiesta-procura-milano-infermieri-coop-h8xlnqa7' target='_blank' rel='noopener'>Il Giorno — la relazione degli ispettori ministeriali (28 luglio 2026)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/14/news/indagine_san_raffaele_appalto_coop_esterna_magistrati_aperta_inchiesta_ospedale_infermieri-425038250/' target='_blank' rel='noopener'>la Repubblica Milano — inchiesta sull'appalto alla coop (14 dicembre 2025)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/15/news/san_raffaele_inchiesta_caso_infermieri-425040898/' target='_blank' rel='noopener'>la Repubblica Milano — il caso infermieri (15 dicembre 2025)</a> · <a href='https://www.milanotoday.it/dossier/potere/relazione-dg-welfare-regione-lombardia-aria-2025.html' target='_blank' rel='noopener'>MilanoToday — la macchina degli appalti di Regione Lombardia (dossier 2025)</a>",
-    "figures": [
-      [
-        "San Raffaele (Gruppo San Donato)",
-        "ospedale milanese; i tre reparti dell'Iceberg dove sono scoppiati i disservizi"
-      ],
-      [
-        "Auxilium Care Scarl",
-        "cooperativa sociale della galassia Auxilium fondata da Angelo Chiorazzo; debutta nell'assistenza infermieristica il 5 dicembre 2025"
-      ],
-      [
-        "Francesco Galli",
-        "allora amministratore unico del San Raffaele; secondo Il Giorno è indagato per l'appalto alla coop"
-      ],
-      [
-        "Tiziana Siciliano e Paolo Filippini",
-        "procuratrice aggiunta e pm che coordinano l'inchiesta della Procura di Milano"
-      ],
-      [
-        "Guido Bertolaso",
-        "assessore regionale al Welfare; riferisce in Consiglio regionale sul caso e giudica «inappropriata» la sanzione"
-      ],
-      [
-        "Marco Centenari",
-        "ad del Gruppo San Donato, riprende le redini del San Raffaele dopo Francesco Galli"
-      ]
-    ],
-    "timeline": [
-      [
-        "novembre 2025",
-        "L'allora amministratore unico Francesco Galli stipula la convenzione con Auxilium Care Scarl; secondo i tecnici dell'Ats la scelta cade sull'offerta più bassa",
-        null
-      ],
-      [
-        "5 dicembre 2025",
-        "Notte di Sant'Ambrogio: la coop debutta in tre reparti d'area critica dell'Iceberg e va in tilt per 48 ore",
-        true
-      ],
-      [
-        "13 dicembre 2025",
-        "La Procura di Milano apre un'inchiesta conoscitiva, senza titolo di reato né indagati, dopo le relazioni di Nas e Squadra Mobile",
-        true
-      ],
-      [
-        "15 dicembre 2025",
-        "Secondo la Repubblica l'inchiesta dovrà accertare anche se il personale della coop sia stato formato; il fascicolo è affidato al pm Filippini",
-        null
-      ],
-      [
-        "21 gennaio 2026",
-        "Sanzione amministrativa al San Raffaele da 6 000 a 60 000 euro, pagata in forma ridotta con 12.036,3 euro",
-        null
-      ],
-      [
-        "28 gennaio 2026",
-        "Ispezione dei tecnici del Ministero della Salute al San Raffaele, il 28 e 29 gennaio",
-        null
-      ],
-      [
-        "28 luglio 2026",
-        "La relazione degli ispettori ministeriali arriva sul tavolo del pm Filippini: coop ingaggiata senza l'ok del direttore sanitario, formazione inadeguata; Galli indagato",
-        true
-      ]
-    ],
-    "financial": [
-      "<strong>da 6 000 a 60 000 euro</strong> la sanzione amministrativa comminata al San Raffaele, pagata in forma ridotta a <strong>12.036,3 euro</strong> (spese di notifica incluse)",
-      "<strong>120 minuti</strong> di assistenza infermieristica per paziente al giorno: il minimo non rispettato in quattro giornate a campione tra il 30 novembre e il 5 dicembre, secondo l'Ats",
-      "<strong>una ventina di infermieri</strong> si erano dimessi dal solo Iceberg durante la gestione Galli"
-    ],
-    "courts": []
-  }
+  [
+   "PAVZONYE_Z0",
+   "Caos San Raffaele: il servizio di GoodMorning Milano",
+   "Segmento della trasmissione GoodMorning Milano dedicato al caos al San Raffaele."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Notte del <strong>5 dicembre 2025</strong>, ponte di Sant'Ambrogio: all'ospedale <strong>San Raffaele</strong> di Milano la cooperativa sociale <strong>Auxilium Care Scarl</strong> debutta nell'assistenza infermieristica in tre reparti d'area critica del padiglione Iceberg (Degenza 1 - Cure avanzate, Degenza 2 - Alta intensità e Admission room), tutti collegati al pronto soccorso. Ne seguono <strong>48 ore di caos</strong>: nelle mail interne dei dipendenti, citate da Il Giorno, un infermiere non sa attaccare una maschera per la Niv, una collega somministra in un'ora il dosaggio di un antiaritmico da dilazionare in dieci e poi abbandona il turno. I dipendenti del San Raffaele tamponano l'emergenza e, scrive il quotidiano, non si registrano vittime. La coop fa capo alla galassia <strong>Auxilium</strong> fondata dall'imprenditore lucano Angelo Chiorazzo, vicepresidente del Consiglio regionale della Basilicata.</p><p>Il <strong>13 dicembre 2025</strong> la <strong>Procura di Milano</strong> apre un'inchiesta conoscitiva, senza titolo di reato né indagati, dopo la trasmissione delle relazioni dei carabinieri del Nas e della Squadra Mobile. Il fascicolo è coordinato dalla procuratrice aggiunta <strong>Tiziana Siciliano</strong> e dal pm <strong>Paolo Filippini</strong>, del sesto Dipartimento; saranno ascoltati i lavoratori del San Raffaele e di Auxilium Care. Dai primi accertamenti dell'Ispettorato del Lavoro emergono possibili inadempienze contrattuali su rapporti di lavoro, formazione e abilitazioni. Secondo i tecnici dell'Ats Metropolitana la convenzione con la coop, stipulata nel <strong>novembre 2025</strong> dall'allora amministratore unico <strong>Francesco Galli</strong>, arrivò «dopo aver valutato più offerte e scelto la più bassa»; durante la sua gestione si erano dimessi dal solo Iceberg una ventina di infermieri.</p><p>Il <strong>28 luglio 2026</strong> sul tavolo di Filippini arriva la relazione degli ispettori del Ministero della Salute, dopo l'ispezione del 28 e 29 gennaio: la coop è stata ingaggiata senza il via libera del direttore sanitario <strong>Roberts Mazzuconi</strong>, la dotazione infermieristica era insufficiente da mesi e mancava formazione per il personale al debutto. Secondo Il Giorno, Galli è <strong>indagato</strong> per violazione della legge su appalti e subappalti, e sul piano penale l'ipotesi più probabile è la richiesta di archiviazione. L'Ats ha contestato al San Raffaele il mancato mantenimento di sei requisiti minimi organizzativi e, il <strong>21 gennaio 2026</strong>, una sanzione da 6 000 a 60 000 euro, pagata in forma ridotta a 12.036,3 euro. Sullo sfondo resta il dossier di MilanoToday sulla macchina degli appalti di Regione Lombardia e di Aria.</p>",
+  "sources_intro": "<a href='https://www.ilgiorno.it/milano/cronaca/ospedale-san-raffaele-procura-inchiesta-ddj9zlrp' target='_blank' rel='noopener'>Il Giorno — la Procura apre l'inchiesta (13 dicembre 2025)</a> · <a href='https://www.ilgiorno.it/milano/cronaca/caos-san-raffaele-inchiesta-procura-milano-infermieri-coop-h8xlnqa7' target='_blank' rel='noopener'>Il Giorno — la relazione degli ispettori ministeriali (28 luglio 2026)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/14/news/indagine_san_raffaele_appalto_coop_esterna_magistrati_aperta_inchiesta_ospedale_infermieri-425038250/' target='_blank' rel='noopener'>la Repubblica Milano — inchiesta sull'appalto alla coop (14 dicembre 2025)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/15/news/san_raffaele_inchiesta_caso_infermieri-425040898/' target='_blank' rel='noopener'>la Repubblica Milano — il caso infermieri (15 dicembre 2025)</a> · <a href='https://www.milanotoday.it/dossier/potere/relazione-dg-welfare-regione-lombardia-aria-2025.html' target='_blank' rel='noopener'>MilanoToday — la macchina degli appalti di Regione Lombardia (dossier 2025)</a>",
+  "figures": [
+   [
+    "San Raffaele (Gruppo San Donato)",
+    "ospedale milanese; i tre reparti dell'Iceberg dove sono scoppiati i disservizi"
+   ],
+   [
+    "Auxilium Care Scarl",
+    "cooperativa sociale della galassia Auxilium fondata da Angelo Chiorazzo; debutta nell'assistenza infermieristica il 5 dicembre 2025"
+   ],
+   [
+    "Francesco Galli",
+    "allora amministratore unico del San Raffaele; secondo Il Giorno è indagato per l'appalto alla coop"
+   ],
+   [
+    "Tiziana Siciliano e Paolo Filippini",
+    "procuratrice aggiunta e pm che coordinano l'inchiesta della Procura di Milano"
+   ],
+   [
+    "Guido Bertolaso",
+    "assessore regionale al Welfare; riferisce in Consiglio regionale sul caso e giudica «inappropriata» la sanzione"
+   ],
+   [
+    "Marco Centenari",
+    "ad del Gruppo San Donato, riprende le redini del San Raffaele dopo Francesco Galli"
+   ]
+  ],
+  "timeline": [
+   [
+    "novembre 2025",
+    "L'allora amministratore unico Francesco Galli stipula la convenzione con Auxilium Care Scarl; secondo i tecnici dell'Ats la scelta cade sull'offerta più bassa",
+    null
+   ],
+   [
+    "5 dicembre 2025",
+    "Notte di Sant'Ambrogio: la coop debutta in tre reparti d'area critica dell'Iceberg e va in tilt per 48 ore",
+    true
+   ],
+   [
+    "13 dicembre 2025",
+    "La Procura di Milano apre un'inchiesta conoscitiva, senza titolo di reato né indagati, dopo le relazioni di Nas e Squadra Mobile",
+    true
+   ],
+   [
+    "15 dicembre 2025",
+    "Secondo la Repubblica l'inchiesta dovrà accertare anche se il personale della coop sia stato formato; il fascicolo è affidato al pm Filippini",
+    null
+   ],
+   [
+    "21 gennaio 2026",
+    "Sanzione amministrativa al San Raffaele da 6 000 a 60 000 euro, pagata in forma ridotta con 12.036,3 euro",
+    null
+   ],
+   [
+    "28 gennaio 2026",
+    "Ispezione dei tecnici del Ministero della Salute al San Raffaele, il 28 e 29 gennaio",
+    null
+   ],
+   [
+    "28 luglio 2026",
+    "La relazione degli ispettori ministeriali arriva sul tavolo del pm Filippini: coop ingaggiata senza l'ok del direttore sanitario, formazione inadeguata; Galli indagato",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>da 6 000 a 60 000 euro</strong> la sanzione amministrativa comminata al San Raffaele, pagata in forma ridotta a <strong>12.036,3 euro</strong> (spese di notifica incluse)",
+   "<strong>120 minuti</strong> di assistenza infermieristica per paziente al giorno: il minimo non rispettato in quattro giornate a campione tra il 30 novembre e il 5 dicembre, secondo l'Ats",
+   "<strong>una ventina di infermieri</strong> si erano dimessi dal solo Iceberg durante la gestione Galli"
+  ],
+  "courts": []
+ },
+ "overeno": "2026-12-19"
 }

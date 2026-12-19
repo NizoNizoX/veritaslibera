@@ -1,50 +1,106 @@
 {
-  "slug": "afera-wizowa",
-  "emoji": "🛂",
-  "title": "Afera wizowa: wizy za łapówki w MSZ",
-  "period": "2022–",
-  "desc": "Śledztwo Prokuratury Krajowej w sprawie płatnej protekcji przy wydawaniu wiz w Ministerstwie Spraw Zagranicznych. Do grudnia 2025 r. dwa akty oskarżenia objęły 10 osób — w tym Edgara K., b. wiceministra Piotra Wawrzyka i dwóch byłych dyrektorów Departamentu Konsularnego MSZ.",
-  "kategoria": "Korupcia",
-  "videoUrls": [
-    ["OFQmnoISgEk", "Superwizjer TVN", "„Afera wizowa i tajski masaż” – rozmowa z autorem reportażu w studiu TVN24"],
-    ["hZSuRjh3Fks", "Wirtualna Polska", "Edgar K. obciąża Wawrzyka przed komisją śledczą"]
+ "slug": "afera-wizowa",
+ "emoji": "🛂",
+ "title": "Afera wizowa: wizy za łapówki w MSZ",
+ "period": "2022–",
+ "desc": "Śledztwo Prokuratury Krajowej w sprawie płatnej protekcji przy wydawaniu wiz w Ministerstwie Spraw Zagranicznych. Do grudnia 2025 r. dwa akty oskarżenia objęły 10 osób — w tym Edgara K., b. wiceministra Piotra Wawrzyka i dwóch byłych dyrektorów Departamentu Konsularnego MSZ.",
+ "kategoria": "Korupcia",
+ "videoUrls": [
+  [
+   "OFQmnoISgEk",
+   "Superwizjer TVN",
+   "„Afera wizowa i tajski masaż” – rozmowa z autorem reportażu w studiu TVN24"
   ],
-  "country": "PL",
-  "sections": {
-    "intro": "<p>Śledztwo w sprawie tzw. afery wizowej Prokuratura Krajowa wszczęła <strong>7 marca 2023 r.</strong> na podstawie materiałów Centralnego Biura Antykorupcyjnego. Prowadzi je Lubelski Wydział Zamiejscowy Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji PK wspólnie z CBA. Według aktu oskarżenia <strong>Edgar K.</strong> powoływał się na wpływy w Ministerstwie Spraw Zagranicznych i w polskich placówkach dyplomatycznych i — wykorzystując znajomości z pełniącym funkcję sekretarza stanu <strong>Piotrem Wawrzykiem</strong> — w zamian za korzyści majątkowe pośredniczył w uzyskaniu wiz dla cudzoziemców. Sprawa stała się publiczna we wrześniu 2023 r.; prokuratura przekazała wtedy, że Edgar K. przekazał dane co najmniej <strong>607 cudzoziemców</strong>, z których co najmniej <strong>358</strong> otrzymało wizy, a wartość przyjętych korzyści przekroczyła równowartość <strong>500 tys. zł</strong>.</p><p><strong>14 sierpnia 2025 r.</strong> do Sądu Rejonowego dla Warszawy-Śródmieścia trafił pierwszy akt oskarżenia — przeciwko <strong>6 osobom</strong> (Beacie W., Saikatowi B., Anzhalice R., Filipowi P., Monice R. i Mariuszowi G.) — obejmujący <strong>14 przestępstw</strong> płatnej protekcji z art. 230a § 1 k.k., popełnianych od marca 2022 r. do 26 kwietnia 2023 r. Chodziło o przekazywanie Edgarowi K. korzyści od dwóch do kilkunastu tysięcy złotych za każdą wizę; dane <strong>364 cudzoziemców</strong> trafiały przez Piotra W. i Departament Konsularny MSZ do placówek w <strong>13 krajach</strong>, głównie w Azji. <strong>30 grudnia 2025 r.</strong> prokurator skierował do sądu drugi akt oskarżenia wobec <strong>4 osób</strong>: Edgara K. (9 przestępstw płatnej protekcji w latach 2022–2023; pośrednictwo dla ponad 600 cudzoziemców, w szczególności obywateli Indii, Nepalu, Tajlandii i Filipin, za kilka setek tysięcy złotych), Piotra W. (przekroczenie uprawnień i ujawnienie informacji służbowej, od lutego 2022 r. do maja 2023 r.) oraz Marcina J. i Beaty B., byłego dyrektora i byłej zastępczyni dyrektora Departamentu Konsularnego MSZ. Wawrzyk nie przyznał się do zarzutów; według prokuratury nie otrzymywał korzyści majątkowej, a działał m.in. w celu korzyści rzędu 400–500 zł od każdego sprowadzonego cudzoziemca.</p><p>Łącznie w śledztwie zarzuty popełnienia <strong>27 przestępstw</strong> przedstawiono <strong>11 osobom</strong>; po skierowaniu drugiego aktu oskarżenia status podejrzanego ma jeszcze jedna osoba, poszukiwana listem gończym. Śledztwo jest kontynuowane i dotyczy przede wszystkim prac legislacyjnych nad zmianami ustawy o cudzoziemcach i rozporządzeń wykonawczych oraz utworzenia Centrum Decyzji Wizowych w Łodzi i Centrum Informacji Konsularnej w Kielcach. Komisja śledcza skierowała do prokuratury zawiadomienia m.in. w sprawie programu Poland.Business Harbour i nadzoru nad działalnością konsularną; same zawiadomienia nie oznaczają postawienia zarzutów.</p>",
-    "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/drugi-akt-oskarzenia-w-sprawie-afery-wizowej' target='_blank' rel='noopener'>Prokuratura Krajowa — drugi akt oskarżenia w sprawie afery wizowej (30 grudnia 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/pierwszy-akt-oskarzenia-afera-wizowa' target='_blank' rel='noopener'>Prokuratura Krajowa — pierwszy akt oskarżenia (14 sierpnia 2025)</a> · <a href='https://aferoteka.pl/sprawy/sprawa-wizowa-msz' target='_blank' rel='noopener'>Aferoteka — sprawa wizowa w MSZ (kalendarium)</a> · <a href='https://tvn24.pl/polska/afera-wizowa-o-co-chodzi-wizy-za-lapowki-dymisja-piotra-wawrzyka-sledztwo-prokuratury-i-cba-co-wiemy-st7343190' target='_blank' rel='noopener'>TVN24 — afera wizowa: o co chodzi</a> · <a href='https://www.polsatnews.pl/wiadomosc/2025-12-30/byly-wiceszef-msz-z-aktem-oskarzenia-w-tle-afera-wizowa/' target='_blank' rel='noopener'>Polsat News — były wiceminister z aktem oskarżenia (30 grudnia 2025)</a>",
-    "figures": [
-      ["Piotr Wawrzyk", "wiceminister spraw zagranicznych w latach 2018–2023; oskarżony o przekroczenie uprawnień i ujawnienie informacji służbowej, nie przyznał się"],
-      ["Edgar K.", "przedsiębiorca; według śledczych powoływał się na wpływy w MSZ i pośredniczył w uzyskaniu wiz; przyznał się do 9 przestępstw płatnej protekcji"],
-      ["Marcin J.", "były dyrektor Departamentu Konsularnego MSZ, oskarżony o przekroczenie uprawnień (art. 231 § 2 k.k.)"],
-      ["Beata B.", "była zastępczyni dyrektora Departamentu Konsularnego MSZ, oskarżona o przekroczenie uprawnień"],
-      ["Prokuratura Krajowa i CBA", "Lubelski Wydział Zamiejscowy Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji PK prowadzi śledztwo od 7 marca 2023 r. wspólnie z CBA"]
-    ],
-    "timeline": [
-      ["luty 2022", "Początek okresu objętego zarzutami wobec Piotra W. (wiceminister nadzorujący pion konsularny) — do maja 2023 r.", null],
-      ["7 marca 2023", "Prokuratura Krajowa wszczyna śledztwo w sprawie afery wizowej na podstawie materiałów CBA", null],
-      ["5 września 2023", "Sprawa staje się publiczna; do dymisji podaje się wiceminister spraw zagranicznych Piotr Wawrzyk", true],
-      ["wrzesień 2024", "Prokuratura podaje: Edgar K. przekazał dane co najmniej 607 cudzoziemców, co najmniej 358 otrzymało wizy, wartość korzyści przekroczyła 500 tys. zł", null],
-      ["14 sierpnia 2025", "Pierwszy akt oskarżenia do Sądu Rejonowego dla Warszawy-Śródmieścia: 6 osób i 14 przestępstw płatnej protekcji z lat 2022–2023", true],
-      ["30 grudnia 2025", "Drugi akt oskarżenia: Edgar K., Piotr Wawrzyk, Marcin J. i Beata B.; łącznie 27 przestępstw przedstawiono 11 osobom", true]
-    ],
-    "financial": [
-      "<strong>364 cudzoziemców</strong> — których dane przekazano za pośrednictwem Piotra W. i Departamentu Konsularnego MSZ do placówek w 13 krajach (pierwszy akt oskarżenia)",
-      "<strong>ponad 600 osób</strong> — cudzoziemcy, w których sprawach pośrednictwa podjął się Edgar K. według drugiego aktu oskarżenia",
-      "<strong>od 2 do kilkunastu tysięcy złotych</strong> — kwoty przekazywane za każdą uzyskaną wizę według pierwszego aktu oskarżenia",
-      "<strong>400–500 zł za każdego cudzoziemca</strong> — korzyść, do której osiągnięcia przez Edgara K. dążył Piotr W. według prokuratury",
-      "<strong>co najmniej 358 wiz i ponad 500 tys. zł</strong> — ustalenia prokuratury z września 2024 r. (607 cudzoziemców)"
-    ],
-    "courts": [
-      ["14 sierpnia 2025", "Prokuratura Krajowa kieruje do Sądu Rejonowego dla Warszawy-Śródmieścia pierwszy akt oskarżenia przeciwko 6 osobom (14 przestępstw z art. 230a § 1 k.k.)", null],
-      ["30 grudnia 2025", "Prokuratura Krajowa kieruje do Sądu Rejonowego dla Warszawy-Śródmieścia drugi akt oskarżenia przeciwko 4 osobom (Edgar K., Piotr W., Marcin J., Beata B.)", true]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "migrácia"
+  [
+   "hZSuRjh3Fks",
+   "Wirtualna Polska",
+   "Edgar K. obciąża Wawrzyka przed komisją śledczą"
+  ]
+ ],
+ "country": "PL",
+ "sections": {
+  "intro": "<p>Śledztwo w sprawie tzw. afery wizowej Prokuratura Krajowa wszczęła <strong>7 marca 2023 r.</strong> na podstawie materiałów Centralnego Biura Antykorupcyjnego. Prowadzi je Lubelski Wydział Zamiejscowy Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji PK wspólnie z CBA. Według aktu oskarżenia <strong>Edgar K.</strong> powoływał się na wpływy w Ministerstwie Spraw Zagranicznych i w polskich placówkach dyplomatycznych i — wykorzystując znajomości z pełniącym funkcję sekretarza stanu <strong>Piotrem Wawrzykiem</strong> — w zamian za korzyści majątkowe pośredniczył w uzyskaniu wiz dla cudzoziemców. Sprawa stała się publiczna we wrześniu 2023 r.; prokuratura przekazała wtedy, że Edgar K. przekazał dane co najmniej <strong>607 cudzoziemców</strong>, z których co najmniej <strong>358</strong> otrzymało wizy, a wartość przyjętych korzyści przekroczyła równowartość <strong>500 tys. zł</strong>.</p><p><strong>14 sierpnia 2025 r.</strong> do Sądu Rejonowego dla Warszawy-Śródmieścia trafił pierwszy akt oskarżenia — przeciwko <strong>6 osobom</strong> (Beacie W., Saikatowi B., Anzhalice R., Filipowi P., Monice R. i Mariuszowi G.) — obejmujący <strong>14 przestępstw</strong> płatnej protekcji z art. 230a § 1 k.k., popełnianych od marca 2022 r. do 26 kwietnia 2023 r. Chodziło o przekazywanie Edgarowi K. korzyści od dwóch do kilkunastu tysięcy złotych za każdą wizę; dane <strong>364 cudzoziemców</strong> trafiały przez Piotra W. i Departament Konsularny MSZ do placówek w <strong>13 krajach</strong>, głównie w Azji. <strong>30 grudnia 2025 r.</strong> prokurator skierował do sądu drugi akt oskarżenia wobec <strong>4 osób</strong>: Edgara K. (9 przestępstw płatnej protekcji w latach 2022–2023; pośrednictwo dla ponad 600 cudzoziemców, w szczególności obywateli Indii, Nepalu, Tajlandii i Filipin, za kilka setek tysięcy złotych), Piotra W. (przekroczenie uprawnień i ujawnienie informacji służbowej, od lutego 2022 r. do maja 2023 r.) oraz Marcina J. i Beaty B., byłego dyrektora i byłej zastępczyni dyrektora Departamentu Konsularnego MSZ. Wawrzyk nie przyznał się do zarzutów; według prokuratury nie otrzymywał korzyści majątkowej, a działał m.in. w celu korzyści rzędu 400–500 zł od każdego sprowadzonego cudzoziemca.</p><p>Łącznie w śledztwie zarzuty popełnienia <strong>27 przestępstw</strong> przedstawiono <strong>11 osobom</strong>; po skierowaniu drugiego aktu oskarżenia status podejrzanego ma jeszcze jedna osoba, poszukiwana listem gończym. Śledztwo jest kontynuowane i dotyczy przede wszystkim prac legislacyjnych nad zmianami ustawy o cudzoziemcach i rozporządzeń wykonawczych oraz utworzenia Centrum Decyzji Wizowych w Łodzi i Centrum Informacji Konsularnej w Kielcach. Komisja śledcza skierowała do prokuratury zawiadomienia m.in. w sprawie programu Poland.Business Harbour i nadzoru nad działalnością konsularną; same zawiadomienia nie oznaczają postawienia zarzutów.</p>",
+  "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/drugi-akt-oskarzenia-w-sprawie-afery-wizowej' target='_blank' rel='noopener'>Prokuratura Krajowa — drugi akt oskarżenia w sprawie afery wizowej (30 grudnia 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/pierwszy-akt-oskarzenia-afera-wizowa' target='_blank' rel='noopener'>Prokuratura Krajowa — pierwszy akt oskarżenia (14 sierpnia 2025)</a> · <a href='https://aferoteka.pl/sprawy/sprawa-wizowa-msz' target='_blank' rel='noopener'>Aferoteka — sprawa wizowa w MSZ (kalendarium)</a> · <a href='https://tvn24.pl/polska/afera-wizowa-o-co-chodzi-wizy-za-lapowki-dymisja-piotra-wawrzyka-sledztwo-prokuratury-i-cba-co-wiemy-st7343190' target='_blank' rel='noopener'>TVN24 — afera wizowa: o co chodzi</a> · <a href='https://www.polsatnews.pl/wiadomosc/2025-12-30/byly-wiceszef-msz-z-aktem-oskarzenia-w-tle-afera-wizowa/' target='_blank' rel='noopener'>Polsat News — były wiceminister z aktem oskarżenia (30 grudnia 2025)</a>",
+  "figures": [
+   [
+    "Piotr Wawrzyk",
+    "wiceminister spraw zagranicznych w latach 2018–2023; oskarżony o przekroczenie uprawnień i ujawnienie informacji służbowej, nie przyznał się"
+   ],
+   [
+    "Edgar K.",
+    "przedsiębiorca; według śledczych powoływał się na wpływy w MSZ i pośredniczył w uzyskaniu wiz; przyznał się do 9 przestępstw płatnej protekcji"
+   ],
+   [
+    "Marcin J.",
+    "były dyrektor Departamentu Konsularnego MSZ, oskarżony o przekroczenie uprawnień (art. 231 § 2 k.k.)"
+   ],
+   [
+    "Beata B.",
+    "była zastępczyni dyrektora Departamentu Konsularnego MSZ, oskarżona o przekroczenie uprawnień"
+   ],
+   [
+    "Prokuratura Krajowa i CBA",
+    "Lubelski Wydział Zamiejscowy Departamentu do Spraw Przestępczości Zorganizowanej i Korupcji PK prowadzi śledztwo od 7 marca 2023 r. wspólnie z CBA"
+   ]
   ],
-  "rok_zaciatok": 2022,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "luty 2022",
+    "Początek okresu objętego zarzutami wobec Piotra W. (wiceminister nadzorujący pion konsularny) — do maja 2023 r.",
+    null
+   ],
+   [
+    "7 marca 2023",
+    "Prokuratura Krajowa wszczyna śledztwo w sprawie afery wizowej na podstawie materiałów CBA",
+    null
+   ],
+   [
+    "5 września 2023",
+    "Sprawa staje się publiczna; do dymisji podaje się wiceminister spraw zagranicznych Piotr Wawrzyk",
+    true
+   ],
+   [
+    "wrzesień 2024",
+    "Prokuratura podaje: Edgar K. przekazał dane co najmniej 607 cudzoziemców, co najmniej 358 otrzymało wizy, wartość korzyści przekroczyła 500 tys. zł",
+    null
+   ],
+   [
+    "14 sierpnia 2025",
+    "Pierwszy akt oskarżenia do Sądu Rejonowego dla Warszawy-Śródmieścia: 6 osób i 14 przestępstw płatnej protekcji z lat 2022–2023",
+    true
+   ],
+   [
+    "30 grudnia 2025",
+    "Drugi akt oskarżenia: Edgar K., Piotr Wawrzyk, Marcin J. i Beata B.; łącznie 27 przestępstw przedstawiono 11 osobom",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>364 cudzoziemców</strong> — których dane przekazano za pośrednictwem Piotra W. i Departamentu Konsularnego MSZ do placówek w 13 krajach (pierwszy akt oskarżenia)",
+   "<strong>ponad 600 osób</strong> — cudzoziemcy, w których sprawach pośrednictwa podjął się Edgar K. według drugiego aktu oskarżenia",
+   "<strong>od 2 do kilkunastu tysięcy złotych</strong> — kwoty przekazywane za każdą uzyskaną wizę według pierwszego aktu oskarżenia",
+   "<strong>400–500 zł za każdego cudzoziemca</strong> — korzyść, do której osiągnięcia przez Edgara K. dążył Piotr W. według prokuratury",
+   "<strong>co najmniej 358 wiz i ponad 500 tys. zł</strong> — ustalenia prokuratury z września 2024 r. (607 cudzoziemców)"
+  ],
+  "courts": [
+   [
+    "14 sierpnia 2025",
+    "Prokuratura Krajowa kieruje do Sądu Rejonowego dla Warszawy-Śródmieścia pierwszy akt oskarżenia przeciwko 6 osobom (14 przestępstw z art. 230a § 1 k.k.)",
+    null
+   ],
+   [
+    "30 grudnia 2025",
+    "Prokuratura Krajowa kieruje do Sądu Rejonowego dla Warszawy-Śródmieścia drugi akt oskarżenia przeciwko 4 osobom (Edgar K., Piotr W., Marcin J., Beata B.)",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "migrácia"
+ ],
+ "rok_zaciatok": 2022,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

@@ -1,127 +1,128 @@
 {
-  "slug": "nord-stream-prozess",
-  "emoji": "🌊",
-  "title": "Nord Stream: Prozess um die Pipeline-Sprengung",
-  "period": "2022–",
-  "desc": "Nach den Detonationen an den Nord-Stream-Pipelines im September 2022 ermittelt der Generalbundesanwalt; seit Oktober 2026 läuft in Hamburg der Staatsschutzprozess gegen einen ukrainischen Ex-Offizier.",
-  "kategoria": "Nevyriešené prípady",
-  "videoUrls": [
-    [
-      "7ZdVAXO8GVs",
-      "WELT Nachrichtensender",
-      "WELT-Video: ukrainischer Ex-Offizier in Hamburg vor Gericht"
-    ]
+ "slug": "nord-stream-prozess",
+ "emoji": "🌊",
+ "title": "Nord Stream: Prozess um die Pipeline-Sprengung",
+ "period": "2022–",
+ "desc": "Nach den Detonationen an den Nord-Stream-Pipelines im September 2022 ermittelt der Generalbundesanwalt; seit Oktober 2026 läuft in Hamburg der Staatsschutzprozess gegen einen ukrainischen Ex-Offizier.",
+ "kategoria": "Nevyriešené prípady",
+ "videoUrls": [
+  [
+   "7ZdVAXO8GVs",
+   "WELT Nachrichtensender",
+   "WELT-Video: ukrainischer Ex-Offizier in Hamburg vor Gericht"
+  ]
+ ],
+ "country": "DE",
+ "sections": {
+  "intro": "<p>Am <strong>26. September 2022</strong> wurden die Pipelines Nord Stream 1 und Nord Stream 2 in rund <strong>80 Metern</strong> Tiefe bei Bornholm durch Detonationen beschädigt. Nord Stream 1 hatte zuvor etwa die Hälfte des jährlichen Erdgasverbrauchs in Deutschland für die Energieversorgung gedeckt.</p><p>Die Ermittlungen führen der Generalbundesanwalt und das BKA; die Bundesanwaltschaft hat die ausschließliche Zuständigkeit nach dem VStGB. Am <strong>30. Juni 2026</strong> erhob der Generalbundesanwalt Anklage gegen den Ukrainer Serhii K. vor dem Staatsschutzsenat des Hanseatischen Oberlandesgerichts. Die Anklage wirft ihm unter anderem ein Kriegsverbrechen durch Angriff auf zivile Objekte, die Herbeiführung einer Sprengstoffexplosion sowie die Störung öffentlicher Betriebe vor.</p><p>Der Staatsschutzsenat eröffnete am <strong>2. September 2026</strong> das Hauptverfahren (Az. 3 St 2/26); der erste Verhandlungstag war der <strong>14. Oktober 2026</strong>. Der Angeklagte schwieg, die Verteidigung beantragte die Einstellung des Verfahrens wegen einer Einschränkung der Verteidigung; der Antrag wurde am <strong>27. Oktober 2026</strong> zurückgewiesen.</p>",
+  "sources_intro": "<a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-07-2026.html' target='_blank' rel='noopener'>Generalbundesanwalt — PM: Anklage wegen Sprengung der Nord-Stream-Gaspipelines (2. Juli 2026)</a> · <a href='https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/anklage-wegen-der-sprengung-der-nord-stream-gaspipelines-1215728' target='_blank' rel='noopener'>Hanseatisches OLG — Hauptverfahren 3 St 2/26 eröffnet (2. September 2026)</a> · <a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-19-08-2026.html' target='_blank' rel='noopener'>Generalbundesanwalt — PM: Festnahme Vladimir Z. in Pula (19. August 2026)</a> · <a href='https://www.tagesschau.de/investigativ/ndr-wdr/nordstream-anschlag-prozess-olg-hamburg-100.html' target='_blank' rel='noopener'>tagesschau/NDR/WDR — Die Indizien gegen den mutmaßlichen Saboteur (8. Oktober 2026)</a> · <a href='https://www.ndr.de/nachrichten/hamburg/nord-stream-prozess-in-hamburg-beginnt-darum-gehts,nord-stream-prozess-auftakt-100.html' target='_blank' rel='noopener'>NDR — Prozessbeginn in Hamburg (14. Oktober 2026)</a> · <a href='https://www.lto.de/recht/nachrichten/n/prozess-olg-hanseatisches-pipeline-nord-stream-sprengung-nebenklage-gazprom-toechter/print.html' target='_blank' rel='noopener'>LTO — Gazprom-Töchter keine Nebenkläger (Beschl. v. 30. September 2026)</a>",
+  "figures": [
+   [
+    "Serhii K.",
+    "Angeklagter, Ex-Offizier der ukrainischen Spezialkräfte, Unternehmer im Energiebereich"
+   ],
+   [
+    "Vladimir Z.",
+    "zweiter Festgenommener, in Pula (Kroatien) festgenommen"
+   ],
+   [
+    "Jens Meyer-Lohkamp",
+    "Verteidiger"
+   ],
+   [
+    "Bundesanwaltschaft / BKA",
+    "Ermittlungsbehörden"
+   ],
+   [
+    "Vorsitzende Richterin des OLG-Senats",
+    "Leitung des Staatsschutzsenats"
+   ]
   ],
-  "country": "DE",
-  "sections": {
-    "intro": "<p>Am <strong>26. September 2022</strong> wurden die Pipelines Nord Stream 1 und Nord Stream 2 in rund <strong>80 Metern</strong> Tiefe bei Bornholm durch Detonationen beschädigt. Nord Stream 1 hatte zuvor etwa die Hälfte des jährlichen Erdgasverbrauchs in Deutschland für die Energieversorgung gedeckt.</p><p>Die Ermittlungen führen der Generalbundesanwalt und das BKA; die Bundesanwaltschaft hat die ausschließliche Zuständigkeit nach dem VStGB. Am <strong>30. Juni 2026</strong> erhob der Generalbundesanwalt Anklage gegen den Ukrainer Serhii K. vor dem Staatsschutzsenat des Hanseatischen Oberlandesgerichts. Die Anklage wirft ihm unter anderem ein Kriegsverbrechen durch Angriff auf zivile Objekte, die Herbeiführung einer Sprengstoffexplosion sowie die Störung öffentlicher Betriebe vor.</p><p>Der Staatsschutzsenat eröffnete am <strong>2. September 2026</strong> das Hauptverfahren (Az. 3 St 2/26); der erste Verhandlungstag war der <strong>14. Oktober 2026</strong>. Der Angeklagte schwieg, die Verteidigung beantragte die Einstellung des Verfahrens wegen einer Einschränkung der Verteidigung; der Antrag wurde am <strong>27. Oktober 2026</strong> zurückgewiesen.</p>",
-    "sources_intro": "<a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-07-2026.html' target='_blank' rel='noopener'>Generalbundesanwalt — PM: Anklage wegen Sprengung der Nord-Stream-Gaspipelines (2. Juli 2026)</a> · <a href='https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/anklage-wegen-der-sprengung-der-nord-stream-gaspipelines-1215728' target='_blank' rel='noopener'>Hanseatisches OLG — Hauptverfahren 3 St 2/26 eröffnet (2. September 2026)</a> · <a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-19-08-2026.html' target='_blank' rel='noopener'>Generalbundesanwalt — PM: Festnahme Vladimir Z. in Pula (19. August 2026)</a> · <a href='https://www.tagesschau.de/investigativ/ndr-wdr/nordstream-anschlag-prozess-olg-hamburg-100.html' target='_blank' rel='noopener'>tagesschau/NDR/WDR — Die Indizien gegen den mutmaßlichen Saboteur (8. Oktober 2026)</a> · <a href='https://www.ndr.de/nachrichten/hamburg/nord-stream-prozess-in-hamburg-beginnt-darum-gehts,nord-stream-prozess-auftakt-100.html' target='_blank' rel='noopener'>NDR — Prozessbeginn in Hamburg (14. Oktober 2026)</a> · <a href='https://www.lto.de/recht/nachrichten/n/prozess-olg-hanseatisches-pipeline-nord-stream-sprengung-nebenklage-gazprom-toechter/print.html' target='_blank' rel='noopener'>LTO — Gazprom-Töchter keine Nebenkläger (Beschl. v. 30. September 2026)</a>",
-    "figures": [
-      [
-        "Serhii K.",
-        "Angeklagter, Ex-Offizier der ukrainischen Spezialkräfte, Unternehmer im Energiebereich"
-      ],
-      [
-        "Vladimir Z.",
-        "zweiter Festgenommener, in Pula (Kroatien) festgenommen"
-      ],
-      [
-        "Jens Meyer-Lohkamp",
-        "Verteidiger"
-      ],
-      [
-        "Bundesanwaltschaft / BKA",
-        "Ermittlungsbehörden"
-      ],
-      [
-        "Vorsitzende Richterin des OLG-Senats",
-        "Leitung des Staatsschutzsenats"
-      ]
-    ],
-    "timeline": [
-      [
-        "26. September 2022",
-        "Detonationen an Nord Stream 1 und Nord Stream 2 bei Bornholm in rund 80 Metern Tiefe",
-        null
-      ],
-      [
-        "3. Juni 2024",
-        "Ermittlungsrichter des BGH erlässt Europäischen Haftbefehl gegen Vladimir Z.",
-        null
-      ],
-      [
-        "21. August 2025",
-        "Serhii K. wird in der Provinz Rimini (Italien) auf Grundlage des Europäischen Haftbefehls festgenommen",
-        null
-      ],
-      [
-        "November 2025",
-        "Überstellung von Serhii K. nach Deutschland, danach Untersuchungshaft",
-        null
-      ],
-      [
-        "30. Juni 2026",
-        "Generalbundesanwalt erhebt Anklage vor dem Staatsschutzsenat des Hanseatischen OLG",
-        true
-      ],
-      [
-        "August 2026",
-        "Taucher Vladimir Z. wird in Pula (Kroatien) auf Grundlage des Europäischen Haftbefehls festgenommen",
-        null
-      ],
-      [
-        "2. September 2026",
-        "Staatsschutzsenat eröffnet das Hauptverfahren (Az. 3 St 2/26)",
-        null
-      ],
-      [
-        "14. Oktober 2026",
-        "Erster Verhandlungstag: Angeklagter schweigt, Verteidigung beantragt Einstellung des Verfahrens",
-        null
-      ],
-      [
-        "27. Oktober 2026",
-        "Senat weist den Einstellungsantrag zurück; BKA-Sachverständiger: sechs Explosionen, vier Leckstellen",
-        null
-      ],
-      [
-        "16. Dezember 2026",
-        "15. Verhandlungstag: Aussage des „Roadtrip“-Fahrers mit Widersprüchen",
-        null
-      ]
-    ],
-    "financial": [
-      "<strong>~12 000 €</strong> Charter der Jacht „Andromeda“ (Charter von Rostock/Warnemünde auf Rügen)",
-      "Nord Stream 1 deckte vor der Sprengung <strong>die Hälfte</strong> des jährlichen Erdgasverbrauchs in Deutschland für die Energieversorgung"
-    ],
-    "courts": [
-      [
-        "30. Juni 2026",
-        "Generalbundesanwalt erhebt Anklage vor dem Hanseatischen OLG",
-        true
-      ],
-      [
-        "2. September 2026",
-        "OLG eröffnet das Hauptverfahren (Az. 3 St 2/26)",
-        null
-      ],
-      [
-        "30. September 2026",
-        "OLG lässt die Gazprom-Töchter Nord Stream AG und Nord Stream 2 AG nicht als Nebenkläger zu",
-        null
-      ],
-      [
-        "27. Oktober 2026",
-        "OLG weist den Antrag auf Einstellung des Verfahrens zurück",
-        null
-      ]
-    ]
-  },
-  "themes": [
-    "energetika",
-    "bezpecnost"
+  "timeline": [
+   [
+    "26. September 2022",
+    "Detonationen an Nord Stream 1 und Nord Stream 2 bei Bornholm in rund 80 Metern Tiefe",
+    null
+   ],
+   [
+    "3. Juni 2024",
+    "Ermittlungsrichter des BGH erlässt Europäischen Haftbefehl gegen Vladimir Z.",
+    null
+   ],
+   [
+    "21. August 2025",
+    "Serhii K. wird in der Provinz Rimini (Italien) auf Grundlage des Europäischen Haftbefehls festgenommen",
+    null
+   ],
+   [
+    "November 2025",
+    "Überstellung von Serhii K. nach Deutschland, danach Untersuchungshaft",
+    null
+   ],
+   [
+    "30. Juni 2026",
+    "Generalbundesanwalt erhebt Anklage vor dem Staatsschutzsenat des Hanseatischen OLG",
+    true
+   ],
+   [
+    "August 2026",
+    "Taucher Vladimir Z. wird in Pula (Kroatien) auf Grundlage des Europäischen Haftbefehls festgenommen",
+    null
+   ],
+   [
+    "2. September 2026",
+    "Staatsschutzsenat eröffnet das Hauptverfahren (Az. 3 St 2/26)",
+    null
+   ],
+   [
+    "14. Oktober 2026",
+    "Erster Verhandlungstag: Angeklagter schweigt, Verteidigung beantragt Einstellung des Verfahrens",
+    null
+   ],
+   [
+    "27. Oktober 2026",
+    "Senat weist den Einstellungsantrag zurück; BKA-Sachverständiger: sechs Explosionen, vier Leckstellen",
+    null
+   ],
+   [
+    "16. Dezember 2026",
+    "15. Verhandlungstag: Aussage des „Roadtrip“-Fahrers mit Widersprüchen",
+    null
+   ]
   ],
-  "rok_zaciatok": 2022,
-  "rok_koniec": null,
-  "stav": "behí"
+  "financial": [
+   "<strong>~12 000 €</strong> Charter der Jacht „Andromeda“ (Charter von Rostock/Warnemünde auf Rügen)",
+   "Nord Stream 1 deckte vor der Sprengung <strong>die Hälfte</strong> des jährlichen Erdgasverbrauchs in Deutschland für die Energieversorgung"
+  ],
+  "courts": [
+   [
+    "30. Juni 2026",
+    "Generalbundesanwalt erhebt Anklage vor dem Hanseatischen OLG",
+    true
+   ],
+   [
+    "2. September 2026",
+    "OLG eröffnet das Hauptverfahren (Az. 3 St 2/26)",
+    null
+   ],
+   [
+    "30. September 2026",
+    "OLG lässt die Gazprom-Töchter Nord Stream AG und Nord Stream 2 AG nicht als Nebenkläger zu",
+    null
+   ],
+   [
+    "27. Oktober 2026",
+    "OLG weist den Antrag auf Einstellung des Verfahrens zurück",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "energetika",
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2022,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

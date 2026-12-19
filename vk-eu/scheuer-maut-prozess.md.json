@@ -1,115 +1,116 @@
 {
-  "slug": "scheuer-maut-prozess",
-  "emoji": "🛣️",
-  "title": "Pkw-Maut: Scheuers Prozess und Bewährungsstrafe",
-  "period": "2019–",
-  "desc": "Der gescheiterte Pkw-Maut-Vertrag führt zu einem Strafprozess gegen Ex-Minister Andreas Scheuer. Das LG Berlin verurteilt ihn wegen falscher uneidlicher Aussage zu einer Bewährungsstrafe.",
-  "kategoria": "Justícia",
-  "videoUrls": [
-    [
-      "vVsZwEJMb3s",
-      "tagesschau",
-      "tagesschau-Video zum Urteil gegen Scheuer wegen Falschaussage"
-    ],
-    [
-      "G29MRO4swnw",
-      "WELT Nachrichtensender",
-      "WELT-Video: Ex-Minister Scheuer zu Bewährungsstrafe verurteilt"
-    ]
+ "slug": "scheuer-maut-prozess",
+ "emoji": "🛣️",
+ "title": "Pkw-Maut: Scheuers Prozess und Bewährungsstrafe",
+ "period": "2019–",
+ "desc": "Der gescheiterte Pkw-Maut-Vertrag führt zu einem Strafprozess gegen Ex-Minister Andreas Scheuer. Das LG Berlin verurteilt ihn wegen falscher uneidlicher Aussage zu einer Bewährungsstrafe.",
+ "kategoria": "Justícia",
+ "videoUrls": [
+  [
+   "vVsZwEJMb3s",
+   "tagesschau",
+   "tagesschau-Video zum Urteil gegen Scheuer wegen Falschaussage"
   ],
-  "country": "DE",
-  "sections": {
-    "intro": "<p>Die geplante Pkw-Maut scheiterte <strong>2019</strong>, als der EuGH sie für diskriminierend erklärte. Im <strong>November 2021</strong> bestätigte ein Schiedsspruch den Anspruch der Betreiber CTS Eventim und Kapsch TrafficCom auf Entschädigung; die Bundesrepublik zahlte <strong>243 Mio. €</strong>. Die Betreiber hatten insgesamt <strong>560 Mio. €</strong> gefordert.</p><p>Im Zentrum des Strafverfahrens steht die Frage, ob Scheuer vor dem Untersuchungsausschuss im <strong>Oktober 2020</strong> wahrheitswidrig aussagte, sich an ein „Verschiebungsangebot“ der Manager vom <strong>29. November 2018</strong> nicht zu erinnern. Laut Anklage liegt eine „falsche uneidliche Aussage“ vor (Az. <strong>538 KLs 16/25</strong>).</p><p>Am <strong>17. Dezember 2026</strong> verurteilte das LG Berlin Scheuer und den früheren Staatssekretär Gerhard Schulz zu jeweils <strong>sechs Monaten</strong> auf Bewährung. Die Verteidigung kündigte Revision zum BGH an; Scheuer schrieb auf X: „Das Urteil ist falsch!“</p>",
-    "sources_intro": "<a href='https://www.hallo-muenchen.de/politik/urteil-gegen-andreas-scheuer-bewaehrung-nach-maut-aussage-zr-94643742.html' target='_blank' rel='noopener'>Münchner Merkur/hallo — Scheuer-Urteil: Bewährung (Az. LG Berlin 538 KLs 16/25, 17. Dezember 2026)</a> · <a href='https://www.mittelbayerische.de/nachrichten/tagesthemen/scheuer-verurteilt-vermeintlich-kleine-luege-22648706' target='_blank' rel='noopener'>Mittelbayerische — „Vermeintlich kleine Lüge“: Scheuer verurteilt (17. Dezember 2026)</a> · <a href='https://www.radiosiegen.de/dpa/maut-prozess-staatsanwalt-fordert-geldstrafe-fuer-scheuer-2829376' target='_blank' rel='noopener'>dpa — Maut-Prozess: Staatsanwalt fordert Geldstrafe (10. Dezember 2026)</a> · <a href='https://www.abendzeitung-muenchen.de/politik/maut-prozess-scheuer-wegen-falschaussage-verurteilt-art-1180138' target='_blank' rel='noopener'>Abendzeitung — Scheuer wegen Falschaussage verurteilt</a> · <a href='https://www.tagesschau.de/inland/pkw-maut-schadenersatz-101.html' target='_blank' rel='noopener'>tagesschau — Betreiber haben Anspruch auf Schadensersatz</a> · <a href='https://orf.at/stories/3322878/' target='_blank' rel='noopener'>ORF.at — 243 Mio. Schadenersatz: Das Maut-Fiasko</a>",
-    "figures": [
-      [
-        "Andreas Scheuer",
-        "CSU, ehemaliger Bundesminister für Verkehr"
-      ],
-      [
-        "Gerhard Schulz",
-        "ehemaliger Staatssekretär, Mitangeklagter"
-      ],
-      [
-        "Bernhard Mix",
-        "Oberstaatsanwalt"
-      ],
-      [
-        "Kapsch TrafficCom / CTS Eventim",
-        "Mautbetreiber (Joint Venture)"
-      ]
-    ],
-    "timeline": [
-      [
-        "29. November 2018",
-        "Manager von Kapsch und CTS Eventim bieten ein „Verschiebungsangebot“ an; laut Managern lehnt Scheuer ab.",
-        null
-      ],
-      [
-        "2019",
-        "Der EuGH erklärt die Maut für diskriminierend.",
-        null
-      ],
-      [
-        "Dezember 2019",
-        "Der Maut-Untersuchungsausschuss nimmt seine Arbeit auf; er endet im Sommer 2021.",
-        null
-      ],
-      [
-        "Oktober 2020",
-        "Scheuer und Schulz sagen vor dem U-Ausschuss aus, sich an das Verschiebungsangebot nicht zu erinnern.",
-        null
-      ],
-      [
-        "November 2021",
-        "Schiedsspruch: Die Betreiber haben Anspruch auf Entschädigung; 243 Mio. € werden gezahlt.",
-        null
-      ],
-      [
-        "2025",
-        "Anklage beim LG Berlin (Az. 538 KLs 16/25) wegen „falscher uneidlicher Aussage“.",
-        null
-      ],
-      [
-        "10. Dezember 2026",
-        "Plädoyer: Oberstaatsanwalt Mix fordert Geldstrafen für Scheuer und Schulz.",
-        null
-      ],
-      [
-        "17. Dezember 2026",
-        "Das LG Berlin verurteilt Scheuer und Schulz zu je sechs Monaten auf Bewährung; Revision angekündigt.",
-        true
-      ]
-    ],
-    "financial": [
-      "<strong>243 Mio. €</strong> — 2021 an die Betreiber gezahltes Entschädigungsgeld",
-      "<strong>560 Mio. €</strong> — Forderungen der Mautbetreiber",
-      "<strong>54 000 €</strong> — geforderte Geldstrafe für Scheuer (180 Tagessätze × 300 €)",
-      "<strong>32 400 €</strong> — geforderte Geldstrafe für Schulz"
-    ],
-    "courts": [
-      [
-        "November 2021",
-        "Schiedsspruch: Anspruch auf Entschädigung (zivilrechtlicher Teil).",
-        null
-      ],
-      [
-        "10. Dezember 2026",
-        "Plädoyer der Staatsanwaltschaft: Geldstrafen gefordert.",
-        null
-      ],
-      [
-        "17. Dezember 2026",
-        "LG Berlin (538 KLs 16/25): Scheuer und Schulz je sechs Monate auf Bewährung wegen Falschaussage; Revision angekündigt.",
-        true
-      ]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "justícia"
+  [
+   "G29MRO4swnw",
+   "WELT Nachrichtensender",
+   "WELT-Video: Ex-Minister Scheuer zu Bewährungsstrafe verurteilt"
+  ]
+ ],
+ "country": "DE",
+ "sections": {
+  "intro": "<p>Die geplante Pkw-Maut scheiterte <strong>2019</strong>, als der EuGH sie für diskriminierend erklärte. Im <strong>November 2021</strong> bestätigte ein Schiedsspruch den Anspruch der Betreiber CTS Eventim und Kapsch TrafficCom auf Entschädigung; die Bundesrepublik zahlte <strong>243 Mio. €</strong>. Die Betreiber hatten insgesamt <strong>560 Mio. €</strong> gefordert.</p><p>Im Zentrum des Strafverfahrens steht die Frage, ob Scheuer vor dem Untersuchungsausschuss im <strong>Oktober 2020</strong> wahrheitswidrig aussagte, sich an ein „Verschiebungsangebot“ der Manager vom <strong>29. November 2018</strong> nicht zu erinnern. Laut Anklage liegt eine „falsche uneidliche Aussage“ vor (Az. <strong>538 KLs 16/25</strong>).</p><p>Am <strong>17. Dezember 2026</strong> verurteilte das LG Berlin Scheuer und den früheren Staatssekretär Gerhard Schulz zu jeweils <strong>sechs Monaten</strong> auf Bewährung. Die Verteidigung kündigte Revision zum BGH an; Scheuer schrieb auf X: „Das Urteil ist falsch!“</p>",
+  "sources_intro": "<a href='https://www.hallo-muenchen.de/politik/urteil-gegen-andreas-scheuer-bewaehrung-nach-maut-aussage-zr-94643742.html' target='_blank' rel='noopener'>Münchner Merkur/hallo — Scheuer-Urteil: Bewährung (Az. LG Berlin 538 KLs 16/25, 17. Dezember 2026)</a> · <a href='https://www.mittelbayerische.de/nachrichten/tagesthemen/scheuer-verurteilt-vermeintlich-kleine-luege-22648706' target='_blank' rel='noopener'>Mittelbayerische — „Vermeintlich kleine Lüge“: Scheuer verurteilt (17. Dezember 2026)</a> · <a href='https://www.radiosiegen.de/dpa/maut-prozess-staatsanwalt-fordert-geldstrafe-fuer-scheuer-2829376' target='_blank' rel='noopener'>dpa — Maut-Prozess: Staatsanwalt fordert Geldstrafe (10. Dezember 2026)</a> · <a href='https://www.abendzeitung-muenchen.de/politik/maut-prozess-scheuer-wegen-falschaussage-verurteilt-art-1180138' target='_blank' rel='noopener'>Abendzeitung — Scheuer wegen Falschaussage verurteilt</a> · <a href='https://www.tagesschau.de/inland/pkw-maut-schadenersatz-101.html' target='_blank' rel='noopener'>tagesschau — Betreiber haben Anspruch auf Schadensersatz</a> · <a href='https://orf.at/stories/3322878/' target='_blank' rel='noopener'>ORF.at — 243 Mio. Schadenersatz: Das Maut-Fiasko</a>",
+  "figures": [
+   [
+    "Andreas Scheuer",
+    "CSU, ehemaliger Bundesminister für Verkehr"
+   ],
+   [
+    "Gerhard Schulz",
+    "ehemaliger Staatssekretär, Mitangeklagter"
+   ],
+   [
+    "Bernhard Mix",
+    "Oberstaatsanwalt"
+   ],
+   [
+    "Kapsch TrafficCom / CTS Eventim",
+    "Mautbetreiber (Joint Venture)"
+   ]
   ],
-  "rok_zaciatok": 2019,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "29. November 2018",
+    "Manager von Kapsch und CTS Eventim bieten ein „Verschiebungsangebot“ an; laut Managern lehnt Scheuer ab.",
+    null
+   ],
+   [
+    "2019",
+    "Der EuGH erklärt die Maut für diskriminierend.",
+    null
+   ],
+   [
+    "Dezember 2019",
+    "Der Maut-Untersuchungsausschuss nimmt seine Arbeit auf; er endet im Sommer 2021.",
+    null
+   ],
+   [
+    "Oktober 2020",
+    "Scheuer und Schulz sagen vor dem U-Ausschuss aus, sich an das Verschiebungsangebot nicht zu erinnern.",
+    null
+   ],
+   [
+    "November 2021",
+    "Schiedsspruch: Die Betreiber haben Anspruch auf Entschädigung; 243 Mio. € werden gezahlt.",
+    null
+   ],
+   [
+    "2025",
+    "Anklage beim LG Berlin (Az. 538 KLs 16/25) wegen „falscher uneidlicher Aussage“.",
+    null
+   ],
+   [
+    "10. Dezember 2026",
+    "Plädoyer: Oberstaatsanwalt Mix fordert Geldstrafen für Scheuer und Schulz.",
+    null
+   ],
+   [
+    "17. Dezember 2026",
+    "Das LG Berlin verurteilt Scheuer und Schulz zu je sechs Monaten auf Bewährung; Revision angekündigt.",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>243 Mio. €</strong> — 2021 an die Betreiber gezahltes Entschädigungsgeld",
+   "<strong>560 Mio. €</strong> — Forderungen der Mautbetreiber",
+   "<strong>54 000 €</strong> — geforderte Geldstrafe für Scheuer (180 Tagessätze × 300 €)",
+   "<strong>32 400 €</strong> — geforderte Geldstrafe für Schulz"
+  ],
+  "courts": [
+   [
+    "November 2021",
+    "Schiedsspruch: Anspruch auf Entschädigung (zivilrechtlicher Teil).",
+    null
+   ],
+   [
+    "10. Dezember 2026",
+    "Plädoyer der Staatsanwaltschaft: Geldstrafen gefordert.",
+    null
+   ],
+   [
+    "17. Dezember 2026",
+    "LG Berlin (538 KLs 16/25): Scheuer und Schulz je sechs Monate auf Bewährung wegen Falschaussage; Revision angekündigt.",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "justícia"
+ ],
+ "rok_zaciatok": 2019,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

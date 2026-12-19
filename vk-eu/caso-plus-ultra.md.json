@@ -1,54 +1,139 @@
 {
-  "slug": "caso-plus-ultra",
-  "emoji": "✈️",
-  "title": "Plus Ultra: Zapatero, imputado",
-  "period": "2020–",
-  "desc": "El caso Plus Ultra investiga el rescate público de 53 millones de euros a la aerolínea y las comisiones cobradas por el entorno de José Luis Rodríguez Zapatero, imputado en 2026 por tráfico de influencias.",
-  "kategoria": "Korupcia",
-  "country": "ES",
-  "themes": ["korupcia"],
-  "stav": "behí",
-  "rok_zaciatok": 2020,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["d-iWiweQcgk", "Zapatero, imputado en el caso Plus Ultra", "El juez de la Audiencia Nacional cita al expresidente del Gobierno como imputado y ordena registros en su despacho y en la empresa de sus hijas."],
-    ["w_LO34YhE4k", "Qué es el caso Plus Ultra", "Claves de la causa: el rescate público de la aerolínea, la aerolínea venezolana y la investigación sobre presuntas comisiones."],
-    ["xZqBkzOf1RA", "Las hijas de Zapatero, ante el juez", "Alba y Laura, hijas del expresidente, declaran como investigadas por el papel de su empresa en la trama."]
+ "slug": "caso-plus-ultra",
+ "emoji": "✈️",
+ "title": "Plus Ultra: Zapatero, imputado",
+ "period": "2020–",
+ "desc": "El caso Plus Ultra investiga el rescate público de 53 millones de euros a la aerolínea y las comisiones cobradas por el entorno de José Luis Rodríguez Zapatero, imputado en 2026 por tráfico de influencias.",
+ "kategoria": "Korupcia",
+ "country": "ES",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2020,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "d-iWiweQcgk",
+   "Zapatero, imputado en el caso Plus Ultra",
+   "El juez de la Audiencia Nacional cita al expresidente del Gobierno como imputado y ordena registros en su despacho y en la empresa de sus hijas."
   ],
-  "sections": {
-    "intro": "<p>El <strong>19 de mayo de 2026</strong> el juez <strong>José Luis Calama</strong>, titular del Juzgado Central de Instrucción número 4 de la Audiencia Nacional, citó como imputado al expresidente del Gobierno <strong>José Luis Rodríguez Zapatero</strong> por organización criminal, tráfico de influencias y falsedad documental y lo llamó a declarar el 2 de junio. La causa Plus Ultra investiga supuestos cobros de comisiones ilegales ligados al rescate público de <strong>53 millones de euros</strong> que la SEPI concedió a la aerolínea. Es la primera vez en democracia que un expresidente del Gobierno está imputado en una causa por corrupción.</p><p>En su auto, Calama sitúa a Zapatero en el «vértice» de «una estructura estable y jerarquizada de tráfico de influencias» y le atribuye el papel de presunto líder; el centro de coordinación de la red sería su despacho de la calle Ferraz. El magistrado cifra en <strong>1,9 millones de euros</strong> los presuntos beneficios del expresidente y de su entorno, incluida la empresa de sus hijas, y aprecia indicios de un posible delito de blanqueo de capitales.</p><p>El <strong>19 de diciembre de 2026</strong>, Alba y Laura, hijas de Zapatero, entregaron al juez facturas por algo más de un millón de euros emitidas por su empresa What the Fav a Análisis Relevante e Inteligencia Prospectiva. Zapatero, que declaró como imputado el 17 de junio de 2026 y niega las presiones para lograr el rescate, no ha sido condenado: la causa sigue en fase de instrucción y todos los investigados son presuntos responsables.</p>",
-    "sources_intro": "<a href=\"https://elpais.com/espana/2026-05-19/zapatero-imputado-por-blanqueo-de-capitales-en-el-caso-plus-ultra.html\" target=\"_blank\" rel=\"noopener\">El País — Zapatero, imputado por blanqueo (19 mayo 2026)</a> · <a href=\"https://efe.com/espana/2026-05-19/zapatero-imputacion-blanqueo-capitales-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — el juez ve a Zapatero líder de la estructura (19 mayo 2026)</a> · <a href=\"https://www.bbc.com/mundo/articles/c5y7v2ydqqno\" target=\"_blank\" rel=\"noopener\">BBC Mundo — qué es el caso Plus Ultra (mayo 2026)</a> · <a href=\"https://efe.com/espana/2026-12-19/hijas-de-zapatero-cobraron-millon-euros-a-dos-empresas-caso-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — las hijas de Zapatero entregan facturas por más de un millón de euros (19 diciembre 2026)</a>",
-    "figures": [
-      ["José Luis Rodríguez Zapatero", "Expresidente del Gobierno (2004–2011); imputado por organización criminal, tráfico de influencias y falsedad documental"],
-      ["José Luis Calama", "Magistrado del Juzgado Central de Instrucción número 4 de la Audiencia Nacional, instructor de la causa"],
-      ["Julio Martínez Martínez", "Empresario y amigo personal de Zapatero, dueño de la consultora Análisis Relevante; el auto lo sitúa como intermediario directo con los clientes"],
-      ["Julio Martínez Sola", "Presidente y propietario de Plus Ultra, detenido en diciembre de 2025"],
-      ["Roberto Roselli", "Consejero delegado de Plus Ultra, detenido en diciembre de 2025"],
-      ["Alba y Laura", "Hijas de Zapatero, administradoras y socias de la empresa What the Fav"]
-    ],
-    "timeline": [
-      ["febrero de 2020", "Julio Martínez Martínez, amigo personal de Zapatero, constituye la consultora Análisis Relevante, que factura a Plus Ultra y paga al expresidente por «consultoría global», según El País.", null],
-      ["25 de mayo de 2020", "El consejero delegado de Plus Ultra, Julio Martínez Sola, escribe «siguiendo instrucciones» de Zapatero al vicepresidente del Banco Santander para pedir un crédito ICO, según el auto judicial.", null],
-      ["febrero de 2021", "Dos investigados celebran en mensajes intervenidos la concesión de la ayuda a Plus Ultra cerca de un mes antes de la decisión formal, según el juez.", null],
-      ["9 de marzo de 2021", "El Consejo Gestor del Fondo de Apoyo a la Solvencia de Empresas Estratégicas aprueba definitivamente el rescate de 53 millones de euros a Plus Ultra.", null],
-      ["11 de diciembre de 2025", "La UDEF registra la sede de Plus Ultra y detiene al presidente de la aerolínea, Julio Martínez Sola, y a su consejero delegado, Roberto Roselli, según El País.", null],
-      ["19 de mayo de 2026", "El juzgado central de instrucción número 4 de la Audiencia Nacional cita a Zapatero como imputado el 2 de junio por organización criminal, tráfico de influencias y falsedad documental.", true],
-      ["19 de mayo de 2026", "La UDEF registra el despacho de Zapatero en la calle Ferraz, la empresa de sus hijas What the Fav y otras dos mercantiles, y reclama documentación a la SEPI y a la constructora Aldesa, según El País.", null],
-      ["17 de junio de 2026", "Zapatero declara como imputado ante el juez Calama y niega haber intervenido en el rescate de Plus Ultra, según BBC Mundo.", null],
-      ["30 de noviembre de 2026", "Alba y Laura, hijas de Zapatero, declaran como investigadas ante el juez por el papel «instrumental» que se atribuye a su empresa What the Fav.", null],
-      ["19 de diciembre de 2026", "Las hijas de Zapatero entregan al juez facturas por algo más de un millón de euros emitidas por su empresa a Análisis Relevante e Inteligencia Prospectiva entre junio de 2020 y abril de 2026.", true]
-    ],
-    "financial": [
-      "<strong>53 millones de euros</strong> — rescate público de la SEPI a Plus Ultra, aprobado definitivamente el 9 de marzo de 2021.",
-      "<strong>490.780 euros</strong> cobró Zapatero de la consultora Análisis Relevante por labores de «consultoría global», según el auto del juez Calama.",
-      "<strong>1,9 millones de euros</strong> serían los presuntos beneficios de Zapatero y su entorno, cifra que el auto recoge según EFE.",
-      "<strong>530.000 euros</strong> (el 1 % del rescate) era lo que la mercantil Idella Consulenza Strategica debía cobrar de Plus Ultra, según el auto.",
-      "<strong>239.580 euros</strong> (IVA incluido) facturó What the Fav a Análisis Relevante entre junio de 2020 y noviembre de 2025, y <strong>842.160 euros</strong> a Inteligencia Prospectiva entre febrero de 2021 y abril de 2026."
-    ],
-    "courts": [
-      ["2023", "Las querellas presentadas por el rescate de Plus Ultra quedan archivadas: Fiscalía y Abogacía del Estado concluyeron que no había pruebas suficientes de delito, según BBC Mundo.", null],
-      ["febrero de 2026", "La Audiencia Nacional asume la causa, que hasta entonces instruía un juzgado de Madrid, según BBC Mundo.", null],
-      ["19 de mayo de 2026", "Auto de imputación de Zapatero: el juez lo considera presunto líder de una estructura de tráfico de influencias y aprecia indicios de blanqueo de capitales.", true]
-    ]
-  }
+  [
+   "w_LO34YhE4k",
+   "Qué es el caso Plus Ultra",
+   "Claves de la causa: el rescate público de la aerolínea, la aerolínea venezolana y la investigación sobre presuntas comisiones."
+  ],
+  [
+   "xZqBkzOf1RA",
+   "Las hijas de Zapatero, ante el juez",
+   "Alba y Laura, hijas del expresidente, declaran como investigadas por el papel de su empresa en la trama."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>El <strong>19 de mayo de 2026</strong> el juez <strong>José Luis Calama</strong>, titular del Juzgado Central de Instrucción número 4 de la Audiencia Nacional, citó como imputado al expresidente del Gobierno <strong>José Luis Rodríguez Zapatero</strong> por organización criminal, tráfico de influencias y falsedad documental y lo llamó a declarar el 2 de junio. La causa Plus Ultra investiga supuestos cobros de comisiones ilegales ligados al rescate público de <strong>53 millones de euros</strong> que la SEPI concedió a la aerolínea. Es la primera vez en democracia que un expresidente del Gobierno está imputado en una causa por corrupción.</p><p>En su auto, Calama sitúa a Zapatero en el «vértice» de «una estructura estable y jerarquizada de tráfico de influencias» y le atribuye el papel de presunto líder; el centro de coordinación de la red sería su despacho de la calle Ferraz. El magistrado cifra en <strong>1,9 millones de euros</strong> los presuntos beneficios del expresidente y de su entorno, incluida la empresa de sus hijas, y aprecia indicios de un posible delito de blanqueo de capitales.</p><p>El <strong>19 de diciembre de 2026</strong>, Alba y Laura, hijas de Zapatero, entregaron al juez facturas por algo más de un millón de euros emitidas por su empresa What the Fav a Análisis Relevante e Inteligencia Prospectiva. Zapatero, que declaró como imputado el 17 de junio de 2026 y niega las presiones para lograr el rescate, no ha sido condenado: la causa sigue en fase de instrucción y todos los investigados son presuntos responsables.</p>",
+  "sources_intro": "<a href=\"https://elpais.com/espana/2026-05-19/zapatero-imputado-por-blanqueo-de-capitales-en-el-caso-plus-ultra.html\" target=\"_blank\" rel=\"noopener\">El País — Zapatero, imputado por blanqueo (19 mayo 2026)</a> · <a href=\"https://efe.com/espana/2026-05-19/zapatero-imputacion-blanqueo-capitales-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — el juez ve a Zapatero líder de la estructura (19 mayo 2026)</a> · <a href=\"https://www.bbc.com/mundo/articles/c5y7v2ydqqno\" target=\"_blank\" rel=\"noopener\">BBC Mundo — qué es el caso Plus Ultra (mayo 2026)</a> · <a href=\"https://efe.com/espana/2026-12-19/hijas-de-zapatero-cobraron-millon-euros-a-dos-empresas-caso-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — las hijas de Zapatero entregan facturas por más de un millón de euros (19 diciembre 2026)</a>",
+  "figures": [
+   [
+    "José Luis Rodríguez Zapatero",
+    "Expresidente del Gobierno (2004–2011); imputado por organización criminal, tráfico de influencias y falsedad documental"
+   ],
+   [
+    "José Luis Calama",
+    "Magistrado del Juzgado Central de Instrucción número 4 de la Audiencia Nacional, instructor de la causa"
+   ],
+   [
+    "Julio Martínez Martínez",
+    "Empresario y amigo personal de Zapatero, dueño de la consultora Análisis Relevante; el auto lo sitúa como intermediario directo con los clientes"
+   ],
+   [
+    "Julio Martínez Sola",
+    "Presidente y propietario de Plus Ultra, detenido en diciembre de 2025"
+   ],
+   [
+    "Roberto Roselli",
+    "Consejero delegado de Plus Ultra, detenido en diciembre de 2025"
+   ],
+   [
+    "Alba y Laura",
+    "Hijas de Zapatero, administradoras y socias de la empresa What the Fav"
+   ]
+  ],
+  "timeline": [
+   [
+    "febrero de 2020",
+    "Julio Martínez Martínez, amigo personal de Zapatero, constituye la consultora Análisis Relevante, que factura a Plus Ultra y paga al expresidente por «consultoría global», según El País.",
+    null
+   ],
+   [
+    "25 de mayo de 2020",
+    "El consejero delegado de Plus Ultra, Julio Martínez Sola, escribe «siguiendo instrucciones» de Zapatero al vicepresidente del Banco Santander para pedir un crédito ICO, según el auto judicial.",
+    null
+   ],
+   [
+    "febrero de 2021",
+    "Dos investigados celebran en mensajes intervenidos la concesión de la ayuda a Plus Ultra cerca de un mes antes de la decisión formal, según el juez.",
+    null
+   ],
+   [
+    "9 de marzo de 2021",
+    "El Consejo Gestor del Fondo de Apoyo a la Solvencia de Empresas Estratégicas aprueba definitivamente el rescate de 53 millones de euros a Plus Ultra.",
+    null
+   ],
+   [
+    "11 de diciembre de 2025",
+    "La UDEF registra la sede de Plus Ultra y detiene al presidente de la aerolínea, Julio Martínez Sola, y a su consejero delegado, Roberto Roselli, según El País.",
+    null
+   ],
+   [
+    "19 de mayo de 2026",
+    "El juzgado central de instrucción número 4 de la Audiencia Nacional cita a Zapatero como imputado el 2 de junio por organización criminal, tráfico de influencias y falsedad documental.",
+    true
+   ],
+   [
+    "19 de mayo de 2026",
+    "La UDEF registra el despacho de Zapatero en la calle Ferraz, la empresa de sus hijas What the Fav y otras dos mercantiles, y reclama documentación a la SEPI y a la constructora Aldesa, según El País.",
+    null
+   ],
+   [
+    "17 de junio de 2026",
+    "Zapatero declara como imputado ante el juez Calama y niega haber intervenido en el rescate de Plus Ultra, según BBC Mundo.",
+    null
+   ],
+   [
+    "30 de noviembre de 2026",
+    "Alba y Laura, hijas de Zapatero, declaran como investigadas ante el juez por el papel «instrumental» que se atribuye a su empresa What the Fav.",
+    null
+   ],
+   [
+    "19 de diciembre de 2026",
+    "Las hijas de Zapatero entregan al juez facturas por algo más de un millón de euros emitidas por su empresa a Análisis Relevante e Inteligencia Prospectiva entre junio de 2020 y abril de 2026.",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>53 millones de euros</strong> — rescate público de la SEPI a Plus Ultra, aprobado definitivamente el 9 de marzo de 2021.",
+   "<strong>490.780 euros</strong> cobró Zapatero de la consultora Análisis Relevante por labores de «consultoría global», según el auto del juez Calama.",
+   "<strong>1,9 millones de euros</strong> serían los presuntos beneficios de Zapatero y su entorno, cifra que el auto recoge según EFE.",
+   "<strong>530.000 euros</strong> (el 1 % del rescate) era lo que la mercantil Idella Consulenza Strategica debía cobrar de Plus Ultra, según el auto.",
+   "<strong>239.580 euros</strong> (IVA incluido) facturó What the Fav a Análisis Relevante entre junio de 2020 y noviembre de 2025, y <strong>842.160 euros</strong> a Inteligencia Prospectiva entre febrero de 2021 y abril de 2026."
+  ],
+  "courts": [
+   [
+    "2023",
+    "Las querellas presentadas por el rescate de Plus Ultra quedan archivadas: Fiscalía y Abogacía del Estado concluyeron que no había pruebas suficientes de delito, según BBC Mundo.",
+    null
+   ],
+   [
+    "febrero de 2026",
+    "La Audiencia Nacional asume la causa, que hasta entonces instruía un juzgado de Madrid, según BBC Mundo.",
+    null
+   ],
+   [
+    "19 de mayo de 2026",
+    "Auto de imputación de Zapatero: el juez lo considera presunto líder de una estructura de tráfico de influencias y aprecia indicios de blanqueo de capitales.",
+    true
+   ]
+  ]
+ },
+ "overeno": "2026-12-19"
 }

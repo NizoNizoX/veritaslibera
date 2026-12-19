@@ -1,53 +1,139 @@
 {
-  "slug": "georgescu-potra",
-  "emoji": "🚨",
-  "title": "Georgescu–Potra: dosarul loviturii de stat",
-  "period": "2024–",
-  "desc": "Curtea Constituțională a anulat pe 6 decembrie 2024 alegerile prezidențiale, iar Parchetul General susține că Călin Georgescu și Horațiu Potra au pus la cale, a doua zi, o acțiune violentă în protestele din București programate pe 8 decembrie. Cei doi, alături de alți 20 de inculpați, sunt judecați la Curtea de Apel București pentru tentativă la acțiuni împotriva ordinii constituționale; procesul pe fond a început în septembrie 2026 și a fost amânat de mai multe ori.",
-  "kategoria": "Politika",
-  "country": "RO",
-  "videoUrls": [
-    ["tZl5xbTvEVc", "Antena 3 CNN", "Dosarul Georgescu-Potra"],
-    ["1bD1PhMJYCA", "Antena 3 CNN", "Procesul lovituri de stat"]
+ "slug": "georgescu-potra",
+ "emoji": "🚨",
+ "title": "Georgescu–Potra: dosarul loviturii de stat",
+ "period": "2024–",
+ "desc": "Curtea Constituțională a anulat pe 6 decembrie 2024 alegerile prezidențiale, iar Parchetul General susține că Călin Georgescu și Horațiu Potra au pus la cale, a doua zi, o acțiune violentă în protestele din București programate pe 8 decembrie. Cei doi, alături de alți 20 de inculpați, sunt judecați la Curtea de Apel București pentru tentativă la acțiuni împotriva ordinii constituționale; procesul pe fond a început în septembrie 2026 și a fost amânat de mai multe ori.",
+ "kategoria": "Politika",
+ "country": "RO",
+ "videoUrls": [
+  [
+   "tZl5xbTvEVc",
+   "Antena 3 CNN",
+   "Dosarul Georgescu-Potra"
   ],
-  "sections": {
-    "intro": "<p>La <strong>6 decembrie 2024</strong>, Curtea Constituțională a României (Hotărârea nr. 32) a anulat alegerile prezidențiale, cu două zile înainte de turul al doilea, după ce primul tur fusese câștigat de candidatul independent <strong>Călin Georgescu</strong>. Potrivit rechizitoriului Parchetului General, în dimineața de <strong>7 decembrie 2024</strong>, între orele 10:51 și 12:01, Georgescu s-a întâlnit „în condiții de clandestinitate”, la un centru de echitație din Ciolpani (Ilfov), cu <strong>Horațiu Potra</strong>, mercenar cu activitate în zone de conflict internațional, cu care ar fi discutat un plan de acțiuni violente în București pe 8 decembrie, în contextul protestelor față de anularea scrutinului. Potra ar fi coagulat un grup paramilitar de 21 de persoane, care s-a deplasat spre Capitală cu șapte autoturisme; în noaptea de 7/8 decembrie, poliția a oprit mașinile în urma unui apel la 112 și a găsit arme albe, două pistoale și 65 de materiale pirotehnice din categoria F4.</p><p>Pe <strong>26 februarie 2025</strong>, Parchetul General a dispus punerea în mișcare a acțiunii penale față de Georgescu pentru șase infracțiuni, între care instigare la acțiuni împotriva ordinii constituționale, și l-a plasat sub control judiciar pentru 60 de zile. La 28 februarie, ÎCCJ a emis mandate de arestare preventivă în lipsă pe numele lui Potra, ale fiului și ale nepotului acestuia, plecați din țară; la <strong>9 martie 2025</strong>, Biroul Electoral Central i-a respins candidatura lui Georgescu la alegerile din mai (10 voturi din 14). La <strong>15 septembrie 2025</strong>, Parchetul General a finalizat rechizitoriul (dosarul nr. 6720/284/P/2024), înregistrat a doua zi la Curtea de Apel București: 22 de inculpați. Georgescu este acuzat de complicitate la tentativă la acțiuni împotriva ordinii constituționale și de comunicarea de informații false (două acte materiale), iar Potra — reținut în Dubai la 24 septembrie 2025 și adus în țară la 20 noiembrie 2025 — de tentativă la acțiuni împotriva ordinii constituționale, nerespectarea regimului armelor și munițiilor, a materiilor explozive, operațiuni cu articole pirotehnice și instigare publică.</p><p>La <strong>2 aprilie 2026</strong>, CAB a constatat legalitatea sesizării și a dispus începerea judecății; contestațiile au fost respinse definitiv de ÎCCJ la <strong>6 august 2026</strong>, după mai multe amânări. Primul termen pe fond, din 9 septembrie 2026, s-a încheiat cu o amânare, după care au urmat altele; la <strong>2 decembrie 2026</strong>, instanța a audiat patru martori, între care unul cu identitate protejată și patronul centrului de echitație de la Ciolpani, și a stabilit noul termen pentru 12 ianuarie 2027. Avocații apărării au invocat existența unui „dosar confidențial” și au cerut lămuriri, iar susținătorii lui Georgescu s-au adunat în fața instanței. „Nimeni nu e vinovat”, a declarat Potra la primul termen, iar Georgescu a spus că a „propus armonie în locul urii”. Procesul este în curs; potrivit Libertății, Georgescu are cinci dosare penale și în trei dintre ele a fost trimis în judecată.</p>",
-    "sources_intro": "<a href='https://www.g4media.ro/surse-calin-georgescu-trimis-in-judecata-pentru-complicitate-la-instigare-la-rasturnarea-ordinii-constitutionale.html'>G4Media — comunicatul Parchetului General privind trimiterea în judecată (16 septembrie 2025)</a> · <a href='https://romania.rferl.org/a/perchezitii-potra-georgescu-parchetul-general/33328691.html'>RFE/RL — Georgescu, pus sub control judiciar (26 februarie 2025)</a> · <a href='https://www.rfi.fr/ro/rom%C3%A2nia/20250924-liderul-mercenarilor-hora%C8%9Biu-potra-a-fost-re%C8%9Binut-%C3%AEn-dubai'>RFI — Potra, reținut în Dubai (24 septembrie 2025)</a> · <a href='https://www.dw.com/ro/bec-a-respins-candidatura-lui-c%C4%83lin-georgescu/a-71872394'>DW — BEC respinge candidatura lui Georgescu (9 martie 2025)</a> · <a href='https://www.digi24.ro/stiri/actualitate/justitie/procesul-in-care-horatiu-potra-calin-georgescu-si-alti-20-de-inculpati-sunt-judecati-pentru-lovitura-de-stat-incepe-la-curtea-de-apel-3940311'>Digi24 — primul termen pe fond, amânat; Potra eliberat din arest în iunie (9 septembrie 2026)</a> · <a href='https://hotnews.ro/un-nou-termen-in-dosarul-lui-calin-georgescu-si-horatiu-potra-zeci-de-sustinatori-scandeaza-impotriva-presei-pe-treptele-curtii-de-apel-bucuresti-2359960'>HotNews — amânare, „dosar confidențial”, contestații respinse pe 6 august (28 septembrie 2026)</a> · <a href='https://www.news.ro/justitie/update-curtea-de-apel-bucuresti-amana-pentru-2-decembrie-judecarea-dosarului-in-care-calin-georgescu-horatiu-potra-si-alti-20-de-inculpati-sunt-acuzati-de-tentativa-de-lovitura-de-stat-1922400511002026111322980734'>News.ro — dosarul amânat pentru 2 decembrie (11 noiembrie 2026)</a> · <a href='https://www.news.ro/justitie/update-termen-curtea-apel-bucuresti-dosarul-calin-georgescu-horatiu-potra-alti-20-inculpati-acuzati-tentativa-lovitura-stat-patru-martori-audiati-declarat-calin-georgescu-iesirea-instanta-1922400902002026121123024224'>News.ro — patru martori audiați; termen 12 ianuarie 2027 (2 decembrie 2026)</a> · <a href='https://www.libertatea.ro/stiri/un-martor-cu-identitate-protejata-a-fost-audiat-la-curtea-de-apel-bucuresti-in-dosarul-in-care-calin-georgescu-a-fost-trimis-in-judecata-pentru-tentativa-de-lovitura-de-stat-tkqj0rj'>Libertatea — martor cu identitate protejată; cinci dosare penale (2 decembrie 2026)</a> · <a href='https://www.mediafax.ro/social/patronul-hergheliei-unde-s-au-intalnit-georgescu-si-potra-rupe-tacerea-declaratiile-din-procesul-de-la-curtea-de-apel-23853096'>Mediafax — declarațiile patronului hergheliei de la Ciolpani (2 decembrie 2026)</a>",
-    "figures": [
-      ["Călin Georgescu", "candidat independent la alegerile prezidențiale din 2024, primul în turul I, scrutin anulat de CCR; trimis în judecată în această cauză pentru complicitate la tentativă la acțiuni împotriva ordinii constituționale și comunicarea de informații false; sub control judiciar din 26 februarie 2025; candidatura sa la alegerile din mai 2025 a fost respinsă de BEC"],
-      ["Horațiu Potra", "fost luptător în Legiunea Străină, mercenar cu activitate în zone de conflict; potrivit rechizitoriului, a coagulat grupul paramilitar de 21 de persoane; trimis în judecată pentru tentativă la acțiuni împotriva ordinii constituționale, arme, explozive, articole pirotehnice și instigare publică; arestat preventiv în lipsă, reținut în Dubai în septembrie 2025, adus în țară la 20 noiembrie 2025, sub control judiciar din 3 septembrie 2026"],
-      ["Dorian Potra", "fiul lui Horațiu Potra, inculpat în dosar; a fost reținut în Emiratele Arabe Unite și adus în România la 20 noiembrie 2025, împreună cu tatăl său și cu nepotul acestuia"],
-      ["Alex Florența", "procuror general; a anunțat la 16 septembrie 2025 trimiterea în judecată a celor 22 de inculpați"],
-      ["Dan Cristian Panță", "fost consilier local la Mediaș, menționat în rechizitoriu ca unul dintre oamenii de bază ai lui Horațiu Potra și printre cei care l-au finanțat pe Călin Georgescu în campanie; inculpat, reprezentat de avocata Laura Vicol"]
-    ],
-    "timeline": [
-      ["6 decembrie 2024", "Curtea Constituțională anulează alegerile prezidențiale (Hotărârea nr. 32), cu două zile înainte de turul al doilea, programat pe 8 decembrie", true],
-      ["7 decembrie 2024", "Potrivit rechizitoriului, Georgescu se întâlnește „în condiții de clandestinitate” cu Horațiu Potra la Ciolpani; în noaptea de 7/8 decembrie, șapte autoturisme sunt oprite în trafic, fiind găsite arme albe, două pistoale și 65 de materiale pirotehnice F4", null],
-      ["26 februarie 2025", "Parchetul General pune în mișcare acțiunea penală față de Georgescu pentru șase infracțiuni, între care instigare la acțiuni împotriva ordinii constituționale; control judiciar pentru 60 de zile", null],
-      ["28 februarie 2025", "ÎCCJ emite mandate de arestare preventivă în lipsă pe numele lui Horațiu Potra, ale fiului și nepotului său", null],
-      ["9 martie 2025", "Biroul Electoral Central respinge candidatura lui Georgescu la alegerile prezidențiale din mai, cu 10 voturi din 14", null],
-      ["15 septembrie 2025", "Parchetul General finalizează rechizitoriul în dosarul nr. 6720/284/P/2024: 22 de inculpați, între care Georgescu și Potra; dosarul este înregistrat la Curtea de Apel București pe 16 septembrie", true],
-      ["24 septembrie 2025", "Horațiu Potra este reținut în Dubai; el, fiul și nepotul său sunt aduși în România la 20 noiembrie 2025", null],
-      ["2 aprilie 2026", "Curtea de Apel București constată legalitatea rechizitoriului și dispune începerea judecății pentru toți cei 22 de inculpați", null],
-      ["6 august 2026", "ÎCCJ respinge definitiv contestațiile din camera preliminară; procesul pe fond poate începe", null],
-      ["2 decembrie 2026", "Termen pe fond la CAB: patru martori audiați, între care unul cu identitate protejată; noul termen, 12 ianuarie 2027", true]
-    ],
-    "financial": [
-      "<strong>65 de materiale pirotehnice F4</strong> — găsite în patru dintre cele șapte autoturisme oprite în noaptea de 7/8 decembrie 2024, potrivit Parchetului General",
-      "<strong>7 autoturisme</strong> — vehiculele cu care grupul coordonat de Potra se deplasa spre București",
-      "<strong>21 de persoane</strong> — grupul paramilitar pe care, potrivit rechizitoriului, Potra l-ar fi organizat și condus",
-      "<strong>22 de inculpați</strong> — persoanele trimise în judecată la 15 septembrie 2025 în dosarul nr. 6720/284/P/2024"
-    ],
-    "courts": [
-      ["2 aprilie 2026", "Curtea de Apel București: constată legalitatea sesizării cu rechizitoriul din 15 septembrie 2025 și dispune începerea judecății pentru toți cei 22 de inculpați", true],
-      ["17 iunie 2026", "ÎCCJ: Horațiu Potra este eliberat din arestul preventiv și plasat în arest la domiciliu; fiul și nepotul său trecuseră anterior sub control judiciar", null],
-      ["6 august 2026", "ÎCCJ: respinge definitiv contestațiile declarate în camera preliminară; procesul pe fond poate începe", true],
-      ["3 septembrie 2026", "ÎCCJ: admite contestația lui Potra împotriva arestului la domiciliu; acesta trece sub control judiciar", null],
-      ["2 decembrie 2026", "Curtea de Apel București: audiază patru martori, între care unul cu identitate protejată, și acordă termen la 12 ianuarie 2027", null]
-    ]
-  },
-  "themes": ["bezpecnost"],
-  "rok_zaciatok": 2024,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "1bD1PhMJYCA",
+   "Antena 3 CNN",
+   "Procesul lovituri de stat"
+  ]
+ ],
+ "sections": {
+  "intro": "<p>La <strong>6 decembrie 2024</strong>, Curtea Constituțională a României (Hotărârea nr. 32) a anulat alegerile prezidențiale, cu două zile înainte de turul al doilea, după ce primul tur fusese câștigat de candidatul independent <strong>Călin Georgescu</strong>. Potrivit rechizitoriului Parchetului General, în dimineața de <strong>7 decembrie 2024</strong>, între orele 10:51 și 12:01, Georgescu s-a întâlnit „în condiții de clandestinitate”, la un centru de echitație din Ciolpani (Ilfov), cu <strong>Horațiu Potra</strong>, mercenar cu activitate în zone de conflict internațional, cu care ar fi discutat un plan de acțiuni violente în București pe 8 decembrie, în contextul protestelor față de anularea scrutinului. Potra ar fi coagulat un grup paramilitar de 21 de persoane, care s-a deplasat spre Capitală cu șapte autoturisme; în noaptea de 7/8 decembrie, poliția a oprit mașinile în urma unui apel la 112 și a găsit arme albe, două pistoale și 65 de materiale pirotehnice din categoria F4.</p><p>Pe <strong>26 februarie 2025</strong>, Parchetul General a dispus punerea în mișcare a acțiunii penale față de Georgescu pentru șase infracțiuni, între care instigare la acțiuni împotriva ordinii constituționale, și l-a plasat sub control judiciar pentru 60 de zile. La 28 februarie, ÎCCJ a emis mandate de arestare preventivă în lipsă pe numele lui Potra, ale fiului și ale nepotului acestuia, plecați din țară; la <strong>9 martie 2025</strong>, Biroul Electoral Central i-a respins candidatura lui Georgescu la alegerile din mai (10 voturi din 14). La <strong>15 septembrie 2025</strong>, Parchetul General a finalizat rechizitoriul (dosarul nr. 6720/284/P/2024), înregistrat a doua zi la Curtea de Apel București: 22 de inculpați. Georgescu este acuzat de complicitate la tentativă la acțiuni împotriva ordinii constituționale și de comunicarea de informații false (două acte materiale), iar Potra — reținut în Dubai la 24 septembrie 2025 și adus în țară la 20 noiembrie 2025 — de tentativă la acțiuni împotriva ordinii constituționale, nerespectarea regimului armelor și munițiilor, a materiilor explozive, operațiuni cu articole pirotehnice și instigare publică.</p><p>La <strong>2 aprilie 2026</strong>, CAB a constatat legalitatea sesizării și a dispus începerea judecății; contestațiile au fost respinse definitiv de ÎCCJ la <strong>6 august 2026</strong>, după mai multe amânări. Primul termen pe fond, din 9 septembrie 2026, s-a încheiat cu o amânare, după care au urmat altele; la <strong>2 decembrie 2026</strong>, instanța a audiat patru martori, între care unul cu identitate protejată și patronul centrului de echitație de la Ciolpani, și a stabilit noul termen pentru 12 ianuarie 2027. Avocații apărării au invocat existența unui „dosar confidențial” și au cerut lămuriri, iar susținătorii lui Georgescu s-au adunat în fața instanței. „Nimeni nu e vinovat”, a declarat Potra la primul termen, iar Georgescu a spus că a „propus armonie în locul urii”. Procesul este în curs; potrivit Libertății, Georgescu are cinci dosare penale și în trei dintre ele a fost trimis în judecată.</p>",
+  "sources_intro": "<a href='https://www.g4media.ro/surse-calin-georgescu-trimis-in-judecata-pentru-complicitate-la-instigare-la-rasturnarea-ordinii-constitutionale.html'>G4Media — comunicatul Parchetului General privind trimiterea în judecată (16 septembrie 2025)</a> · <a href='https://romania.rferl.org/a/perchezitii-potra-georgescu-parchetul-general/33328691.html'>RFE/RL — Georgescu, pus sub control judiciar (26 februarie 2025)</a> · <a href='https://www.rfi.fr/ro/rom%C3%A2nia/20250924-liderul-mercenarilor-hora%C8%9Biu-potra-a-fost-re%C8%9Binut-%C3%AEn-dubai'>RFI — Potra, reținut în Dubai (24 septembrie 2025)</a> · <a href='https://www.dw.com/ro/bec-a-respins-candidatura-lui-c%C4%83lin-georgescu/a-71872394'>DW — BEC respinge candidatura lui Georgescu (9 martie 2025)</a> · <a href='https://www.digi24.ro/stiri/actualitate/justitie/procesul-in-care-horatiu-potra-calin-georgescu-si-alti-20-de-inculpati-sunt-judecati-pentru-lovitura-de-stat-incepe-la-curtea-de-apel-3940311'>Digi24 — primul termen pe fond, amânat; Potra eliberat din arest în iunie (9 septembrie 2026)</a> · <a href='https://hotnews.ro/un-nou-termen-in-dosarul-lui-calin-georgescu-si-horatiu-potra-zeci-de-sustinatori-scandeaza-impotriva-presei-pe-treptele-curtii-de-apel-bucuresti-2359960'>HotNews — amânare, „dosar confidențial”, contestații respinse pe 6 august (28 septembrie 2026)</a> · <a href='https://www.news.ro/justitie/update-curtea-de-apel-bucuresti-amana-pentru-2-decembrie-judecarea-dosarului-in-care-calin-georgescu-horatiu-potra-si-alti-20-de-inculpati-sunt-acuzati-de-tentativa-de-lovitura-de-stat-1922400511002026111322980734'>News.ro — dosarul amânat pentru 2 decembrie (11 noiembrie 2026)</a> · <a href='https://www.news.ro/justitie/update-termen-curtea-apel-bucuresti-dosarul-calin-georgescu-horatiu-potra-alti-20-inculpati-acuzati-tentativa-lovitura-stat-patru-martori-audiati-declarat-calin-georgescu-iesirea-instanta-1922400902002026121123024224'>News.ro — patru martori audiați; termen 12 ianuarie 2027 (2 decembrie 2026)</a> · <a href='https://www.libertatea.ro/stiri/un-martor-cu-identitate-protejata-a-fost-audiat-la-curtea-de-apel-bucuresti-in-dosarul-in-care-calin-georgescu-a-fost-trimis-in-judecata-pentru-tentativa-de-lovitura-de-stat-tkqj0rj'>Libertatea — martor cu identitate protejată; cinci dosare penale (2 decembrie 2026)</a> · <a href='https://www.mediafax.ro/social/patronul-hergheliei-unde-s-au-intalnit-georgescu-si-potra-rupe-tacerea-declaratiile-din-procesul-de-la-curtea-de-apel-23853096'>Mediafax — declarațiile patronului hergheliei de la Ciolpani (2 decembrie 2026)</a>",
+  "figures": [
+   [
+    "Călin Georgescu",
+    "candidat independent la alegerile prezidențiale din 2024, primul în turul I, scrutin anulat de CCR; trimis în judecată în această cauză pentru complicitate la tentativă la acțiuni împotriva ordinii constituționale și comunicarea de informații false; sub control judiciar din 26 februarie 2025; candidatura sa la alegerile din mai 2025 a fost respinsă de BEC"
+   ],
+   [
+    "Horațiu Potra",
+    "fost luptător în Legiunea Străină, mercenar cu activitate în zone de conflict; potrivit rechizitoriului, a coagulat grupul paramilitar de 21 de persoane; trimis în judecată pentru tentativă la acțiuni împotriva ordinii constituționale, arme, explozive, articole pirotehnice și instigare publică; arestat preventiv în lipsă, reținut în Dubai în septembrie 2025, adus în țară la 20 noiembrie 2025, sub control judiciar din 3 septembrie 2026"
+   ],
+   [
+    "Dorian Potra",
+    "fiul lui Horațiu Potra, inculpat în dosar; a fost reținut în Emiratele Arabe Unite și adus în România la 20 noiembrie 2025, împreună cu tatăl său și cu nepotul acestuia"
+   ],
+   [
+    "Alex Florența",
+    "procuror general; a anunțat la 16 septembrie 2025 trimiterea în judecată a celor 22 de inculpați"
+   ],
+   [
+    "Dan Cristian Panță",
+    "fost consilier local la Mediaș, menționat în rechizitoriu ca unul dintre oamenii de bază ai lui Horațiu Potra și printre cei care l-au finanțat pe Călin Georgescu în campanie; inculpat, reprezentat de avocata Laura Vicol"
+   ]
+  ],
+  "timeline": [
+   [
+    "6 decembrie 2024",
+    "Curtea Constituțională anulează alegerile prezidențiale (Hotărârea nr. 32), cu două zile înainte de turul al doilea, programat pe 8 decembrie",
+    true
+   ],
+   [
+    "7 decembrie 2024",
+    "Potrivit rechizitoriului, Georgescu se întâlnește „în condiții de clandestinitate” cu Horațiu Potra la Ciolpani; în noaptea de 7/8 decembrie, șapte autoturisme sunt oprite în trafic, fiind găsite arme albe, două pistoale și 65 de materiale pirotehnice F4",
+    null
+   ],
+   [
+    "26 februarie 2025",
+    "Parchetul General pune în mișcare acțiunea penală față de Georgescu pentru șase infracțiuni, între care instigare la acțiuni împotriva ordinii constituționale; control judiciar pentru 60 de zile",
+    null
+   ],
+   [
+    "28 februarie 2025",
+    "ÎCCJ emite mandate de arestare preventivă în lipsă pe numele lui Horațiu Potra, ale fiului și nepotului său",
+    null
+   ],
+   [
+    "9 martie 2025",
+    "Biroul Electoral Central respinge candidatura lui Georgescu la alegerile prezidențiale din mai, cu 10 voturi din 14",
+    null
+   ],
+   [
+    "15 septembrie 2025",
+    "Parchetul General finalizează rechizitoriul în dosarul nr. 6720/284/P/2024: 22 de inculpați, între care Georgescu și Potra; dosarul este înregistrat la Curtea de Apel București pe 16 septembrie",
+    true
+   ],
+   [
+    "24 septembrie 2025",
+    "Horațiu Potra este reținut în Dubai; el, fiul și nepotul său sunt aduși în România la 20 noiembrie 2025",
+    null
+   ],
+   [
+    "2 aprilie 2026",
+    "Curtea de Apel București constată legalitatea rechizitoriului și dispune începerea judecății pentru toți cei 22 de inculpați",
+    null
+   ],
+   [
+    "6 august 2026",
+    "ÎCCJ respinge definitiv contestațiile din camera preliminară; procesul pe fond poate începe",
+    null
+   ],
+   [
+    "2 decembrie 2026",
+    "Termen pe fond la CAB: patru martori audiați, între care unul cu identitate protejată; noul termen, 12 ianuarie 2027",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>65 de materiale pirotehnice F4</strong> — găsite în patru dintre cele șapte autoturisme oprite în noaptea de 7/8 decembrie 2024, potrivit Parchetului General",
+   "<strong>7 autoturisme</strong> — vehiculele cu care grupul coordonat de Potra se deplasa spre București",
+   "<strong>21 de persoane</strong> — grupul paramilitar pe care, potrivit rechizitoriului, Potra l-ar fi organizat și condus",
+   "<strong>22 de inculpați</strong> — persoanele trimise în judecată la 15 septembrie 2025 în dosarul nr. 6720/284/P/2024"
+  ],
+  "courts": [
+   [
+    "2 aprilie 2026",
+    "Curtea de Apel București: constată legalitatea sesizării cu rechizitoriul din 15 septembrie 2025 și dispune începerea judecății pentru toți cei 22 de inculpați",
+    true
+   ],
+   [
+    "17 iunie 2026",
+    "ÎCCJ: Horațiu Potra este eliberat din arestul preventiv și plasat în arest la domiciliu; fiul și nepotul său trecuseră anterior sub control judiciar",
+    null
+   ],
+   [
+    "6 august 2026",
+    "ÎCCJ: respinge definitiv contestațiile declarate în camera preliminară; procesul pe fond poate începe",
+    true
+   ],
+   [
+    "3 septembrie 2026",
+    "ÎCCJ: admite contestația lui Potra împotriva arestului la domiciliu; acesta trece sub control judiciar",
+    null
+   ],
+   [
+    "2 decembrie 2026",
+    "Curtea de Apel București: audiază patru martori, între care unul cu identitate protejată, și acordă termen la 12 ianuarie 2027",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2024,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

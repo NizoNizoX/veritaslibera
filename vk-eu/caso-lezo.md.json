@@ -1,52 +1,129 @@
 {
-  "slug": "caso-lezo",
-  "emoji": "💧",
-  "title": "Caso Lezo: el Canal de Isabel II",
-  "period": "2016–",
-  "desc": "Una presunta trama de corrupción alrededor de las operaciones de la empresa pública de aguas Canal de Isabel II de Madrid. La causa, abierta en 2016, se dividió en varias piezas que empezaron a juzgarse en 2026.",
-  "kategoria": "Korupcia",
-  "country": "ES",
-  "themes": ["korupcia"],
-  "stav": "behí",
-  "rok_zaciatok": 2016,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["XXUR3G_752Q", "DIRECTO | Juicio a Ignacio González por el caso Lezo", "Emisión en directo, a cargo de elDiario.es, del juicio a Ignacio González por el caso Lezo."],
-    ["FMmsS5mny8o", "DIRECTO | El expresidente madrileño, Ignacio González, afronta su primer juicio por el 'caso Lezo'", "Emisión en directo de El País del arranque del primer juicio de Ignacio González por el caso Lezo."],
-    ["pNty-WG-RUQ", "Ignacio González asegura que «jamás» intervino en las adjudicaciones del Canal de Isabel II", "Vídeo de Europa Press en el que el expresidente madrileño niega haber intervenido en las adjudicaciones del Canal."]
+ "slug": "caso-lezo",
+ "emoji": "💧",
+ "title": "Caso Lezo: el Canal de Isabel II",
+ "period": "2016–",
+ "desc": "Una presunta trama de corrupción alrededor de las operaciones de la empresa pública de aguas Canal de Isabel II de Madrid. La causa, abierta en 2016, se dividió en varias piezas que empezaron a juzgarse en 2026.",
+ "kategoria": "Korupcia",
+ "country": "ES",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2016,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "XXUR3G_752Q",
+   "DIRECTO | Juicio a Ignacio González por el caso Lezo",
+   "Emisión en directo, a cargo de elDiario.es, del juicio a Ignacio González por el caso Lezo."
   ],
-  "sections": {
-    "intro": "<p>El <strong>caso Lezo</strong> es una investigación de la <strong>Audiencia Nacional</strong> sobre una presunta trama de corrupción en torno a las operaciones de <strong>Canal de Isabel II</strong>, la empresa pública de aguas de la Comunidad de Madrid. La causa arrancó en <strong>julio de 2016</strong> con una querella de la Fiscalía por posibles irregularidades en operaciones de la compañía y acabó dividida en varias ramificaciones.</p><p>El eje político es <strong>Ignacio González</strong>, expresidente de la Comunidad de Madrid (2012–2016) y mano derecha de <strong>Esperanza Aguirre</strong>, detenido en 2017 y enviado a prisión preventiva durante unos seis meses. Su primer juicio, celebrado en el otoño de 2026, examinó las adjudicaciones vinculadas al campo de golf construido sobre un depósito del Canal: la Fiscalía Anticorrupción acabó reclamando <strong>cinco años de prisión</strong> para él y para los otros cuatro acusados, y el juicio quedó visto para sentencia el 5 de noviembre de 2026.</p><p>Antes, el <strong>7 de septiembre de 2026</strong>, había arrancado el primer proceso, centrado en la compra de la sociedad colombiana <strong>Inassa</strong> en 2001 con un presunto sobreprecio, con 22 acusados, entre ellos dos exconsejeros del Gobierno regional de Alberto Ruiz-Gallardón. Otras piezas del caso, como la compra de la brasileña Emissao en 2013, aún esperan su turno.</p>",
-    "sources_intro": "<a href=\"https://efe.com/espana/primer-juicio-caso-lezo/\" target=\"_blank\" rel=\"noopener\">EFE — arranca el primer juicio del caso Lezo (6 septiembre 2026)</a> · <a href=\"https://www.eldiario.es/politica/ignacio-gonzalez-visto-sentencia-claves-primer-juicio-corrupcion-delfin-esperanza-aguirre_1_13644929.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — claves del primer juicio de Ignacio González (6 noviembre 2026)</a> · <a href=\"https://elpais.com/espana/2026-11-05/la-fiscalia-rebaja-la-pena-de-carcel-que-solicita-para-ignacio-gonzalez-en-su-primer-juicio-por-corrupcion.html\" target=\"_blank\" rel=\"noopener\">El País — la Fiscalía rebaja la pena solicitada (5 noviembre 2026)</a> · <a href=\"https://www.eldiariodemadrid.es/articulo/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html\" target=\"_blank\" rel=\"noopener\">El Diario de Madrid — el juicio del golf, visto para sentencia (5 noviembre 2026)</a> · <a href=\"https://www.eldiario.es/temas/caso-lezo/\" target=\"_blank\" rel=\"noopener\">elDiario.es — cronología del caso Lezo (archivo)</a>",
-    "figures": [
-      ["Ignacio González", "Expresidente de la Comunidad de Madrid (2012–2016) y expresidente de Canal de Isabel II; acusado en la pieza del campo de golf."],
-      ["Esperanza Aguirre", "Expresidenta de la Comunidad de Madrid; Ignacio González fue su mano derecha y vicepresidente autonómico."],
-      ["Ana Cuenca", "Fiscal anticorrupción encargada de impulsar las causas del Canal de Isabel II; pidió al tribunal una sentencia «ejemplar»."],
-      ["Ildefonso de Miguel", "Exgerente de Canal de Isabel II y acusado en la pieza del golf junto a González."],
-      ["Arturo Canalda", "Expresidente de la Cámara de Cuentas madrileña y exgerente del Canal; la Fiscalía pide 7 años de prisión para él en la pieza de Inassa."],
-      ["Fernando Andreu", "Magistrado presidente del tribunal de la Audiencia Nacional que juzgó la pieza del golf."]
-    ],
-    "timeline": [
-      ["29 de noviembre de 2001", "El Consejo de Gobierno de la Comunidad de Madrid aprueba la compra del 75 % de la sociedad colombiana Inassa por 73 millones de dólares, según la acusación.", null],
-      ["julio de 2006", "El Consejo de Administración del Canal aprueba el modificado del contrato que sustituye el helipuerto y los jardines por un campo de golf con césped artificial.", null],
-      ["diciembre de 2006", "El Canal adjudica la gestión y explotación de las instalaciones deportivas a una unión temporal de empresas en la que participa TCT por 3.250.000 euros y cinco años, según la Fiscalía.", null],
-      ["julio de 2016", "Arranca la investigación del caso Lezo con una querella de la Fiscalía por posibles irregularidades en operaciones del Canal de Isabel II.", true],
-      ["2017", "Ignacio González es detenido e ingresa en prisión preventiva; permanece unos seis meses en la cárcel.", true],
-      ["2019", "La Fiscalía Anticorrupción presenta su escrito de conclusiones provisionales: acusa a 22 personas y pide entre 6 y 7 años de prisión.", null],
-      ["7 de septiembre de 2026", "Comienza en la Audiencia Nacional el primer juicio del caso Lezo, sobre la compra de Inassa, con 22 acusados y un presunto sobreprecio de al menos 19 millones de euros.", true],
-      ["13 de octubre de 2026", "Arranca el juicio por las adjudicaciones del campo de golf, la primera vez que Ignacio González se sienta en el banquillo por este caso.", null],
-      ["5 de noviembre de 2026", "La Fiscalía rebaja de seis a cinco años su petición de cárcel para González y los otros cuatro acusados por las dilaciones indebidas, al cierre del juicio del golf.", null]
-    ],
-    "financial": [
-      "<strong>73 millones de dólares</strong> pagó el Canal por el 75 % de Inassa en 2001, según la acusación.",
-      "<strong>Entre 19.066.500 y 29.013.109 euros</strong> de presunto sobreprecio en esa compra, según Anticorrupción.",
-      "<strong>40.876.128 euros</strong> adjudicó el Canal a Dragados por las obras del depósito de la avenida de Filipinas.",
-      "<strong>5 años de prisión</strong> es la petición final de la Fiscalía para González y los otros cuatro acusados, rebajada desde 6.",
-      "<strong>500.000 euros</strong> de multa por cohecho pide la Fiscalía para Ignacio González; la Comunidad de Madrid eleva su petición a 16 años de prisión."
-    ],
-    "courts": [
-      ["2019", "El juez instructor excluye a Ignacio González de la pieza de Inassa, que se juzga sin él.", null],
-      ["5 de noviembre de 2026", "La Audiencia Nacional, con el magistrado Fernando Andreu al frente del tribunal, deja el juicio del golf visto para sentencia.", null]
-    ]
-  }
+  [
+   "FMmsS5mny8o",
+   "DIRECTO | El expresidente madrileño, Ignacio González, afronta su primer juicio por el 'caso Lezo'",
+   "Emisión en directo de El País del arranque del primer juicio de Ignacio González por el caso Lezo."
+  ],
+  [
+   "pNty-WG-RUQ",
+   "Ignacio González asegura que «jamás» intervino en las adjudicaciones del Canal de Isabel II",
+   "Vídeo de Europa Press en el que el expresidente madrileño niega haber intervenido en las adjudicaciones del Canal."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>El <strong>caso Lezo</strong> es una investigación de la <strong>Audiencia Nacional</strong> sobre una presunta trama de corrupción en torno a las operaciones de <strong>Canal de Isabel II</strong>, la empresa pública de aguas de la Comunidad de Madrid. La causa arrancó en <strong>julio de 2016</strong> con una querella de la Fiscalía por posibles irregularidades en operaciones de la compañía y acabó dividida en varias ramificaciones.</p><p>El eje político es <strong>Ignacio González</strong>, expresidente de la Comunidad de Madrid (2012–2016) y mano derecha de <strong>Esperanza Aguirre</strong>, detenido en 2017 y enviado a prisión preventiva durante unos seis meses. Su primer juicio, celebrado en el otoño de 2026, examinó las adjudicaciones vinculadas al campo de golf construido sobre un depósito del Canal: la Fiscalía Anticorrupción acabó reclamando <strong>cinco años de prisión</strong> para él y para los otros cuatro acusados, y el juicio quedó visto para sentencia el 5 de noviembre de 2026.</p><p>Antes, el <strong>7 de septiembre de 2026</strong>, había arrancado el primer proceso, centrado en la compra de la sociedad colombiana <strong>Inassa</strong> en 2001 con un presunto sobreprecio, con 22 acusados, entre ellos dos exconsejeros del Gobierno regional de Alberto Ruiz-Gallardón. Otras piezas del caso, como la compra de la brasileña Emissao en 2013, aún esperan su turno.</p>",
+  "sources_intro": "<a href=\"https://efe.com/espana/primer-juicio-caso-lezo/\" target=\"_blank\" rel=\"noopener\">EFE — arranca el primer juicio del caso Lezo (6 septiembre 2026)</a> · <a href=\"https://www.eldiario.es/politica/ignacio-gonzalez-visto-sentencia-claves-primer-juicio-corrupcion-delfin-esperanza-aguirre_1_13644929.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — claves del primer juicio de Ignacio González (6 noviembre 2026)</a> · <a href=\"https://elpais.com/espana/2026-11-05/la-fiscalia-rebaja-la-pena-de-carcel-que-solicita-para-ignacio-gonzalez-en-su-primer-juicio-por-corrupcion.html\" target=\"_blank\" rel=\"noopener\">El País — la Fiscalía rebaja la pena solicitada (5 noviembre 2026)</a> · <a href=\"https://www.eldiariodemadrid.es/articulo/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html\" target=\"_blank\" rel=\"noopener\">El Diario de Madrid — el juicio del golf, visto para sentencia (5 noviembre 2026)</a> · <a href=\"https://www.eldiario.es/temas/caso-lezo/\" target=\"_blank\" rel=\"noopener\">elDiario.es — cronología del caso Lezo (archivo)</a>",
+  "figures": [
+   [
+    "Ignacio González",
+    "Expresidente de la Comunidad de Madrid (2012–2016) y expresidente de Canal de Isabel II; acusado en la pieza del campo de golf."
+   ],
+   [
+    "Esperanza Aguirre",
+    "Expresidenta de la Comunidad de Madrid; Ignacio González fue su mano derecha y vicepresidente autonómico."
+   ],
+   [
+    "Ana Cuenca",
+    "Fiscal anticorrupción encargada de impulsar las causas del Canal de Isabel II; pidió al tribunal una sentencia «ejemplar»."
+   ],
+   [
+    "Ildefonso de Miguel",
+    "Exgerente de Canal de Isabel II y acusado en la pieza del golf junto a González."
+   ],
+   [
+    "Arturo Canalda",
+    "Expresidente de la Cámara de Cuentas madrileña y exgerente del Canal; la Fiscalía pide 7 años de prisión para él en la pieza de Inassa."
+   ],
+   [
+    "Fernando Andreu",
+    "Magistrado presidente del tribunal de la Audiencia Nacional que juzgó la pieza del golf."
+   ]
+  ],
+  "timeline": [
+   [
+    "29 de noviembre de 2001",
+    "El Consejo de Gobierno de la Comunidad de Madrid aprueba la compra del 75 % de la sociedad colombiana Inassa por 73 millones de dólares, según la acusación.",
+    null
+   ],
+   [
+    "julio de 2006",
+    "El Consejo de Administración del Canal aprueba el modificado del contrato que sustituye el helipuerto y los jardines por un campo de golf con césped artificial.",
+    null
+   ],
+   [
+    "diciembre de 2006",
+    "El Canal adjudica la gestión y explotación de las instalaciones deportivas a una unión temporal de empresas en la que participa TCT por 3.250.000 euros y cinco años, según la Fiscalía.",
+    null
+   ],
+   [
+    "julio de 2016",
+    "Arranca la investigación del caso Lezo con una querella de la Fiscalía por posibles irregularidades en operaciones del Canal de Isabel II.",
+    true
+   ],
+   [
+    "2017",
+    "Ignacio González es detenido e ingresa en prisión preventiva; permanece unos seis meses en la cárcel.",
+    true
+   ],
+   [
+    "2019",
+    "La Fiscalía Anticorrupción presenta su escrito de conclusiones provisionales: acusa a 22 personas y pide entre 6 y 7 años de prisión.",
+    null
+   ],
+   [
+    "7 de septiembre de 2026",
+    "Comienza en la Audiencia Nacional el primer juicio del caso Lezo, sobre la compra de Inassa, con 22 acusados y un presunto sobreprecio de al menos 19 millones de euros.",
+    true
+   ],
+   [
+    "13 de octubre de 2026",
+    "Arranca el juicio por las adjudicaciones del campo de golf, la primera vez que Ignacio González se sienta en el banquillo por este caso.",
+    null
+   ],
+   [
+    "5 de noviembre de 2026",
+    "La Fiscalía rebaja de seis a cinco años su petición de cárcel para González y los otros cuatro acusados por las dilaciones indebidas, al cierre del juicio del golf.",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>73 millones de dólares</strong> pagó el Canal por el 75 % de Inassa en 2001, según la acusación.",
+   "<strong>Entre 19.066.500 y 29.013.109 euros</strong> de presunto sobreprecio en esa compra, según Anticorrupción.",
+   "<strong>40.876.128 euros</strong> adjudicó el Canal a Dragados por las obras del depósito de la avenida de Filipinas.",
+   "<strong>5 años de prisión</strong> es la petición final de la Fiscalía para González y los otros cuatro acusados, rebajada desde 6.",
+   "<strong>500.000 euros</strong> de multa por cohecho pide la Fiscalía para Ignacio González; la Comunidad de Madrid eleva su petición a 16 años de prisión."
+  ],
+  "courts": [
+   [
+    "2019",
+    "El juez instructor excluye a Ignacio González de la pieza de Inassa, que se juzga sin él.",
+    null
+   ],
+   [
+    "5 de noviembre de 2026",
+    "La Audiencia Nacional, con el magistrado Fernando Andreu al frente del tribunal, deja el juicio del golf visto para sentencia.",
+    null
+   ]
+  ]
+ },
+ "overeno": "2026-12-19"
 }

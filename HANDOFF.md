@@ -48,7 +48,7 @@
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219j**
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219k**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 
@@ -89,9 +89,10 @@
   zdroj Fanpage), Difesa/Terna/RFI (3/2026), Amaie Sanremo, Euroferry Olympia, Bárcenas (kolízia
   s guertel). Sledovať: Plus Ultra (inštrukcia), Nord Stream proces (termíny do 2/2027),
   Kaiserreich hotové (právoplatné), Toti/Cozzani proces (IT).
-- **Otvorené úlohy:** weekly sweep `stav: behí`; `procana` (RO) THIN_SOURCES; `overeno` pole + pätička (UPDATE-WORKFLOW TODO).
+- **Otvorené úlohy:** weekly sweep `stav: behí`; `procana` (RO) THIN_SOURCES; formulár `#/navrh` typ oprava, `vk-update.py`, cron radar sweep (UPDATE-WORKFLOW TODO).
 - DATA-FLAGS riešené 19.12.2026: 57 kariet period↔facets zjednotených (`apply_dataflags.py`, `dataflags-proposals.json`; master/inline/vk-* + sync v builde); sasanka+pandemická → uzavreté (právoplatné), vojna-v-policii+pripad-exnamestnika-sis behí
 - Hotové 19.12.2026: og-cover.png prepísaný Editorial Light verziou (1200×630, `og:image` s `?v=`), 6× EN doplnené (SK EN pokrytie 136/136), sweep `behí` (7 kariet append), kolo5 (11 kariet).
+- `overeno` (19.12.2026): pole na všetkých 136 kartách (default 2026-12-18; 50 kariet 2026-12-19 = sweep behí 48 + mafia-capitale + kaiserreichsgruppe); sync do EN/SK variantov (`SYNC_KEYS`); app.js pätička sources `Naposledy overené: <dátum>` v 10 jazykoch (`fmtOvereno`/`overenoNote`); `sourcesNote` bez statického „december 2026" (about stránky a `verified` ostávajú)
 - Kolo3 digest: `radar-digest-kolo3.md` (v repi) — 11 kandidátov PL/RO, 10 spracovaných + Wirecard navyše.
 - Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
 - Kolo5 digest: `radar-digest-kolo5.md` (v repi) — IT/ES kandidáti + B2 Kaiserreich.

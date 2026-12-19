@@ -1,55 +1,140 @@
 {
-  "slug": "quaestor-tarsoly",
-  "emoji": "💸",
-  "title": "Quaestor-ügy: Tarsoly Csaba 13 évet kapott",
-  "period": "2015–",
-  "desc": "A Quaestor-csoport fiktív kötvényei miatt mintegy 32 000 befektető vesztett pénzt; Tarsoly Csabát 2024 szeptemberében első fokon 13 év fegyházra ítélték, az ügy másodfokon tart.",
-  "kategoria": "Verejné financie",
-  "kategoria_sk": "Verejné financie",
-  "videoUrls": [
-    ["dsX6uSVZc0M", "13 év fegyházra ítélték a Quaestor ügy elsőrendű vádlottját", "Az M1 Híradó riportja az elsőfokú ítélet kihirdetéséről, 2024 szeptemberében."],
-    ["534Uj2rCMAE", "Questor-ügy: Megvan az ítélet az évszázad kötvénycsalási ügyében", "Az ATV Magyarország összefoglalója a Quaestor-ügy ítéletéről."],
-    ["AJFvYYbgLwo", "Börtönbe vonult Tarsoly Csaba, a Quaestor volt vezetője", "Az i New(s) Magyarország riportja Tarsoly Csaba börtönbe vonulásáról."]
+ "slug": "quaestor-tarsoly",
+ "emoji": "💸",
+ "title": "Quaestor-ügy: Tarsoly Csaba 13 évet kapott",
+ "period": "2015–",
+ "desc": "A Quaestor-csoport fiktív kötvényei miatt mintegy 32 000 befektető vesztett pénzt; Tarsoly Csabát 2024 szeptemberében első fokon 13 év fegyházra ítélték, az ügy másodfokon tart.",
+ "kategoria": "Verejné financie",
+ "kategoria_sk": "Verejné financie",
+ "videoUrls": [
+  [
+   "dsX6uSVZc0M",
+   "13 év fegyházra ítélték a Quaestor ügy elsőrendű vádlottját",
+   "Az M1 Híradó riportja az elsőfokú ítélet kihirdetéséről, 2024 szeptemberében."
   ],
-  "sections": {
-    "intro": "<p>A <strong>Quaestor-csoport</strong> 2015. március 11-én levelet küldött ügyfeleinek, amelyben öncsődöt jelentett; az első közlemények még a Buda-Cash botrány utáni értékpapírpiaci pánikkal magyarázták a bajt. Napok alatt kiderült, hogy a cég 210 milliárd forintnyi kibocsátott kötvényéből az MNB szerint <strong>150 milliárdnyinak nem volt fedezete</strong>, és hogy a csoport éveken át olyan papírokat is eladott, amelyeket soha nem bocsátott ki. A vádirat <strong>77 milliárd forint</strong> kárt és 755 büntetőjogi értelemben vett sértettet említ, a károsultak száma mintegy <strong>32 000</strong>; az ügy az ország eddigi legnagyobb pénzügyi csalása, a nyomozást 2015 márciusában rendelték el.</p><p>2024. szeptember 2-án a Fővárosi Törvényszék <strong>Steiner Gábor</strong> bíró tanácsa első fokon <strong>13 év fegyházra</strong> ítélte <strong>Tarsoly Csabát</strong>, a cégcsoport volt vezetőjét, bűnszervezetben elkövetett csalás, valamint sikkasztás és közokirat-hamisítás bűntette miatt; tíz évre a közügyektől is eltiltották, feltételesen nem bocsátható szabadlábra. A harmadrendű vádlott, Mayer Zsolt 16 év fegyházat kapott. Tarsoly feleségét, Tarsolyné Rónaszéki Erikát és a negyedrendű vádlottat, Kárpáti Pétert felmentették. Az ítélet nem jogerős: az ügyészség súlyosbításért, a védelem enyhítésért fellebbezett.</p><p>A másodfokú tárgyalás 2026. november 17-én kezdődött a Fővárosi Ítélőtáblán; a bíróság hét tárgyalási napot tűzött ki, az ítélet a tervek szerint 2027 január végén várható. Tarsoly Csaba egy másik ügyben, a soltvadkerti takarékszövetkezeti botrányban jogerősen kiszabott 2 éves szabadságvesztését <strong>2026. május 7-én</strong> kezdte meg letölteni – ez a büntetés nem a Quaestor-ügyből származik. A károsultak kártalanítását a Befektető-védelmi Alap (BEVA) és a Quaestor Károsultak Kárrendezési Alapja intézte a 2015. évi XXXIX. törvény alapján.</p>",
-    "sources_intro": "<a href='https://telex.hu/gazdasag/2024/09/02/quaestor-botrany-tarsoly-csaba-itelet'>Telex – Quaestor-ítélet: első fokon 13 évre ítélte a bíróság Tarsoly Csabát</a> · <a href='https://hvg.hu/gazdasag/20240902_itelet-a-quaestor-ugyben-tarsoly-csaba-fovarosi-torvenyszek-birosag'>HVG – 13 évre ítélték első fokon a Quaestor volt vezetőjét</a> · <a href='https://24.hu/belfold/2024/09/02/tarsoly-csaba-13-ev-fegyhaz-quaestor-ugy-fovarosi-torvenyszek-elso-fok-itelet/'>24.hu – Tarsoly Csabát első fokon 13 év fegyházra ítélték a Quaestor-ügyben</a> · <a href='https://bva.hu/hu/befekteto-vedelem/kartalanitasok/quaestor/kozlemenyek/a-befekteto-vedelmi-alap-tajekoztatoja-a-quaestor-ertekpapir-zrt-f-a-ugyfelei-szamara/'>BEVA – tájékoztató a QUAESTOR Értékpapír Zrt. „f.a.” ügyfelei számára</a>",
-    "figures": [
-      ["Tarsoly Csaba", "a Quaestor-csoport alapítója és volt vezetője, az ügy elsőrendű vádlottja; első fokon 13 év fegyházra ítélték"],
-      ["Mayer Zsolt", "harmadrendű vádlott, cégvezető; első fokon 16 év fegyházbüntetést kapott"],
-      ["Steiner Gábor", "a Fővárosi Törvényszék bírája, az elsőfokú ítélet előadója"],
-      ["Tarsolyné Rónaszéki Erika", "másodrendű vádlott, Tarsoly Csaba felesége; felmentették"],
-      ["Kárpáti Péter", "negyedrendű vádlott; felmentették"],
-      ["Befektető-védelmi Alap (BEVA)", "a felszámolt brókercég ügyfeleit kártalanító alap"]
-    ],
-    "timeline": [
-      ["2015. március 11.", "A Quaestor-csoport öncsődöt jelent ügyfeleinek; kiderül, hogy fiktív kötvényeket is értékesítettek.", true],
-      ["2015. április 22.", "A Fővárosi Törvényszék elrendeli a QUAESTOR Értékpapír Zrt. felszámolását.", null],
-      ["2015. május 6. – június 5.", "Megindul a kárrendezés: a Quaestor kötvényesek ebben az időszakban jelenthetik be kérelmüket.", null],
-      ["2016. június 12.", "Megkezdődik az elsőfokú büntetőper a Fővárosi Törvényszéken.", null],
-      ["2024. szeptember 2.", "Elsőfokú ítélet: Tarsoly Csaba 13 év fegyház, Mayer Zsolt 16 év; két vádlottat felmentenek.", true],
-      ["2024. szeptember", "Az ügyészség súlyosbításért, Tarsoly és a nem felmentett vádlottak enyhítésért fellebbeznek.", null],
-      ["2026. május 7.", "Tarsoly megkezdi a soltvadkerti takarékszövetkezeti ügyben jogerősen kiszabott 2 éves szabadságvesztése letöltését.", null],
-      ["2026. november 17.", "Elkezdődik a másodfokú tárgyalás a Fővárosi Ítélőtáblán.", null]
-    ],
-    "financial": [
-      "<strong>77 milliárd forint</strong> – a vádirat szerinti kár és összesített elkövetési érték; a büntetőjogi sértettek száma 755 fő",
-      "<strong>150 milliárd forint</strong> – a 210 milliárdos kötvényállományból fedezet nélküli fiktív kötvény az MNB szerint",
-      "<strong>32 000</strong> – károsult ügyfél; a kártalanítás ellenére összességében mintegy százmilliárdnyi forintot vesztettek",
-      "<strong>6 004 200 forint</strong> – a BEVA kártalanításának felső határa befektetőnként (1 millió forintig 100%, afölött 90%)",
-      "<strong>30 millió forint</strong> – a BEVA és a Quaestor Károsultak Kárrendezési Alapja együttes kifizetésének felső határa a kötvényeseknél"
-    ],
-    "courts": [
-      ["2015. április 22.", "A Fővárosi Törvényszék elrendeli a QUAESTOR Értékpapír Zrt. felszámolását (38. Fpk. 01-15-001602/6.)", null],
-      ["2016 eleje", "A Fővárosi Főügyészség 1548 oldalas vádiratot nyújt be 11 vádlott ellen, 5458 rendbeli csalás és sikkasztás miatt", null],
-      ["2024. február", "Az ügyészség 859 oldalas vádmódosítást terjeszt elő", null],
-      ["2024. szeptember 2.", "Elsőfokú ítélet: Tarsoly Csaba 13 év fegyház, Mayer Zsolt 16 év, két vádlott felmentve; az ítélet nem jogerős", true],
-      ["2026. november 17.", "Megkezdődik a másodfokú eljárás a Fővárosi Ítélőtáblán", null]
-    ]
-  },
-  "country": "HU",
-  "themes": ["justícia"],
-  "rok_zaciatok": 2015,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "534Uj2rCMAE",
+   "Questor-ügy: Megvan az ítélet az évszázad kötvénycsalási ügyében",
+   "Az ATV Magyarország összefoglalója a Quaestor-ügy ítéletéről."
+  ],
+  [
+   "AJFvYYbgLwo",
+   "Börtönbe vonult Tarsoly Csaba, a Quaestor volt vezetője",
+   "Az i New(s) Magyarország riportja Tarsoly Csaba börtönbe vonulásáról."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>A <strong>Quaestor-csoport</strong> 2015. március 11-én levelet küldött ügyfeleinek, amelyben öncsődöt jelentett; az első közlemények még a Buda-Cash botrány utáni értékpapírpiaci pánikkal magyarázták a bajt. Napok alatt kiderült, hogy a cég 210 milliárd forintnyi kibocsátott kötvényéből az MNB szerint <strong>150 milliárdnyinak nem volt fedezete</strong>, és hogy a csoport éveken át olyan papírokat is eladott, amelyeket soha nem bocsátott ki. A vádirat <strong>77 milliárd forint</strong> kárt és 755 büntetőjogi értelemben vett sértettet említ, a károsultak száma mintegy <strong>32 000</strong>; az ügy az ország eddigi legnagyobb pénzügyi csalása, a nyomozást 2015 márciusában rendelték el.</p><p>2024. szeptember 2-án a Fővárosi Törvényszék <strong>Steiner Gábor</strong> bíró tanácsa első fokon <strong>13 év fegyházra</strong> ítélte <strong>Tarsoly Csabát</strong>, a cégcsoport volt vezetőjét, bűnszervezetben elkövetett csalás, valamint sikkasztás és közokirat-hamisítás bűntette miatt; tíz évre a közügyektől is eltiltották, feltételesen nem bocsátható szabadlábra. A harmadrendű vádlott, Mayer Zsolt 16 év fegyházat kapott. Tarsoly feleségét, Tarsolyné Rónaszéki Erikát és a negyedrendű vádlottat, Kárpáti Pétert felmentették. Az ítélet nem jogerős: az ügyészség súlyosbításért, a védelem enyhítésért fellebbezett.</p><p>A másodfokú tárgyalás 2026. november 17-én kezdődött a Fővárosi Ítélőtáblán; a bíróság hét tárgyalási napot tűzött ki, az ítélet a tervek szerint 2027 január végén várható. Tarsoly Csaba egy másik ügyben, a soltvadkerti takarékszövetkezeti botrányban jogerősen kiszabott 2 éves szabadságvesztését <strong>2026. május 7-én</strong> kezdte meg letölteni – ez a büntetés nem a Quaestor-ügyből származik. A károsultak kártalanítását a Befektető-védelmi Alap (BEVA) és a Quaestor Károsultak Kárrendezési Alapja intézte a 2015. évi XXXIX. törvény alapján.</p>",
+  "sources_intro": "<a href='https://telex.hu/gazdasag/2024/09/02/quaestor-botrany-tarsoly-csaba-itelet'>Telex – Quaestor-ítélet: első fokon 13 évre ítélte a bíróság Tarsoly Csabát</a> · <a href='https://hvg.hu/gazdasag/20240902_itelet-a-quaestor-ugyben-tarsoly-csaba-fovarosi-torvenyszek-birosag'>HVG – 13 évre ítélték első fokon a Quaestor volt vezetőjét</a> · <a href='https://24.hu/belfold/2024/09/02/tarsoly-csaba-13-ev-fegyhaz-quaestor-ugy-fovarosi-torvenyszek-elso-fok-itelet/'>24.hu – Tarsoly Csabát első fokon 13 év fegyházra ítélték a Quaestor-ügyben</a> · <a href='https://bva.hu/hu/befekteto-vedelem/kartalanitasok/quaestor/kozlemenyek/a-befekteto-vedelmi-alap-tajekoztatoja-a-quaestor-ertekpapir-zrt-f-a-ugyfelei-szamara/'>BEVA – tájékoztató a QUAESTOR Értékpapír Zrt. „f.a.” ügyfelei számára</a>",
+  "figures": [
+   [
+    "Tarsoly Csaba",
+    "a Quaestor-csoport alapítója és volt vezetője, az ügy elsőrendű vádlottja; első fokon 13 év fegyházra ítélték"
+   ],
+   [
+    "Mayer Zsolt",
+    "harmadrendű vádlott, cégvezető; első fokon 16 év fegyházbüntetést kapott"
+   ],
+   [
+    "Steiner Gábor",
+    "a Fővárosi Törvényszék bírája, az elsőfokú ítélet előadója"
+   ],
+   [
+    "Tarsolyné Rónaszéki Erika",
+    "másodrendű vádlott, Tarsoly Csaba felesége; felmentették"
+   ],
+   [
+    "Kárpáti Péter",
+    "negyedrendű vádlott; felmentették"
+   ],
+   [
+    "Befektető-védelmi Alap (BEVA)",
+    "a felszámolt brókercég ügyfeleit kártalanító alap"
+   ]
+  ],
+  "timeline": [
+   [
+    "2015. március 11.",
+    "A Quaestor-csoport öncsődöt jelent ügyfeleinek; kiderül, hogy fiktív kötvényeket is értékesítettek.",
+    true
+   ],
+   [
+    "2015. április 22.",
+    "A Fővárosi Törvényszék elrendeli a QUAESTOR Értékpapír Zrt. felszámolását.",
+    null
+   ],
+   [
+    "2015. május 6. – június 5.",
+    "Megindul a kárrendezés: a Quaestor kötvényesek ebben az időszakban jelenthetik be kérelmüket.",
+    null
+   ],
+   [
+    "2016. június 12.",
+    "Megkezdődik az elsőfokú büntetőper a Fővárosi Törvényszéken.",
+    null
+   ],
+   [
+    "2024. szeptember 2.",
+    "Elsőfokú ítélet: Tarsoly Csaba 13 év fegyház, Mayer Zsolt 16 év; két vádlottat felmentenek.",
+    true
+   ],
+   [
+    "2024. szeptember",
+    "Az ügyészség súlyosbításért, Tarsoly és a nem felmentett vádlottak enyhítésért fellebbeznek.",
+    null
+   ],
+   [
+    "2026. május 7.",
+    "Tarsoly megkezdi a soltvadkerti takarékszövetkezeti ügyben jogerősen kiszabott 2 éves szabadságvesztése letöltését.",
+    null
+   ],
+   [
+    "2026. november 17.",
+    "Elkezdődik a másodfokú tárgyalás a Fővárosi Ítélőtáblán.",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>77 milliárd forint</strong> – a vádirat szerinti kár és összesített elkövetési érték; a büntetőjogi sértettek száma 755 fő",
+   "<strong>150 milliárd forint</strong> – a 210 milliárdos kötvényállományból fedezet nélküli fiktív kötvény az MNB szerint",
+   "<strong>32 000</strong> – károsult ügyfél; a kártalanítás ellenére összességében mintegy százmilliárdnyi forintot vesztettek",
+   "<strong>6 004 200 forint</strong> – a BEVA kártalanításának felső határa befektetőnként (1 millió forintig 100%, afölött 90%)",
+   "<strong>30 millió forint</strong> – a BEVA és a Quaestor Károsultak Kárrendezési Alapja együttes kifizetésének felső határa a kötvényeseknél"
+  ],
+  "courts": [
+   [
+    "2015. április 22.",
+    "A Fővárosi Törvényszék elrendeli a QUAESTOR Értékpapír Zrt. felszámolását (38. Fpk. 01-15-001602/6.)",
+    null
+   ],
+   [
+    "2016 eleje",
+    "A Fővárosi Főügyészség 1548 oldalas vádiratot nyújt be 11 vádlott ellen, 5458 rendbeli csalás és sikkasztás miatt",
+    null
+   ],
+   [
+    "2024. február",
+    "Az ügyészség 859 oldalas vádmódosítást terjeszt elő",
+    null
+   ],
+   [
+    "2024. szeptember 2.",
+    "Elsőfokú ítélet: Tarsoly Csaba 13 év fegyház, Mayer Zsolt 16 év, két vádlott felmentve; az ítélet nem jogerős",
+    true
+   ],
+   [
+    "2026. november 17.",
+    "Megkezdődik a másodfokú eljárás a Fővárosi Ítélőtáblán",
+    null
+   ]
+  ]
+ },
+ "country": "HU",
+ "themes": [
+  "justícia"
+ ],
+ "rok_zaciatok": 2015,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

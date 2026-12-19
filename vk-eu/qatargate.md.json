@@ -1,53 +1,134 @@
 {
-  "slug": "qatargate",
-  "emoji": "💶",
-  "title": "Qatargate : l'argent du Golfe dans l'UE",
-  "period": "2022–",
-  "desc": "En décembre 2022, la police belge perquisitionne au Parlement européen et inculpe la vice-présidente Eva Kaili et l'ancien eurodéputé Pier Antonio Panzeri pour corruption, blanchiment et organisation criminelle au profit du Qatar et du Maroc. Le dossier n'a toujours pas été renvoyé en procès : en février 2026, la cour d'appel a validé l'enquête, et un mandat d'arrêt européen vise désormais l'ancien commissaire Dimitris Avramopoulos.",
-  "kategoria": "Korupcia",
-  "country": "BE",
-  "videoUrls": [
-    ["DYt25GmRF8w", "CNN-News18", "Reportage sur les perquisitions et l'affaire Kaili au Parlement européen"],
-    ["oKAfmyc0a5o", "EU Debates", "Débat sur la charge politique du scandale pour le Parlement européen"]
+ "slug": "qatargate",
+ "emoji": "💶",
+ "title": "Qatargate : l'argent du Golfe dans l'UE",
+ "period": "2022–",
+ "desc": "En décembre 2022, la police belge perquisitionne au Parlement européen et inculpe la vice-présidente Eva Kaili et l'ancien eurodéputé Pier Antonio Panzeri pour corruption, blanchiment et organisation criminelle au profit du Qatar et du Maroc. Le dossier n'a toujours pas été renvoyé en procès : en février 2026, la cour d'appel a validé l'enquête, et un mandat d'arrêt européen vise désormais l'ancien commissaire Dimitris Avramopoulos.",
+ "kategoria": "Korupcia",
+ "country": "BE",
+ "videoUrls": [
+  [
+   "DYt25GmRF8w",
+   "CNN-News18",
+   "Reportage sur les perquisitions et l'affaire Kaili au Parlement européen"
   ],
-  "sections": {
-    "intro": "<p>Le <strong>9 décembre 2022</strong>, la police fédérale belge perquisitionne seize domiciles à Bruxelles et alentour et interpelle plusieurs personnes, dont la vice-présidente grecque du Parlement européen <strong>Eva Kaili</strong>, son compagnon <strong>Francesco Giorgi</strong>, l'ancien eurodéputé italien <strong>Pier Antonio Panzeri</strong> et le secrétaire général de la Confédération syndicale internationale <strong>Luca Visentini</strong>. Le parquet fédéral retient les qualifications d'organisation criminelle, de corruption et de blanchiment. Selon la presse, un État du Golfe — le Qatar — et le Maroc sont soupçonnés d'avoir versé de l'argent et des cadeaux à des responsables « ayant une position politique et/ou stratégique significative » au Parlement afin d'influencer ses décisions ; les deux pays démentent. Environ <strong>600 000 euros</strong> en espèces sont saisis lors des perquisitions, et un bilan ultérieur évoque environ <strong>1,5 million d'euros</strong> sur l'ensemble du dossier.</p><p><strong>Panzeri</strong> conclut dès <strong>janvier 2023</strong> un accord de plaider coupable avec le parquet fédéral : il admet sa « responsabilité pénale », accepte un an de prison, une amende et la confiscation d'un million d'euros, et s'engage à expliquer le fonctionnement du réseau et l'identité des personnes qu'il dit avoir corrompues. L'eurodéputé belge <strong>Marc Tarabella</strong> et l'italien <strong>Andrea Cozzolino</strong> sont arrêtés et inculpés en février 2023 ; tous contestent les faits. Visentini, lui, est libéré sans charge au bout de deux jours, mais révèle avoir reçu environ 50 000 euros de l'ONG Fight Impunity de Panzeri pour sa campagne ; il est démis de ses fonctions à la tête de la CSI en mars 2023. Début 2025, l'ex-eurodéputée belge <strong>Marie Arena</strong> est à son tour inculpée d'appartenance à une organisation criminelle, ce qu'elle nie.</p><p>Le dossier judiciaire est resté bloqué pendant plus de trois ans sur la régularité de la procédure. Le juge d'instruction <strong>Michel Claise</strong> se retire en juin 2023 après des questions de conflit d'intérêts, et la défense obtient en septembre 2023 un contrôle de légalité de l'instruction. Le <strong>18 février 2026</strong>, la chambre des mises en accusation de Bruxelles, dans un arrêt d'une centaine de pages, rejette tous les arguments des inculpés : les immunités parlementaires n'ont pas été violées, la Sûreté de l'État a agi dans les règles et les fuites dans la presse ne sont pas une cause d'irrecevabilité. L'enquête peut donc reprendre, sans qu'aucun procès ait encore été fixé : en juin 2026 un mandat d'arrêt européen est émis contre l'ancien commissaire européen <strong>Dimitris Avramopoulos</strong>, et le Parlement grec lève son immunité le <strong>17 septembre 2026</strong>. Fin novembre 2026, Kaili demande la récusation de la juge d'instruction chargée du dossier. Parallèlement, dans un dossier distinct, Eva Kaili est poursuivie par le parquet européen pour frais fictifs d'assistants parlementaires (entre 120 000 et 150 000 euros) et le Parlement a levé son immunité le 6 février 2024.</p>",
-    "sources_intro": "<a href='https://www.lesoir.be/729940/article/2026-02-19/les-inculpes-dans-le-qatargate-ne-sont-pas-parvenus-faire-derailler-lenquete'>Le Soir — l'arrêt de la chambre des mises en accusation (19 février 2026)</a> · <a href='https://www.lesoir.be/785348/article/2026-11-27/qatargate-eva-kaili-veut-faire-recuser-la-juge-dinstruction'>Le Soir — Kaili veut récuser la juge d'instruction (27 novembre 2026)</a> · <a href='https://www.reuters.com/world/greek-parliament-lifts-immunity-ex-commissioner-amid-qatargate-probe-2026-09-17'>Reuters — le Parlement grec lève l'immunité d'Avramopoulos (17 septembre 2026)</a> · <a href='https://www.politico.eu/article/qatargate-probe-continue-judges-dismiss-claims-mishandle/'>POLITICO — l'enquête peut continuer après le rejet des recours (20 février 2026)</a> · <a href='https://www.ftm.eu/newsletters/newsletter-cc'>Follow the Money — Qatargate 1–0 Belgiangate (25 février 2026)</a> · <a href='https://www.lalibre.be/dernieres-depeches/2026/02/20/enquete-pour-corruption-au-parlement-europeen-qatargate-la-chambre-des-mises-en-accusation-valide-la-poursuite-de-la-procedure-Q6WMSG66YRH4VFPMHCAGNA2EDQ/'>La Libre — la poursuite de la procédure validée (20 février 2026)</a> · <a href='https://crimecases.in/post/qatargate-bribery-scandal-at-the-european-parliament'>CrimeCases — le dossier Qatargate</a> · <a href='https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament'>Wikipédia — Qatar corruption scandal at the European Parliament</a>",
-    "figures": [
-      ["Eva Kaili", "vice-présidente grecque du Parlement européen jusqu'en décembre 2022, inculpée de corruption, blanchiment et appartenance à une organisation criminelle ; elle conteste tout et n'a pas été réélue en 2024 ; visée aussi par une enquête distincte du parquet européen sur des frais d'assistants"],
-      ["Pier Antonio Panzeri", "ancien eurodéputé italien, présidait la délégation pour le Maghreb ; fondateur de l'ONG Fight Impunity ; a signé en janvier 2023 un accord de plaider coupable avec un an de prison, une amende et la confiscation d'un million d'euros"],
-      ["Francesco Giorgi", "ancien assistant parlementaire, compagnon d'Eva Kaili ; faisait partie des quatre personnes inculpées en décembre 2022 ; a admis son rôle et a enregistré une conversation avec un inspecteur du dossier"],
-      ["Marc Tarabella", "eurodéputé belge arrêté et inculpé en février 2023, il nie les faits ; son avocat avait demandé la récusation du juge d'instruction Michel Claise"],
-      ["Marie Arena", "ex-eurodéputée belge, a démissionné de son poste de présidente des droits de l'homme au Parlement en janvier 2023 faute d'avoir déclaré des vols et hébergements offerts par le Qatar ; inculpée début 2025 pour appartenance à une organisation criminelle, elle nie"],
-      ["Dimitris Avramopoulos", "ancien commissaire européen à la migration (2014-2019), député Nouvelle Démocratie ; a été membre honorifique du conseil de Fight Impunity en 2020-2021 ; mandat d'arrêt européen en juin 2026 pour corruption publique, blanchiment et participation à un groupe criminel ; immunité levée le 17 septembre 2026, il nie"]
-    ],
-    "timeline": [
-      ["9 décembre 2022", "Seize perquisitions à Bruxelles et dans les environs ; Eva Kaili est arrêtée en flagrant délit, son père Alexandros est interpellé avec une valise d'argent ; environ 600 000 euros saisis", true],
-      ["janvier 2023", "Pier Antonio Panzeri signe un accord de plaider coupable : un an de prison, une amende et la confiscation d'un million d'euros, en échange d'explications sur le réseau", true],
-      ["février 2023", "Marc Tarabella et Andrea Cozzolino sont arrêtés et inculpés ; la défense de Kaili dénonce son isolement en prison", null],
-      ["juin 2023", "Le juge d'instruction Michel Claise se retire du dossier après des accusations de conflit d'intérêts liées à son fils et à celui de Marie Arena", null],
-      ["septembre 2023", "La défense obtient un examen de la régularité de l'instruction ; l'audience devant la chambre des mises en accusation sera finalement tenue en décembre 2025, avec plus de vingt parties", null],
-      ["6 février 2024", "Le Parlement européen lève à l'unanimité l'immunité d'Eva Kaili dans le dossier du parquet européen sur des frais d'assistants (120 000 à 150 000 euros), distinct du Qatargate", null],
-      ["début 2025", "L'ancienne eurodéputée Marie Arena est inculpée d'appartenance à une organisation criminelle", null],
-      ["18 février 2026", "La chambre des mises en accusation rejette les nullités soulevées par les inculpés : les immunités n'ont pas été violées, la Sûreté de l'État a agi légalement, l'enquête continue", true],
-      ["17 septembre 2026", "Le Parlement grec lève l'immunité de Dimitris Avramopoulos par 264 voix sur 266 ; il annonce se présenter volontairement aux autorités belges", null],
-      ["27 novembre 2026", "Eva Kaili demande la récusation de la juge d'instruction du dossier, retenue pour l'audience de la cour d'appel début décembre", null]
-    ],
-    "financial": [
-      "<strong>environ 600 000 euros</strong> – espèces saisies lors des perquisitions du 9 décembre 2022 ; un bilan ultérieur évoque environ 1,5 million d'euros sur l'ensemble du dossier",
-      "<strong>1 million d'euros</strong> – confiscation prévue dans l'accord de plaider coupable de Pier Antonio Panzeri, avec un an de prison et une amende",
-      "<strong>120 000 à 150 000 euros</strong> – sommes que le parquet européen soupçonne Eva Kaili d'avoir détournées via de faux frais d'assistants parlementaires entre 2014 et 2020",
-      "<strong>280 000 euros</strong> – espèces découvertes au domicile du fils de Marie Arena lors des perquisitions de juillet 2023 (Le Soir), sans lien établi avec un État étranger ; elle n'a pas été inculpée à ce titre",
-      "<strong>environ 50 000 euros</strong> – somme reconnue par Luca Visentini comme versée par l'ONG Fight Impunity pour financer sa campagne à la tête de la CSI"
-    ],
-    "courts": [
-      ["janvier 2023", "Accord de plaider coupable de Pier Antonio Panzeri conclu avec le parquet fédéral : un an de prison, amende et confiscation d'un million d'euros en échange de déclarations sur le réseau", true],
-      ["18 février 2026", "Chambre des mises en accusation de Bruxelles : la procédure est régulière, les immunités d'Eva Kaili, Marc Tarabella et Andrea Cozzolino n'ont pas été violées, l'enquête peut se poursuivre", true],
-      ["27 novembre 2026", "Demande de récusation de la juge d'instruction déposée par Eva Kaili, à plaider début décembre devant la 17e chambre de la cour d'appel de Bruxelles", null]
-    ]
-  },
-  "themes": ["korupcia"],
-  "rok_zaciatok": 2022,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "oKAfmyc0a5o",
+   "EU Debates",
+   "Débat sur la charge politique du scandale pour le Parlement européen"
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Le <strong>9 décembre 2022</strong>, la police fédérale belge perquisitionne seize domiciles à Bruxelles et alentour et interpelle plusieurs personnes, dont la vice-présidente grecque du Parlement européen <strong>Eva Kaili</strong>, son compagnon <strong>Francesco Giorgi</strong>, l'ancien eurodéputé italien <strong>Pier Antonio Panzeri</strong> et le secrétaire général de la Confédération syndicale internationale <strong>Luca Visentini</strong>. Le parquet fédéral retient les qualifications d'organisation criminelle, de corruption et de blanchiment. Selon la presse, un État du Golfe — le Qatar — et le Maroc sont soupçonnés d'avoir versé de l'argent et des cadeaux à des responsables « ayant une position politique et/ou stratégique significative » au Parlement afin d'influencer ses décisions ; les deux pays démentent. Environ <strong>600 000 euros</strong> en espèces sont saisis lors des perquisitions, et un bilan ultérieur évoque environ <strong>1,5 million d'euros</strong> sur l'ensemble du dossier.</p><p><strong>Panzeri</strong> conclut dès <strong>janvier 2023</strong> un accord de plaider coupable avec le parquet fédéral : il admet sa « responsabilité pénale », accepte un an de prison, une amende et la confiscation d'un million d'euros, et s'engage à expliquer le fonctionnement du réseau et l'identité des personnes qu'il dit avoir corrompues. L'eurodéputé belge <strong>Marc Tarabella</strong> et l'italien <strong>Andrea Cozzolino</strong> sont arrêtés et inculpés en février 2023 ; tous contestent les faits. Visentini, lui, est libéré sans charge au bout de deux jours, mais révèle avoir reçu environ 50 000 euros de l'ONG Fight Impunity de Panzeri pour sa campagne ; il est démis de ses fonctions à la tête de la CSI en mars 2023. Début 2025, l'ex-eurodéputée belge <strong>Marie Arena</strong> est à son tour inculpée d'appartenance à une organisation criminelle, ce qu'elle nie.</p><p>Le dossier judiciaire est resté bloqué pendant plus de trois ans sur la régularité de la procédure. Le juge d'instruction <strong>Michel Claise</strong> se retire en juin 2023 après des questions de conflit d'intérêts, et la défense obtient en septembre 2023 un contrôle de légalité de l'instruction. Le <strong>18 février 2026</strong>, la chambre des mises en accusation de Bruxelles, dans un arrêt d'une centaine de pages, rejette tous les arguments des inculpés : les immunités parlementaires n'ont pas été violées, la Sûreté de l'État a agi dans les règles et les fuites dans la presse ne sont pas une cause d'irrecevabilité. L'enquête peut donc reprendre, sans qu'aucun procès ait encore été fixé : en juin 2026 un mandat d'arrêt européen est émis contre l'ancien commissaire européen <strong>Dimitris Avramopoulos</strong>, et le Parlement grec lève son immunité le <strong>17 septembre 2026</strong>. Fin novembre 2026, Kaili demande la récusation de la juge d'instruction chargée du dossier. Parallèlement, dans un dossier distinct, Eva Kaili est poursuivie par le parquet européen pour frais fictifs d'assistants parlementaires (entre 120 000 et 150 000 euros) et le Parlement a levé son immunité le 6 février 2024.</p>",
+  "sources_intro": "<a href='https://www.lesoir.be/729940/article/2026-02-19/les-inculpes-dans-le-qatargate-ne-sont-pas-parvenus-faire-derailler-lenquete'>Le Soir — l'arrêt de la chambre des mises en accusation (19 février 2026)</a> · <a href='https://www.lesoir.be/785348/article/2026-11-27/qatargate-eva-kaili-veut-faire-recuser-la-juge-dinstruction'>Le Soir — Kaili veut récuser la juge d'instruction (27 novembre 2026)</a> · <a href='https://www.reuters.com/world/greek-parliament-lifts-immunity-ex-commissioner-amid-qatargate-probe-2026-09-17'>Reuters — le Parlement grec lève l'immunité d'Avramopoulos (17 septembre 2026)</a> · <a href='https://www.politico.eu/article/qatargate-probe-continue-judges-dismiss-claims-mishandle/'>POLITICO — l'enquête peut continuer après le rejet des recours (20 février 2026)</a> · <a href='https://www.ftm.eu/newsletters/newsletter-cc'>Follow the Money — Qatargate 1–0 Belgiangate (25 février 2026)</a> · <a href='https://www.lalibre.be/dernieres-depeches/2026/02/20/enquete-pour-corruption-au-parlement-europeen-qatargate-la-chambre-des-mises-en-accusation-valide-la-poursuite-de-la-procedure-Q6WMSG66YRH4VFPMHCAGNA2EDQ/'>La Libre — la poursuite de la procédure validée (20 février 2026)</a> · <a href='https://crimecases.in/post/qatargate-bribery-scandal-at-the-european-parliament'>CrimeCases — le dossier Qatargate</a> · <a href='https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament'>Wikipédia — Qatar corruption scandal at the European Parliament</a>",
+  "figures": [
+   [
+    "Eva Kaili",
+    "vice-présidente grecque du Parlement européen jusqu'en décembre 2022, inculpée de corruption, blanchiment et appartenance à une organisation criminelle ; elle conteste tout et n'a pas été réélue en 2024 ; visée aussi par une enquête distincte du parquet européen sur des frais d'assistants"
+   ],
+   [
+    "Pier Antonio Panzeri",
+    "ancien eurodéputé italien, présidait la délégation pour le Maghreb ; fondateur de l'ONG Fight Impunity ; a signé en janvier 2023 un accord de plaider coupable avec un an de prison, une amende et la confiscation d'un million d'euros"
+   ],
+   [
+    "Francesco Giorgi",
+    "ancien assistant parlementaire, compagnon d'Eva Kaili ; faisait partie des quatre personnes inculpées en décembre 2022 ; a admis son rôle et a enregistré une conversation avec un inspecteur du dossier"
+   ],
+   [
+    "Marc Tarabella",
+    "eurodéputé belge arrêté et inculpé en février 2023, il nie les faits ; son avocat avait demandé la récusation du juge d'instruction Michel Claise"
+   ],
+   [
+    "Marie Arena",
+    "ex-eurodéputée belge, a démissionné de son poste de présidente des droits de l'homme au Parlement en janvier 2023 faute d'avoir déclaré des vols et hébergements offerts par le Qatar ; inculpée début 2025 pour appartenance à une organisation criminelle, elle nie"
+   ],
+   [
+    "Dimitris Avramopoulos",
+    "ancien commissaire européen à la migration (2014-2019), député Nouvelle Démocratie ; a été membre honorifique du conseil de Fight Impunity en 2020-2021 ; mandat d'arrêt européen en juin 2026 pour corruption publique, blanchiment et participation à un groupe criminel ; immunité levée le 17 septembre 2026, il nie"
+   ]
+  ],
+  "timeline": [
+   [
+    "9 décembre 2022",
+    "Seize perquisitions à Bruxelles et dans les environs ; Eva Kaili est arrêtée en flagrant délit, son père Alexandros est interpellé avec une valise d'argent ; environ 600 000 euros saisis",
+    true
+   ],
+   [
+    "janvier 2023",
+    "Pier Antonio Panzeri signe un accord de plaider coupable : un an de prison, une amende et la confiscation d'un million d'euros, en échange d'explications sur le réseau",
+    true
+   ],
+   [
+    "février 2023",
+    "Marc Tarabella et Andrea Cozzolino sont arrêtés et inculpés ; la défense de Kaili dénonce son isolement en prison",
+    null
+   ],
+   [
+    "juin 2023",
+    "Le juge d'instruction Michel Claise se retire du dossier après des accusations de conflit d'intérêts liées à son fils et à celui de Marie Arena",
+    null
+   ],
+   [
+    "septembre 2023",
+    "La défense obtient un examen de la régularité de l'instruction ; l'audience devant la chambre des mises en accusation sera finalement tenue en décembre 2025, avec plus de vingt parties",
+    null
+   ],
+   [
+    "6 février 2024",
+    "Le Parlement européen lève à l'unanimité l'immunité d'Eva Kaili dans le dossier du parquet européen sur des frais d'assistants (120 000 à 150 000 euros), distinct du Qatargate",
+    null
+   ],
+   [
+    "début 2025",
+    "L'ancienne eurodéputée Marie Arena est inculpée d'appartenance à une organisation criminelle",
+    null
+   ],
+   [
+    "18 février 2026",
+    "La chambre des mises en accusation rejette les nullités soulevées par les inculpés : les immunités n'ont pas été violées, la Sûreté de l'État a agi légalement, l'enquête continue",
+    true
+   ],
+   [
+    "17 septembre 2026",
+    "Le Parlement grec lève l'immunité de Dimitris Avramopoulos par 264 voix sur 266 ; il annonce se présenter volontairement aux autorités belges",
+    null
+   ],
+   [
+    "27 novembre 2026",
+    "Eva Kaili demande la récusation de la juge d'instruction du dossier, retenue pour l'audience de la cour d'appel début décembre",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>environ 600 000 euros</strong> – espèces saisies lors des perquisitions du 9 décembre 2022 ; un bilan ultérieur évoque environ 1,5 million d'euros sur l'ensemble du dossier",
+   "<strong>1 million d'euros</strong> – confiscation prévue dans l'accord de plaider coupable de Pier Antonio Panzeri, avec un an de prison et une amende",
+   "<strong>120 000 à 150 000 euros</strong> – sommes que le parquet européen soupçonne Eva Kaili d'avoir détournées via de faux frais d'assistants parlementaires entre 2014 et 2020",
+   "<strong>280 000 euros</strong> – espèces découvertes au domicile du fils de Marie Arena lors des perquisitions de juillet 2023 (Le Soir), sans lien établi avec un État étranger ; elle n'a pas été inculpée à ce titre",
+   "<strong>environ 50 000 euros</strong> – somme reconnue par Luca Visentini comme versée par l'ONG Fight Impunity pour financer sa campagne à la tête de la CSI"
+  ],
+  "courts": [
+   [
+    "janvier 2023",
+    "Accord de plaider coupable de Pier Antonio Panzeri conclu avec le parquet fédéral : un an de prison, amende et confiscation d'un million d'euros en échange de déclarations sur le réseau",
+    true
+   ],
+   [
+    "18 février 2026",
+    "Chambre des mises en accusation de Bruxelles : la procédure est régulière, les immunités d'Eva Kaili, Marc Tarabella et Andrea Cozzolino n'ont pas été violées, l'enquête peut se poursuivre",
+    true
+   ],
+   [
+    "27 novembre 2026",
+    "Demande de récusation de la juge d'instruction déposée par Eva Kaili, à plaider début décembre devant la 17e chambre de la cour d'appel de Bruxelles",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia"
+ ],
+ "rok_zaciatok": 2022,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

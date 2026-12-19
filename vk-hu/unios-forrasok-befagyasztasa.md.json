@@ -1,55 +1,141 @@
 {
-  "slug": "unios-forrasok-befagyasztasa",
-  "emoji": "💶",
-  "title": "Lezárt eljárás: 4,2 milliárd euró szabaddá vált",
-  "period": "2022–",
-  "desc": "A Tanács 2026. október 13-án lezárta a Magyarország elleni jogállamisági feltételességi eljárást, és 4,2 milliárd euró kohéziós forrás előtt nyílt meg az út. Az Erasmus+ és a Horizont Európa újra elérhető, de mintegy 1,3 milliárd euró továbbra is blokkolva marad.",
-  "kategoria": "Verejné financie",
-  "kategoria_sk": "Verejné financie",
-  "videoUrls": [
-    ["IxNF4n69GIM", "Újabb akadály hárult el a magyar uniós pénzek kifizetése elől: 4,2 millió...", "Az ATV riportja a 4,2 milliárd euró felszabadulásáról."],
-    ["ZGkUYzqiVUA", "Hazahozták vagy sem? Óriási az ellentmondás az uniós milliárdok körül", "A Hír TV az uniós milliárdok körüli ellentmondásokat járja körül."],
-    ["637cXh756Rs", "Vitézy Dávid: A kormányváltás és az EU-s források", "Vitézy Dávid a kormányváltás és az uniós források összefüggéseiről."]
+ "slug": "unios-forrasok-befagyasztasa",
+ "emoji": "💶",
+ "title": "Lezárt eljárás: 4,2 milliárd euró szabaddá vált",
+ "period": "2022–",
+ "desc": "A Tanács 2026. október 13-án lezárta a Magyarország elleni jogállamisági feltételességi eljárást, és 4,2 milliárd euró kohéziós forrás előtt nyílt meg az út. Az Erasmus+ és a Horizont Európa újra elérhető, de mintegy 1,3 milliárd euró továbbra is blokkolva marad.",
+ "kategoria": "Verejné financie",
+ "kategoria_sk": "Verejné financie",
+ "videoUrls": [
+  [
+   "IxNF4n69GIM",
+   "Újabb akadály hárult el a magyar uniós pénzek kifizetése elől: 4,2 millió...",
+   "Az ATV riportja a 4,2 milliárd euró felszabadulásáról."
   ],
-  "sections": {
-    "intro": "<p>Az Európai Unió Tanácsa 2026. október 13-án, az Általános Ügyek Tanácsának luxembourgi ülésén <strong>konszenzussal megszüntette</strong> a Magyarország ellen indított jogállamisági feltételességi eljárást, elfogadva az Európai Bizottság szeptember 23-i javaslatát. A döntéssel <strong>4,2 milliárd euró</strong> (több mint 1500 milliárd forint) befagyasztott felzárkóztatási támogatás előtt nyílt meg az út, a modellváltó egyetemek pedig újra hozzáférnek az Erasmus+ és a Horizont Európa programokhoz.</p><p>Az eljárást 2022 decemberében indította a Tanács, a 27 tagállamból 25 igen szavazatával, mert a közbeszerzések átláthatatlansága és a korrupciós kockázatok miatt nem látta garantálhatónak az uniós források szabályszerű elköltését. Három kohéziós operatív program kötelezettségvállalásainak 55 százalékát, <strong>6,3 milliárd eurót</strong> zároltak a mintegy 22 milliárd eurós magyar kohéziós keretből, és eltiltották az uniós kötelezettségvállalásoktól a közérdekű vagyonkezelő alapítványok (kekvák) fenntartású egyetemeket. Miután a Bizottság 2023 decemberében elismerte az igazságügyi reform eredményeit, legfeljebb <strong>10,2 milliárd euró</strong> vált hozzáférhetővé – ezt az Európai Parlament bírálta –, a 2024-ben és 2025-ben kihasználatlanul elvesztett, egyenként több mint egymilliárd euró pedig 4,2 milliárdra csökkentette a zárolt összeget.</p><p>A 4,2 milliárd eurót nem egyben, hanem a már megvalósított fejlesztésekre benyújtott számlák ellenében fizetik ki. A 16,4 milliárd eurós csomagból, amelyről a kormány május végén állapodott meg Brüsszellel, mintegy <strong>12,2 milliárd euró</strong> előtt vált szinte teljesen szabaddá az út, ám nagyjából 1,3 milliárd euró továbbra is blokkolva marad: ebből mintegy félmilliárdot a gyermekvédelmi törvény, 0,8 milliárdot tematikus feltételek miatt, további 2,2 milliárd eurót pedig az akadémiai szabadság hiányosságai miatt zároltak. A <strong>10 milliárd eurós</strong> helyreállítási (RRF) utalást, amelyet a Bizottság november végén hagyott jóvá, december 23-án teljesíti az EU, így a folyamat még nem zárult le.</p>",
-    "sources_intro": "<a href='https://telex.hu/gazdasag/2026/10/13/eu-europai-unio-tanacsa-feltetelessegi-eljaras-visszavonas'>Telex: Megszüntették a több mint 1500 milliárd forintot blokkoló uniós eljárást</a> · <a href='https://hvg.hu/eurologus/20261013_unios-forrasok-jogallamisagi-eljaras-eu'>hvg.hu: Lezárták a jogállamisági eljárást</a> · <a href='https://24.hu/kulfold/2026/10/13/eu-magyarorszag-elleni-jogallamisagi-eljaras-lezaras/'>24.hu: Ezért dönthettek a tagállamok</a> · <a href='https://www.europarl.europa.eu/news/en/press-room/20240122IPR17026/release-of-frozen-eu-funds-to-hungary-meps-to-debate-next-steps-with-commission'>Európai Parlament: a befagyasztott forrásokról</a> · <a href='https://hvg.hu/360/20261217_10-milliard-euro-37-ezermilliard-forint-unios-utalas-rrf-karacsonyi-ajandek-sorsa'>hvg360: Mihez kezd a kormány a 10 milliárd euróval?</a>",
-    "figures": [
-      ["Ursula von der Leyen", "az Európai Bizottság elnöke, üdvözölte a tanácsi döntést"],
-      ["Michael McGrath", "demokráciáért, jogérvényesülésért és jogállamiságért felelős biztos"],
-      ["Bíró-Nagy András", "a Miniszterelnökség szakpolitikáért és európai uniós ügyekért felelős államtitkára, Luxembourgban a kormányt képviselte"],
-      ["Kármán András", "pénzügyminiszter"],
-      ["Magyar Péter", "miniszterelnök, december 17-én jelentette be a 10 milliárd eurós utalást"],
-      ["Petri Sarvamaa", "EP-képviselő (EPP, FI), a feltételességi rendelet egyik parlamenti tárgyalója"]
-    ],
-    "timeline": [
-      ["2022. december", "A Tanács a 27 tagállamból 25 igen szavazatával megindítja a feltételességi eljárást, és három kohéziós operatív program 55 százalékát, 6,3 milliárd eurót befagyaszt.", true],
-      ["2023. december", "A Bizottság elismeri az igazságügyi reform eredményeit, legfeljebb 10,2 milliárd euró kohéziós forrás válik hozzáférhetővé; a döntést az Európai Parlament bírálja.", null],
-      ["2024–2025", "A kihasználatlan, időben korlátozott keretek miatt Magyarország mindkét évben több mint egymilliárd eurót veszít, a zárolt összeg 4,2 milliárdra csökken.", null],
-      ["2026. május vége", "Politikai megállapodás Brüsszellel a 16,4 milliárd eurós csomagról, benne a 4,2 milliárdos feltételességi eljárás lezárásáról.", null],
-      ["2026. szeptember 9.", "A kormány értesíti a Bizottságot, hogy teljesítette a szükséges lépéseket.", null],
-      ["2026. szeptember 23.", "A Bizottság javasolja az eljárás megszüntetését, mert a feltárt hiányosságokat orvosolták.", null],
-      ["2026. szeptember 30.", "Az Európai Unió Bírósága elutasítja a modellváltó egyetemek kereseteit a korlátozó tanácsi döntés ellen.", null],
-      ["2026. október 13.", "Az Általános Ügyek Tanácsa konszenzussal lezárja az eljárást: 4,2 milliárd euró szabaddá válik, az Erasmus+ és a Horizont Európa újra elérhető.", true],
-      ["2026. november vége", "A Bizottság jóváhagyja Magyarország első és egyetlen helyreállítási (RRF) kifizetési kérelmét.", null],
-      ["2026. december 23.", "Az EU 10 milliárd eurót (mintegy 3700 milliárd forintot) utal, nagy részben az RRF-ből.", null]
-    ],
-    "financial": [
-      "<strong>6,3 milliárd euró</strong> – a 2022-es döntéssel zárolt összeg: három kohéziós operatív program kötelezettségvállalásainak 55 százaléka a mintegy 22 milliárd eurós keretből",
-      "<strong>10,2 milliárd euró</strong> – a Bizottság 2023. decemberi értékelése után legfeljebb ekkora összeg válhatott hozzáférhetővé; az Európai Parlament ezt bírálta",
-      "<strong>4,2 milliárd euró</strong> – a 2026. október 13-i döntéssel szabaddá vált egyenleg (több mint 1500 milliárd forint), amelyre a már megvalósított fejlesztések számlái alapján fizetnek",
-      "<strong>16,4 milliárd euró</strong> – a 2026 májusában megkötött csomag, amelyből a döntés után mintegy 12,2 milliárd euró előtt nyílt meg az út",
-      "<strong>10 milliárd euró</strong> – a december 23-án esedékes utalás (mintegy 3700 milliárd forint), nagyrészt RRF-forrás; a 2026-os módosított kiadási főösszeg 7,6 százaléka"
-    ],
-    "courts": [
-      ["2024. június", "Az Európai Unió Bírósága a menekültügyi jog megsértése miatt napi egymillió eurós bírságot rótt ki Magyarországra, amelyet kéthavonta kell befizetni.", null],
-      ["2026. április 21.", "A bíróság történetében először mondta ki, hogy egy tagállamban sérülnek az uniós alapértékek; az ítélet a gyermekvédelmi törvényhez kapcsolódik.", null],
-      ["2026. szeptember 30.", "Elutasította a modellváltó egyetemek kereseteit a tanácsi korlátozással szemben, kimondva, hogy a korlátozást kellően megindokolták.", null]
-    ]
-  },
-  "country": "HU",
-  "themes": ["fondy_EÚ", "justícia"],
-  "rok_zaciatok": 2022,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "ZGkUYzqiVUA",
+   "Hazahozták vagy sem? Óriási az ellentmondás az uniós milliárdok körül",
+   "A Hír TV az uniós milliárdok körüli ellentmondásokat járja körül."
+  ],
+  [
+   "637cXh756Rs",
+   "Vitézy Dávid: A kormányváltás és az EU-s források",
+   "Vitézy Dávid a kormányváltás és az uniós források összefüggéseiről."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Az Európai Unió Tanácsa 2026. október 13-án, az Általános Ügyek Tanácsának luxembourgi ülésén <strong>konszenzussal megszüntette</strong> a Magyarország ellen indított jogállamisági feltételességi eljárást, elfogadva az Európai Bizottság szeptember 23-i javaslatát. A döntéssel <strong>4,2 milliárd euró</strong> (több mint 1500 milliárd forint) befagyasztott felzárkóztatási támogatás előtt nyílt meg az út, a modellváltó egyetemek pedig újra hozzáférnek az Erasmus+ és a Horizont Európa programokhoz.</p><p>Az eljárást 2022 decemberében indította a Tanács, a 27 tagállamból 25 igen szavazatával, mert a közbeszerzések átláthatatlansága és a korrupciós kockázatok miatt nem látta garantálhatónak az uniós források szabályszerű elköltését. Három kohéziós operatív program kötelezettségvállalásainak 55 százalékát, <strong>6,3 milliárd eurót</strong> zároltak a mintegy 22 milliárd eurós magyar kohéziós keretből, és eltiltották az uniós kötelezettségvállalásoktól a közérdekű vagyonkezelő alapítványok (kekvák) fenntartású egyetemeket. Miután a Bizottság 2023 decemberében elismerte az igazságügyi reform eredményeit, legfeljebb <strong>10,2 milliárd euró</strong> vált hozzáférhetővé – ezt az Európai Parlament bírálta –, a 2024-ben és 2025-ben kihasználatlanul elvesztett, egyenként több mint egymilliárd euró pedig 4,2 milliárdra csökkentette a zárolt összeget.</p><p>A 4,2 milliárd eurót nem egyben, hanem a már megvalósított fejlesztésekre benyújtott számlák ellenében fizetik ki. A 16,4 milliárd eurós csomagból, amelyről a kormány május végén állapodott meg Brüsszellel, mintegy <strong>12,2 milliárd euró</strong> előtt vált szinte teljesen szabaddá az út, ám nagyjából 1,3 milliárd euró továbbra is blokkolva marad: ebből mintegy félmilliárdot a gyermekvédelmi törvény, 0,8 milliárdot tematikus feltételek miatt, további 2,2 milliárd eurót pedig az akadémiai szabadság hiányosságai miatt zároltak. A <strong>10 milliárd eurós</strong> helyreállítási (RRF) utalást, amelyet a Bizottság november végén hagyott jóvá, december 23-án teljesíti az EU, így a folyamat még nem zárult le.</p>",
+  "sources_intro": "<a href='https://telex.hu/gazdasag/2026/10/13/eu-europai-unio-tanacsa-feltetelessegi-eljaras-visszavonas'>Telex: Megszüntették a több mint 1500 milliárd forintot blokkoló uniós eljárást</a> · <a href='https://hvg.hu/eurologus/20261013_unios-forrasok-jogallamisagi-eljaras-eu'>hvg.hu: Lezárták a jogállamisági eljárást</a> · <a href='https://24.hu/kulfold/2026/10/13/eu-magyarorszag-elleni-jogallamisagi-eljaras-lezaras/'>24.hu: Ezért dönthettek a tagállamok</a> · <a href='https://www.europarl.europa.eu/news/en/press-room/20240122IPR17026/release-of-frozen-eu-funds-to-hungary-meps-to-debate-next-steps-with-commission'>Európai Parlament: a befagyasztott forrásokról</a> · <a href='https://hvg.hu/360/20261217_10-milliard-euro-37-ezermilliard-forint-unios-utalas-rrf-karacsonyi-ajandek-sorsa'>hvg360: Mihez kezd a kormány a 10 milliárd euróval?</a>",
+  "figures": [
+   [
+    "Ursula von der Leyen",
+    "az Európai Bizottság elnöke, üdvözölte a tanácsi döntést"
+   ],
+   [
+    "Michael McGrath",
+    "demokráciáért, jogérvényesülésért és jogállamiságért felelős biztos"
+   ],
+   [
+    "Bíró-Nagy András",
+    "a Miniszterelnökség szakpolitikáért és európai uniós ügyekért felelős államtitkára, Luxembourgban a kormányt képviselte"
+   ],
+   [
+    "Kármán András",
+    "pénzügyminiszter"
+   ],
+   [
+    "Magyar Péter",
+    "miniszterelnök, december 17-én jelentette be a 10 milliárd eurós utalást"
+   ],
+   [
+    "Petri Sarvamaa",
+    "EP-képviselő (EPP, FI), a feltételességi rendelet egyik parlamenti tárgyalója"
+   ]
+  ],
+  "timeline": [
+   [
+    "2022. december",
+    "A Tanács a 27 tagállamból 25 igen szavazatával megindítja a feltételességi eljárást, és három kohéziós operatív program 55 százalékát, 6,3 milliárd eurót befagyaszt.",
+    true
+   ],
+   [
+    "2023. december",
+    "A Bizottság elismeri az igazságügyi reform eredményeit, legfeljebb 10,2 milliárd euró kohéziós forrás válik hozzáférhetővé; a döntést az Európai Parlament bírálja.",
+    null
+   ],
+   [
+    "2024–2025",
+    "A kihasználatlan, időben korlátozott keretek miatt Magyarország mindkét évben több mint egymilliárd eurót veszít, a zárolt összeg 4,2 milliárdra csökken.",
+    null
+   ],
+   [
+    "2026. május vége",
+    "Politikai megállapodás Brüsszellel a 16,4 milliárd eurós csomagról, benne a 4,2 milliárdos feltételességi eljárás lezárásáról.",
+    null
+   ],
+   [
+    "2026. szeptember 9.",
+    "A kormány értesíti a Bizottságot, hogy teljesítette a szükséges lépéseket.",
+    null
+   ],
+   [
+    "2026. szeptember 23.",
+    "A Bizottság javasolja az eljárás megszüntetését, mert a feltárt hiányosságokat orvosolták.",
+    null
+   ],
+   [
+    "2026. szeptember 30.",
+    "Az Európai Unió Bírósága elutasítja a modellváltó egyetemek kereseteit a korlátozó tanácsi döntés ellen.",
+    null
+   ],
+   [
+    "2026. október 13.",
+    "Az Általános Ügyek Tanácsa konszenzussal lezárja az eljárást: 4,2 milliárd euró szabaddá válik, az Erasmus+ és a Horizont Európa újra elérhető.",
+    true
+   ],
+   [
+    "2026. november vége",
+    "A Bizottság jóváhagyja Magyarország első és egyetlen helyreállítási (RRF) kifizetési kérelmét.",
+    null
+   ],
+   [
+    "2026. december 23.",
+    "Az EU 10 milliárd eurót (mintegy 3700 milliárd forintot) utal, nagy részben az RRF-ből.",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>6,3 milliárd euró</strong> – a 2022-es döntéssel zárolt összeg: három kohéziós operatív program kötelezettségvállalásainak 55 százaléka a mintegy 22 milliárd eurós keretből",
+   "<strong>10,2 milliárd euró</strong> – a Bizottság 2023. decemberi értékelése után legfeljebb ekkora összeg válhatott hozzáférhetővé; az Európai Parlament ezt bírálta",
+   "<strong>4,2 milliárd euró</strong> – a 2026. október 13-i döntéssel szabaddá vált egyenleg (több mint 1500 milliárd forint), amelyre a már megvalósított fejlesztések számlái alapján fizetnek",
+   "<strong>16,4 milliárd euró</strong> – a 2026 májusában megkötött csomag, amelyből a döntés után mintegy 12,2 milliárd euró előtt nyílt meg az út",
+   "<strong>10 milliárd euró</strong> – a december 23-án esedékes utalás (mintegy 3700 milliárd forint), nagyrészt RRF-forrás; a 2026-os módosított kiadási főösszeg 7,6 százaléka"
+  ],
+  "courts": [
+   [
+    "2024. június",
+    "Az Európai Unió Bírósága a menekültügyi jog megsértése miatt napi egymillió eurós bírságot rótt ki Magyarországra, amelyet kéthavonta kell befizetni.",
+    null
+   ],
+   [
+    "2026. április 21.",
+    "A bíróság történetében először mondta ki, hogy egy tagállamban sérülnek az uniós alapértékek; az ítélet a gyermekvédelmi törvényhez kapcsolódik.",
+    null
+   ],
+   [
+    "2026. szeptember 30.",
+    "Elutasította a modellváltó egyetemek kereseteit a tanácsi korlátozással szemben, kimondva, hogy a korlátozást kellően megindokolták.",
+    null
+   ]
+  ]
+ },
+ "country": "HU",
+ "themes": [
+  "fondy_EÚ",
+  "justícia"
+ ],
+ "rok_zaciatok": 2022,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

@@ -1,56 +1,136 @@
 {
-  "slug": "ziobro-fundusz",
-  "emoji": "💰",
-  "title": "Ziobro i afera Funduszu Sprawiedliwości",
-  "period": "2016–",
-  "desc": "Śledztwo w sprawie nieprawidłowości w Funduszu Sprawiedliwości dotyczy lat 2016–2023, gdy resortem sprawiedliwości kierował Zbigniew Ziobro. Były minister ma 26 zarzutów, w tym kierowania zorganizowaną grupą przestępczą, jest poszukiwany listem gończym i objęty wnioskiem o ekstradycję z USA.",
-  "kategoria": "Korupcia",
-  "videoUrls": [
-    ["BV89djCqi8g", "Kuba Wątły TV", "Ziobro a Fundusz Sprawiedliwości"],
-    ["uC_wl6g3LuE", "Obserwator Życia", "Komentarz do afery"]
+ "slug": "ziobro-fundusz",
+ "emoji": "💰",
+ "title": "Ziobro i afera Funduszu Sprawiedliwości",
+ "period": "2016–",
+ "desc": "Śledztwo w sprawie nieprawidłowości w Funduszu Sprawiedliwości dotyczy lat 2016–2023, gdy resortem sprawiedliwości kierował Zbigniew Ziobro. Były minister ma 26 zarzutów, w tym kierowania zorganizowaną grupą przestępczą, jest poszukiwany listem gończym i objęty wnioskiem o ekstradycję z USA.",
+ "kategoria": "Korupcia",
+ "videoUrls": [
+  [
+   "BV89djCqi8g",
+   "Kuba Wątły TV",
+   "Ziobro a Fundusz Sprawiedliwości"
   ],
-  "country": "PL",
-  "sections": {
-    "intro": "<p><strong>Fundusz Sprawiedliwości</strong> – formalnie Fundusz Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej – miał wspierać ofiary przestępstw i pomoc postpenitencjarną. Prokuratura bada, jak dysponowano jego środkami od <strong>1 stycznia 2016 r.</strong> do <strong>12 grudnia 2023 r.</strong>, gdy ministerstwem sprawiedliwości kierował <strong>Zbigniew Ziobro</strong>. <strong>30 stycznia 2024 r.</strong> prokurator generalny Adam Bodnar powołał w Prokuraturze Krajowej <strong>Zespół Śledczy nr 2</strong>, a <strong>19 lutego 2024 r.</strong> wszczęto śledztwo (sygn. 1001-22.Ds.1.2024) w sprawie przekroczenia uprawnień i niedopełnienia obowiązków przy udzielaniu wsparcia podmiotom niemającym związku z celami Funduszu. Sprawa jest wielowątkowa, a jej akta liczyły już <strong>1200 tomów</strong>.</p><p><strong>4 lutego 2025 r.</strong> Zespół skierował do Sądu Okręgowego w Warszawie pierwszy akt oskarżenia: <strong>6 osób</strong>, w tym prezesa Fundacji Profeto <strong>ks. Michała Olszewskiego</strong> i byłe urzędniczki Ministerstwa Sprawiedliwości (Urszulę D. i Karolinę K.), o <strong>15 czynów</strong> dotyczących dotacji dla Profeto. Akt liczył <strong>377 stron</strong>, a prokurator zawnioskował o ujawnienie 2078 dowodów. Według śledczych fundacja otrzymała z Funduszu <strong>ponad 66 mln zł</strong> z ponad 98 mln zł przyznanych, choć nie spełniała wymogów formalnych i merytorycznych. Proces przed sądem okręgowym w Warszawie ruszył <strong>21 stycznia 2026 r.</strong>; obrona kwestionowała wtedy bezstronność sędzi referent i składała wnioski o jej wyłączenie.</p><p>Kluczowym wątkiem jest rola <strong>Zbigniewa Ziobry</strong>, ministra sprawiedliwości w latach 2015–2023. <strong>28 października 2025 r.</strong> skierowano do Sejmu wniosek o uchylenie mu immunitetu, a <strong>7 listopada 2025 r.</strong> Sejm wyraził zgodę w 26 głosowaniach. Tego samego dnia prokurator wydał postanowienie o przedstawieniu mu <strong>26 zarzutów</strong> – m.in. założenia i kierowania zorganizowaną grupą przestępczą, przekraczania uprawnień, ręcznego sterowania konkursami i ukrywania dokumentów. Ziobro nie stawił się: <strong>22 grudnia 2025 r.</strong> datowana jest węgierska decyzja o ochronie międzynarodowej i azylu, a <strong>9 maja 2026 r.</strong> polityk odleciał z Mediolanu do Stanów Zjednoczonych. Sąd Rejonowy dla Warszawy-Mokotowa zastosował wobec niego tymczasowe aresztowanie <strong>5 lutego 2026 r.</strong> (prawomocne od 3 lipca 2026 r.), prokurator wydał list gończy i wystąpił o Europejski Nakaz Aresztowania, którego sąd okręgowy <strong>13 lipca 2026 r.</strong> odmówił wydać, uznając, że podejrzany nie przebywa już w Unii Europejskiej. <strong>27 lipca 2026 r.</strong> Polska skierowała do władz USA wniosek o ekstradycję obejmujący <strong>19 z 26 czynów</strong>. W grudniu 2026 r. prokuratura postawiła też zarzuty pięciu osobom w wątku obsługi medialnej Funduszu.</p>",
-    "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/ekstradycjazz' target='_blank' rel='noopener'>Prokuratura Krajowa — wniosek o ekstradycję Ziobry (27 lipca 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/wniosek-o-uchylenie-immunitetu-zz' target='_blank' rel='noopener'>Prokuratura Krajowa — wniosek o uchylenie immunitetu (28 października 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/zarzuty-dla-pieciu-osob-w-sledztwie-dotyczacym-obslugi-medialnej-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>Prokuratura Krajowa — zarzuty dla pięciu osób (11 grudnia 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/fs/' target='_blank' rel='noopener'>Prokuratura Krajowa — kalendarium śledztwa ws. Funduszu Sprawiedliwości</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/lgzz' target='_blank' rel='noopener'>Prokuratura Krajowa — list gończy za Ziobrą (6 lutego 2026)</a> · <a href='https://wiadomosci.onet.pl/kraj/rusza-proces-ks-olszewskiego-chodzi-o-afere-w-funduszu-sprawiedliwosci/le61b9h' target='_blank' rel='noopener'>Onet / PAP — rusza proces ks. Olszewskiego (21 stycznia 2026)</a> · <a href='https://opoka.org.pl/News/Polska/2026/ks-olszewski-i-urzednicy-oskarzeni-dotacje-funduszu' target='_blank' rel='noopener'>Opoka — akt oskarżenia wobec ks. Olszewskiego i urzędniczek MS</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/rok-dzialalnosci-zespolu-sledczego-nr-2-powolanego-w-prokuraturze-krajowej-ds-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>Prokuratura Krajowa — rok działalności Zespołu Śledczego nr 2 (4 lutego 2025)</a> · <a href='https://bip.warszawa.so.gov.pl/artykul/1972/8687/komunikat-z-13-07-2026' target='_blank' rel='noopener'>Sąd Okręgowy w Warszawie — komunikat ws. odmowy ENA (13 lipca 2026)</a>",
-    "figures": [
-      ["Zbigniew Ziobro", "minister sprawiedliwości w latach 2015–2023, poseł; 26 zarzutów, poszukiwany listem gończym, objęty wnioskiem o ekstradycję z USA"],
-      ["ks. Michał Olszewski", "prezes Fundacji Profeto, pierwszy oskarżony w sprawie; zarzuty udziału w zorganizowanej grupie przestępczej i prania pieniędzy"],
-      ["Marcin Romanowski", "były wiceminister sprawiedliwości nadzorujący Fundusz, podejrzany w tym samym śledztwie; prokuratura pytała ambasadę USA, czy przebywa na jej terytorium"],
-      ["Adam Bodnar", "prokurator generalny, który 30 stycznia 2024 r. powołał Zespół Śledczy nr 2"],
-      ["Miłosz H.", "były członek komisji przetargowej i ekspert zewnętrzny MS; aresztowany 10 grudnia 2026 r. w wątku obsługi medialnej Funduszu"]
-    ],
-    "timeline": [
-      ["19 lutego 2024", "Zespół Śledczy nr 2 Prokuratury Krajowej wszczyna śledztwo (sygn. 1001-22.Ds.1.2024) ws. nieprawidłowości w Funduszu Sprawiedliwości w latach 2016–2023", null],
-      ["4 lutego 2025", "Pierwszy akt oskarżenia: 6 osób, w tym ks. Michał Olszewski i dwie byłe urzędniczki MS, o 15 czynów dotyczących dotacji dla Fundacji Profeto (377 stron)", null],
-      ["28 października 2025", "Prokurator generalny składa do Sejmu wniosek o uchylenie immunitetu Zbigniewowi Ziobrze", null],
-      ["7 listopada 2025", "Sejm wyraża zgodę w 26 głosowaniach; tego samego dnia prokurator wydaje postanowienie o przedstawieniu Ziobrze 26 zarzutów, w tym założenia i kierowania zorganizowaną grupą przestępczą", true],
-      ["22 grudnia 2025", "Data na dokumencie o przyznaniu Ziobrze ochrony międzynarodowej i azylu na Węgrzech; tego samego dnia węgierski Dziennik Ustaw publikuje nowelizację blokującą wykonanie ENA wobec osób z ochroną", true],
-      ["5 lutego 2026", "Sąd Rejonowy dla Warszawy-Mokotowa stosuje wobec Ziobry tymczasowe aresztowanie; 6 lutego prokurator wydaje list gończy, a 10 lutego występuje o Europejski Nakaz Aresztowania", null],
-      ["9 maja 2026", "Ziobro odlatuje z Mediolanu do Stanów Zjednoczonych; 11 maja prokuratura prosi ambasadę USA o ustalenie miejsca pobytu podejrzanych", null],
-      ["13 lipca 2026", "Sąd Okręgowy w Warszawie odmawia wydania ENA (sygn. VIII Kop 27/26), bo podejrzany nie przebywa już na terytorium UE", null],
-      ["27 lipca 2026", "Wniosek o ekstradycję z USA obejmuje 19 z 26 czynów i zostaje przekazany drogą dyplomatyczną", true],
-      ["9–11 grudnia 2026", "Zarzuty dla 5 osób w wątku obsługi medialnej Funduszu Sprawiedliwości; Miłosz H. zostaje aresztowany na 3 miesiące", null]
-    ],
-    "financial": [
-      "<strong>ponad 150 mln zł</strong> – kwota, którą według prokuratury, cytowanej przez media, przywłaszczyła zorganizowana grupa w resorcie sprawiedliwości (zarzuty dla Ziobry)",
-      "<strong>ponad 66 mln zł</strong> – dotacja z Funduszu Sprawiedliwości dla Fundacji Profeto z ponad 98 mln zł przyznanych, choć według oskarżenia fundacja nie spełniała wymogów",
-      "<strong>blisko 7,5 mln zł</strong> – wartość siedmiu umów na obsługę medialną Funduszu w latach 2020–2022, zawartych ze spółką I. sp. z o.o.",
-      "<strong>ponad 1 mln zł</strong> – korzyść majątkowa, którą według prokuratury Miłosz H. przyjął za preferowanie tej spółki w przetargu; zabezpieczono 35 dzieł sztuki o wartości ponad 275 tys. zł",
-      "<strong>ok. 2,2 mln zł</strong> – łączna wartość zabezpieczeń majątkowych w śledztwie po roku jego trwania (4 lutego 2025)"
-    ],
-    "courts": [
-      ["5 lutego 2026", "Sąd Rejonowy dla Warszawy-Mokotowa stosuje tymczasowe aresztowanie Ziobry na 3 miesiące od dnia zatrzymania (sygn. XIV Kp 2905/25)", true],
-      ["3 lipca 2026", "Sąd Okręgowy w Warszawie oddala zażalenia obrońców; aresztowanie staje się prawomocne (sygn. IX Kz 262/26)", null],
-      ["13 lipca 2026", "Sąd Okręgowy odmawia wydania ENA wobec Ziobry; postanowienie jest niezaskarżalne", true],
-      ["10 grudnia 2026", "Sąd Rejonowy dla Warszawy-Mokotowa aresztuje Miłosza H. na 3 miesiące, z możliwością poręczenia majątkowego 250 tys. zł", null]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "justícia"
+  [
+   "uC_wl6g3LuE",
+   "Obserwator Życia",
+   "Komentarz do afery"
+  ]
+ ],
+ "country": "PL",
+ "sections": {
+  "intro": "<p><strong>Fundusz Sprawiedliwości</strong> – formalnie Fundusz Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej – miał wspierać ofiary przestępstw i pomoc postpenitencjarną. Prokuratura bada, jak dysponowano jego środkami od <strong>1 stycznia 2016 r.</strong> do <strong>12 grudnia 2023 r.</strong>, gdy ministerstwem sprawiedliwości kierował <strong>Zbigniew Ziobro</strong>. <strong>30 stycznia 2024 r.</strong> prokurator generalny Adam Bodnar powołał w Prokuraturze Krajowej <strong>Zespół Śledczy nr 2</strong>, a <strong>19 lutego 2024 r.</strong> wszczęto śledztwo (sygn. 1001-22.Ds.1.2024) w sprawie przekroczenia uprawnień i niedopełnienia obowiązków przy udzielaniu wsparcia podmiotom niemającym związku z celami Funduszu. Sprawa jest wielowątkowa, a jej akta liczyły już <strong>1200 tomów</strong>.</p><p><strong>4 lutego 2025 r.</strong> Zespół skierował do Sądu Okręgowego w Warszawie pierwszy akt oskarżenia: <strong>6 osób</strong>, w tym prezesa Fundacji Profeto <strong>ks. Michała Olszewskiego</strong> i byłe urzędniczki Ministerstwa Sprawiedliwości (Urszulę D. i Karolinę K.), o <strong>15 czynów</strong> dotyczących dotacji dla Profeto. Akt liczył <strong>377 stron</strong>, a prokurator zawnioskował o ujawnienie 2078 dowodów. Według śledczych fundacja otrzymała z Funduszu <strong>ponad 66 mln zł</strong> z ponad 98 mln zł przyznanych, choć nie spełniała wymogów formalnych i merytorycznych. Proces przed sądem okręgowym w Warszawie ruszył <strong>21 stycznia 2026 r.</strong>; obrona kwestionowała wtedy bezstronność sędzi referent i składała wnioski o jej wyłączenie.</p><p>Kluczowym wątkiem jest rola <strong>Zbigniewa Ziobry</strong>, ministra sprawiedliwości w latach 2015–2023. <strong>28 października 2025 r.</strong> skierowano do Sejmu wniosek o uchylenie mu immunitetu, a <strong>7 listopada 2025 r.</strong> Sejm wyraził zgodę w 26 głosowaniach. Tego samego dnia prokurator wydał postanowienie o przedstawieniu mu <strong>26 zarzutów</strong> – m.in. założenia i kierowania zorganizowaną grupą przestępczą, przekraczania uprawnień, ręcznego sterowania konkursami i ukrywania dokumentów. Ziobro nie stawił się: <strong>22 grudnia 2025 r.</strong> datowana jest węgierska decyzja o ochronie międzynarodowej i azylu, a <strong>9 maja 2026 r.</strong> polityk odleciał z Mediolanu do Stanów Zjednoczonych. Sąd Rejonowy dla Warszawy-Mokotowa zastosował wobec niego tymczasowe aresztowanie <strong>5 lutego 2026 r.</strong> (prawomocne od 3 lipca 2026 r.), prokurator wydał list gończy i wystąpił o Europejski Nakaz Aresztowania, którego sąd okręgowy <strong>13 lipca 2026 r.</strong> odmówił wydać, uznając, że podejrzany nie przebywa już w Unii Europejskiej. <strong>27 lipca 2026 r.</strong> Polska skierowała do władz USA wniosek o ekstradycję obejmujący <strong>19 z 26 czynów</strong>. W grudniu 2026 r. prokuratura postawiła też zarzuty pięciu osobom w wątku obsługi medialnej Funduszu.</p>",
+  "sources_intro": "<a href='https://www.gov.pl/web/prokuratura-krajowa/ekstradycjazz' target='_blank' rel='noopener'>Prokuratura Krajowa — wniosek o ekstradycję Ziobry (27 lipca 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/wniosek-o-uchylenie-immunitetu-zz' target='_blank' rel='noopener'>Prokuratura Krajowa — wniosek o uchylenie immunitetu (28 października 2025)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/zarzuty-dla-pieciu-osob-w-sledztwie-dotyczacym-obslugi-medialnej-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>Prokuratura Krajowa — zarzuty dla pięciu osób (11 grudnia 2026)</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/fs/' target='_blank' rel='noopener'>Prokuratura Krajowa — kalendarium śledztwa ws. Funduszu Sprawiedliwości</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/lgzz' target='_blank' rel='noopener'>Prokuratura Krajowa — list gończy za Ziobrą (6 lutego 2026)</a> · <a href='https://wiadomosci.onet.pl/kraj/rusza-proces-ks-olszewskiego-chodzi-o-afere-w-funduszu-sprawiedliwosci/le61b9h' target='_blank' rel='noopener'>Onet / PAP — rusza proces ks. Olszewskiego (21 stycznia 2026)</a> · <a href='https://opoka.org.pl/News/Polska/2026/ks-olszewski-i-urzednicy-oskarzeni-dotacje-funduszu' target='_blank' rel='noopener'>Opoka — akt oskarżenia wobec ks. Olszewskiego i urzędniczek MS</a> · <a href='https://www.gov.pl/web/prokuratura-krajowa/rok-dzialalnosci-zespolu-sledczego-nr-2-powolanego-w-prokuraturze-krajowej-ds-funduszu-sprawiedliwosci' target='_blank' rel='noopener'>Prokuratura Krajowa — rok działalności Zespołu Śledczego nr 2 (4 lutego 2025)</a> · <a href='https://bip.warszawa.so.gov.pl/artykul/1972/8687/komunikat-z-13-07-2026' target='_blank' rel='noopener'>Sąd Okręgowy w Warszawie — komunikat ws. odmowy ENA (13 lipca 2026)</a>",
+  "figures": [
+   [
+    "Zbigniew Ziobro",
+    "minister sprawiedliwości w latach 2015–2023, poseł; 26 zarzutów, poszukiwany listem gończym, objęty wnioskiem o ekstradycję z USA"
+   ],
+   [
+    "ks. Michał Olszewski",
+    "prezes Fundacji Profeto, pierwszy oskarżony w sprawie; zarzuty udziału w zorganizowanej grupie przestępczej i prania pieniędzy"
+   ],
+   [
+    "Marcin Romanowski",
+    "były wiceminister sprawiedliwości nadzorujący Fundusz, podejrzany w tym samym śledztwie; prokuratura pytała ambasadę USA, czy przebywa na jej terytorium"
+   ],
+   [
+    "Adam Bodnar",
+    "prokurator generalny, który 30 stycznia 2024 r. powołał Zespół Śledczy nr 2"
+   ],
+   [
+    "Miłosz H.",
+    "były członek komisji przetargowej i ekspert zewnętrzny MS; aresztowany 10 grudnia 2026 r. w wątku obsługi medialnej Funduszu"
+   ]
   ],
-  "rok_zaciatok": 2016,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "19 lutego 2024",
+    "Zespół Śledczy nr 2 Prokuratury Krajowej wszczyna śledztwo (sygn. 1001-22.Ds.1.2024) ws. nieprawidłowości w Funduszu Sprawiedliwości w latach 2016–2023",
+    null
+   ],
+   [
+    "4 lutego 2025",
+    "Pierwszy akt oskarżenia: 6 osób, w tym ks. Michał Olszewski i dwie byłe urzędniczki MS, o 15 czynów dotyczących dotacji dla Fundacji Profeto (377 stron)",
+    null
+   ],
+   [
+    "28 października 2025",
+    "Prokurator generalny składa do Sejmu wniosek o uchylenie immunitetu Zbigniewowi Ziobrze",
+    null
+   ],
+   [
+    "7 listopada 2025",
+    "Sejm wyraża zgodę w 26 głosowaniach; tego samego dnia prokurator wydaje postanowienie o przedstawieniu Ziobrze 26 zarzutów, w tym założenia i kierowania zorganizowaną grupą przestępczą",
+    true
+   ],
+   [
+    "22 grudnia 2025",
+    "Data na dokumencie o przyznaniu Ziobrze ochrony międzynarodowej i azylu na Węgrzech; tego samego dnia węgierski Dziennik Ustaw publikuje nowelizację blokującą wykonanie ENA wobec osób z ochroną",
+    true
+   ],
+   [
+    "5 lutego 2026",
+    "Sąd Rejonowy dla Warszawy-Mokotowa stosuje wobec Ziobry tymczasowe aresztowanie; 6 lutego prokurator wydaje list gończy, a 10 lutego występuje o Europejski Nakaz Aresztowania",
+    null
+   ],
+   [
+    "9 maja 2026",
+    "Ziobro odlatuje z Mediolanu do Stanów Zjednoczonych; 11 maja prokuratura prosi ambasadę USA o ustalenie miejsca pobytu podejrzanych",
+    null
+   ],
+   [
+    "13 lipca 2026",
+    "Sąd Okręgowy w Warszawie odmawia wydania ENA (sygn. VIII Kop 27/26), bo podejrzany nie przebywa już na terytorium UE",
+    null
+   ],
+   [
+    "27 lipca 2026",
+    "Wniosek o ekstradycję z USA obejmuje 19 z 26 czynów i zostaje przekazany drogą dyplomatyczną",
+    true
+   ],
+   [
+    "9–11 grudnia 2026",
+    "Zarzuty dla 5 osób w wątku obsługi medialnej Funduszu Sprawiedliwości; Miłosz H. zostaje aresztowany na 3 miesiące",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>ponad 150 mln zł</strong> – kwota, którą według prokuratury, cytowanej przez media, przywłaszczyła zorganizowana grupa w resorcie sprawiedliwości (zarzuty dla Ziobry)",
+   "<strong>ponad 66 mln zł</strong> – dotacja z Funduszu Sprawiedliwości dla Fundacji Profeto z ponad 98 mln zł przyznanych, choć według oskarżenia fundacja nie spełniała wymogów",
+   "<strong>blisko 7,5 mln zł</strong> – wartość siedmiu umów na obsługę medialną Funduszu w latach 2020–2022, zawartych ze spółką I. sp. z o.o.",
+   "<strong>ponad 1 mln zł</strong> – korzyść majątkowa, którą według prokuratury Miłosz H. przyjął za preferowanie tej spółki w przetargu; zabezpieczono 35 dzieł sztuki o wartości ponad 275 tys. zł",
+   "<strong>ok. 2,2 mln zł</strong> – łączna wartość zabezpieczeń majątkowych w śledztwie po roku jego trwania (4 lutego 2025)"
+  ],
+  "courts": [
+   [
+    "5 lutego 2026",
+    "Sąd Rejonowy dla Warszawy-Mokotowa stosuje tymczasowe aresztowanie Ziobry na 3 miesiące od dnia zatrzymania (sygn. XIV Kp 2905/25)",
+    true
+   ],
+   [
+    "3 lipca 2026",
+    "Sąd Okręgowy w Warszawie oddala zażalenia obrońców; aresztowanie staje się prawomocne (sygn. IX Kz 262/26)",
+    null
+   ],
+   [
+    "13 lipca 2026",
+    "Sąd Okręgowy odmawia wydania ENA wobec Ziobry; postanowienie jest niezaskarżalne",
+    true
+   ],
+   [
+    "10 grudnia 2026",
+    "Sąd Rejonowy dla Warszawy-Mokotowa aresztuje Miłosza H. na 3 miesiące, z możliwością poręczenia majątkowego 250 tys. zł",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "justícia"
+ ],
+ "rok_zaciatok": 2016,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }

@@ -38,7 +38,7 @@
       videos: '🎬 Videá a reportáže na YouTube', videosAudio: '🎬 Audionahrávky na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskusie ku kauze:',
       videosAudioIntro: 'Originálne nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', timeline: '📅 Časová os', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a overenie', sourcesNote: 'Kauza spracovaná z uvedených primárnych zdrojov; sporné tvrdenia sú atribúované. Stav faktov: december 2026.', period: 'Obdobie',
+      sources: 'Zdroje:', timeline: '📅 Časová os', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a overenie', sourcesNote: 'Kauza spracovaná z uvedených primárnych zdrojov; sporné tvrdenia sú atribúované.', period: 'Obdobie',
       subtitle: 'Kompletný prehľad kauzy — od počiatkov po súčasné súdne rozhodnutia.',
       related: '📌 Ďalšie kauzy', author: 'Autor:', team: 'Kurátorský tím Veritas Libera',
       verified: 'Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: december 2026.',
@@ -104,7 +104,7 @@
       videos: '🎬 Videos & reports on YouTube', videosAudio: '🎬 Wiretap recordings on YouTube',
       videosIntro: 'Video recordings, reports and discussions about the case:',
       videosAudioIntro: 'Original wiretap recordings of the case available on YouTube:',
-      sources: 'Sources:', timeline: 'Timeline', sourcesTitle: '📚 Sources & verification', sourcesNote: 'The case is built from the primary sources listed above; contested claims are attributed. Facts as of: December 2026.', period: 'Period',
+      sources: 'Sources:', timeline: 'Timeline', sourcesTitle: '📚 Sources & verification', sourcesNote: 'The case is built from the primary sources listed above; contested claims are attributed.', period: 'Period',
       subtitle: 'A complete overview of the case — from its origins to the current court rulings.',
       related: '📌 More cases', author: 'Author:', team: 'The Veritas Libera curation team',
       verified: 'All information has verifiable sources. Last updated: December 2026.',
@@ -170,7 +170,7 @@
       videos: '🎬 Videa a reportáže na YouTube', videosAudio: '🎬 Odposlechy na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskuse k kauze:',
       videosAudioIntro: 'Původní nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a ověření', sourcesNote: 'Kauza je zpracována z uvedených primárních zdrojů; sporná tvrzení jsou atribována. Stav faktů: prosinec 2026.', period: 'Období',
+      sources: 'Zdroje:', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a ověření', sourcesNote: 'Kauza je zpracována z uvedených primárních zdrojů; sporná tvrzení jsou atribována.', period: 'Období',
       subtitle: 'Kompletní přehled kauzy — od počátků po současná soudní rozhodnutí.',
       related: '📌 Další kauzy', author: 'Autor:', team: 'Kátorský tým Veritas Libera',
       verified: 'Všechny informace mají dohledatelné zdroje. Aktualizace: prosinec 2026.',
@@ -279,16 +279,33 @@
   }
 
   const UI_EXTRA = {
-    fr: { intro: 'Introduction', figures: 'Personnages clés', timeline: 'Chronologie', financial: 'Aspects financiers', courts: 'Décisions de justice', videos: '🎬 Vidéos et reportages (YouTube)', videosAudio: '🎬 Enregistrements (YouTube)', videosIntro: 'Enregistrements vidéo, reportages et débats sur l’affaire :', videosAudioIntro: 'Enregistrements originaux de l’affaire disponibles sur YouTube :', sources: 'Sources :', sourcesTitle: '📚 Sources et vérification', sourcesNote: 'Le dossier est établi à partir des sources primaires citées ; les affirmations contestées sont attribuées. État des faits : décembre 2026.', period: 'Période', related: '📌 Autres affaires', subtitle: 'Vue complète de l’affaire — des origines aux décisions de justice actuelles.' },
-    de: { intro: 'Einführung', figures: 'Schlüsselfiguren', timeline: 'Zeitleiste', financial: 'Finanzielle Aspekte', courts: 'Gerichtsentscheidungen', videos: '🎬 Videos und Berichte (YouTube)', videosAudio: '🎬 Mitschnitte (YouTube)', videosIntro: 'Videoaufnahmen, Berichte und Diskussionen zum Fall:', videosAudioIntro: 'Originalaufnahmen des Falls auf YouTube:', sources: 'Quellen:', sourcesTitle: '📚 Quellen und Überprüfung', sourcesNote: 'Der Fall basiert auf den genannten Primärquellen; strittige Aussagen sind zugeschrieben. Stand: Dezember 2026.', period: 'Zeitraum', related: '📌 Weitere Fälle', subtitle: 'Kompletter Überblick — von den Anfängen bis zu den aktuellen Gerichtsentscheidungen.' },
-    it: { intro: 'Introduzione', figures: 'Protagonisti', timeline: 'Cronologia', financial: 'Aspetti finanziari', courts: 'Sentenze', videos: '🎬 Video e reportage (YouTube)', videosAudio: '🎬 Registrazioni (YouTube)', videosIntro: 'Video, reportage e discussioni sul caso:', videosAudioIntro: 'Registrazioni originali del caso disponibili su YouTube:', sources: 'Fonti:', sourcesTitle: '📚 Fonti e verifica', sourcesNote: 'Il caso è costruito sulle fonti primarie citate; le affermazioni controverse sono attribuite. Aggiornamento: dicembre 2026.', period: 'Periodo', related: '📌 Altri casi', subtitle: 'Panoramica completa del caso — dalle origini alle attuali sentenze.' },
-    es: { intro: 'Introducción', figures: 'Figuras clave', timeline: 'Cronología', financial: 'Aspectos financieros', courts: 'Sentencias', videos: '🎬 Vídeos y reportajes (YouTube)', videosAudio: '🎬 Grabaciones (YouTube)', videosIntro: 'Vídeos, reportajes y debates sobre el caso:', videosAudioIntro: 'Grabaciones originales del caso disponibles en YouTube:', sources: 'Fuentes:', sourcesTitle: '📚 Fuentes y verificación', sourcesNote: 'El caso se construye a partir de las fuentes primarias citadas; las afirmaciones controvertidas se atribuyen. Estado: diciembre de 2026.', period: 'Periodo', related: '📌 Otros casos', subtitle: 'Visión completa del caso — desde los orígenes hasta las sentencias actuales.' },
-    da: { intro: 'Introduction', figures: 'Nøglepersoner', timeline: 'Tidslinje', financial: 'Økonomiske aspekter', courts: 'Domme', videos: '🎬 Videoer og reportager (YouTube)', videosAudio: '🎬 Optagelser (YouTube)', videosIntro: 'Videooptagelser, reportager og debat om sagen:', videosAudioIntro: 'Originale optagelser fra sagen på YouTube:', sources: 'Kilder:', sourcesTitle: '📚 Kilder og verifikation', sourcesNote: 'Sagen er bygget på de nævnte primærkilder; omtvistede påstande er tillagt. Status: december 2026.', period: 'Periode', related: '📌 Andre sager', subtitle: 'Fuld oversigt over sagen — fra start til de nuværende domme.' },
-    ro: { intro: 'Introducere', figures: 'Personaje cheie', timeline: 'Cronologie', financial: 'Aspecte financiare', courts: 'Hotărâri judecătorești', videos: '🎬 Video și reportaje (YouTube)', videosAudio: '🎬 Înregistrări (YouTube)', videosIntro: 'Înregistrări video, reportaje și dezbateri despre caz:', videosAudioIntro: 'Înregistrări originale ale cazului disponibile pe YouTube:', sources: 'Surse:', sourcesTitle: '📚 Surse și verificare', sourcesNote: 'Dosarul se bazează pe sursele primare citate; afirmațiile contestate sunt atribuite. Actualizare: decembrie 2026.', period: 'Perioadă', related: '📌 Alte cazuri', subtitle: 'Privire de ansamblu completă — de la origini până la deciziile judecătorești actuale.' },
-    pl: { intro: 'Wstęp', figures: 'Kluczowe postacie', timeline: 'Oś czasu', financial: 'Aspekty finansowe', courts: 'Wyroki sądów', videos: '🎬 Filmy i reportaże (YouTube)', videosAudio: '🎬 Nagrania (YouTube)', videosIntro: 'Nagrania wideo, reportaże i dyskusje o sprawie:', videosAudioIntro: 'Oryginalne nagrania sprawy na YouTube:', sources: 'Źródła:', sourcesTitle: '📚 Źródła i weryfikacja', sourcesNote: 'Sprawa oparta na cytowanych źródłach pierwotnych; kontrowersyjne tezy są przypisywane. Stan: grudzień 2026.', period: 'Okres', related: '📌 Inne sprawy', subtitle: 'Pełny przegląd sprawy — od początków do obecnych wyroków.' },
+    fr: { intro: 'Introduction', figures: 'Personnages clés', timeline: 'Chronologie', financial: 'Aspects financiers', courts: 'Décisions de justice', videos: '🎬 Vidéos et reportages (YouTube)', videosAudio: '🎬 Enregistrements (YouTube)', videosIntro: 'Enregistrements vidéo, reportages et débats sur l’affaire :', videosAudioIntro: 'Enregistrements originaux de l’affaire disponibles sur YouTube :', sources: 'Sources :', sourcesTitle: '📚 Sources et vérification', sourcesNote: 'Le dossier est établi à partir des sources primaires citées ; les affirmations contestées sont attribuées.', period: 'Période', related: '📌 Autres affaires', subtitle: 'Vue complète de l’affaire — des origines aux décisions de justice actuelles.' },
+    de: { intro: 'Einführung', figures: 'Schlüsselfiguren', timeline: 'Zeitleiste', financial: 'Finanzielle Aspekte', courts: 'Gerichtsentscheidungen', videos: '🎬 Videos und Berichte (YouTube)', videosAudio: '🎬 Mitschnitte (YouTube)', videosIntro: 'Videoaufnahmen, Berichte und Diskussionen zum Fall:', videosAudioIntro: 'Originalaufnahmen des Falls auf YouTube:', sources: 'Quellen:', sourcesTitle: '📚 Quellen und Überprüfung', sourcesNote: 'Der Fall basiert auf den genannten Primärquellen; strittige Aussagen sind zugeschrieben.', period: 'Zeitraum', related: '📌 Weitere Fälle', subtitle: 'Kompletter Überblick — von den Anfängen bis zu den aktuellen Gerichtsentscheidungen.' },
+    it: { intro: 'Introduzione', figures: 'Protagonisti', timeline: 'Cronologia', financial: 'Aspetti finanziari', courts: 'Sentenze', videos: '🎬 Video e reportage (YouTube)', videosAudio: '🎬 Registrazioni (YouTube)', videosIntro: 'Video, reportage e discussioni sul caso:', videosAudioIntro: 'Registrazioni originali del caso disponibili su YouTube:', sources: 'Fonti:', sourcesTitle: '📚 Fonti e verifica', sourcesNote: 'Il caso è costruito sulle fonti primarie citate; le affermazioni controverse sono attribuite.', period: 'Periodo', related: '📌 Altri casi', subtitle: 'Panoramica completa del caso — dalle origini alle attuali sentenze.' },
+    es: { intro: 'Introducción', figures: 'Figuras clave', timeline: 'Cronología', financial: 'Aspectos financieros', courts: 'Sentencias', videos: '🎬 Vídeos y reportajes (YouTube)', videosAudio: '🎬 Grabaciones (YouTube)', videosIntro: 'Vídeos, reportajes y debates sobre el caso:', videosAudioIntro: 'Grabaciones originales del caso disponibles en YouTube:', sources: 'Fuentes:', sourcesTitle: '📚 Fuentes y verificación', sourcesNote: 'El caso se construye a partir de las fuentes primarias citadas; las afirmaciones controvertidas se atribuyen.', period: 'Periodo', related: '📌 Otros casos', subtitle: 'Visión completa del caso — desde los orígenes hasta las sentencias actuales.' },
+    da: { intro: 'Introduction', figures: 'Nøglepersoner', timeline: 'Tidslinje', financial: 'Økonomiske aspekter', courts: 'Domme', videos: '🎬 Videoer og reportager (YouTube)', videosAudio: '🎬 Optagelser (YouTube)', videosIntro: 'Videooptagelser, reportager og debat om sagen:', videosAudioIntro: 'Originale optagelser fra sagen på YouTube:', sources: 'Kilder:', sourcesTitle: '📚 Kilder og verifikation', sourcesNote: 'Sagen er bygget på de nævnte primærkilder; omtvistede påstande er tillagt.', period: 'Periode', related: '📌 Andre sager', subtitle: 'Fuld oversigt over sagen — fra start til de nuværende domme.' },
+    ro: { intro: 'Introducere', figures: 'Personaje cheie', timeline: 'Cronologie', financial: 'Aspecte financiare', courts: 'Hotărâri judecătorești', videos: '🎬 Video și reportaje (YouTube)', videosAudio: '🎬 Înregistrări (YouTube)', videosIntro: 'Înregistrări video, reportaje și dezbateri despre caz:', videosAudioIntro: 'Înregistrări originale ale cazului disponibile pe YouTube:', sources: 'Surse:', sourcesTitle: '📚 Surse și verificare', sourcesNote: 'Dosarul se bazează pe sursele primare citate; afirmațiile contestate sunt atribuite.', period: 'Perioadă', related: '📌 Alte cazuri', subtitle: 'Privire de ansamblu completă — de la origini până la deciziile judecătorești actuale.' },
+    pl: { intro: 'Wstęp', figures: 'Kluczowe postacie', timeline: 'Oś czasu', financial: 'Aspekty finansowe', courts: 'Wyroki sądów', videos: '🎬 Filmy i reportaże (YouTube)', videosAudio: '🎬 Nagrania (YouTube)', videosIntro: 'Nagrania wideo, reportaże i dyskusje o sprawie:', videosAudioIntro: 'Oryginalne nagrania sprawy na YouTube:', sources: 'Źródła:', sourcesTitle: '📚 Źródła i weryfikacja', sourcesNote: 'Sprawa oparta na cytowanych źródłach pierwotnych; kontrowersyjne tezy są przypisywane.', period: 'Okres', related: '📌 Inne sprawy', subtitle: 'Pełny przegląd sprawy — od początków do obecnych wyroków.' },
   };
   function artMode(c) { return LANG === 'orig' ? (COUNTRY_LANG[(c && c.country) || 'SK'] || 'sk') : LANG; }
   function ta(k, c) { const m = artMode(c); return (UI[m] && UI[m][k]) || (UI_EXTRA[m] && UI_EXTRA[m][k]) || UI.sk[k]; }
+  const OVERENO_L = { sk: 'Naposledy overené:', en: 'Last verified:', cs: 'Naposledy ověřeno:', de: 'Zuletzt geprüft:', fr: 'Dernière vérification :', it: 'Ultima verifica:', es: 'Última verificación:', da: 'Sidst verificeret:', ro: 'Ultima verificare:', pl: 'Ostatnia weryfikacja:' };
+  function fmtOvereno(iso, lang) {
+    if (!iso || String(iso).length < 10) return '';
+    const d = +String(iso).slice(8, 10), m = +String(iso).slice(5, 7), y = String(iso).slice(0, 4);
+    const SKM = ['januára','februára','marca','apríla','mája','júna','júla','augusta','septembra','októbra','novembra','decembra'];
+    const CZM = ['ledna','února','března','dubna','května','června','července','srpna','září','října','listopadu','prosince'];
+    const ENM = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    if (!m || m < 1 || m > 12) return String(iso);
+    if (lang === 'sk') return d + '. ' + SKM[m - 1] + ' ' + y;
+    if (lang === 'cs') return d + '. ' + CZM[m - 1] + ' ' + y;
+    return d + ' ' + ENM[m - 1] + ' ' + y;
+  }
+  function overenoNote(c) {
+    if (!c || !c.overeno) return '';
+    const m = artMode(c);
+    return ' ' + (OVERENO_L[m] || OVERENO_L.en) + ' ' + fmtOvereno(c.overeno, m) + '.';
+  }
   
   // Czech/English UI snippets for case-level display
   const LABELS = {
@@ -302,7 +319,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219j'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219k'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -455,7 +472,7 @@
     if (anchors.length) {
       html += `<section class="article-section fade-in-up sources-section"><h2 class="heading-md">${ta('sourcesTitle', caseData)}</h2><ul class="sources-list">` +
         anchors.map(a => `<li>${a}</li>`).join('') +
-        `</ul><p class="text-small text-muted">${ta('sourcesNote', caseData)}</p></section>`;
+        `</ul><p class="text-small text-muted">${ta('sourcesNote', caseData)}${overenoNote(caseData)}</p></section>`;
     }
   return html;
   }

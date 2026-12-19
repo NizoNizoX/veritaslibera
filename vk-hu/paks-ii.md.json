@@ -1,55 +1,141 @@
 {
-  "slug": "paks-ii",
-  "emoji": "⚛️",
-  "title": "Paks II.: újra vizsgálják az állami támogatást",
-  "period": "2014–",
-  "desc": "Két új paksi blokk orosz állami hitellel és uniós állami támogatási engedéllyel. A Bíróság 2025. szeptember 11-én megsemmisítette a Bizottság 2017-es jóváhagyását, az eljárás 2025 decemberében visszakerült a Bizottsághoz.",
-  "kategoria": "Verejné financie",
-  "kategoria_sk": "Verejné financie",
-  "videoUrls": [
-    ["aOMfLgjvSmA", "„Az évszázad üzletének” indult, de nagyon nehéz lesz jól kijönni Orbán...", "A Telex videója a Paks II. beruházás üzleti mérlegéről és kilátásairól."],
-    ["-jNQTZizex4", "Az atomprofesszor kimondta a megrázó igazságot Paks II.-ről", "Az ATV Magyarország interjúja a paksi bővítés szakmai kérdéseiről."],
-    ["AZ0T8fuNk_8", "Jávor: Paks 2 nem éli túl a felülvizsgálatot", "A KlikkTV beszélgetése a Paks 2 uniós felülvizsgálatáról."]
+ "slug": "paks-ii",
+ "emoji": "⚛️",
+ "title": "Paks II.: újra vizsgálják az állami támogatást",
+ "period": "2014–",
+ "desc": "Két új paksi blokk orosz állami hitellel és uniós állami támogatási engedéllyel. A Bíróság 2025. szeptember 11-én megsemmisítette a Bizottság 2017-es jóváhagyását, az eljárás 2025 decemberében visszakerült a Bizottsághoz.",
+ "kategoria": "Verejné financie",
+ "kategoria_sk": "Verejné financie",
+ "videoUrls": [
+  [
+   "aOMfLgjvSmA",
+   "„Az évszázad üzletének” indult, de nagyon nehéz lesz jól kijönni Orbán...",
+   "A Telex videója a Paks II. beruházás üzleti mérlegéről és kilátásairól."
   ],
-  "sections": {
-    "intro": "<p><strong>Paks II.</strong> a Paksi Atomerőmű mellé épülő két új blokk programja. A kivitelezést a magyar–orosz kormányközi megállapodáson alapuló, <strong>közbeszerzés nélküli, közvetlen odaítélés</strong> nyomán az orosz <strong>Nizhny Novgorod Engineering (Atomenergoprojekt)</strong> kapta; Oroszország <strong>10 milliárd eurós</strong> forgóhitel-keretet ígért, Magyarország további <strong>2,5 milliárd eurót</strong> tett hozzá saját költségvetéséből. A 2014-es szerződések szerint ma már mindkét új blokknak üzemelnie kellene.</p><p><strong>2017. március 6-án</strong> az Európai Bizottság engedélyezte a magyar állam által az <strong>MVM Paks II</strong> állami társaságnak szánt beruházási támogatást (2017/2112. határozat, SA.38454). Ausztria megtámadta a döntést; a Törvényszék <strong>2022. november 30-án</strong> elutasította a keresetet (T-101/18), amit Szijjártó Péter akkor nagy győzelemnek nevezett. A Bíróság azonban <strong>2025. szeptember 11-én</strong> a C-59/23 P. ügyben hatályon kívül helyezte a törvényszéki ítéletet és <strong>megsemmisítette a Bizottság engedélyező határozatát</strong>: a Bizottságnak azt is vizsgálnia kellett volna, hogy a közbeszerzés nélküli odaítélés megfelel-e az uniós közbeszerzési szabályoknak, az indokolás pedig nem volt elégséges.</p><p><strong>2025. december 29-én</strong> Teresa Ribera, a Bizottság ügyvezető alelnöke írásban közölte: a jóváhagyó határozat hatályát vesztette, az eljárás visszakerült a Bizottsághoz, az állami támogatás vizsgálatának szükségességét megállapító döntést követő szakaszba. 2025 decemberében az állam újabb <strong>80 milliárd forint</strong> tőkeinjekciót adott; a Népszava szerint a Paks II. Zrt. 2025-ben <strong>75 millió forint</strong> veszteséggel zárt, a tőketartalék <strong>161 milliárd forinttal</strong> nőtt, az ÁSZ pedig <strong>180,6 milliárd forintos</strong> magyarázat nélküli különbözetet talált a 2027-es költségvetés paksi tőkeemelésénél.</p>",
-    "sources_intro": "<a href='https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250116en.pdf'>CURIA: a Bíróság ítélete (116/25. sajtóközlemény)</a> · <a href='https://hu.euronews.com/2025/09/11/roszatom-eu-birosaga-megsemmisites-paks-ii-bizottsagi-jovahagyas'>Euronews: megsemmisítette a jóváhagyást</a> · <a href='https://hvg.hu/gazdasag/20251229_Az-Europai-Bizottsag-megerositette-ujra-vizsgaljak-a-Paks-II-allami-tamogatasat'>HVG: újra vizsgálják az állami támogatást</a> · <a href='https://nepszava.hu/3323193_paks-ii-zrt-veszteseg-2025-paksi-bovites-orban-kormany-161-milliard-forint-tisza-kormany-atvilagitas'>Népszava: 161 milliárd forint az oroszoknak</a> · <a href='https://magyarnemzet.hu/gazdasag/2026/11/boruln-rezsiterv-paks-asz-koltsegvetes-2027'>Magyar Nemzet: az ÁSZ 180,6 milliárdos eltérése</a>",
-    "figures": [
-      ["Teresa Ribera", "az Európai Bizottság ügyvezető alelnöke; írásban válaszolt Lakos Eszter kérdésére"],
-      ["Alekszej Lihacsov", "a Roszatom vezérigazgatója; 2023. november 14-én írta alá Szijjártó Péterrel a bővítés ütemtervét"],
-      ["Szijjártó Péter", "külgazdasági és külügyminiszter"],
-      ["Bóka János", "európai uniós ügyekért felelős miniszter"],
-      ["Lakos Eszter", "a Tisza EP-képviselője, írásbeli kérdést intézett a Bizottsághoz"],
-      ["Perger András", "az Energiaklub Szakpolitikai Intézet programvezetője"]
-    ],
-    "timeline": [
-      ["2014", "A 2014-es szerződések szerint ma már mindkét új blokknak üzemelnie kellene", null],
-      ["2015", "A Bizottság kötelezettségszegési eljárást indít a közbeszerzés nélküli odaítélés miatt, majd lezárja", null],
-      ["2017. március 6.", "A Bizottság engedélyezi az állami támogatást (2017/2112. határozat, SA.38454)", true],
-      ["2022. november 30.", "A Törvényszék elutasítja Ausztria keresetét (T-101/18)", null],
-      ["2025. február", "A főtanácsnok indítványozza a törvényszéki ítélet hatályon kívül helyezését", null],
-      ["2025. szeptember 11.", "A Bíróság a C-59/23 P. ügyben hatályon kívül helyezi a törvényszéki ítéletet és megsemmisíti a Bizottság határozatát", true],
-      ["2025. december", "Az állam újabb 80 milliárd forint tőkeinjekciót ad; az Energiaklub bírósághoz fordul", null],
-      ["2025. december 29.", "Ribera alelnök: a jóváhagyó határozat hatályát vesztette, az eljárás visszakerült a Bizottsághoz", true],
-      ["2026. május 22.", "A Népszava szerint a Paks II. Zrt. 2025-ben 75 millió forint veszteséggel zárt, a tőketartalék 161 milliárd forinttal nőtt", null],
-      ["2026. november", "Az ÁSZ 180,6 milliárd forintos magyarázat nélküli különbözetet talál a 2027-es költségvetés paksi tőkeemelésénél", null]
-    ],
-    "financial": [
-      "<strong>10 milliárd euró</strong> – az orosz állam által nyújtott forgóhitel-keret; Magyarország további 2,5 milliárd eurót tett hozzá saját költségvetéséből",
-      "<strong>12,5 milliárd euró</strong> – a kulcsrakész átadás 12 éve fixnek hirdetett vételára; az Energiaklub szakértője szerint a kétszereződés is elképzelhető",
-      "<strong>161 milliárd forint</strong> – a Paks II. Zrt. tőketartaléka ennyivel nőtt 2025-ben; a Népszava szerint ennyi volt a Roszatomhoz tartozó fővállalkozó ASE igénye",
-      "<strong>80 milliárd forint</strong> – az ítélet után, 2025 decemberében nyújtott újabb állami tőkeinjekció; az Energiaklub szerint ez törvénysértő lehet",
-      "<strong>180,6 milliárd forint</strong> – az ÁSZ szerint ekkora különbözet van a 2027-es költségvetésben a paksi tőkeemelés 175 milliárdos előirányzata és a 355,6 milliárdos indokolás között"
-    ],
-    "courts": [
-      ["2022. november 30.", "A Törvényszék elutasítja Ausztria keresetét a Bizottság 2017-es engedélyező határozata ellen (T-101/18)", null],
-      ["2025. szeptember 11.", "A Bíróság a C-59/23 P. ügyben hatályon kívül helyezi a törvényszéki ítéletet és megsemmisíti a Bizottság határozatát", true],
-      ["2026", "Az Energiaklub bírósághoz fordul a 2025. decemberi 80 milliárd forintos tőkeinjekció miatt", null]
-    ]
-  },
-  "country": "HU",
-  "themes": ["energetika", "fondy_EÚ"],
-  "rok_zaciatok": 2014,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "-jNQTZizex4",
+   "Az atomprofesszor kimondta a megrázó igazságot Paks II.-ről",
+   "Az ATV Magyarország interjúja a paksi bővítés szakmai kérdéseiről."
+  ],
+  [
+   "AZ0T8fuNk_8",
+   "Jávor: Paks 2 nem éli túl a felülvizsgálatot",
+   "A KlikkTV beszélgetése a Paks 2 uniós felülvizsgálatáról."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>Paks II.</strong> a Paksi Atomerőmű mellé épülő két új blokk programja. A kivitelezést a magyar–orosz kormányközi megállapodáson alapuló, <strong>közbeszerzés nélküli, közvetlen odaítélés</strong> nyomán az orosz <strong>Nizhny Novgorod Engineering (Atomenergoprojekt)</strong> kapta; Oroszország <strong>10 milliárd eurós</strong> forgóhitel-keretet ígért, Magyarország további <strong>2,5 milliárd eurót</strong> tett hozzá saját költségvetéséből. A 2014-es szerződések szerint ma már mindkét új blokknak üzemelnie kellene.</p><p><strong>2017. március 6-án</strong> az Európai Bizottság engedélyezte a magyar állam által az <strong>MVM Paks II</strong> állami társaságnak szánt beruházási támogatást (2017/2112. határozat, SA.38454). Ausztria megtámadta a döntést; a Törvényszék <strong>2022. november 30-án</strong> elutasította a keresetet (T-101/18), amit Szijjártó Péter akkor nagy győzelemnek nevezett. A Bíróság azonban <strong>2025. szeptember 11-én</strong> a C-59/23 P. ügyben hatályon kívül helyezte a törvényszéki ítéletet és <strong>megsemmisítette a Bizottság engedélyező határozatát</strong>: a Bizottságnak azt is vizsgálnia kellett volna, hogy a közbeszerzés nélküli odaítélés megfelel-e az uniós közbeszerzési szabályoknak, az indokolás pedig nem volt elégséges.</p><p><strong>2025. december 29-én</strong> Teresa Ribera, a Bizottság ügyvezető alelnöke írásban közölte: a jóváhagyó határozat hatályát vesztette, az eljárás visszakerült a Bizottsághoz, az állami támogatás vizsgálatának szükségességét megállapító döntést követő szakaszba. 2025 decemberében az állam újabb <strong>80 milliárd forint</strong> tőkeinjekciót adott; a Népszava szerint a Paks II. Zrt. 2025-ben <strong>75 millió forint</strong> veszteséggel zárt, a tőketartalék <strong>161 milliárd forinttal</strong> nőtt, az ÁSZ pedig <strong>180,6 milliárd forintos</strong> magyarázat nélküli különbözetet talált a 2027-es költségvetés paksi tőkeemelésénél.</p>",
+  "sources_intro": "<a href='https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250116en.pdf'>CURIA: a Bíróság ítélete (116/25. sajtóközlemény)</a> · <a href='https://hu.euronews.com/2025/09/11/roszatom-eu-birosaga-megsemmisites-paks-ii-bizottsagi-jovahagyas'>Euronews: megsemmisítette a jóváhagyást</a> · <a href='https://hvg.hu/gazdasag/20251229_Az-Europai-Bizottsag-megerositette-ujra-vizsgaljak-a-Paks-II-allami-tamogatasat'>HVG: újra vizsgálják az állami támogatást</a> · <a href='https://nepszava.hu/3323193_paks-ii-zrt-veszteseg-2025-paksi-bovites-orban-kormany-161-milliard-forint-tisza-kormany-atvilagitas'>Népszava: 161 milliárd forint az oroszoknak</a> · <a href='https://magyarnemzet.hu/gazdasag/2026/11/boruln-rezsiterv-paks-asz-koltsegvetes-2027'>Magyar Nemzet: az ÁSZ 180,6 milliárdos eltérése</a>",
+  "figures": [
+   [
+    "Teresa Ribera",
+    "az Európai Bizottság ügyvezető alelnöke; írásban válaszolt Lakos Eszter kérdésére"
+   ],
+   [
+    "Alekszej Lihacsov",
+    "a Roszatom vezérigazgatója; 2023. november 14-én írta alá Szijjártó Péterrel a bővítés ütemtervét"
+   ],
+   [
+    "Szijjártó Péter",
+    "külgazdasági és külügyminiszter"
+   ],
+   [
+    "Bóka János",
+    "európai uniós ügyekért felelős miniszter"
+   ],
+   [
+    "Lakos Eszter",
+    "a Tisza EP-képviselője, írásbeli kérdést intézett a Bizottsághoz"
+   ],
+   [
+    "Perger András",
+    "az Energiaklub Szakpolitikai Intézet programvezetője"
+   ]
+  ],
+  "timeline": [
+   [
+    "2014",
+    "A 2014-es szerződések szerint ma már mindkét új blokknak üzemelnie kellene",
+    null
+   ],
+   [
+    "2015",
+    "A Bizottság kötelezettségszegési eljárást indít a közbeszerzés nélküli odaítélés miatt, majd lezárja",
+    null
+   ],
+   [
+    "2017. március 6.",
+    "A Bizottság engedélyezi az állami támogatást (2017/2112. határozat, SA.38454)",
+    true
+   ],
+   [
+    "2022. november 30.",
+    "A Törvényszék elutasítja Ausztria keresetét (T-101/18)",
+    null
+   ],
+   [
+    "2025. február",
+    "A főtanácsnok indítványozza a törvényszéki ítélet hatályon kívül helyezését",
+    null
+   ],
+   [
+    "2025. szeptember 11.",
+    "A Bíróság a C-59/23 P. ügyben hatályon kívül helyezi a törvényszéki ítéletet és megsemmisíti a Bizottság határozatát",
+    true
+   ],
+   [
+    "2025. december",
+    "Az állam újabb 80 milliárd forint tőkeinjekciót ad; az Energiaklub bírósághoz fordul",
+    null
+   ],
+   [
+    "2025. december 29.",
+    "Ribera alelnök: a jóváhagyó határozat hatályát vesztette, az eljárás visszakerült a Bizottsághoz",
+    true
+   ],
+   [
+    "2026. május 22.",
+    "A Népszava szerint a Paks II. Zrt. 2025-ben 75 millió forint veszteséggel zárt, a tőketartalék 161 milliárd forinttal nőtt",
+    null
+   ],
+   [
+    "2026. november",
+    "Az ÁSZ 180,6 milliárd forintos magyarázat nélküli különbözetet talál a 2027-es költségvetés paksi tőkeemelésénél",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>10 milliárd euró</strong> – az orosz állam által nyújtott forgóhitel-keret; Magyarország további 2,5 milliárd eurót tett hozzá saját költségvetéséből",
+   "<strong>12,5 milliárd euró</strong> – a kulcsrakész átadás 12 éve fixnek hirdetett vételára; az Energiaklub szakértője szerint a kétszereződés is elképzelhető",
+   "<strong>161 milliárd forint</strong> – a Paks II. Zrt. tőketartaléka ennyivel nőtt 2025-ben; a Népszava szerint ennyi volt a Roszatomhoz tartozó fővállalkozó ASE igénye",
+   "<strong>80 milliárd forint</strong> – az ítélet után, 2025 decemberében nyújtott újabb állami tőkeinjekció; az Energiaklub szerint ez törvénysértő lehet",
+   "<strong>180,6 milliárd forint</strong> – az ÁSZ szerint ekkora különbözet van a 2027-es költségvetésben a paksi tőkeemelés 175 milliárdos előirányzata és a 355,6 milliárdos indokolás között"
+  ],
+  "courts": [
+   [
+    "2022. november 30.",
+    "A Törvényszék elutasítja Ausztria keresetét a Bizottság 2017-es engedélyező határozata ellen (T-101/18)",
+    null
+   ],
+   [
+    "2025. szeptember 11.",
+    "A Bíróság a C-59/23 P. ügyben hatályon kívül helyezi a törvényszéki ítéletet és megsemmisíti a Bizottság határozatát",
+    true
+   ],
+   [
+    "2026",
+    "Az Energiaklub bírósághoz fordul a 2025. decemberi 80 milliárd forintos tőkeinjekció miatt",
+    null
+   ]
+  ]
+ },
+ "country": "HU",
+ "themes": [
+  "energetika",
+  "fondy_EÚ"
+ ],
+ "rok_zaciatok": 2014,
+ "rok_koniec": null,
+ "stav": "behí",
+ "overeno": "2026-12-19"
 }
