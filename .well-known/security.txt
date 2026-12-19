@@ -1,0 +1,6 @@
+Contact: mailto:milos.niznansky@gmail.com
+Contact: https://veritaslibera.eu/
+Preferred-Languages: sk, en
+Canonical: https://veritaslibera.eu/.well-known/security.txt
+Expires: 2027-12-19T12:00:00.000Z
+Policy: Verejné kauzy archívujeme z verejne dostupných zdrojov; ak objavíš chybný fakt, použij formulár #/navrh. Bezpečnostné chyby (XSS, obídenie CSP, zneužitie API) ozvi priamo na e-mail vyššie — odmena nie je stanovená, credited budeme na základe dohody.
