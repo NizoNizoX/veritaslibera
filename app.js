@@ -302,7 +302,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219c'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219d'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -462,7 +462,7 @@
   function renderHomePage() {
     const app = document.getElementById('app');
     const featuredCases = ALL_CASES.slice(0, 4).map(langCase).map(c => 
-      `<div class="case-preview-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+      `<div class="case-preview-card" data-go="#/kauzy/${c.slug}">
         <span class="case-emoji">${c.emoji}</span>
         <h3>${c.title}</h3>
         <p>${c.desc.substring(0, 120)}…</p>
@@ -508,11 +508,11 @@
     
     const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺', DK: '🇩🇰', MT: '🇲🇹', MD: '🇲🇩', LV: '🇱🇻' };
     const countryCodes = [...new Set(ALL_CASES.map(c => c.country || 'SK'))];
-    const cchips = `<button class="kchip cchip${IDX.country ? '' : ' active'}" onclick="vlCountry('__all__')">${t('allCountries')}</button>` +
-      countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" onclick="vlCountry('${code}')">${code}</button>`).join('');
+    const cchips = `<button class="kchip cchip${IDX.country ? '' : ' active'}" data-country="__all__">${t('allCountries')}</button>` +
+      countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" data-country="${code}">${code}</button>`).join('');
     const cats = [...new Set(ALL_CASES.map(langCase).map(c => c.kategoria).filter(Boolean))];
-    const chips = `<button class="kchip${IDX.cat ? '' : ' active'}" onclick="vlFilter('__all__')">${t('filterAll')}</button>` +
-      cats.map(cat => `<button class="kchip${IDX.cat === cat ? ' active' : ''}" onclick="vlFilter('${cat}')">${catLabel(cat)}</button>`).join('');
+    const chips = `<button class="kchip${IDX.cat ? '' : ' active'}" data-filter="__all__">${t('filterAll')}</button>` +
+      cats.map(cat => `<button class="kchip${IDX.cat === cat ? ' active' : ''}" data-filter="${cat}">${catLabel(cat)}</button>`).join('');
     let list = ALL_CASES.map(langCase);
     if (IDX.country) list = list.filter(c => (c.country || 'SK') === IDX.country);
     if (IDX.cat) list = list.filter(c => c.kategoria === IDX.cat);
@@ -544,16 +544,16 @@
     if (IDX.page < 1) IDX.page = 1;
     const pageList = list.slice((IDX.page - 1) * PAGE_SIZE, IDX.page * PAGE_SIZE);
     const pager = totalPages > 1 ? `<div class="pager">` +
-      `<button class="kchip${IDX.page === 1 ? ' disabled' : ''}" ${IDX.page > 1 ? "onclick='vlPage(" + (IDX.page - 1) + ")'" : 'disabled'}>←</button>` +
+      `<button class="kchip${IDX.page === 1 ? ' disabled' : ''}" ${IDX.page > 1 ? "data-page=\"" + (IDX.page - 1) + "\"" : 'disabled'}>←</button>` +
       Array.from({ length: totalPages }, (_, i) => i + 1)
         .filter(p => p === 1 || p === totalPages || Math.abs(p - IDX.page) <= 2)
-        .map((p, i, arr) => (i > 0 && p - arr[i - 1] > 1 ? '…' : '') + `<button class="kchip page-chip${p === IDX.page ? ' active' : ''}" onclick="vlPage(${p})">${p}</button>`)
+        .map((p, i, arr) => (i > 0 && p - arr[i - 1] > 1 ? '…' : '') + `<button class="kchip page-chip${p === IDX.page ? ' active' : ''}" data-page="${p}">${p}</button>`)
         .join('') +
-      `<button class="kchip${IDX.page === totalPages ? ' disabled' : ''}" ${IDX.page < totalPages ? "onclick='vlPage(" + (IDX.page + 1) + ")'" : 'disabled'}>→</button>` +
+      `<button class="kchip${IDX.page === totalPages ? ' disabled' : ''}" ${IDX.page < totalPages ? "data-page=\"" + (IDX.page + 1) + "\"" : 'disabled'}>→</button>` +
       `</div>` : '';
     window.vlPage = function (p) { IDX.page = p; renderKauzyIndex(); const g = document.querySelector('.kauzy-hero'); if (g) g.scrollIntoView({ behavior: 'smooth' }); };
     const cards = pageList.map(c => {
-      return `<div class="kauza-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+      return `<div class="kauza-card" data-go="#/kauzy/${c.slug}">
         <span class="case-emoji-large">${c.emoji}</span>
         <h3>${c.title}</h3>
         ${c.kategoria ? `<span class="kchip static">${catLabel(c.kategoria)}</span>` : ''}
@@ -572,7 +572,7 @@
         </div>
         
         <div class="filter-bar chips-row">${cchips}<a class="kchip timeline-link" href="#/cas">${t("timeline")}</a></div>
-        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/></div>
+        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" data-search="1" value="${IDX.q.replace(/"/g, '&quot;')}"/></div>
         <div class="filter-bar chips-row">${chips}</div>
         <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT}) · str. ${IDX.page}/${totalPages}</p>
         <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>${pager}
@@ -616,7 +616,7 @@
             <h2 class="heading-md">${t('related')}</h2>
             <div class="related-cases-grid">
               ${otherCases.map(c => `
-                <div class="related-case-card" onclick="window.location.hash='#/kauzy/${c.slug}'">
+                <div class="related-case-card" data-go="#/kauzy/${c.slug}">
                   <span class="case-emoji">${c.emoji}</span>
                   <h4>${c.title}</h4>
                   <p class="text-small">${c.desc.substring(0, 100)}…</p>
@@ -799,9 +799,9 @@
             <p class="text-small">${(i.sources || []).map(u => `<a href="${u}" target="_blank" rel="noopener">${u.replace(/https?:\/\//,'').slice(0,60)}</a>`).join(' · ')}</p>
             <p class="text-small text-muted">${i.contact ? 'Kontakt: ' + i.contact.replace(/</g, '&lt;') + ' · ' : ''}${new Date(i.ts).toLocaleString('sk-SK')}</p>
             <div class="inbox-actions">
-              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','overuje_sa')">✓ overuje_sa</button>
-              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','zamietnuta')">✗ zamietnuta</button>
-              <button class="btn btn-secondary" onclick="vlInboxStatus('${i.id}','novy')">↺ novy</button>
+              <button class="btn btn-secondary" data-inbox="${i.id}" data-status="overuje_sa">✓ overuje_sa</button>
+              <button class="btn btn-secondary" data-inbox="${i.id}" data-status="zamietnuta">✗ zamietnuta</button>
+              <button class="btn btn-secondary" data-inbox="${i.id}" data-status="novy">↺ novy</button>
             </div>
           </div>`).join('');
       } catch (e) { box.textContent = 'Zlyhanie siete: ' + e; }
@@ -831,6 +831,24 @@
     window.addEventListener('hashchange', handleRoute);
     handleRoute();
   }
+
+  // CSP-safe event delegation (replaces inline onclick/oninput handlers)
+  document.addEventListener('click', (ev) => {
+    const go = ev.target.closest('[data-go]');
+    if (go) { location.hash = go.getAttribute('data-go'); return; }
+    const pg = ev.target.closest('[data-page]');
+    if (pg) { window.vlPage(parseInt(pg.getAttribute('data-page'), 10)); return; }
+    const ft = ev.target.closest('[data-filter]');
+    if (ft) { window.vlFilter(ft.getAttribute('data-filter')); return; }
+    const ct = ev.target.closest('[data-country]');
+    if (ct) { window.vlCountry(ct.getAttribute('data-country')); return; }
+    const ib = ev.target.closest('[data-inbox]');
+    if (ib) { window.vlInboxStatus(ib.getAttribute('data-inbox'), ib.getAttribute('data-status')); return; }
+  });
+  document.addEventListener('input', (ev) => {
+    const s = ev.target.closest('[data-search]');
+    if (s) window.vlSearch(s.value);
+  });
 
   // Start when DOM ready
   if (document.readyState === 'loading') {
