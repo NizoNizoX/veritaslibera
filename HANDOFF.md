@@ -11,14 +11,19 @@
   (hlavná; `_val/`, `build_*.py`, `sk_part*.json` sú len scratch, nechaj untracked)
 - **API inbox:** Worker `vl-api.milos-niznansky.workers.dev/api/submit`
   (CF acct `42d175dd20a6f76729960caa88a2f6e0`, KV ns `0f43c5975e2b4e32bae4f3980c072ea7`)
+  Deploy: `python deploy_worker.py` (scratch) — priamy multipart PUT
+  `/accounts/{acct}/workers/scripts/vl-api` s bindings [kv INBOX, secret ADMIN_TOKEN z
+  `C:/Users/nizo/vk-admin-token.txt`]; wrangler zlyhá (token nemá Workers Deployments scope).
+  CORS: allowlist len veritaslibera.eu / nizonizox.github.io / 127.0.0.1:8792, cudzie originy
+  nedostávajú ACAO vobec (19.12. overene OPTIONS testom).
 - **Cloudflare (veritaslibera.eu, zone `af51c1fc03e175a04752ef760b2d2d33`, Free):** security headers
   ruleset `06c34f9779f94eb98bd40dd560a99a7c` (fáza `http_response_headers_transform`) — CSP
-  (`default-src 'self'`, `frame-src youtube.com`, `connect-src workers.dev inbox`), XFO/XCTO/RP/PP/COOP/CORP,
+  (`default-src 'self'` plná strict, `frame-src youtube-nocookie+youtube`, `connect-src workers.dev inbox`), XFO/XCTO/RP/PP/COOP/CORP,
   HSTS override s includeSubDomains. Min TLS 1.2. CAA: pki.goog + letsencrypt.org.
-  DMARC `p=quarantine` (domain je receive-only cez Email Routing). DNSSEC: pending — DS
-  `2371 13 2 4463CE5A…AE4E3B` čaka na vloženie u registra .eu = **Hostinger**
-  (hPanel → DNS/Nameservers → DNSSEC: Flags 257, Algorithm 13, Protocol 3, Public Key=digest),
-  inak signed status nepride.
+  DMARC `p=quarantine` (domain je receive-only cez Email Routing). DNSSEC: **active** — DS
+  `2371 13 2 4463CE5A…AE4E3B` vložené u registra .eu = **Hostinger**
+  (hPanel → DNS/Nameservers → DNSSEC: Flags 257, Algorithm 13, Protocol 3, Public Key=BASE64
+  DNSKEY `mdsswUyr…KGQ==`, nikdy nie hex digest), reťaz koreň→.eu→zóna overená (AD=1, RRSIG).
   REZERVOVANE vedome: COEP (rozbíja YouTube embeds), HSTS preload (nevratné, needs explicit go).
   Round-2 (GDPR/PCI scan): CSP dotiahnutá na plnú strict (inline style atributy -> utility triedy
   v styles.css, `style-src-attr unsafe-inline` odstránený), NEL/Report-To headery stiahnuté
