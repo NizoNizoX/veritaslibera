@@ -1,0 +1,54 @@
+{
+  "slug": "caso-plus-ultra",
+  "emoji": "✈️",
+  "title": "Plus Ultra: obvinený Zapatero",
+  "period": "2020–",
+  "desc": "Kauza Plus Ultra vyšetruje záchranu aerolínie za 53 miliónov eur z verejných zdrojov a provízie, ktoré mali získať ľudia okolo José Luisa Rodrígueza Zapateru, obvineného v roku 2026 z ovplyvňovania.",
+  "kategoria": "Korupcia",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2020,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["d-iWiweQcgk", "Zapatero, obvinený v kauze Plus Ultra", "Sudca Národného súdu (Audiencia Nacional) predvolal expremiéra ako obvineného a nariadil prehliadky jeho kancelárie a firmy jeho dcér."],
+    ["w_LO34YhE4k", "Čo je kauza Plus Ultra", "Kľúčové body prípadu: záchrana aerolínie z verejných zdrojov, venezuelská linka a vyšetrovanie údajných provízií."],
+    ["xZqBkzOf1RA", "Dcéry Zapatera pred súdom", "Alba a Laura, dcéry expremiéra, vypovedajú ako vyšetrované osoby pre úlohu svojej firmy v sieti."]
+  ],
+  "sections": {
+    "intro": "<p>Dňa <strong>19. mája 2026</strong> sudca <strong>José Luis Calama</strong>, predseda ústredného inštrukčného súdu č. 4 Národného súdu (Audiencia Nacional), predvolal expremiéra <strong>José Luisa Rodrígueza Zapateru</strong> ako obvineného (imputado) pre organizovanú kriminalitu, ovplyvňovanie a falšovanie dokumentov a predvolal ho na výpoveď na 2. jún. Kauza Plus Ultra vyšetruje údajné nezákonné provízie spojené so záchranou aerolínie za <strong>53 miliónov eur</strong>, ktorú jej poskytla SEPI. Je to prvýkrát v demokracii, čo je expremiér obvinený v korupčnej kauze.</p><p>Vo svojom uznesení Calama stavia Zapateru na vrchol „stabilnej a hierarchizovanej štruktúry na ovplyvňovanie“ a pripisuje mu úlohu údajného lídra; koordinačným centrom siete má byť jeho kancelária na ulici Ferraz. Sudca vyčíslil údajné zisky expremiéra a jeho okolia vrátane firmy jeho dcér na <strong>1,9 milióna eur</strong> a vidí náznaky možného trestného činu prania špinavých peňazí.</p><p>Dňa <strong>19. decembra 2026</strong> Alba a Laura, dcéry Zapatera, odovzdali sudcovi faktúry za viac ako milión eur, ktoré ich firma What the Fav vystavila spoločnostiam Análisis Relevante a Inteligencia Prospectiva. Zapatero, ktorý vypovedal ako obvinený 17. júna 2026 a popiera tlak na získanie záchrany, nebol odsúdený: kauza je stále v štádiu vyšetrovania a všetci vyšetrovaní sú prezumovaní zodpovední.</p>",
+    "sources_intro": "<a href=\"https://elpais.com/espana/2026-05-19/zapatero-imputado-por-blanqueo-de-capitales-en-el-caso-plus-ultra.html\" target=\"_blank\" rel=\"noopener\">El País — Zapatero obvinený z prania špinavých peňazí (19. máj 2026)</a> · <a href=\"https://efe.com/espana/2026-05-19/zapatero-imputacion-blanqueo-capitales-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — sudca vidí Zapatera ako lídra štruktúry (19. máj 2026)</a> · <a href=\"https://www.bbc.com/mundo/articles/c5y7v2ydqqno\" target=\"_blank\" rel=\"noopener\">BBC Mundo — čo je prípad Plus Ultra (máj 2026)</a> · <a href=\"https://efe.com/espana/2026-12-19/hijas-de-zapatero-cobraron-millon-euros-a-dos-empresas-caso-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — dcéry Zapatera odovzdali sudcovi faktúry za viac ako milión eur (19. december 2026)</a>",
+    "figures": [
+      ["José Luis Rodríguez Zapatero", "Expredseda vlády (2004–2011); obvinený pre organizovanú kriminalitu, ovplyvňovanie a falšovanie dokumentov"],
+      ["José Luis Calama", "Sudca ústredného inštrukčného súdu č. 4 Národného súdu (Audiencia Nacional), vyšetrovateľ kauzy"],
+      ["Julio Martínez Martínez", "Podnikateľ a osobný priateľ Zapatera, majiteľ poradenskej firmy Análisis Relevante; uznesenie ho stavia na miesto priameho sprostredkovateľa s klientmi"],
+      ["Julio Martínez Sola", "Predseda a majiteľ Plus Ultra, zadržaný v decembri 2025"],
+      ["Roberto Roselli", "Generálny riaditeľ Plus Ultra, zadržaný v decembri 2025"],
+      ["Alba a Laura", "Dcéry Zapatera, konateľky a spoločníčky firmy What the Fav"]
+    ],
+    "timeline": [
+      ["február 2020", "Julio Martínez Martínez, osobný priateľ Zapatera, zakladá poradenskú firmu Análisis Relevante, ktorá fakturuje Plus Ultra a platí expremiérovi za „globálne poradenstvo“, podľa El País.", null],
+      ["25. mája 2020", "Generálny riaditeľ Plus Ultra Julio Martínez Sola píše „podľa pokynov“ Zapatera podpredsedovi Banco Santander so žiadosťou o úver ICO, podľa súdneho uznesenia.", null],
+      ["február 2021", "Dvaja vyšetrovaní oslavujú v odpočúvaných správach schválenie pomoci pre Plus Ultra približne mesiac pred formálnym rozhodnutím, podľa sudcu.", null],
+      ["9. marca 2021", "Riadiace rada Fonda de Apoyo a la Solvencia de Empresas Estratégicas definitívne schvaľuje záchranu Plus Ultra za 53 miliónov eur.", null],
+      ["11. decembra 2025", "UDEF vykoná prehliadku sídla Plus Ultra a zadrží predsedu aerolínie Julia Martíneza Solu a generálneho riaditeľa Roberta Roselliho, podľa El País.", null],
+      ["19. mája 2026", "Ústredný inštrukčný súd č. 4 Národného súdu predvoláva Zapateru ako obvineného na 2. júna pre organizovanú kriminalitu, ovplyvňovanie a falšovanie dokumentov.", true],
+      ["19. mája 2026", "UDEF vykoná prehliadku kancelárie Zapatera na ulici Ferraz, firmy jeho dcér What the Fav a ďalších dvoch spoločností a žiada dokumenty od SEPI a stavebnej skupiny Aldesa, podľa El País.", null],
+      ["17. júna 2026", "Zapatero vypovedá ako obvinený pred sudcom Calamom a popiera, že zasahoval do záchrany Plus Ultra, podľa BBC Mundo.", null],
+      ["30. novembra 2026", "Alba a Laura, dcéry Zapatera, vypovedajú ako vyšetrované osoby pre „inštrumentálnu“ úlohu, ktorá sa pripisuje ich firme What the Fav.", null],
+      ["19. decembra 2026", "Dcéry Zapatera odovzdajú sudcovi faktúry za viac ako milión eur, ktoré ich firma vystavila Análisis Relevante a Inteligencia Prospectiva medzi júnom 2020 a aprílom 2026.", true]
+    ],
+    "financial": [
+      "<strong>53 miliónov eur</strong> — záchrana Plus Ultra od SEPI, definitívne schválená 9. marca 2021.",
+      "<strong>490.780 eur</strong> zarobil Zapatero na poradenskej firme Análisis Relevante za „globálne poradenstvo“, podľa uznesenia sudcu Calamu.",
+      "<strong>1,9 milióna eur</strong> mali byť údajné zisky Zapatera a jeho okolia, číslo, ktoré uznesenie uvádza podľa EFE.",
+      "<strong>530.000 eur</strong> (1 % záchrany) mala spoločnosť Idella Consulenza Strategica od Plus Ultra dostať, podľa uznesenia.",
+      "<strong>239.580 eur</strong> (vrátane DPH) vyfakturovala What the Fav firme Análisis Relevante medzi júnom 2020 a novembrom 2025 a <strong>842.160 eur</strong> firme Inteligencia Prospectiva medzi februárom 2021 a aprílom 2026."
+    ],
+    "courts": [
+      ["2023", "Trestné oznámenia v súvislosti so záchranou Plus Ultra sú odložené: prokuratúra a štátna právna služba dospeli k záveru, že neexistujú dostatočné dôkazy o trestnom čine, podľa BBC Mundo.", null],
+      ["február 2026", "Národný súd (Audiencia Nacional) preberá kauzu, ktorú dovtedy vyšetroval súd v Madride, podľa BBC Mundo.", null],
+      ["19. mája 2026", "Uznesenie o obvinení Zapatera: sudca ho považuje za údajného lídra štruktúry na ovplyvňovanie a vidí náznaky prania špinavých peňazí.", true]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "mafia-capitale",
+  "emoji": "🏛️",
+  "title": "Mafia Capitale: the Mondo di Mezzo",
+  "period": "2014–2022",
+  "desc": "The network uncovered by the Rome prosecutor's investigation of 2014 which, according to the courts, controlled the contracts and services of the City of Rome through bribes and unlawful deals. In 2022 the Court of Cassation made the sentences of Salvatore Buzzi and Massimo Carminati final.",
+  "kategoria": "Organizovaný zločin",
+  "kategoria_en": "Organized crime",
+  "country": "IT",
+  "themes": ["korupcia", "organizovaný_zločin"],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2014,
+  "rok_koniec": 2022,
+  "videoUrls": [
+    ["HGkJuuvWNaA", "Mondo di Mezzo: the Court of Cassation upholds the sentences", "Video on the ruling in which the Court of Cassation made the sentences of Salvatore Buzzi and Massimo Carminati final."],
+    ["KPZwqxZ0FsI", "Mafia Capitale: the story of the Mondo di Mezzo", "Video reconstructing the investigation, from the 2014 inquiries to the verdicts."],
+    ["RK2fIh23HWw", "Buzzi arrested in Lamezia Terme after the verdict", "Video on the arrest of Salvatore Buzzi and the remaining sentence he still has to serve."]
+  ],
+  "sections": {
+    "intro": "<p>The investigation known as <strong>\"Mondo di Mezzo\"</strong>, also called <strong>Mafia Capitale</strong>, began with an inquiry by the <strong>Rome prosecutor's office</strong> in 2014 and a raid on <strong>37 people</strong> on <strong>2 December 2014</strong>. According to the courts' reconstruction, the group was led by <strong>Massimo Carminati</strong>, a former member of the Magliana gang and of the NAR, and by <strong>Salvatore Buzzi</strong>, the \"ras delle cooperative\", and sought to influence the public contracts of the City of Rome.</p><p>The trial involved <strong>46 defendants</strong>, out of more than <strong>100</strong> initially investigated and <strong>80</strong> subjected to precautionary measures. On <strong>22 October 2019</strong> the Court of Cassation ruled out art. 416 bis c.p. (mafia association), reclassifying the facts as two ordinary criminal associations under art. 416 c.p.: Buzzi's aimed at corruption, Carminati's at extortion and street crimes. It therefore ordered an <strong>appeal bis</strong> solely to recalculate the sentence.</p><p>On <strong>9 March 2021</strong> the Court of Appeal of Rome recalculated the sentences to <strong>10 years</strong> for Carminati and <strong>12 years and 10 months</strong> for Buzzi. On <strong>29 September 2022</strong> the Court of Cassation rejected the defence appeals and made the convictions final: Buzzi was arrested during the night in <strong>Lamezia Terme</strong> and must serve <strong>7 years and 3 months</strong> of his remaining sentence, while Carminati may be granted community service. Only for the former chief executive of Ama, <strong>Franco Panzironi</strong>, was a third appeal trial ordered.</p>",
+    "sources_intro": "<a href=\"https://roma.corriere.it/notizie/cronaca/22_settembre_29/mondo-mezzo-cassazione-condanne-confermate-buzzi-carminati-750ef78c-4037-11ed-815f-9b7904035c1c.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — definitive sentences for Buzzi and Carminati (29 September 2022)</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/lazio/mondo-di-mezzo-cassazione-conferma-condanne-carminati-e-buzzi-_55410349-202202k.shtml\" target=\"_blank\" rel=\"noopener\">Tgcom24 — Cassation upholds the sentences (30 September 2022)</a> · <a href=\"https://sistemapenale.it/it/scheda/amarelli-visconti-cassazione-18125-2020-mafia-capitale\" target=\"_blank\" rel=\"noopener\">Sistema Penale — from mafia capitale to capitale corrotta (18 June 2020)</a> · <a href=\"https://roma.corriere.it/notizie/cronaca/19_ottobre_22/mafia-capitale-cassazione-non-fu-associazione-mafiosa-03319772-f4dc-11e9-bd4f-0986d8452d56.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — Cassation: \"It was not a mafia association\" (22 October 2019)</a>",
+    "figures": [
+      ["Massimo Carminati", "Former member of the Magliana gang and of the NAR; according to the Court of Cassation, head of the association devoted to extortion and street crimes. Final sentence: 10 years."],
+      ["Salvatore Buzzi", "The \"ras delle cooperative\"; head of the association aimed at corruption. Final sentence: 12 years and 10 months; arrested on 29 September 2022, he must serve 7 years and 3 months."],
+      ["Franco Panzironi", "Former chief executive of Ama; the only defendant whose appeal the Court of Cassation upheld, ordering a third appeal trial (sentence of 3 years and 6 months)."],
+      ["Lidia Giorgio", "Deputy prosecutor general at the Court of Cassation; in her closing submission she asked to declare the appeals by Carminati and Buzzi inadmissible and argued that the sentences were proportionate."],
+      ["Giuseppe Pignatone", "Prosecutor of Rome at the time of the investigation."]
+    ],
+    "timeline": [
+      ["2 December 2014", "First raid of the \"Mondo di Mezzo\" investigation: 37 people arrested on the initiative of the Rome prosecutor's office.", null],
+      ["June 2015", "Second wave of arrests: another 44 people.", null],
+      ["2017", "First instance: 41 convictions and 250 years of prison in total; Buzzi 19 years, Carminati 20 years.", null],
+      ["September 2018", "First appeal: Carminati 14 years and a half, Buzzi 18 years and 4 months.", null],
+      ["22 October 2019", "The Court of Cassation rules out the mafia aggravating circumstance (art. 416 bis) and recognises two ordinary criminal associations; orders the appeal bis to recalculate the sentences.", true],
+      ["12 June 2020", "The reasons for judgment no. 18125 of the sixth criminal division are filed.", null],
+      ["9 March 2021", "The appeal bis recalculates the sentences: 10 years for Carminati, 12 years and 10 months for Buzzi.", null],
+      ["29 September 2022", "The Court of Cassation makes the convictions final; Buzzi is arrested in Calabria with 7 years and 3 months of his sentence still to serve; for Panzironi a third appeal begins.", true]
+    ],
+    "financial": [
+      "<strong>12 years and 10 months</strong> in prison: the final sentence for Salvatore Buzzi, set in the appeal bis of 9 March 2021 and confirmed by the Court of Cassation.",
+      "<strong>10 years</strong> in prison: the final sentence for Massimo Carminati.",
+      "<strong>7 years and 3 months</strong>: the remainder of Buzzi's sentence, to be served after his arrest on 29 September 2022.",
+      "<strong>250 years</strong> of prison in total imposed at first instance in 2017, with 41 convictions.",
+      "<strong>46</strong> defendants at the trial, out of more than 100 initially investigated and 80 subjected to precautionary measures."
+    ],
+    "courts": [
+      ["22 October 2019", "Court of Cassation: mafia association (art. 416 bis c.p.) excluded, the facts reclassified as two ordinary criminal associations (art. 416 c.p.); sentences to be recalculated.", true],
+      ["12 June 2020", "The reasons for judgment no. 18125 (sixth criminal division) are filed.", null],
+      ["9 March 2021", "Court of Appeal of Rome, appeal bis: 10 years for Carminati, 12 years and 10 months for Buzzi.", null],
+      ["29 September 2022", "Court of Cassation: appeals rejected and convictions made final; only Panzironi's appeal upheld, with referral to a third appeal trial.", true]
+    ]
+  }
+}

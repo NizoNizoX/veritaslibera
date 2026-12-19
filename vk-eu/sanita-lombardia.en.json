@@ -1,0 +1,107 @@
+{
+  "slug": "sanita-lombardia",
+  "emoji": "🏥",
+  "title": "Lombardy health: the San Raffaele case",
+  "period": "2025–",
+  "desc": "On the night of 5 December 2025 three critical-care wards at San Raffaele are handed to the Auxilium Care cooperative and go into meltdown for 48 hours. Milan prosecutors open a fact-finding inquiry; in July 2026 ministry inspectors say the coop was hired without the medical director's approval.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "IT",
+  "themes": [
+    "zdravie_pandemia",
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "3b8Nqv3ZgZk",
+      "San Raffaele hospital: chronicle of an announced disaster (CUB Milano)",
+      "CUB Milano video on the 48 hours of chaos in the Iceberg ward after nursing care was handed to the cooperative."
+    ],
+    [
+      "Q3FQp4QhUws",
+      "Chaos at San Raffaele: untrained nurses, medication errors and patients at risk (Alberto Molteni MD)",
+      "The doctor Alberto Molteni reconstructs in a video the chaos at San Raffaele, with cooperative nurses lacking training and medication errors."
+    ],
+    [
+      "PAVZONYE_Z0",
+      "San Raffaele chaos: the GoodMorning Milano segment",
+      "Segment of the GoodMorning Milano programme devoted to the chaos at San Raffaele."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Night of <strong>5 December 2025</strong>, the Sant'Ambrogio holiday weekend: at Milan's <strong>San Raffaele</strong> hospital the social cooperative <strong>Auxilium Care Scarl</strong> makes its debut in nursing care across three critical-care wards of the Iceberg building (Degenza 1 - Cure avanzate, Degenza 2 - Alta intensità and Admission room), all linked to the emergency department. There follow <strong>48 hours of chaos</strong>: in internal emails from staff quoted by Il Giorno, one nurse cannot attach a mask for non-invasive ventilation, a colleague administers in one hour the dose of an antiarrhythmic meant to be spread over ten, then walks off the shift. San Raffaele staff paper over the emergency and, the paper writes, no deaths are recorded. The coop belongs to the <strong>Auxilium</strong> galaxy founded by the Lucanian businessman Angelo Chiorazzo, vice-president of the Basilicata regional council.</p><p>On <strong>13 December 2025</strong> the <strong>Milan Public Prosecutor's Office</strong> opens a fact-finding inquiry, with no criminal charge and no suspects, after reports were transmitted by the Carabinieri Nas and the Squadra Mobile. The file is coordinated by deputy chief prosecutor <strong>Tiziana Siciliano</strong> and prosecutor <strong>Paolo Filippini</strong>, of the sixth department; staff of San Raffaele and Auxilium Care are to be heard. Initial checks by the Labour Inspectorate point to possible contractual breaches over employment contracts, training and qualifications. According to Ats Metropolitana technicians the agreement with the coop, signed in <strong>November 2025</strong> by then sole administrator <strong>Francesco Galli</strong>, came «after evaluating several offers and choosing the lowest»; during his management some twenty nurses resigned from the Iceberg alone.</p><p>On <strong>28 July 2026</strong> the report of Ministry of Health inspectors lands on Filippini's desk, after the inspection of 28 and 29 January: the coop was hired without the go-ahead of medical director <strong>Roberts Mazzuconi</strong>, nursing cover had been insufficient for months and training for staff at their debut was lacking. According to Il Giorno, Galli is <strong>under investigation</strong> for breach of the law on public contracts and subcontracting, and on the criminal side the most likely hypothesis is a request to shelve the case. Ats contested that San Raffaele failed to maintain six minimum organisational requirements and, on <strong>21 January 2026</strong>, a fine of 6 000 to 60 000 euros, paid in reduced form at 12,036.3 euros. In the background remains the MilanoToday dossier on the procurement machine of Regione Lombardia and Aria.</p>",
+    "sources_intro": "<a href='https://www.ilgiorno.it/milano/cronaca/ospedale-san-raffaele-procura-inchiesta-ddj9zlrp' target='_blank' rel='noopener'>Il Giorno — prosecutors open inquiry (13 December 2025)</a> · <a href='https://www.ilgiorno.it/milano/cronaca/caos-san-raffaele-inchiesta-procura-milano-infermieri-coop-h8xlnqa7' target='_blank' rel='noopener'>Il Giorno — ministry inspectors' report (28 July 2026)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/14/news/indagine_san_raffaele_appalto_coop_esterna_magistrati_aperta_inchiesta_ospedale_infermieri-425038250/' target='_blank' rel='noopener'>la Repubblica Milano — inquiry into the cooperative contract (14 December 2025)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/15/news/san_raffaele_inchiesta_caso_infermieri-425040898/' target='_blank' rel='noopener'>la Repubblica Milano — the nurses case (15 December 2025)</a> · <a href='https://www.milanotoday.it/dossier/potere/relazione-dg-welfare-regione-lombardia-aria-2025.html' target='_blank' rel='noopener'>MilanoToday — Lombardy Region procurement machine (2025 dossier)</a>",
+    "figures": [
+      [
+        "San Raffaele (Gruppo San Donato)",
+        "Milan hospital; the three Iceberg wards where the breakdown occurred"
+      ],
+      [
+        "Auxilium Care Scarl",
+        "social cooperative of the Auxilium galaxy founded by Angelo Chiorazzo; debuts in nursing care on 5 December 2025"
+      ],
+      [
+        "Francesco Galli",
+        "then sole administrator of San Raffaele; according to Il Giorno he is under investigation over the contract with the coop"
+      ],
+      [
+        "Tiziana Siciliano and Paolo Filippini",
+        "deputy chief prosecutor and prosecutor coordinating the Milan prosecutor's inquiry"
+      ],
+      [
+        "Guido Bertolaso",
+        "regional welfare councillor; reports to the regional council on the case and calls the fine «inappropriate»"
+      ],
+      [
+        "Marco Centenari",
+        "chief executive of Gruppo San Donato, takes the reins at San Raffaele after Francesco Galli"
+      ]
+    ],
+    "timeline": [
+      [
+        "November 2025",
+        "Then sole administrator Francesco Galli signs the agreement with Auxilium Care Scarl; according to Ats technicians the choice fell on the lowest offer",
+        null
+      ],
+      [
+        "5 December 2025",
+        "Night of Sant'Ambrogio: the coop debuts in three critical-care wards of the Iceberg and goes into meltdown for 48 hours",
+        true
+      ],
+      [
+        "13 December 2025",
+        "Milan prosecutors open a fact-finding inquiry, with no criminal charge and no suspects, after the Nas and Squadra Mobile reports",
+        true
+      ],
+      [
+        "15 December 2025",
+        "According to la Repubblica the inquiry will also establish whether the coop's staff were trained; the file is assigned to prosecutor Filippini",
+        null
+      ],
+      [
+        "21 January 2026",
+        "Administrative fine for San Raffaele of 6 000 to 60 000 euros, paid in reduced form at 12,036.3 euros",
+        null
+      ],
+      [
+        "28 January 2026",
+        "Inspection of Ministry of Health technicians at San Raffaele, on 28 and 29 January",
+        null
+      ],
+      [
+        "28 July 2026",
+        "The ministry inspectors' report reaches prosecutor Filippini's desk: coop hired without the medical director's approval, inadequate training; Galli under investigation",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>from 6 000 to 60 000 euros</strong> the administrative fine imposed on San Raffaele, paid in reduced form at <strong>12,036.3 euros</strong> (notification costs included)",
+      "<strong>120 minutes</strong> of nursing care per patient per day: the minimum not met on four sample days between 30 November and 5 December, according to Ats",
+      "<strong>some twenty nurses</strong> had resigned from the Iceberg alone during Galli's management"
+    ],
+    "courts": []
+  }
+}

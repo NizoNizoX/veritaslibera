@@ -1,0 +1,52 @@
+{
+  "slug": "caso-lezo",
+  "emoji": "💧",
+  "title": "Kauza Lezo: Canal de Isabel II",
+  "period": "2016–",
+  "desc": "Údajná korupčná sieť okolo operácií madridskej verejnej vodárenskej spoločnosti Canal de Isabel II. Vyšetrovanie otvorené v roku 2016 sa rozdelilo na viacero vetiev, ktorých procesy sa začali v roku 2026.",
+  "kategoria": "Korupcia",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2016,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["XXUR3G_752Q", "NAŽIVO | Proces s Ignaciom Gonzálezom v kauze Lezo", "Priamy prenos portálu elDiario.es z procesu s Ignaciom Gonzálezom v kauze Lezo."],
+    ["FMmsS5mny8o", "NAŽIVO | Bývalý madridský premiér Ignacio González čelí prvému procesu v kauze Lezo", "Priamy prenos denníka El País zo začiatku prvého procesu s Ignaciom Gonzálezom v kauze Lezo."],
+    ["pNty-WG-RUQ", "Ignacio González tvrdí, že do zákaziek Canal de Isabel II «nikdy» nezasahoval", "Video agentúry Europa Press, v ktorom bývalý madridský premiér popiera, že by zasahoval do zákaziek Canal de Isabel II."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Kauza Lezo</strong> je vyšetrovanie <strong>Národného súdu (Audiencia Nacional)</strong> o údajnej korupčnej sieti okolo operácií spoločnosti <strong>Canal de Isabel II</strong>, verejnej vodárenskej firmy Spoločenstva Madrid. Vec sa začala v <strong>júli 2016</strong> sťažnosťou prokuratúry na možné nezrovnalosti pri operáciách spoločnosti a napokon sa rozdelila na viacero vetiev.</p><p>Politickým jadrom je <strong>Ignacio González</strong>, bývalý predseda Spoločenstva Madrid (2012–2016) a pravá ruka <strong>Esperanze Aguirre</strong>, ktorý bol zadržaný v roku 2017 a približne šesť mesiacov strávil vo vyšetrovacej väzbe. Jeho prvý proces, ktorý sa konal na jeseň 2026, skúmal zákazky spojené s golfovým ihriskom postaveným na vodojeme Canal: protikorupčná prokuratúra napokon žiadala <strong>päť rokov väzenia</strong> pre neho aj pre ostatných štyroch obvinených a proces bol 5. novembra 2026 uzavretý do vyhlásenia rozsudku.</p><p>Skôr, <strong>7. septembra 2026</strong>, sa začal prvý proces zameraný na kúpu kolumbijskej spoločnosti <strong>Inassa</strong> v roku 2001 s údajnou nadcenou, s 22 obvinenými, medzi nimi dvaja bývalí členovia regionálnej vlády Alberta Ruiza-Gallardóna. Ďalšie vetvy kauzy, ako kúpa brazílskej firmy Emissao v roku 2013, ešte čakajú na svoj proces.</p>",
+    "sources_intro": "<a href=\"https://efe.com/espana/primer-juicio-caso-lezo/\" target=\"_blank\" rel=\"noopener\">EFE — otvorenie prvého procesu Lezo (6. septembra 2026)</a> · <a href=\"https://www.eldiario.es/politica/ignacio-gonzalez-visto-sentencia-claves-primer-juicio-corrupcion-delfin-esperanza-aguirre_1_13644929.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — kľúčové body prvého procesu Gonzáleza (6. novembra 2026)</a> · <a href=\"https://elpais.com/espana/2026-11-05/la-fiscalia-rebaja-la-pena-de-carcel-que-solicita-para-ignacio-gonzalez-en-su-primer-juicio-por-corrupcion.html\" target=\"_blank\" rel=\"noopener\">El País — prokuratúra znížila trestný návrh (5. novembra 2026)</a> · <a href=\"https://www.eldiariodemadrid.es/articulo/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html\" target=\"_blank\" rel=\"noopener\">El Diario de Madrid — proces golfu pred rozsudkom (5. novembra 2026)</a> · <a href=\"https://www.eldiario.es/temas/caso-lezo/\" target=\"_blank\" rel=\"noopener\">elDiario.es — chronológia kauzy Lezo (archív)</a>",
+    "figures": [
+      ["Ignacio González", "Bývalý predseda Spoločenstva Madrid (2012–2016) a bývalý predseda Canal de Isabel II; obvinený vo vetve golfového ihriska."],
+      ["Esperanza Aguirre", "Bývalá predsedníčka Spoločenstva Madrid; Ignacio González bol jej pravá ruka a regionálny viceprezident."],
+      ["Ana Cuenca", "Protikorupčná prokurátorka, ktorá vedie prípady Canal de Isabel II; od súdu žiadala «exemplárny» rozsudok."],
+      ["Ildefonso de Miguel", "Bývalý riaditeľ Canal de Isabel II a obvinený vo vetve golfu spolu s Gonzálezom."],
+      ["Arturo Canalda", "Bývalý predseda madridského Účtovného dvora a bývalý riaditeľ Canal; prokuratúra pre neho vo vetve Inassa žiada 7 rokov väzenia."],
+      ["Fernando Andreu", "Sudca a predseda senátu Národného súdu (Audiencia Nacional), ktorý súdil vetvu golfu."]
+    ],
+    "timeline": [
+      ["29. novembra 2001", "Rada vlády Spoločenstva Madrid schvaľuje kúpu 75 % kolumbijskej spoločnosti Inassa za 73 miliónov dolárov, podľa obžaloby.", null],
+      ["v júli 2006", "Predstavenstvo Canal schvaľuje dodatok k zmluve, ktorý nahrádza heliport a záhrady golfovým ihriskom s umelou trávou.", null],
+      ["v decembri 2006", "Canal zadáva správu a prevádzku športových zariadení združeniu firiem, v ktorom je aj TCT, za 3 250 000 eur a na päť rokov, podľa prokuratúry.", null],
+      ["v júli 2016", "Začína vyšetrovanie kauzy Lezo sťažnosťou prokuratúry na možné nezrovnalosti pri operáciách Canal de Isabel II.", true],
+      ["2017", "Ignacio González je zadržaný a je vzatý do vyšetrovacej väzby; v nej strávi približne šesť mesiacov.", true],
+      ["2019", "Protikorupčná prokuratúra predkladá svoje predbežné závery: obviňuje 22 osôb a žiada 6 až 7 rokov väzenia.", null],
+      ["7. septembra 2026", "Na Národnom súde (Audiencia Nacional) sa začína prvý proces kauzy Lezo o kúpe Inassa, s 22 obvinenými a údajnou nadcenou minimálne 19 miliónov eur.", true],
+      ["13. októbra 2026", "Začína proces o zákazkách golfového ihriska, prvýkrát, keď Ignacio González zasadne v tejto kauze na lavicu obžalovaných.", null],
+      ["5. novembra 2026", "Prokuratúra na uzávere procesu o golfe znižuje zo šiestich na päť rokov svoj trestný návrh pre Gonzáleza a ostatných štyroch obvinených pre prieťahy v konaní.", null]
+    ],
+    "financial": [
+      "<strong>73 miliónov dolárov</strong> zaplatil Canal za 75 % Inassy v roku 2001, podľa obžaloby.",
+      "<strong>Od 19 066 500 do 29 013 109 eur</strong> údajnej nadceny pri tejto kúpe, podľa protikorupčnej prokuratúry.",
+      "<strong>40 876 128 eur</strong> zadala spoločnosť Canal firme Dragados za práce na vodojeme na avenida de Filipinas.",
+      "<strong>5 rokov väzenia</strong> je konečný návrh prokuratúry pre Gonzáleza a ostatných štyroch obvinených, znížený zo 6.",
+      "<strong>500 000 eur</strong> pokuty za úplatok žiada prokuratúra pre Ignacia Gonzáleza; Spoločenstvo Madrid zvyšuje svoj návrh na 16 rokov väzenia."
+    ],
+    "courts": [
+      ["2019", "Vyšetrujúci sudca vyraďuje Ignacia Gonzáleza z vetvy Inassa, ktorá sa súdi bez neho.", null],
+      ["5. novembra 2026", "Národný súd (Audiencia Nacional) so sudcom Fernandom Andreu na čele senátu uzaviera proces golfu do vyhlásenia rozsudku.", null]
+    ]
+  }
+}

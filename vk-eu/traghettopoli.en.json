@@ -1,0 +1,50 @@
+{
+  "slug": "traghettopoli",
+  "emoji": "⛴️",
+  "title": "Traghettopoli: free ferry tickets in Genoa",
+  "period": "2025\u2013",
+  "desc": "The Genoa Prosecutor's Office inquiry into free tickets granted by the shipping companies Moby, Cin and Toremar to public officials in exchange for favours. In February 2026 the Court of Cassation annulled the IT seizures.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "IT",
+  "themes": ["korupcia"],
+  "stav": "beh\u00ed",
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["vVG5I1QERds", "Traghettopoli, the inquiry into free tickets", "The case of free tickets granted by the shipping companies to public officials."],
+    ["4XOA_QNToPM", "Genoa, the Traghettopoli inquiry", "The milestones of the Genoa prosecutor's investigation into the trade of tickets for favours."],
+    ["1i7BMoarb3k", "Traghettopoli and the seizure annulled by Cassation", "What remains of the inquiry after the Supreme Court's ruling."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Traghettopoli</strong> is the corruption inquiry of the Genoa Prosecutor's Office, led by prosecutor <strong>Walter Cotugno</strong>, into an alleged system of free or heavily discounted tickets granted by the shipping companies <strong>Moby</strong>, <strong>Cin</strong> and <strong>Toremar</strong> to public officials \u2014 mostly officials of the Genoa Port Authority (Capitaneria di porto), but also members of other police forces \u2014 in exchange for their office or for accommodating inspections. According to the prosecution, the officers travelled between <strong>2020</strong> and <strong>2024</strong> without paying for the ticket or paying only taxes and fees.</p><p>In August 2025 the people under investigation numbered <strong>70</strong> according to ANSA and <strong>80</strong> according to la Repubblica Genova, which also lists <strong>Vincenzo Onorato</strong> and three shipping companies among them; Il Tirreno, in February 2026, speaks of almost a hundred people under investigation. The three companies are charged by the prosecution under law <strong>231</strong>, that is the administrative liability of legal entities. The inquiry had erupted in April with the seizure of several ferries worth <strong>64 million</strong> euros, later annulled by the Riesame court.</p><p>In February 2026 the Court of Cassation annulled without remand the evidentiary seizure decree of <strong>22 July 2025</strong> concerning the IT material, holding the corruption charge \u00abgeneric\u00bb and \u00abexploratory\u00bb: the investigation is not closed, but the prosecution must now redefine its case. According to the prosecution the system was an \u00abimpressive corruption mechanism\u00bb; the Moby group replied that the seizure was yet another reissue of orders already ruled unlawful.</p>",
+    "sources_intro": "<a href=\"https://www.ansa.it/liguria/notizie/2025/08/08/traghettopoli-70-indagati-tra-ufficiali-e-forze-dellordine-_32e2397f-5945-4deb-b507-65ea5c6561db.html\" target=\"_blank\" rel=\"noopener\">ANSA \u2014 Traghettopoli, 70 investigated among officers and police (8 August 2025)</a> \u00b7 <a href=\"https://genova.repubblica.it/cronaca/2025/08/08/news/inchiesta_traghetti_a_genova_tra_gli_80_indagati_anche_vincenzo_onorato_e_tre_societa_di_navigazione-424779665/\" target=\"_blank\" rel=\"noopener\">la Repubblica Genova \u2014 Vincenzo Onorato among the 80 investigated (8 August 2025)</a> \u00b7 <a href=\"https://www.genova24.it/2026/02/traghettopoli-cassazione-sequestri-nulli-accuse-corruzione-generiche-454844/\" target=\"_blank\" rel=\"noopener\">Genova24 \u2014 Cassation annuls the seizures (February 2026)</a> \u00b7 <a href=\"https://www.iltirreno.it/livorno/cronaca/2026/02/21/news/biglietti-gratis-in-cambio-di-favori-la-cassazione-annulla-il-sequestro-colpo-di-scena-sull-inchiesta-traghettopoli-1.100835150\" target=\"_blank\" rel=\"noopener\">Il Tirreno \u2014 Cassation annuls seizure in the inquiry (21 February 2026)</a> \u00b7 <a href=\"https://www.quinewselba.it/genova-elba-moby-corruzione-70-indagati-vincenzo-onorato.htm\" target=\"_blank\" rel=\"noopener\">QuiNews Elba \u2014 Moby-Cin inquiry, 70 investigated (9 August 2025)</a>",
+    "figures": [
+      ["Walter Cotugno", "public prosecutor at the Genoa Prosecutor's Office, in charge of the inquiry"],
+      ["Vincenzo Onorato", "shipowner, among those under investigation"],
+      ["Achille Onorato", "son of Vincenzo Onorato, among the main suspects"],
+      ["Moby, Cin and Toremar", "the three shipping companies charged by the prosecution under law 231"],
+      ["Capitaneria di porto di Genova", "the body to which the vast majority of the suspects belong"]
+    ],
+    "timeline": [
+      ["November 2024", "The contents of 10 professional mailboxes of company employees and executives are seized, a seizure then reaffirmed in July 2025.", null],
+      ["April 2025", "The inquiry erupts: the corruption investigation comes to light with the seizure of several ferries worth 64 million euros, later annulled by the Riesame court.", true],
+      ["22 July 2025", "Prosecutor Walter Cotugno issues the evidentiary seizure decree for the IT material.", null],
+      ["August 2025", "The prosecutor requests a new seizure of the email mailboxes of 14 executives and employees of Moby, Cin and Toremar, all under investigation.", null],
+      ["8 August 2025", "There are 70 people under investigation according to ANSA, among officers and heads of the Port Authority and of other police forces; for la Repubblica Genova there are 80, including Vincenzo Onorato.", true],
+      ["2025", "The gip judge rejects the request for precautionary measures for the first suspects; the Court of Cassation upholds the Riesame and annuls the seizure of 4 ferries.", null],
+      ["February 2026", "The Court of Cassation annuls the IT seizure without remand: the corruption charge is \u00abgeneric\u00bb and \u00abexploratory\u00bb, but the inquiry remains open.", true]
+    ],
+    "financial": [
+      "<strong>64 million</strong> euros: value of the ferries seized in April 2025, a seizure later annulled by the Riesame court",
+      "<strong>34 thousand</strong> tickets given free, according to the prosecution, to officers and admirals of the Port Authority",
+      "<strong>14</strong> email mailboxes of executives and employees of Moby, Cin and Toremar whose seizure the prosecutor requested",
+      "<strong>70</strong> people under investigation according to ANSA, <strong>80</strong> according to la Repubblica Genova"
+    ],
+    "courts": [
+      ["2025", "The gip judge rejects the request for precautionary measures for the first suspects.", null],
+      ["2025", "The Riesame court of Genoa annuls the seizure of the ferries worth 64 million; the Court of Cassation upholds the ruling, annulling the seizure of 4 ferries.", null],
+      ["February 2026", "The Court of Cassation annuls without remand the evidentiary seizure decree and the Riesame order, ordering the return of the IT material.", true]
+    ]
+  }
+}

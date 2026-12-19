@@ -1,0 +1,55 @@
+{
+  "slug": "caso-plus-ultra",
+  "emoji": "✈️",
+  "title": "Plus Ultra: Zapatero imputed",
+  "period": "2020–",
+  "desc": "The Plus Ultra case investigates the 53 million euro public rescue of the airline and the commissions collected by the circle of José Luis Rodríguez Zapatero, imputed in 2026 for influence peddling.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2020,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["d-iWiweQcgk", "Zapatero, imputed in the Plus Ultra case", "The Audiencia Nacional judge summons the former prime minister as an imputed party and orders searches of his office and of his daughters' company."],
+    ["w_LO34YhE4k", "What the Plus Ultra case is", "Key points of the case: the airline's public rescue, its Venezuelan link and the investigation into alleged commissions."],
+    ["xZqBkzOf1RA", "Zapatero's daughters before the judge", "Alba and Laura, the former prime minister's daughters, testify as investigated parties over their company's role in the network."]
+  ],
+  "sections": {
+    "intro": "<p>On <strong>19 May 2026</strong> judge <strong>José Luis Calama</strong>, head of the Juzgado Central de Instrucción número 4 of the Audiencia Nacional, summoned former prime minister <strong>José Luis Rodríguez Zapatero</strong> as an imputed party for organised crime, influence peddling and document forgery, and called him to testify on 2 June. The Plus Ultra case investigates alleged illegal commission payments linked to the <strong>53 million euro</strong> public rescue that SEPI granted to the airline. It is the first time in democracy that a former prime minister is imputed in a corruption case.</p><p>In his order, Calama places Zapatero at the \"apex\" of \"a stable and hierarchical structure for influence peddling\" and attributes to him the role of alleged leader; the coordination centre of the network would be his office on the calle Ferraz. The magistrate puts the former president's and his circle's alleged gains at <strong>1.9 million euros</strong>, including his daughters' company, and sees indications of a possible money laundering offence.</p><p>On <strong>19 December 2026</strong>, Alba and Laura, Zapatero's daughters, handed the judge invoices for slightly more than one million euros issued by their company What the Fav to Análisis Relevante and Inteligencia Prospectiva. Zapatero, who testified as an imputed party on 17 June 2026 and denies the pressure to obtain the rescue, has not been convicted: the case is still at the investigation stage and all those investigated are presumed responsible.</p>",
+    "sources_intro": "<a href=\"https://elpais.com/espana/2026-05-19/zapatero-imputado-por-blanqueo-de-capitales-en-el-caso-plus-ultra.html\" target=\"_blank\" rel=\"noopener\">El País — Zapatero imputed for money laundering (19 May 2026)</a> · <a href=\"https://efe.com/espana/2026-05-19/zapatero-imputacion-blanqueo-capitales-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — judge sees Zapatero as head of the network (19 May 2026)</a> · <a href=\"https://www.bbc.com/mundo/articles/c5y7v2ydqqno\" target=\"_blank\" rel=\"noopener\">BBC Mundo — what the Plus Ultra case is (May 2026)</a> · <a href=\"https://efe.com/espana/2026-12-19/hijas-de-zapatero-cobraron-millon-euros-a-dos-empresas-caso-plus-ultra/\" target=\"_blank\" rel=\"noopener\">EFE — Zapatero's daughters hand the judge invoices for more than one million euros (19 December 2026)</a>",
+    "figures": [
+      ["José Luis Rodríguez Zapatero", "Former prime minister (2004–2011); imputed for organised crime, influence peddling and document forgery"],
+      ["José Luis Calama", "Judge of the Juzgado Central de Instrucción número 4 of the Audiencia Nacional, in charge of the investigation"],
+      ["Julio Martínez Martínez", "Businessman and personal friend of Zapatero, owner of the consultancy Análisis Relevante; the order places him as direct intermediary with clients"],
+      ["Julio Martínez Sola", "Chairman and owner of Plus Ultra, detained in December 2025"],
+      ["Roberto Roselli", "Chief executive of Plus Ultra, detained in December 2025"],
+      ["Alba y Laura", "Zapatero's daughters, administrators and partners of the company What the Fav"]
+    ],
+    "timeline": [
+      ["February 2020", "Julio Martínez Martínez, a personal friend of Zapatero, sets up the consultancy Análisis Relevante, which invoices Plus Ultra and pays the former president for \"global consultancy\", according to El País.", null],
+      ["25 May 2020", "Plus Ultra's chief executive, Julio Martínez Sola, writes \"following instructions\" from Zapatero to the vice-chairman of Banco Santander to request an ICO loan, according to the court order.", null],
+      ["February 2021", "Two of those investigated celebrate in intercepted messages the granting of the aid to Plus Ultra about a month before the formal decision, according to the judge.", null],
+      ["9 March 2021", "The managing council of the Fondo de Apoyo a la Solvencia de Empresas Estratégicas gives final approval to the 53 million euro rescue of Plus Ultra.", null],
+      ["11 December 2025", "The UDEF searches Plus Ultra's headquarters and detains the airline's chairman, Julio Martínez Sola, and its chief executive, Roberto Roselli, according to El País.", null],
+      ["19 May 2026", "The Juzgado Central de Instrucción número 4 of the Audiencia Nacional summons Zapatero as an imputed party on 2 June for organised crime, influence peddling and document forgery.", true],
+      ["19 May 2026", "The UDEF searches Zapatero's office on the calle Ferraz, his daughters' company What the Fav and two other companies, and requests documents from SEPI and the construction group Aldesa, according to El País.", null],
+      ["17 June 2026", "Zapatero testifies as an imputed party before judge Calama and denies having intervened in the Plus Ultra rescue, according to BBC Mundo.", null],
+      ["30 November 2026", "Alba and Laura, Zapatero's daughters, testify as investigated parties before the judge over the \"instrumental\" role attributed to their company What the Fav.", null],
+      ["19 December 2026", "Zapatero's daughters hand the judge invoices for slightly more than one million euros issued by their company to Análisis Relevante and Inteligencia Prospectiva between June 2020 and April 2026.", true]
+    ],
+    "financial": [
+      "<strong>53 million euros</strong> — SEPI's public rescue of Plus Ultra, finally approved on 9 March 2021.",
+      "<strong>490,780 euros</strong> Zapatero collected from the consultancy Análisis Relevante for \"global consultancy\" work, according to judge Calama's order.",
+      "<strong>1.9 million euros</strong> would be the alleged gains of Zapatero and his circle, a figure the order records according to EFE.",
+      "<strong>530,000 euros</strong> (1% of the rescue) was what the company Idella Consulenza Strategica was due to collect from Plus Ultra, according to the order.",
+      "<strong>239,580 euros</strong> (VAT included) What the Fav invoiced to Análisis Relevante between June 2020 and November 2025, and <strong>842,160 euros</strong> to Inteligencia Prospectiva between February 2021 and April 2026."
+    ],
+    "courts": [
+      ["2023", "The complaints filed over the Plus Ultra rescue are shelved: the Prosecution Service and the State Attorney concluded there was not enough evidence of a crime, according to BBC Mundo.", null],
+      ["February 2026", "The Audiencia Nacional takes over the case, until then investigated by a Madrid court, according to BBC Mundo.", null],
+      ["19 May 2026", "Order imputing Zapatero: the judge considers him the alleged leader of an influence-peddling structure and sees indications of money laundering.", true]
+    ]
+  }
+}

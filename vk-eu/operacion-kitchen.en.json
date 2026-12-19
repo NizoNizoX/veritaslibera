@@ -1,0 +1,49 @@
+{
+ "slug": "operacion-kitchen",
+ "emoji": "🍳",
+ "title": "Operation Kitchen: spying for the PP",
+ "period": "2013–",
+ "desc": "The Interior Ministry's secret operation, paid for with reserved funds, to take from Luis Bárcenas the evidence that could incriminate the PP in the Gürtel case. The Audiencia Nacional convicted two former security chiefs and three commissioners in December 2026, in a ruling that is not final.",
+ "kategoria": "Politika",
+ "kategoria_en": "Politics",
+ "country": "ES",
+ "themes": ["korupcia", "justícia"],
+ "stav": "behí",
+ "rok_zaciatok": 2013,
+ "rok_koniec": null,
+ "videoUrls": [
+  ["zDpH5t6hpLk", "The Audiencia Nacional sentences former minister Fernández Díaz to 12 years in prison over 'Kitchen'", "Europa Press video on the reading of the Fourth Section's judgment."],
+  ["DuCoLCAMDUE", "Fernández Díaz, sentenced to 12 years in prison for knowing of and consenting to the Kitchen plot", "EFE news agency video with the details of the ruling."],
+  ["gDkvWENl6us", "The Kitchen case uncovered the Rajoy government's operation against Bárcenas | RTVE Noticias", "RTVE Noticias summary of the origins and scope of the operation."]
+ ],
+ "sections": {
+  "intro": "<p><strong>Operation Kitchen</strong> was the scheme that, according to the <strong>Audiencia Nacional</strong>, the leadership of the <strong>Interior Ministry</strong> set up to obtain information and material evidence held by the then treasurer of the <strong>Partido Popular</strong>, <strong>Luis Bárcenas</strong>, which could incriminate the party and its top leaders in the <strong>Gürtel case</strong>. It began in <strong>2013</strong>, after <em>El País</em> reported on the so-called 'Bárcenas papers', and ran until <strong>2015</strong>. Through the commissioners <strong>José Manuel Villarejo</strong> and <strong>Andrés Gómez Gordo</strong>, the family's driver, <strong>Sergio Ríos</strong>, was recruited; he was paid <strong>2,000 euros a month</strong> from the Ministry's reserved funds between July 2013 and September 2015, and was also given a gun licence and a pistol.</p><p>On <strong>15 December 2026</strong>, the Fourth Section of the Audiencia Nacional sentenced former Interior Minister <strong>Jorge Fernández Díaz</strong> and former Secretary of State for Security <strong>Francisco Martínez</strong> to <strong>12 years and 3 months</strong> in prison for two counts of discovering and disclosing secrets, one of concealment and one of embezzlement of public funds. For the same offences, commissioners <strong>Eugenio Pino</strong>, José Manuel Villarejo and Andrés Gómez Gordo were sentenced to <strong>11 years and 11 months</strong>, and Sergio Ríos to <strong>9 years and 3 months</strong>, with the aggravating factor of abuse of trust. The judgment's <strong>481</strong> pages set joint and several compensation of <strong>50,000</strong> euros for Bárcenas, <strong>25,000</strong> for his wife, Rosalía Iglesias, and <strong>57,943</strong> for the General State Administration, and find the mitigating factor of extraordinary and undue delays.</p><p>The court acquitted the defendants of organized crime, criminal group, unlawful association, malfeasance, influence peddling, bribery, obstruction of justice and coercion, among other offences, and extended the acquittal to four police commanders. The court holds it proven that the former minister knew what the operation was about and consented to the payments from reserved funds, and rules out that the acts were committed within a hierarchical structure. The judgment is not final: the two former Interior chiefs have announced they will appeal. According to <em>infoLibre</em>, the ruling mentions Mariano Rajoy <strong>32</strong> times and María Dolores de Cospedal a dozen times, but attributes to neither of them any part in the planning or execution of the operation.</p>",
+  "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--\" target=\"_blank\" rel=\"noopener\">CGPJ — Audiencia Nacional judgment (15 December 2026)</a> · <a href=\"https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — Fernández Díaz convicted (15 December 2026)</a> · <a href=\"https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html\" target=\"_blank\" rel=\"noopener\">El País — Fernández Díaz sentenced (15 December 2026)</a> · <a href=\"https://efe.com/espana/2026-12-15/audiencia-nacional-condena12-anos-carcel-exministro-fernandez-diaz-kitchen/\" target=\"_blank\" rel=\"noopener\">EFE — Kitchen conviction (15 December 2026)</a> · <a href=\"https://www.infolibre.es/politica/tribunal-concluye-kitchen-buscaba-proteger-rajoy-no-valora-veracidad-declaracion_1_2242836.html\" target=\"_blank\" rel=\"noopener\">infoLibre — judgment analysis (December 2026)</a>",
+  "figures": [
+   ["Jorge Fernández Díaz", "Interior Minister between 2011 and 2016; sentenced to 12 years and 3 months over Operation Kitchen"],
+   ["Francisco Martínez", "Former Secretary of State for Security and the ministry's number two; sentenced to 12 years and 3 months"],
+   ["Eugenio Pino", "Commissioner, deputy operational director (DAO) of the National Police; sentenced to 11 years and 11 months"],
+   ["José Manuel Villarejo", "Commissioner who took part in recruiting the driver; sentenced to 11 years and 11 months"],
+   ["Andrés Gómez Gordo", "Commissioner and former adviser to María Dolores de Cospedal; sentenced to 11 years and 11 months"],
+   ["Sergio Ríos", "Driver of the Bárcenas family; sentenced to 9 years and 3 months with the aggravating factor of abuse of trust"]
+  ],
+  "timeline": [
+   ["2013", "El País publishes the 'Bárcenas papers'; the leadership of the Interior Ministry launches the operation to obtain the information and material evidence held by the PP's former treasurer", true],
+   ["July 2013", "The driver Sergio Ríos starts receiving 2,000 euros a month from the reserved funds; he is given a gun licence and a pistol", null],
+   ["2015", "Sergio Ríos passes the exams to join the National Police Corps, which the court does not accept as proven consideration, and the defendants enter the investigation into the police file GATI", null],
+   ["September 2015", "Last month of the payments to Sergio Ríos from the reserved funds; the facts tried date from between 2013 and 2015", null],
+   ["April 2026", "Hearings in the trial take place at the Audiencia Nacional; Mariano Rajoy testifies as a witness on 23 April 2026 and backs the conduct of his Interior leadership", null],
+   ["28 July 2026", "Judge Teresa Palacios declares the trial ready for judgment after more than three months of hearings", null],
+   ["15 December 2026", "The Fourth Section sentences Fernández Díaz and Martínez to 12 years and 3 months, the commissioners to 11 years and 11 months and Sergio Ríos to 9 years and 3 months", true]
+  ],
+  "financial": [
+   "<strong>2,000 euros</strong> a month for Sergio Ríos from the Interior Ministry's reserved funds between July 2013 and September 2015",
+   "<strong>50,000 euros</strong> in compensation for Luis Bárcenas, and <strong>25,000</strong> for his wife, Rosalía Iglesias",
+   "<strong>57,943 euros</strong> in compensation for the General State Administration, jointly and severally"
+  ],
+  "courts": [
+   ["15 December 2026", "The Audiencia Nacional sentences Fernández Díaz and Martínez to 12 years and 3 months, commissioners Pino, Villarejo and Gómez Gordo to 11 years and 11 months and Sergio Ríos to 9 years and 3 months", true],
+   ["15 December 2026", "The court acquits the defendants of organized crime, criminal group, unlawful association, malfeasance, influence peddling, bribery, obstruction of justice and coercion, and acquits four police commanders", null]
+  ]
+ }
+}

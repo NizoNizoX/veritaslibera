@@ -1,0 +1,52 @@
+{
+  "slug": "caso-koldo",
+  "emoji": "😷",
+  "title": "Koldo case: masks and kickbacks",
+  "period": "2020–",
+  "desc": "The Supreme Court convicted former minister José Luis Ábalos, his former adviser Koldo García and middleman Víctor de Aldama over the kickback scheme in pandemic mask contracts. The case remains open at the Audiencia Nacional over suspected rigging of public works contracts.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2020,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["rmmUkYfTUDs", "Koldo case: Supreme Court convicts Ábalos and Koldo García", "Summary of the Supreme Court ruling on the mask contracts."],
+    ["WIR-8QfLwOU", "Koldo case: who is who in the mask scandal", "Key facts about the criminal organisation and those involved in the case."],
+    ["lJRor5GbVEg", "Koldo case: the public works branch stays open", "What the Audiencia Nacional is investigating over the suspected rigging of public contracts."]
+  ],
+  "sections": {
+    "intro": "<p>The <strong>Supreme Court</strong> ruled on 22 June 2026, convicting former Transport Minister <strong>José Luis Ábalos</strong> to 24 years and 3 months in prison, his former adviser <strong>Koldo García</strong> to 19 years, 8 months and 1 day, and businessman <strong>Víctor de Aldama</strong> to 4 years and 6 months, for criminal organisation, bribery, misappropriation of public funds and influence peddling. The Second Chamber found it proven that the three formed a criminal organisation with a division of roles to profit from public mask contracts during the pandemic.</p><p>According to the ruling, the network took kickbacks on the award of <strong>13 million masks</strong> by Puertos del Estado and Adif to a company linked to Aldama, and Ábalos received <strong>10.000 euros</strong> a month for \"fixed expenses\". The court also found proven the hiring at public companies of two women linked to the former minister and several property deals with an option to buy. Aldama was granted the highly qualified mitigating factor of cooperation with the justice system and his sentence was suspended, on condition that he commits no offence for five years, submits a half-yearly report on his activities and performs one year of community service.</p><p>On 26 November 2026 the high court set out the enforcement of the sentences: Ábalos will remain in prison until 11 May 2042 and Koldo García until 2 November 2040, with a maximum term of 15 years and 18 months and 15 years respectively. The Audiencia Nacional keeps open a separate branch of the case, focused on suspected rigging of public works contracts between 2018 and 2021 in favour of Acciona Construcción, Levantina Ingeniería y Construcción and Obras Públicas y Regadíos; the investigation was extended until June 2027 and those under investigation include Santos Cerdán, Isabel Pardo de Vera and Javier Herrero.</p>",
+    "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias\" target=\"_blank\" rel=\"noopener\">Supreme Court — ruling 22 June 2026</a> · <a href=\"https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml\" target=\"_blank\" rel=\"noopener\">RTVE — Supreme Court ruling (22 June 2026)</a> · <a href=\"https://efe.com/espana/2026-11-26/abalos-prision-2042-caso-koldo/\" target=\"_blank\" rel=\"noopener\">EFE — sentence enforcement dates (26 November 2026)</a> · <a href=\"https://efe.com/espana/2026-12-11/caso-koldo-juez-prorroga-junio-2027-pesquisas-presuntos-amanos-obra-publica/\" target=\"_blank\" rel=\"noopener\">EFE — public works branch extended (11 December 2026)</a> · <a href=\"https://elpais.com/espana/2026-10-14/el-supremo-confirma-la-condena-de-abalos-y-koldo-garcia-y-despeja-el-camino-para-que-vayan-al-constitucional.html\" target=\"_blank\" rel=\"noopener\">El País — Supreme Court confirms sentence (14 October 2026)</a>",
+    "figures": [
+      ["José Luis Ábalos", "Former Transport Minister, sentenced to 24 years and 3 months in prison"],
+      ["Koldo García", "Former adviser to the Transport Minister, sentenced to 19 years, 8 months and 1 day in prison"],
+      ["Víctor de Aldama", "Middleman and businessman, sentenced to 4 years and 6 months; granted the highly qualified mitigating factor of cooperation"],
+      ["Santos Cerdán", "Former Socialist Party official, under investigation in the public works branch"],
+      ["Isabel Pardo de Vera", "Former chair of Adif, under investigation in the public works branch"],
+      ["Javier Herrero", "Former Director General of Roads, under investigation in the public works branch"]
+    ],
+    "timeline": [
+      ["June 2025", "The Audiencia Nacional opens the separate branch on suspected rigging of public works contracts awarded while Ábalos ran the Transport Ministry.", null],
+      ["22 June 2026", "The Supreme Court sentences Ábalos to 24 years and 3 months, Koldo García to 19 years, 8 months and 1 day and Aldama to 4 years and 6 months over the mask scheme.", true],
+      ["14 October 2026", "The Supreme Court rejects the nullity motion and clears the way for the convicted men to seek amparo before the Constitutional Court.", true],
+      ["26 November 2026", "The Supreme Court sets the enforcement of the sentences, with the end of the term on 11 May 2042 for Ábalos and 2 November 2040 for Koldo García.", null],
+      ["11 December 2026", "The judge extends by at least six months, until June 2027, the investigation into the public works branch.", true],
+      ["15 December 2026", "The Audiencia Nacional summons several people under investigation, including Koldo García, to collect the hard drives with clones of their devices.", null],
+      ["2 November 2040", "End of Koldo García's prison term, according to the Supreme Court's calculation.", null],
+      ["11 May 2042", "End of Ábalos's prison term, according to the Supreme Court's calculation.", null]
+    ],
+    "financial": [
+      "<strong>13 million</strong> masks awarded by Puertos del Estado and Adif to a company linked to Aldama, according to the ruling",
+      "<strong>10.000 euros</strong> a month for Ábalos's \"fixed expenses\", according to the court",
+      "<strong>1.613 days</strong> of sentence outstanding for Aldama, with his sentence suspended",
+      "<strong>15 years and 18 months</strong> maximum term for Ábalos and 15 years for Koldo García"
+    ],
+    "courts": [
+      ["22 June 2026", "The Second Chamber of the Supreme Court sentences Ábalos to 24 years and 3 months, Koldo García to 19 years, 8 months and 1 day and Aldama to 4 years and 6 months for criminal organisation, bribery, misappropriation of public funds and influence peddling.", true],
+      ["14 October 2026", "The Supreme Court rejects the nullity motion filed by Ábalos and Koldo García and opens the way to an amparo appeal before the Constitutional Court.", null],
+      ["26 November 2026", "The Supreme Court sets the enforcement of the sentences: prison until 11 May 2042 for Ábalos and until 2 November 2040 for Koldo García.", null]
+    ]
+  }
+}

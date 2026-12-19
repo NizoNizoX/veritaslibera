@@ -1,0 +1,51 @@
+{
+  "slug": "liguria-toti",
+  "emoji": "⚓",
+  "title": "Inchiesta Liguria: il caso Toti",
+  "period": "2024–",
+  "desc": "L'inchiesta sulla corruzione che nel 2024 ha portato all'arresto del presidente della Liguria Giovanni Toti, alle sue dimissioni e a una condanna patteggiata. Il caso resta aperto nel filone spezzino.",
+  "kategoria": "Korupcia",
+  "country": "IT",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["9sojx0vGahY", "L'arresto di Giovanni Toti e l'inchiesta in Liguria", "Il 7 maggio 2024 la Guardia di finanza arresta a Sanremo il presidente della Liguria per corruzione."],
+    ["LOHEvfIz2Pg", "Toti patteggia due anni e tre mesi", "La sentenza di patteggiamento con cui Giovanni Toti accetta due anni e tre mesi convertiti in lavori socialmente utili."],
+    ["0QupjysBZm8", "Liguria, archiviata l'indagine per voto di scambio", "Il gip di Genova archivia le accuse residue di voto di scambio a carico dell'ex governatore."]
+  ],
+  "sections": {
+    "intro": "<p>Il <strong>7 maggio 2024</strong> la Guardia di finanza arresta in un hotel di Sanremo <strong>Giovanni Toti</strong>, presidente della Regione Liguria, con l'accusa di corruzione. Con lui finiscono ai domiciliari l'imprenditore portuale <strong>Aldo Spinelli</strong> e il capo di gabinetto <strong>Matteo Cozzani</strong>, mentre l'ex presidente del porto <strong>Paolo Signorini</strong> viene portato in carcere a Marassi. Gli indagati sono quasi una trentina.</p><p>Secondo l'accusa, Toti avrebbe messo a disposizione «la propria funzione, i propri poteri e il proprio ruolo» in cambio di finanziamenti; a lui, a Cozzani e ad altre persone è contestato anche il voto di scambio in quattro competizioni elettorali. Il 26 luglio 2024 Toti si dimette e il 18 dicembre 2024 patteggia <strong>due anni e tre mesi</strong>, convertiti in <strong>1.620 ore</strong> di lavori socialmente utili alla Lilt (per Il Post sono 1.650 ore), che inizia il 18 febbraio 2025. Aldo Spinelli, secondo Genova24, ha patteggiato <strong>3 anni e 2 mesi</strong>.</p><p>In agosto 2026 il gip <strong>Giorgio Morando</strong> archivia in via definitiva le accuse residue di voto di scambio contro Toti e l'ipotesi di corruzione legata all'imprenditore <strong>Pietro Colucci</strong>. A giugno 2026 Cozzani e altre 11 persone erano state rinviate a giudizio per voto di scambio; il 16 dicembre 2026 il gup del filone spezzino proscioglie sette persone e quattro società e lascia in piedi le accuse contro Cozzani, il fratello Filippo e i fratelli Raffaele e Mirko Paletti, in attesa del rinvio a giudizio fissato per il 27 gennaio.</p>",
+    "sources_intro": "<a href=\"https://www.ilpost.it/2026/08/14/indagine-corruzione-elettorale-giovanni-toti-archiviata/\" target=\"_blank\" rel=\"noopener\">Il Post — archiviata l'indagine per voto di scambio (14 agosto 2026)</a> · <a href=\"https://www.genova24.it/2025/05/arresto-toti-un-anno-fa-inchiesta-corruzione-liguria-7-maggio-425516\" target=\"_blank\" rel=\"noopener\">Genova24 — un anno fa l'arresto di Toti (maggio 2025)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2025/02/18/corruzione-giovanni-toti-ha-iniziato-i-lavori-socialmente-utili_743e2dba-07e6-4300-81da-11c7b6767676.html\" target=\"_blank\" rel=\"noopener\">ANSA — Toti ha iniziato i lavori socialmente utili (18 febbraio 2025)</a> · <a href=\"https://www.lanazione.it/la-spezia/cronaca/liguria-gate-dimezzata-raffica-di-proscioglimenti-949a9234\" target=\"_blank\" rel=\"noopener\">La Nazione — il filone spezzino tra proscioglimenti (17 dicembre 2026)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2026/12/16/corruzione-in-liguria-matteo-cozzani-verso-il-processo-anche-nel-filone-spezzino_0485845f-d781-4658-bf46-a2467d12fb1b.html\" target=\"_blank\" rel=\"noopener\">ANSA — Cozzani verso il processo nel filone spezzino (16 dicembre 2026)</a> · <a href=\"https://www.genova24.it/2026/08/inchiesta-bis-sulla-corruzione-elettorale-in-liguria-archiviata-la-posizione-dellex-governatore-toti-472087\" target=\"_blank\" rel=\"noopener\">Genova24 — archiviata la posizione di Toti (agosto 2026)</a>",
+    "figures": [
+      ["Giovanni Toti", "ex presidente della Regione Liguria"],
+      ["Aldo Spinelli", "imprenditore portuale, ai domiciliari dal 7 maggio 2024"],
+      ["Matteo Cozzani", "ex capo di gabinetto di Toti, ex sindaco di Porto Venere"],
+      ["Paolo Signorini", "ex presidente dell'Autorità portuale di Genova e Savona"],
+      ["Pietro Colucci", "imprenditore, la cui posizione per corruzione è stata archiviata"],
+      ["Giorgio Morando", "gip del tribunale di Genova"]
+    ],
+    "timeline": [
+      ["7 maggio 2024", "La Guardia di finanza arresta a Sanremo Giovanni Toti, presidente della Regione Liguria, con l'accusa di corruzione; ai domiciliari anche Aldo Spinelli e Matteo Cozzani, in carcere Paolo Signorini.", true],
+      ["26 luglio 2024", "Toti si dimette da presidente della Regione Liguria dopo due mesi e mezzo ai domiciliari.", null],
+      ["18 dicembre 2024", "Il giudice accoglie il patteggiamento: due anni e tre mesi, convertiti in 1.620 ore di lavori socialmente utili alla Lilt.", true],
+      ["18 febbraio 2025", "Toti inizia i lavori socialmente utili nella sede della Lega italiana per la lotta contro i tumori.", null],
+      ["8 aprile 2025", "Moncada, Amico e Vianello chiedono di patteggiare; l'editore Maurizio Rossi sceglie la messa alla prova.", null],
+      ["giugno 2026", "Cozzani e altre 11 persone sono rinviate a giudizio per voto di scambio.", null],
+      ["12 agosto 2026", "Il gip Giorgio Morando dispone l'archiviazione definitiva delle accuse residue di voto di scambio contro Toti.", true],
+      ["16 dicembre 2026", "Nel filone spezzino il gup proscioglie sette persone e quattro società: cadono otto capi d'accusa su dodici e Cozzani va verso il processo.", null]
+    ],
+    "financial": [
+      "<strong>1.620 ore</strong> di lavori socialmente utili: la pena patteggiata da Toti, due anni e tre mesi (Il Post indica 1.650 ore)",
+      "<strong>74.100 euro</strong> i finanziamenti che, secondo l'accusa, Toti avrebbe ricevuto da Aldo Spinelli",
+      "<strong>3 anni e 2 mesi</strong> la pena patteggiata da Aldo Spinelli secondo Genova24"
+    ],
+    "courts": [
+      ["14 giugno 2024", "La gip Paola Faggioni rigetta l'istanza di scarcerazione: per il giudice resta il rischio concreto e attuale di reiterazione.", null],
+      ["11 luglio 2024", "Il tribunale del Riesame conferma i domiciliari per Toti.", null],
+      ["18 dicembre 2024", "Sentenza di patteggiamento: due anni e tre mesi e 1.620 ore di lavori socialmente utili.", true],
+      ["16 dicembre 2026", "Il gup Selene Ruberto dichiara il non luogo a procedere per sette persone e quattro società nel filone spezzino.", true]
+    ]
+  }
+}
