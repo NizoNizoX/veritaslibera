@@ -1,0 +1,70 @@
+# Veritas Libera — HANDOFF (19. 12. 2026, večer)
+
+> Startovací bod pre novú session / nového agenta. Tento súbor je v repozitári — po ňom
+> nasleduj `RUNBOOK-DEEPSEEK.md` (generovanie kariet) a `AGENTS.md` (pravidlá obsahu).
+
+## 1. Kde čo je
+
+- **Repo:** https://github.com/NizoNizoX/veritaslibera (verejné; owner `NizoNizoX`)
+- **Web:** https://veritaslibera.eu — GitHub Pages z `main`, deploy = push, live ~60–90 s
+- **Lokálna working copy (PC Nizo):** `%LOCALAPPDATA%\hermes\cache\scratch\veritaslibera`
+  (hlavná; `_val/`, `build_*.py`, `sk_part*.json` sú len scratch, nechaj untracked)
+- **API inbox:** Worker `vl-api.milos-niznansky.workers.dev/api/submit`
+  (CF acct `42d175dd20a6f76729960caa88a2f6e0`, KV ns `0f43c5975e2b4e32bae4f3980c072ea7`)
+
+## 2. Stav archívu (overené live)
+
+- **120 kariet:** 65 SK · 17 CZ · 13 HU · 25 EÚ (7 PL, 5 RO, 2 DE, 3 FR, 1 each IT/ES/AT/BE/DK/MT/MD)
+- Non-SK karta = triplet `vk-<región>/<slug>.{md,en,sk}.json` + sidecar `vk-dates/<slug>.dates.json`
+- `index.json`: 1512 timeline eventov, 673 osôb, fulltext 120 (bez diakritiky, NFD normalizácia)
+- Jazyky weba: **Originál / English / Slovensky** (žiadne CZ UI — čeština je originál CZ kariet)
+- `app.js`: `COUNTRY_LANG` (PL→pl, RO→ro…), `UI_EXTRA` má dictá `pl`, `ro`; nadpisy kariet idú
+  cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
+- Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
+- verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`)
+
+## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
+
+1. Vlastná vetva → triplet + sidecar podľa zlatého vzoru `vk-eu/ziobro-fundusz.*`
+2. **PR na `main`** — branch protection: priamy push zamknutý, vyžaduje sa zelený check
+   `validate` (`.github/workflows/validate-card-batch.yml` → `scripts/validate_pr.py` na
+   zmenené `vk-*` súbory). Owner má admin bypass (deploy commity).
+3. Revízia fakty/ankre → squash merge → **build**: `python scripts/build_cases_full.py`
+   (číta `C:\Users\nizo\vk-*` drafts, fallback repozitár) + `python scripts/build_index.py`
+   → cache-bust → push `main`.
+4. Externý prispievateľ potrebuje len fork + vlastný `gh` — write na repa nie je nutný.
+
+## 4. Tvrdé pravidlá (nezrážať!)
+
+- **Modely:** dossier texty generuj iba `deepseek-chat` alebo `gemini-flash-lite`.
+  **Nikdy DashScope/Alibaba qwen** — content filter deterministicky odmietá kriminálne/
+  politické texty (HTTP 400 `data_inspection_failed`), padli na tom 2 dávkové pokusy.
+- Každý fakt musí mať anchor v `sources_intro` (primárny zdroj prvý); mŕtve linky nepoužívať
+  — `juridice.ro` blokuje botov (hard 403), bolo to dôvod fixu v PR #2.
+- Sidecar dátumy musia sedieť s timeline karty; validátor kontroluje aj slovenské mesiace
+  v EN-only tvare (pozor na `re.I` false-positive pri `marec` vs `March`).
+- Karty so `stav: behí` meníš iba append (viď `UPDATE-WORKFLOW.md`).
+- Push na `main` mimo deploy = zakázaný; agentické session nikdy netlačia produkciu samy.
+
+## 5. Radar — čo ďalej
+
+- **`procana` (RO): THIN_SOURCES** — 3+ kvalitné zdroje sa nenašli (deepseek agent ani ručne);
+  karta zámerně NEVYTVORENÁ. Skúsiť znova, ak vyskočí G4Media/Reportería investigation.
+- Kolo3 digest: `radar-digest-kolo3.md` (v repi) — 11 kandidátov PL/RO, 10 spracovaných + Wirecard navyše.
+- Tenké krajiny: DE má len Wirecard + Cum-Ex — kandidáti: Stegmann/AfD financovanie (BKA),
+  Siemens/Gazprom plynová kauza; IT: Sanitky/Padania; ES: Koldo/Barçenas.
+- `og-cover.png` je ešte z tmavej éry — vygenerovať novú Editorial Light verziu.
+
+## 6. Rýchle overenie stavu
+
+```bash
+git -C "<working copy>" pull origin main
+curl -s https://veritaslibera.eu/cases.json | python -c "import json,sys;c=json.load(sys.stdin);print({k:len(v) for k,v in c.items()})"
+gh pr list -R NizoNizoX/veritaslibera && gh run list -R NizoNizoX/veritaslibera -L 5
+```
+
+## 7. Kontakt / autor
+
+Miloš Nižňanský — owner, rozhoduje merge + deploy. Komunikácia po slovensky,
+konzervatívne výdavky na modely, priebežné percentá pri dlhých dávkach.

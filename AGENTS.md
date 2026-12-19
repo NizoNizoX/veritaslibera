@@ -2,13 +2,14 @@
 
 > Príručka pre agentov, ktorí tu upravujú obsah alebo pridávajú kauzy.
 > Drž sa jej doslovne — každé pravidlo tu existuje preto, lebo bez neho niečo zlyhalo.
+> **Nová session: začni `HANDOFF.md` (aktuálny stav), potom tento súbor + `RUNBOOK-DEEPSEEK.md`.**
 
 ## 1. Čo toto je
 
-Kurátorský archív verejných kauz (pôvodne Slovensko, plán EÚ). Statické SPA bez build-stepu:
+Kurátorský archív verejných kauz (SK + CZ + HU + EÚ, 120 kariet). Statické SPA bez build-stepu:
 `index.html` + `app.js` + `styles.css` + **`cases.json`** (jediný zdroj obsahu), hosting GitHub Pages
 (repo `NizoNizoX/veritaslibera`, branch `main`), doména veritaslibera.eu cez Cloudflare proxy.
-Prázdna štruktúra repozitára — žiadne podadresáre pre frontend.
+Dátové adresáre kariet: `vk-cases/ vk-en/ vk-cz/ vk-hu/ vk-eu/ vk-dates/` (triedy `vk-*`).
 Admin route `#/admin` je skrytá (mimo menu) a nefunkčná — neopravovať; editor obsahu sa pripravuje
 cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.json`**.
 

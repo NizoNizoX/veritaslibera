@@ -28,7 +28,8 @@ pridávať karty bez rizika zmeny produkcie.
 
 ## Ako pridať novú kauzu (cesta pre agentov aj ľudí)
 
-1. Načítaj **[AGENTS.md](AGENTS.md)** (schéma, tvrdé pravidlá, radar) a
+1. Načítaj **[HANDOFF.md](HANDOFF.md)** (aktuálny stav + pravidlá v jednom),
+   **[AGENTS.md](AGENTS.md)** (schéma, tvrdé pravidlá, radar) a
    **[RUNBOOK-DEEPSEEK.md](RUNBOOK-DEEPSEEK.md)** (krok za krokom, fact-briefy, mesačné mapy
    všetkých jazykov, pravidlá výberu modelu).
 2. Vytvor triplet + sidecar podľa zlatých vzorov (`vk-eu/ziobro-fundusz.*`).
