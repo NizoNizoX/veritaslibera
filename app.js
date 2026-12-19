@@ -233,7 +233,7 @@
   
   // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
-  const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl' };
+  const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl', RO: 'ro' };
   function renderTimelinePage() {
     const app = document.getElementById('app');
     const T = { sk: { title: 'Časová os všetkých kauz', sub: 'Kľúčové míľniky a súdne rozhodnutia naprieč archívom. Filtruj podľa roka a mesiaca.', year: 'Rok', month: 'Mesiac', allMonths: 'všetky mesiace', allYears: 'všetky roky', keyOnly: 'len kľúčové míľniky', courtsTag: 'súd' },
@@ -284,6 +284,7 @@
     it: { intro: 'Introduzione', figures: 'Protagonisti', timeline: 'Cronologia', financial: 'Aspetti finanziari', courts: 'Sentenze', videos: '🎬 Video e reportage (YouTube)', videosAudio: '🎬 Registrazioni (YouTube)', videosIntro: 'Video, reportage e discussioni sul caso:', videosAudioIntro: 'Registrazioni originali del caso disponibili su YouTube:', sources: 'Fonti:', sourcesTitle: '📚 Fonti e verifica', sourcesNote: 'Il caso è costruito sulle fonti primarie citate; le affermazioni controverse sono attribuite. Aggiornamento: dicembre 2026.', period: 'Periodo', related: '📌 Altri casi', subtitle: 'Panoramica completa del caso — dalle origini alle attuali sentenze.' },
     es: { intro: 'Introducción', figures: 'Figuras clave', timeline: 'Cronología', financial: 'Aspectos financieros', courts: 'Sentencias', videos: '🎬 Vídeos y reportajes (YouTube)', videosAudio: '🎬 Grabaciones (YouTube)', videosIntro: 'Vídeos, reportajes y debates sobre el caso:', videosAudioIntro: 'Grabaciones originales del caso disponibles en YouTube:', sources: 'Fuentes:', sourcesTitle: '📚 Fuentes y verificación', sourcesNote: 'El caso se construye a partir de las fuentes primarias citadas; las afirmaciones controvertidas se atribuyen. Estado: diciembre de 2026.', period: 'Periodo', related: '📌 Otros casos', subtitle: 'Visión completa del caso — desde los orígenes hasta las sentencias actuales.' },
     da: { intro: 'Introduction', figures: 'Nøglepersoner', timeline: 'Tidslinje', financial: 'Økonomiske aspekter', courts: 'Domme', videos: '🎬 Videoer og reportager (YouTube)', videosAudio: '🎬 Optagelser (YouTube)', videosIntro: 'Videooptagelser, reportager og debat om sagen:', videosAudioIntro: 'Originale optagelser fra sagen på YouTube:', sources: 'Kilder:', sourcesTitle: '📚 Kilder og verifikation', sourcesNote: 'Sagen er bygget på de nævnte primærkilder; omtvistede påstande er tillagt. Status: december 2026.', period: 'Periode', related: '📌 Andre sager', subtitle: 'Fuld oversigt over sagen — fra start til de nuværende domme.' },
+    ro: { intro: 'Introducere', figures: 'Personaje cheie', timeline: 'Cronologie', financial: 'Aspecte financiare', courts: 'Hotărâri judecătorești', videos: '🎬 Video și reportaje (YouTube)', videosAudio: '🎬 Înregistrări (YouTube)', videosIntro: 'Înregistrări video, reportaje și dezbateri despre caz:', videosAudioIntro: 'Înregistrări originale ale cazului disponibile pe YouTube:', sources: 'Surse:', sourcesTitle: '📚 Surse și verificare', sourcesNote: 'Dosarul se bazează pe sursele primare citate; afirmațiile contestate sunt atribuite. Actualizare: decembrie 2026.', period: 'Perioadă', related: '📌 Alte cazuri', subtitle: 'Privire de ansamblu completă — de la origini până la deciziile judecătorești actuale.' },
     pl: { intro: 'Wstęp', figures: 'Kluczowe postacie', timeline: 'Oś czasu', financial: 'Aspekty finansowe', courts: 'Wyroki sądów', videos: '🎬 Filmy i reportaże (YouTube)', videosAudio: '🎬 Nagrania (YouTube)', videosIntro: 'Nagrania wideo, reportaże i dyskusje o sprawie:', videosAudioIntro: 'Oryginalne nagrania sprawy na YouTube:', sources: 'Źródła:', sourcesTitle: '📚 Źródła i weryfikacja', sourcesNote: 'Sprawa oparta na cytowanych źródłach pierwotnych; kontrowersyjne tezy są przypisywane. Stan: grudzień 2026.', period: 'Okres', related: '📌 Inne sprawy', subtitle: 'Pełny przegląd sprawy — od początków do obecnych wyroków.' },
   };
   function artMode(c) { return LANG === 'orig' ? (COUNTRY_LANG[(c && c.country) || 'SK'] || 'sk') : LANG; }
@@ -301,7 +302,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218w'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219a'));
       const j = await r.json();
       
       // Load Slovak originals
