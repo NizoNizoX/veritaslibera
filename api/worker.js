@@ -8,14 +8,16 @@ export default {
     const method = request.method;
 
     const origin = request.headers.get('Origin') || '';
-    const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : '*';
+    const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : null;
     const corsHeaders = {
-      'Access-Control-Allow-Origin': allowOrigin,
       'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
       'Access-Control-Allow-Headers': 'Content-Type, Authorization',
       'Content-Type': 'application/json',
     };
-    if (allowOrigin !== '*') corsHeaders['Vary'] = 'Origin';
+    if (allowOrigin) {
+      corsHeaders['Access-Control-Allow-Origin'] = allowOrigin;
+      corsHeaders['Vary'] = 'Origin';
+    }
 
     if (method === 'OPTIONS') {
       return new Response(null, { headers: corsHeaders });
