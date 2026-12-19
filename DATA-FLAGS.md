@@ -1,5 +1,12 @@
 # DATA-FLAGS — nájdené pri date backfilli (18.12.2026), na riešenie v update sweep
 
+> **RIEŠENÉ 19.12.2026 (update kolo, schválené Milošom):** 57 kariet zjednotených —
+> `period` = `rok_zaciatok`–`rok_koniec` (facet), opravené roky v master/inline/vk-* zdrojoch,
+> varianty EN/SK synchronizované v `build_cases_full.py`; `sasanka` a `pandemicka-obstaravania`
+> preklasifikované na `uzavreté (právoplatné)` (2010–2012, 2020–2022); `vojna-v-policii` a
+> `pripad-exnamestnika-sis` ostali `behí`. Poradie timeline sa needitovalo (index triedi podľa
+> `date_iso`). Tento súbor ostáva ako historický audit záznam.
+
 Karty sa pri backfilli zámerne nemenili — toto sú inkonzistencie, ktoré videli deti.
 
 ## period vs timeline (period by mal sedieť na rozsah timeline)

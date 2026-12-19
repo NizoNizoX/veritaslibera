@@ -110,6 +110,19 @@ def norm(c, mode):
 for lst, mode in ((sk_cz,"sk"),(sk_hu,"sk"),(sk_eu,"sk"),(list(en_map.values()),"en"),(cz,"orig"),(hu,"orig"),(eu,"orig"),(sk_list,"orig")):
     for c in lst: norm(c, mode)
 
+# --- sync facets & period from original into translations ---
+orig_by = {}
+for c in sk_list + cz + hu + eu:
+    orig_by.setdefault(c["slug"], c)
+SYNC_KEYS = ("period","emoji","kategoria","country","themes","stav","rok_zaciatok","rok_koniec")
+def sync_variant(c):
+    o = orig_by.get(c.get("slug"))
+    if not o: return
+    for k in SYNC_KEYS:
+        if o.get(k) is not None: c[k] = o[k]
+for c in list(en_map.values()) + sk_cz + sk_hu + sk_eu:
+    sync_variant(c)
+
 # --- validate ---
 problems = []
 def check(c, mode):

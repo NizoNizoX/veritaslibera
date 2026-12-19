@@ -2,7 +2,7 @@
  "slug": "kauza-autostrada",
  "emoji": "🛣️",
  "title": "Kauza Autostráda",
- "period": "2023–",
+ "period": "2023–2026",
  "desc": "NCOZ od listopadu 2023 vyšetřuje manipulaci s dopravními zakázkami v Olomouckém kraji. Obviněn byl i bývalý šéf Správy Olomouc ŘSD Martin Smolka; v září 2026 podalo vrchní státní zastupitelství obžalobu na osm lidí a jednu firmu.",
  "kategoria": "Korupce",
  "videoUrls": [],
@@ -112,6 +112,6 @@
   "verejne_zakazky"
  ],
  "rok_zaciatok": 2023,
- "rok_koniec": null,
+ "rok_koniec": 2026,
  "stav": "nevyriešené"
 }

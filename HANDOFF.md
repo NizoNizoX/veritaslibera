@@ -48,7 +48,7 @@
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219i**
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219j**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 
@@ -89,8 +89,8 @@
   zdroj Fanpage), Difesa/Terna/RFI (3/2026), Amaie Sanremo, Euroferry Olympia, Bárcenas (kolízia
   s guertel). Sledovať: Plus Ultra (inštrukcia), Nord Stream proces (termíny do 2/2027),
   Kaiserreich hotové (právoplatné), Toti/Cozzani proces (IT).
-- **Otvorené úlohy:** DATA-FLAGS.md (19 nesúladov period vs. timeline → update kolo podľa
-  UPDATE-WORKFLOW, append-only, diff digest → schválenie); weekly sweep `stav: behí`; `procana` (RO) THIN_SOURCES.
+- **Otvorené úlohy:** weekly sweep `stav: behí`; `procana` (RO) THIN_SOURCES; `overeno` pole + pätička (UPDATE-WORKFLOW TODO).
+- DATA-FLAGS riešené 19.12.2026: 57 kariet period↔facets zjednotených (`apply_dataflags.py`, `dataflags-proposals.json`; master/inline/vk-* + sync v builde); sasanka+pandemická → uzavreté (právoplatné), vojna-v-policii+pripad-exnamestnika-sis behí
 - Hotové 19.12.2026: og-cover.png prepísaný Editorial Light verziou (1200×630, `og:image` s `?v=`), 6× EN doplnené (SK EN pokrytie 136/136), sweep `behí` (7 kariet append), kolo5 (11 kariet).
 - Kolo3 digest: `radar-digest-kolo3.md` (v repi) — 11 kandidátov PL/RO, 10 spracovaných + Wirecard navyše.
 - Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
