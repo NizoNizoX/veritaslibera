@@ -107,7 +107,7 @@ a v browseri: `#/kauzy` súčet kariet, nová karta existuje, EN toggle drží p
 
 ## 7b. Deploy realita (overene 18.12.2026)
 - Web sluzi CLOUDFLARE WORKERS (statik assets) s git-integraciou na repozitar — push na main = auto-build + deploy (do ~90s). Nie GitHub Pages.
-- Ucet MA DVE integracie na ten isty rep: worker  (starsi) + . Obe sluzia stranky. Kazdy PR spusti 2 Workers-Builds checky (noise, niekedy fail na branchoch bez produkcnneho prostredia).
+- Ucet MA DVE integracie na ten isty rep: worker veritaslibera (starsi) + veritasliberaweb. Obe sluzia stranky. Kazdy PR spusti 2 Workers-Builds checky (noise, niekedy fail na branchoch bez produkcnneho prostredia).
 - UDRZBA: v CF dashboard Workers -> Settings -> Builds zrusit/odpojit duplicitnu integraciu (nechat jednu, idealne veritasliberaweb) a overit, ze domena veritaslibera.eu je routeovana na nu. Token v dd.txt nema DNS scope — list DNS records vracal prazdne.
 - Validacny PR gate: .github/workflows/validate-card-batch.yml (read-only permissions) — testovaci PR #1 potvrdil: pokazena_batch = 8 errors, zelena = 0.
 
