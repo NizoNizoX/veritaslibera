@@ -1,0 +1,52 @@
+{
+  "slug": "liguria-toti",
+  "emoji": "⚓",
+  "title": "Liguria inquiry: the Toti case",
+  "period": "2024–",
+  "desc": "The corruption investigation that in 2024 led to the arrest of Liguria's president Giovanni Toti, his resignation and a plea-bargained sentence. The case remains open in the La Spezia branch.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "IT",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["9sojx0vGahY", "The arrest of Giovanni Toti and the Liguria investigation", "On 7 May 2024 the Guardia di Finanza arrests the president of Liguria in Sanremo on corruption charges."],
+    ["LOHEvfIz2Pg", "Toti plea-bargains two years and three months", "The plea-bargain ruling in which Giovanni Toti accepts two years and three months converted into community service."],
+    ["0QupjysBZm8", "Liguria, vote-trading inquiry dropped", "The judge in Genoa drops the remaining vote-trading charges against the former governor."]
+  ],
+  "sections": {
+    "intro": "<p>On <strong>7 May 2024</strong> the Guardia di Finanza arrests <strong>Giovanni Toti</strong>, president of the Liguria region, in a hotel in Sanremo on corruption charges. The port entrepreneur <strong>Aldo Spinelli</strong> and the chief of staff <strong>Matteo Cozzani</strong> are also placed under house arrest, while the former port president <strong>Paolo Signorini</strong> is taken to prison in Marassi. Almost thirty people are under investigation.</p><p>According to the prosecution, Toti placed \"his office, his powers and his role\" at the disposal of private interests in exchange for funding; he, Cozzani and others are also charged with vote trading in four election contests. On 26 July 2024 Toti resigns and on 18 December 2024 he plea-bargains <strong>two years and three months</strong>, converted into <strong>1.620 hours</strong> of community service at Lilt (1.650 hours according to Il Post), which he begins on 18 February 2025. Aldo Spinelli, according to Genova24, plea-bargained <strong>3 years and 2 months</strong>.</p><p>In August 2026 the preliminary investigations judge <strong>Giorgio Morando</strong> definitively drops the remaining vote-trading charges against Toti and the corruption allegation involving the entrepreneur <strong>Pietro Colucci</strong>. In June 2026 Cozzani and 11 other people had been sent to trial for vote trading; on 16 December 2026 the preliminary hearing judge in the La Spezia branch clears seven people and four companies, leaving the charges standing against Cozzani, his brother Filippo and the brothers Raffaele and Mirko Paletti, pending the committal for trial set for 27 January.</p>",
+    "sources_intro": "<a href=\"https://www.ilpost.it/2026/08/14/indagine-corruzione-elettorale-giovanni-toti-archiviata/\" target=\"_blank\" rel=\"noopener\">Il Post — vote-trading inquiry dropped (14 August 2026)</a> · <a href=\"https://www.genova24.it/2025/05/arresto-toti-un-anno-fa-inchiesta-corruzione-liguria-7-maggio-425516\" target=\"_blank\" rel=\"noopener\">Genova24 — a year since Toti's arrest (May 2025)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2025/02/18/corruzione-giovanni-toti-ha-iniziato-i-lavori-socialmente-utili_743e2dba-07e6-4300-81da-11c7b6767676.html\" target=\"_blank\" rel=\"noopener\">ANSA — Toti starts community service (18 February 2025)</a> · <a href=\"https://www.lanazione.it/la-spezia/cronaca/liguria-gate-dimezzata-raffica-di-proscioglimenti-949a9234\" target=\"_blank\" rel=\"noopener\">La Nazione — La Spezia branch sees dismissals (17 December 2026)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2026/12/16/corruzione-in-liguria-matteo-cozzani-verso-il-processo-anche-nel-filone-spezzino_0485845f-d781-4658-bf46-a2467d12fb1b.html\" target=\"_blank\" rel=\"noopener\">ANSA — Cozzani heads to trial in La Spezia branch (16 December 2026)</a> · <a href=\"https://www.genova24.it/2026/08/inchiesta-bis-sulla-corruzione-elettorale-in-liguria-archiviata-la-posizione-dellex-governatore-toti-472087\" target=\"_blank\" rel=\"noopener\">Genova24 — charges against Toti dropped (August 2026)</a>",
+    "figures": [
+      ["Giovanni Toti", "former president of the Liguria region"],
+      ["Aldo Spinelli", "port entrepreneur, under house arrest since 7 May 2024"],
+      ["Matteo Cozzani", "Toti's former chief of staff, former mayor of Porto Venere"],
+      ["Paolo Signorini", "former president of the Port Authority of Genoa and Savona"],
+      ["Pietro Colucci", "entrepreneur whose corruption case was dropped"],
+      ["Giorgio Morando", "preliminary investigations judge at the Genoa court"]
+    ],
+    "timeline": [
+      ["7 May 2024", "The Guardia di Finanza arrests Giovanni Toti, president of the Liguria region, in Sanremo on corruption charges; Aldo Spinelli and Matteo Cozzani are also placed under house arrest, Paolo Signorini is jailed.", true],
+      ["26 July 2024", "Toti resigns as president of the Liguria region after two and a half months under house arrest.", null],
+      ["18 December 2024", "The judge accepts the plea bargain: two years and three months, converted into 1.620 hours of community service at Lilt.", true],
+      ["18 February 2025", "Toti starts community service at the headquarters of the Italian league against cancer.", null],
+      ["8 April 2025", "Moncada, Amico and Vianello ask to plea-bargain; publisher Maurizio Rossi opts for probation.", null],
+      ["June 2026", "Cozzani and 11 other people are sent to trial for vote trading.", null],
+      ["12 August 2026", "Judge Giorgio Morando definitively drops the remaining vote-trading charges against Toti.", true],
+      ["16 December 2026", "In the La Spezia branch the judge clears seven people and four companies: eight of twelve charges fall and Cozzani heads towards trial.", null]
+    ],
+    "financial": [
+      "<strong>1.620 hours</strong> of community service: the sentence plea-bargained by Toti, two years and three months (Il Post reports 1.650 hours)",
+      "<strong>74.100 euro</strong> in funding that, according to the prosecution, Toti received from Aldo Spinelli",
+      "<strong>3 years and 2 months</strong> the sentence plea-bargained by Aldo Spinelli according to Genova24"
+    ],
+    "courts": [
+      ["14 June 2024", "Judge Paola Faggioni rejects the request for release: the judge says the concrete and current risk of repeat offending remains.", null],
+      ["11 July 2024", "The review court confirms house arrest for Toti.", null],
+      ["18 December 2024", "Plea-bargain ruling: two years and three months and 1.620 hours of community service.", true],
+      ["16 December 2026", "Judge Selene Ruberto orders a non-suit for seven people and four companies in the La Spezia branch.", true]
+    ]
+  }
+}

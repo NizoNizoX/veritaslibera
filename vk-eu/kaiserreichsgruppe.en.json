@@ -1,0 +1,41 @@
+{
+  "slug": "kaiserreichsgruppe",
+  "emoji": "🏴",
+  "title": "Kaiserreich group: BGH upholds sentences",
+  "period": "2022–2026",
+  "desc": "The association of the Reichsbürger scene referred to as the “Kaiserreichsgruppe” planned a violent coup and the abduction of the then federal health minister. In 2026 the Federal Court of Justice upheld the prison sentences against the ringleaders; the verdict of Koblenz Higher Regional Court is final.",
+  "kategoria": "Politika",
+  "kategoria_en": "Politics",
+  "country": "DE",
+  "themes": ["bezpecnost", "justícia"],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2022,
+  "rok_koniec": 2026,
+  "videoUrls": [
+    ["YVW0OCLstmI", "Kaiserreichsgruppe: BGH upholds prison sentences", "Report on the Federal Court of Justice's decision on the prison sentences against the ringleaders of the Kaiserreichsgruppe."],
+    ["Y_0SGET8G3c", "Reichsbürger trial: verdict against the Kaiserreichsgruppe", "Background on the verdict of Koblenz Higher Regional Court and on the group's coup plans."]
+  ],
+  "sections": {
+    "intro": "<p>The Federal Court of Justice (BGH) dismissed in its order of <strong>15 April 2026</strong> the appeals (Revisionen) of <strong>four defendants</strong> against their conviction by Koblenz Higher Regional Court (case no. <strong>3 StR 7/26</strong>). The verdict against the leading figures of the association of so-called Reichsbürger referred to as the “Kaiserreichsgruppe” is therefore final in its entirety.</p><p>On <strong>6 March 2025</strong> Koblenz Higher Regional Court had sentenced three defendants as ringleaders of a terrorist organisation, in concurrence with membership of a terrorist organisation as a ringleader and with preparation of a high-treasonous enterprise against the Federation, to prison terms of five years and nine months, seven years and nine months and eight years, one of them also for further offences. A further defendant was sentenced for membership, for preparation of a high-treasonous enterprise against the Federation and for possession of firearms to <strong>two years and ten months</strong> in prison. A co-defendant who received <strong>six years and six months</strong> did not lodge an appeal.</p><p>According to the findings of the Higher Regional Court, the defendants and the co-defendant — four men and one woman — rejected the state and constitutional order of the Federal Republic of Germany and wanted to overcome it by force. Planned for <strong>May 2022</strong> were an assembly to depose the federal government, which was then to be broadcast on television, the violent abduction of the then federal health minister <strong>Karl Lauterbach</strong>, and the blowing up of power pylons to cause a nationwide blackout lasting several weeks. A trip by sailing boat into the waters of the Russian exclave of Kaliningrad was to secure Russian support for a new government; the group assumed that the Reich constitution of <strong>1871</strong> continued in force and was the basis of a re-established German Reich. In mid-<strong>April 2022</strong> the association was broken up by a police operation.</p>",
+    "sources_intro": "<a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — press release 073/2026 (15 April 2026)</a> · <a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/EN/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — English version of press release 073/2026</a> · <a href=\"https://www.deutschlandfunk.de/bundesgerichtshof-bestaetigt-haftstrafen-fuer-anfuehrer-von-sogenannter-kaiserreichsgruppe-104.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk — BGH upholds prison sentences (April 2026)</a> · <a href=\"https://www.aerzteblatt.de/news/umsturz-und-lauterbach-entfuhrung-bgh-bestatigt-haftstrafen-40e98029-9788-4279-89ee-4bc59fa8040e\" target=\"_blank\" rel=\"noopener\">Ärzteblatt — coup and Lauterbach kidnapping: BGH upholds sentences</a> · <a href=\"https://xeitung-prod.berliner-zeitung.de/article/urteil-bestaetigt-reichsbuerger-anfuehrer-muessen-fuer-umsturzplaene-ins-gefaengnis-10033007\" target=\"_blank\" rel=\"noopener\">Berliner Zeitung — verdict upheld: Reichsbürger leaders go to prison</a>",
+    "figures": [
+      ["Karl Lauterbach", "then federal health minister; was to be abducted by force according to the findings of the Higher Regional Court"],
+      ["Koblenz Higher Regional Court", "sentenced the defendants on 6 March 2025; its verdict is final"],
+      ["Federal Court of Justice, 3rd Criminal Senate", "dismissed on 15 April 2026 the appeals of four defendants"],
+      ["Association “Kaiserreichsgruppe”", "group from the Reichsbürger scene that planned a violent coup"]
+    ],
+    "timeline": [
+      ["Mid-April 2022", "Police operation: the association is broken up; members had already taken measures to prepare explosive attacks and procured weapons of war.", true],
+      ["May 2022", "Planned coup: an assembly to depose the federal government, the violent abduction of the then federal health minister and a nationwide blackout lasting several weeks caused by blowing up power pylons.", null],
+      ["6 March 2025", "Koblenz Higher Regional Court sentences three defendants as ringleaders to five years and nine months, seven years and nine months and eight years in prison.", null],
+      ["6 March 2025", "A further defendant receives two years and ten months in prison; a co-defendant with a sentence of six years and six months does not lodge an appeal.", null],
+      ["15 April 2026", "The Federal Court of Justice dismisses the appeals of four defendants (3 StR 7/26); the verdict is final.", true],
+      ["27 April 2026", "The decision becomes publicly known; media report on the order the BGH had already made on 15 April.", null]
+    ],
+    "financial": [],
+    "courts": [
+      ["6 March 2025", "Verdict of Koblenz Higher Regional Court (1 St 2 BJs 141/22): three ringleaders of a terrorist organisation are sentenced to five years and nine months, seven years and nine months and eight years in prison, a further defendant to two years and ten months.", null],
+      ["15 April 2026", "Order of the Federal Court of Justice (3 StR 7/26): the appeals of four defendants are dismissed because the 3rd Criminal Senate found no error of law to the detriment of the defendants; the verdict is final in its entirety.", true]
+    ]
+  }
+}

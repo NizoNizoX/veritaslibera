@@ -1,0 +1,51 @@
+{
+  "slug": "caso-koldo",
+  "emoji": "😷",
+  "title": "Kauza Koldo: masky a provízie",
+  "period": "2020–",
+  "desc": "Najvyšší súd odsúdil exministra José Luisa Ábalosa, jeho exporadcu Kolda Garcíu a sprostredkovateľa Víctora de Aldamu za províznu schému pri pandemických zmluvách na masky. Kauza zostáva otvorená na Národnom súde (Audiencia Nacional) pre podozrenia z manipulácie zákaziek na verejné práce.",
+  "kategoria": "Korupcia",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2020,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["rmmUkYfTUDs", "Kauza Koldo: Najvyšší súd odsúdil Ábalosa a Kolda Garcíu", "Zhrnutie rozsudku Najvyššieho súdu o zmluvách na masky."],
+    ["WIR-8QfLwOU", "Kauza Koldo: kto je kto v prípade masiek", "Kľúčové fakty o zločineckej organizácii a aktéroch prípadu."],
+    ["lJRor5GbVEg", "Kauza Koldo: vetva verejných prác je stále otvorená", "Čo vyšetruje Národný súd (Audiencia Nacional) pri podozreniach z manipulácie verejných zákaziek."]
+  ],
+  "sections": {
+    "intro": "<p><strong>Najvyšší súd</strong> 22. júna 2026 odsúdil exministra dopravy <strong>José Luisa Ábalosa</strong> na 24 rokov a 3 mesiace väzenia, jeho exporadcu <strong>Kolda Garcíu</strong> na 19 rokov, 8 mesiacov a 1 deň a podnikateľa <strong>Víctora de Aldamu</strong> na 4 roky a 6 mesiacov za trestné činy založenia zločineckej organizácie, prijímania úplatku, sprenevery verejných prostriedkov a ovplyvňovania. Druhá komora považovala za dokázané, že všetci traja vytvorili zločineckú organizáciu s rozdelením úloh, aby profitovali z verejných zmlúv na masky počas pandémie.</p><p>Podľa rozsudku schéma inkasovala provízie pri pridelení <strong>13 miliónov masiek</strong> štátnymi prístavmi Puertos del Estado a Adif firme prepojenej s Aldamom a Ábalos dostával <strong>10.000 eur</strong> mesačne na „fixné výdavky“. Súd tiež považoval za dokázané zamestnanie dvoch žien prepojených s exministrom vo verejných podnikoch a niekoľko nehnuteľnostných obchodov s opciou na kúpu. Aldamovi priznal veľmi kvalifikovanú poľahčujúcu okolnosť spolupráce so spravodlivosťou a trest mu odložil pod podmienkou, že päť rokov nespácha trestný čin, bude predkladať polročnú správu o činnosti a jeden rok vykoná práce v prospech spoločnosti.</p><p>26. novembra 2026 súd vykonal výpočet trestov: Ábalos zostane vo väzení do 11. mája 2042 a Koldo García do 2. novembra 2040, s maximálnym výkonom 15 rokov a 18 mesiacov, respektíve 15 rokov. Národný súd (Audiencia Nacional) drží otvorenú samostatnú vetvu prípadu zameranú na podozrenia z manipulácie zákaziek na verejné práce v rokoch 2018 až 2021 v prospech firiem Acciona Construcción, Levantina Ingeniería y Construcción a Obras Públicas y Regadíos; vyšetrovanie sa predĺžilo do júna 2027 a medzi vyšetrovanými sú Santos Cerdán, Isabel Pardo de Vera a Javier Herrero.</p>",
+    "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias\" target=\"_blank\" rel=\"noopener\">Najvyšší súd — rozsudok 22. jún 2026</a> · <a href=\"https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml\" target=\"_blank\" rel=\"noopener\">RTVE — rozsudok Najvyššieho súdu (22. jún 2026)</a> · <a href=\"https://efe.com/espana/2026-11-26/abalos-prision-2042-caso-koldo/\" target=\"_blank\" rel=\"noopener\">EFE — výkon trestov (26. november 2026)</a> · <a href=\"https://efe.com/espana/2026-12-11/caso-koldo-juez-prorroga-junio-2027-pesquisas-presuntos-amanos-obra-publica/\" target=\"_blank\" rel=\"noopener\">EFE — predĺženie vetvy verejných prác (11. december 2026)</a> · <a href=\"https://elpais.com/espana/2026-10-14/el-supremo-confirma-la-condena-de-abalos-y-koldo-garcia-y-despeja-el-camino-para-que-vayan-al-constitucional.html\" target=\"_blank\" rel=\"noopener\">El País — Najvyšší súd potvrdil trest (14. október 2026)</a>",
+    "figures": [
+      ["José Luis Ábalos", "Exminister dopravy, odsúdený na 24 rokov a 3 mesiace väzenia"],
+      ["Koldo García", "Exporadca ministra dopravy, odsúdený na 19 rokov, 8 mesiacov a 1 deň väzenia"],
+      ["Víctor de Aldama", "Sprostredkovateľ a podnikateľ, odsúdený na 4 roky a 6 mesiacov; priznaná veľmi kvalifikovaná poľahčujúca okolnosť spolupráce"],
+      ["Santos Cerdán", "Bývalý socialistický funkcionár, vyšetrovaný vo vetve verejných prác"],
+      ["Isabel Pardo de Vera", "Bývalá šéfka Adifu, vyšetrovaná vo vetve verejných prác"],
+      ["Javier Herrero", "Bývalý generálny riaditeľ pre cesty, vyšetrovaný vo vetve verejných prác"]
+    ],
+    "timeline": [
+      ["jún 2025", "Národný súd (Audiencia Nacional) otvára samostatnú vetvu o podozreniach z manipulácie zákaziek na verejné práce zadávaných, keď Ábalos viedol ministerstvo dopravy.", null],
+      ["22. júna 2026", "Najvyšší súd odsúdil Ábalosa na 24 rokov a 3 mesiace, Kolda Garcíu na 19 rokov, 8 mesiacov a 1 deň a Aldamu na 4 roky a 6 mesiacov za schému masiek.", true],
+      ["14. októbra 2026", "Najvyšší súd zamietol návrh na nulitu a otvoril cestu k ústavnej sťažnosti odsúdených na Ústavnom súde.", true],
+      ["26. novembra 2026", "Najvyšší súd vykonal výpočet trestov a určil koniec výkonu na 11. mája 2042 pre Ábalosa a 2. novembra 2040 pre Kolda Garcíu.", null],
+      ["11. decembra 2026", "Sudca predĺžil vyšetrovanie vetvy verejných prác aspoň do júna 2027.", true],
+      ["15. decembra 2026", "Národný súd (Audiencia Nacional) predvolal viacerých vyšetrovaných, medzi nimi Kolda Garcíu, aby si prevzali pevné disky s klonmi svojich zariadení.", null],
+      ["2. novembra 2040", "Koniec výkonu trestu Kolda Garcíu podľa výpočtu Najvyššieho súdu.", null],
+      ["11. mája 2042", "Koniec výkonu trestu Ábalosa podľa výpočtu Najvyššieho súdu.", null]
+    ],
+    "financial": [
+      "<strong>13 miliónov</strong> masiek pridelených štátnymi prístavmi Puertos del Estado a Adif firme prepojenej s Aldamom, podľa rozsudku",
+      "<strong>10.000 eur</strong> mesačne na „fixné výdavky“ Ábalosa, podľa súdu",
+      "<strong>1.613 dní</strong> zostávajúceho trestu pre Aldamu, s odloženým trestom",
+      "<strong>15 rokov a 18 mesiacov</strong> maximálneho výkonu pre Ábalosa a 15 rokov pre Kolda Garcíu"
+    ],
+    "courts": [
+      ["22. júna 2026", "Druhá komora Najvyššieho súdu odsúdila Ábalosa na 24 rokov a 3 mesiace, Kolda Garcíu na 19 rokov, 8 mesiacov a 1 deň a Aldamu na 4 roky a 6 mesiacov za založenie zločineckej organizácie, prijímanie úplatku, spreneveru verejných prostriedkov a ovplyvňovanie.", true],
+      ["14. októbra 2026", "Najvyšší súd zamietol návrh na nulitu Ábalosa a Kolda Garcíu a otvoril cestu k ústavnej sťažnosti na Ústavnom súde.", null],
+      ["26. novembra 2026", "Najvyšší súd vykonal výpočet trestov: väzenie do 11. mája 2042 pre Ábalosa a do 2. novembra 2040 pre Kolda Garcíu.", null]
+    ]
+  }
+}

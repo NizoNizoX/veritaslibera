@@ -1,0 +1,51 @@
+{
+  "slug": "liguria-toti",
+  "emoji": "⚓",
+  "title": "Ligúria: kauza Toti",
+  "period": "2024–",
+  "desc": "Korupčná kauza, ktorá v roku 2024 viedla k zatknutiu ligúrskeho prezidenta Giovanniho Totiho, k jeho rezignácii a k dohode o vine a treste. Prípad zostáva otvorený v spezzinskej vetve.",
+  "kategoria": "Korupcia",
+  "country": "IT",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["9sojx0vGahY", "Zatknutie Giovanniho Totiho a vyšetrovanie v Ligúrii", "Dňa 7. mája 2024 Guardia di finanza zatkla v Sanreme prezidenta Ligúrie pre korupciu."],
+    ["LOHEvfIz2Pg", "Toti sa dohodol na dva roky a tri mesiace", "Rozsudok o dohode o vine a treste, ktorým Giovanni Toti prijal dva roky a tri mesiace premenené na verejnoprospešné práce."],
+    ["0QupjysBZm8", "Ligúria, vyšetrovanie voto di scambio archivované", "Sudca v Janove archivoval zvyšné obvinenia z voto di scambio voči bývalému guvernérovi."]
+  ],
+  "sections": {
+    "intro": "<p>Dňa <strong>7. mája 2024</strong> Guardia di finanza zatkla v hoteli v Sanreme <strong>Giovanniho Totiho</strong>, prezidenta Ligúrie, pre korupciu. S ním skončili v domácom väzení prístavný podnikateľ <strong>Aldo Spinelli</strong> a šéf kabinetu <strong>Matteo Cozzani</strong>, kým bývalého šéfa prístavu <strong>Paola Signoriniho</strong> odviezli do väzenia v Marassi. Obvinených je takmer tridsať.</p><p>Podľa obžaloby Toti dal k dispozícii „svoju funkciu, svoje právomoci a svoju rolu“ výmenou za financovanie; jemu, Cozzanimu a ďalším osobám sa kladie za vinu aj voto di scambio v štyroch volebných súťažiach. Dňa 26. júla 2024 Toti rezignuje a 18. decembra 2024 sa dohodne o vine a treste na <strong>dva roky a tri mesiace</strong>, premenené na <strong>1.620 hodín</strong> verejnoprospešných prác v Lilt (podľa Il Post 1.650 hodín), ktoré nastúpi 18. februára 2025. Aldo Spinelli sa podľa Genova24 dohodol na <strong>3 rokoch a 2 mesiacoch</strong>.</p><p>V auguste 2026 vyšetrujúci sudca <strong>Giorgio Morando</strong> definitívne archivoval zvyšné obvinenia z voto di scambio voči Totimu aj podozrenie z korupcie týkajúce sa podnikateľa <strong>Pietra Colucciho</strong>. V júni 2026 bol Cozzani a ďalších 11 osôb poslaných na proces za voto di scambio; 16. decembra 2026 sudca prípravného konania v spezzinskej vetve oslobodil sedem osôb a štyri spoločnosti a ponechal obvinenia voči Cozzanovi, jeho bratovi Filippovi a bratom Raffaelovi a Mirkovi Palettimu, kým sa očakáva postúpenie na proces vytýčené na 27. januára.</p>",
+    "sources_intro": "<a href=\"https://www.ilpost.it/2026/08/14/indagine-corruzione-elettorale-giovanni-toti-archiviata/\" target=\"_blank\" rel=\"noopener\">Il Post — vyšetrovanie voto di scambio archivované (14. august 2026)</a> · <a href=\"https://www.genova24.it/2025/05/arresto-toti-un-anno-fa-inchiesta-corruzione-liguria-7-maggio-425516\" target=\"_blank\" rel=\"noopener\">Genova24 — rok od Totiho zatknutia (máj 2025)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2025/02/18/corruzione-giovanni-toti-ha-iniziato-i-lavori-socialmente-utili_743e2dba-07e6-4300-81da-11c7b6767676.html\" target=\"_blank\" rel=\"noopener\">ANSA — Toti začal verejnoprospešné práce (18. február 2025)</a> · <a href=\"https://www.lanazione.it/la-spezia/cronaca/liguria-gate-dimezzata-raffica-di-proscioglimenti-949a9234\" target=\"_blank\" rel=\"noopener\">La Nazione — vetva La Spezia: oslobodenia (17. december 2026)</a> · <a href=\"https://www.ansa.it/liguria/notizie/2026/12/16/corruzione-in-liguria-matteo-cozzani-verso-il-processo-anche-nel-filone-spezzino_0485845f-d781-4658-bf46-a2467d12fb1b.html\" target=\"_blank\" rel=\"noopener\">ANSA — Cozzani ide na proces vo vetve La Spezia (16. december 2026)</a> · <a href=\"https://www.genova24.it/2026/08/inchiesta-bis-sulla-corruzione-elettorale-in-liguria-archiviata-la-posizione-dellex-governatore-toti-472087\" target=\"_blank\" rel=\"noopener\">Genova24 — obvinenia voči Totimu archivované (august 2026)</a>",
+    "figures": [
+      ["Giovanni Toti", "bývalý prezident regiónu Ligúria"],
+      ["Aldo Spinelli", "prístavný podnikateľ, v domácom väzení od 7. mája 2024"],
+      ["Matteo Cozzani", "bývalý šéf kabinetu Totiho, bývalý starosta Porto Venere"],
+      ["Paolo Signorini", "bývalý prezident Prístavného úradu Janov a Savona"],
+      ["Pietro Colucci", "podnikateľ, ktorého korupčná vec bola archivovaná"],
+      ["Giorgio Morando", "vyšetrujúci sudca (gip) Súdu v Janove"]
+    ],
+    "timeline": [
+      ["7. mája 2024", "Guardia di finanza zatkla v Sanreme Giovanniho Totiho, prezidenta Ligúrie, pre korupciu; v domácom väzení skončili aj Aldo Spinelli a Matteo Cozzani, Paolo Signorini vo väzení.", true],
+      ["26. júla 2024", "Toti rezignuje na funkciu prezidenta Ligúrie po dvoch a pol mesiaci v domácom väzení.", null],
+      ["18. decembra 2024", "Sudca schvaľuje dohodu o vine a treste: dva roky a tri mesiace, premenené na 1.620 hodín verejnoprospešných prác v Lilt.", true],
+      ["18. februára 2025", "Toti nastupuje na verejnoprospešné práce v sídle Ligy za boj proti rakovine.", null],
+      ["8. apríla 2025", "Moncada, Amico a Vianello žiadajú o dohodu o vine a treste; vydavateľ Maurizio Rossi volí probáciu.", null],
+      ["jún 2026", "Cozzani a ďalších 11 osôb je poslaných na proces za voto di scambio.", null],
+      ["12. augusta 2026", "Sudca Giorgio Morando definitívne archivuje zvyšné obvinenia z voto di scambio voči Totimu.", true],
+      ["16. decembra 2026", "V spezzinskej vetve sudca oslobodí sedem osôb a štyri spoločnosti: padá osem z dvanástich bodov obžaloby a Cozzani smeruje na proces.", null]
+    ],
+    "financial": [
+      "<strong>1.620 hodín</strong> verejnoprospešných prác: trest, na ktorom sa Toti dohodol, dva roky a tri mesiace (Il Post uvádza 1.650 hodín)",
+      "<strong>74.100 eur</strong> financovanie, ktoré mal Toti podľa obžaloby dostať od Alda Spinelliho",
+      "<strong>3 roky a 2 mesiace</strong> trest, na ktorom sa podľa Genova24 dohodol Aldo Spinelli"
+    ],
+    "courts": [
+      ["14. júna 2024", "Sudkyňa Paola Faggioni zamieta návrh na prepustenie: podľa sudkyne pretrváva konkrétne a aktuálne riziko opakovania.", null],
+      ["11. júla 2024", "Krajinský súd pre kontrolu rozhodnutí potvrdzuje domáce väzenie pre Totiho.", null],
+      ["18. decembra 2024", "Rozsudok o dohode o vine a treste: dva roky a tri mesiace a 1.620 hodín verejnoprospešných prác.", true],
+      ["16. decembra 2026", "Sudca Selene Ruberto vyslovuje oslobodenie pre sedem osôb a štyri spoločnosti v spezzinskej vetve.", true]
+    ]
+  }
+}

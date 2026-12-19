@@ -1,0 +1,106 @@
+{
+  "slug": "sanita-lombardia",
+  "emoji": "🏥",
+  "title": "Lombardské zdravotníctvo: San Raffaele",
+  "period": "2025–",
+  "desc": "V noci 5. decembra 2025 preberá tri kritické oddelenia nemocnice San Raffaele coop Auxilium Care a na 48 hodín nastáva chaos. Milánska prokuratúra otvára zisťovacie konanie; v júli 2026 inšpektori ministerstva tvrdia, že coop angažovali bez súhlasu lekárskeho riaditeľa.",
+  "kategoria": "Korupcia",
+  "country": "IT",
+  "themes": [
+    "zdravie_pandemia",
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "3b8Nqv3ZgZk",
+      "Nemocnica San Raffaele: kronika ohlásenej katastrofy (CUB Milano)",
+      "Video CUB Milano o 48 hodinách chaosu na oddelení Iceberg po odovzdaní ošetrovateľskej starostlivosti coopu."
+    ],
+    [
+      "Q3FQp4QhUws",
+      "Chaos na San Raffaele: sestry bez školenia, chyby v liekoch a pacienti v ohrození (Alberto Molteni MD)",
+      "Lekár Alberto Molteni vo videu rekonštruuje chaos na San Raffaele, so sestrami coopu bez školenia a chybami v liekoch."
+    ],
+    [
+      "PAVZONYE_Z0",
+      "Chaos San Raffaele: reportáž GoodMorning Milano",
+      "Reportáž relácie GoodMorning Milano venovaná chaosu na San Raffaele."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Noc <strong>5. decembra 2025</strong>, sviatok Sant'Ambrogio: v milánskej nemocnici <strong>San Raffaele</strong> sociálna coop <strong>Auxilium Care Scarl</strong> prvýkrát nastupuje na ošetrovateľskú starostlivosť na troch oddeleniach kritickej starostlivosti pavilónu Iceberg (Degenza 1 - Cure avanzate, Degenza 2 - Alta intensità a Admission room), všetky napojené na urgentný príjem. Nasleduje <strong>48 hodín chaosu</strong>: v interných mailoch zamestnancov, ktoré cituje Il Giorno, jeden ošetrovateľ nevie nasadiť masku na neinvazívnu ventiláciu, kolegyňa podá za hodinu dávku antiarytmika určenú na desať hodín a potom opustí zmenu. Zamestnanci San Raffaele situáciu zalátali a, píše denník, nedošlo k úmrtiam. Coop patrí do siete <strong>Auxilium</strong>, ktorú založil lukánsky podnikateľ Angelo Chiorazzo, podpredseda regionálnej rady Basilicata.</p><p><strong>13. decembra 2025</strong> milánska <strong>prokuratúra</strong> otvára zisťovacie konanie bez titulu trestného činu a bez obvinených, po tom, čo dostala správy karabinierov Nas a Squadra Mobile. Spis koordinujú zástupkyňa prokurátora <strong>Tiziana Siciliano</strong> a prokurátor <strong>Paolo Filippini</strong> zo šiesteho odboru; vypočujú zamestnancov San Raffaele aj Auxilium Care. Prvé zistenia Inšpektorátu práce ukazujú na možné zmluvné nedostatky v pracovných zmluvách, školení a kvalifikáciách. Podľa technikov Ats Metropolitana dohoda s coop, ktorú v <strong>novembri 2025</strong> podpísal vtedajší jediný správca <strong>Francesco Galli</strong>, vznikla «po zhodnotení viacerých ponúk a výbere najnižšej»; počas jeho vedenia odišlo len z Icebergu približne dvadsať sestier.</p><p><strong>28. júla 2026</strong> sa na Filippiniho stôl dostáva správa inšpektorov Ministerstva zdravotníctva po inšpekcii z 28. a 29. januára: coop angažovali bez súhlasu lekárskeho riaditeľa <strong>Robertsa Mazzuconiho</strong>, personálne pokrytie bolo mesiace nedostatočné a chýbalo školenie personálu na začiatku. Podľa Il Giorno je Galli <strong>vyšetrovaný</strong> pre porušenie zákona o verejných zákazkách a subdodávkach a v trestnej rovine je najpravdepodobnejšou možnosťou návrh na zastavenie konania. Ats vytýkala San Raffaele nedodržanie šiestich minimálnych organizačných požiadaviek a <strong>21. januára 2026</strong> sankciu od 6 000 do 60 000 eur, zaplatenú v zníženej forme 12 036,3 eura. V pozadí zostáva dossier MilanoToday o zákazkovom systéme Regione Lombardia a Aria.</p>",
+    "sources_intro": "<a href='https://www.ilgiorno.it/milano/cronaca/ospedale-san-raffaele-procura-inchiesta-ddj9zlrp' target='_blank' rel='noopener'>Il Giorno — prokuratúra otvorila vyšetrovanie (13. december 2025)</a> · <a href='https://www.ilgiorno.it/milano/cronaca/caos-san-raffaele-inchiesta-procura-milano-infermieri-coop-h8xlnqa7' target='_blank' rel='noopener'>Il Giorno — správa ministerských inšpektorov (28. júl 2026)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/14/news/indagine_san_raffaele_appalto_coop_esterna_magistrati_aperta_inchiesta_ospedale_infermieri-425038250/' target='_blank' rel='noopener'>la Repubblica Milano — vyšetrovanie zákazky pre coop (14. december 2025)</a> · <a href='https://milano.repubblica.it/cronaca/2025/12/15/news/san_raffaele_inchiesta_caso_infermieri-425040898/' target='_blank' rel='noopener'>la Repubblica Milano — prípad sestier (15. december 2025)</a> · <a href='https://www.milanotoday.it/dossier/potere/relazione-dg-welfare-regione-lombardia-aria-2025.html' target='_blank' rel='noopener'>MilanoToday — zákazkový systém Regione Lombardia (dossier 2025)</a>",
+    "figures": [
+      [
+        "San Raffaele (Gruppo San Donato)",
+        "milánska nemocnica; tri oddelenia Icebergu, kde vypukli výpadky"
+      ],
+      [
+        "Auxilium Care Scarl",
+        "sociálna coop zo siete Auxilium, ktorú založil Angelo Chiorazzo; nastupuje na ošetrovateľskú starostlivosť 5. decembra 2025"
+      ],
+      [
+        "Francesco Galli",
+        "vtedajší jediný správca San Raffaele; podľa Il Giorno je vyšetrovaný pre zákazku s coopom"
+      ],
+      [
+        "Tiziana Siciliano a Paolo Filippini",
+        "zástupkyňa prokurátora a prokurátor, ktorí koordinujú vyšetrovanie milánskej prokuratúry"
+      ],
+      [
+        "Guido Bertolaso",
+        "regionálny radca pre zdravotníctvo; informuje regionálnu radu o prípade a sankciu označuje za «nevhodnú»"
+      ],
+      [
+        "Marco Centenari",
+        "generálny riaditeľ Gruppo San Donato, ktorý po Francescovi Gallim preberá vedenie San Raffaele"
+      ]
+    ],
+    "timeline": [
+      [
+        "november 2025",
+        "Vtedajší jediný správca Francesco Galli podpisuje dohodu s Auxilium Care Scarl; podľa technikov Ats padla voľba na najnižšiu ponuku",
+        null
+      ],
+      [
+        "5. december 2025",
+        "Noc Sant'Ambrogio: coop nastupuje na tri oddelenia kritickej starostlivosti Icebergu a na 48 hodín nastáva chaos",
+        true
+      ],
+      [
+        "13. december 2025",
+        "Milánska prokuratúra otvára zisťovacie konanie bez titulu trestného činu a bez obvinených, po správach Nas a Squadra Mobile",
+        true
+      ],
+      [
+        "15. december 2025",
+        "Podľa la Repubblica má vyšetrovanie zistiť aj to, či bol personál coopu zaškolený; spis dostal prokurátor Filippini",
+        null
+      ],
+      [
+        "21. január 2026",
+        "Správna sankcia pre San Raffaele od 6 000 do 60 000 eur, zaplatená v zníženej forme 12 036,3 eura",
+        null
+      ],
+      [
+        "28. január 2026",
+        "Inšpekcia technikov Ministerstva zdravotníctva v San Raffaele, 28. a 29. januára",
+        null
+      ],
+      [
+        "28. júl 2026",
+        "Správa ministerských inšpektorov sa dostáva na stôl prokurátora Filippiniho: coop angažovaný bez súhlasu lekárskeho riaditeľa, neadekvátne školenie; Galli vyšetrovaný",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>od 6 000 do 60 000 eur</strong> správna sankcia uložená San Raffaele, zaplatená v zníženej forme <strong>12 036,3 eura</strong> (vrátane nákladov na doručenie)",
+      "<strong>120 minút</strong> ošetrovateľskej starostlivosti na pacienta a deň: minimum nedodržané v štyroch vzorových dňoch medzi 30. novembrom a 5. decembrom, podľa Ats",
+      "<strong>približne dvadsať sestier</strong> odišlo len z Icebergu počas vedenia Galliho"
+    ],
+    "courts": []
+  }
+}

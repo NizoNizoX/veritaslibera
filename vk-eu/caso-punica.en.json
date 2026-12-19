@@ -1,0 +1,47 @@
+{
+  "slug": "caso-punica",
+  "emoji": "🏛️",
+  "title": "Púnica case: the Madrid network",
+  "period": "2014–",
+  "desc": "Megacase of municipal corruption in the Community of Madrid. In its first major ruling, the Audiencia Nacional sentenced Francisco Granados to 2 years and 6 months in prison for favouring contracts to Waiter Music between 2007 and 2014.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["2A4t_SAQMTc", "Púnica case: the conviction of Francisco Granados", "Video on the Púnica megacase and the Audiencia Nacional ruling."],
+    ["bW51go8YV_w", "Púnica: Waiter Music and rigged festival contracts", "Audiovisual piece on the contracts network in town halls governed by the PP."],
+    ["KLOJx0LqiIw", "The Púnica network explained", "Video summary of the municipal corruption megacase."]
+  ],
+  "sections": {
+    "intro": "<p>The <strong>Audiencia Nacional</strong> (National Court) sentenced on <strong>2 July 2026</strong> former regional minister for the Presidency of the Community of Madrid and former mayor of Valdemoro <strong>Francisco Granados</strong> to <strong>2 years and 6 months</strong> in prison for continued fraud and prevarication (misfeasance in public office), with <strong>8 years and 6 months</strong> of special disqualification from public office or employment, for favouring the award of contracts to events company <strong>Waiter Music</strong> between 2007 and 2014. The ruling by Section One of the Criminal Chamber resolves separate piece 7 of the <strong>Púnica</strong> megacase, in which 14 people, including mayors and technical staff, were tried. The decision is not final.</p><p>The court finds it proven that Granados acted as the «driving and facilitating element of the system» from a position of political power and decisive influence, without direct administrative competence, and that he benefited from «unpaid benefits in kind»: private events paid for by businessman <strong>José Luis Huerta Valbuena</strong>, owner of Waiter Music, who died before he could take the stand and who, according to the prosecution, was a friend of Granados from his time as mayor. Waiter Music worked with Valdemoro town hall between 2004 and 2013 and between 2007 and 2011 with those of Móstoles, San Martín de la Vega, Algete, Chinchón, Ciempozuelos, Torrejón de Velasco and Moraleja de En Medio, all governed by PP mayors; according to the proven facts, the administrative files, when they existed, were predetermined so that patron-saint festivities, carnival celebrations or Three Kings parades went to Waiter Music or to companies controlled by the businessman.</p><p>The ruling also sentences former Valdemoro mayors <strong>José Carlos Boza</strong> (4 years) and <strong>José Miguel Moreno</strong> (2 years), former PP senator <strong>David Erguido</strong> (2 years) and the former mayors of Ciempozuelos, <strong>María Ángeles Herrera</strong>, and of Moraleja de En Medio, <strong>Carlos Alberto Estrada</strong> (2 years each), and acquits the former mayors of Móstoles Esteban Parro and Daniel Ortiz Espejo, a town councillor in Algete and Carmen Plata, former managing director of the Fundación Arpegio. It imposes no civil liability, as it does not find it proven that the town halls paid for expenses not corresponding to services rendered. Operation Púnica broke out in October 2014; Granados spent two and a half years in pre-trial detention (2014–2017) and this is his second conviction in the megacase, after two years in prison for using a tip-off from a Guardia Civil officer.</p>",
+    "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion\" target=\"_blank\" rel=\"noopener\">CGPJ — Francisco Granados convicted (2 July 2026)</a> · <a href=\"https://efe.com/espana/2026-07-02/granados-condena-prision-punica/\" target=\"_blank\" rel=\"noopener\">EFE — Granados sentenced to two and a half years (2 July 2026)</a> · <a href=\"https://www.elespanol.com/espana/tribunales/20260702/granados-condenado-anos-medio-facilitador-politico-amanos-waiter-music/1003744308280_0.html\" target=\"_blank\" rel=\"noopener\">El Español — Granados convicted as political facilitator (2 July 2026)</a> · <a href=\"https://www.lavozdegalicia.es/noticia/espana/2026/07/02/audiencia-nacional-condena-dos-anos-medio-carcel-francisco-granados/00031783005764951502969.htm\" target=\"_blank\" rel=\"noopener\">La Voz de Galicia — sentence in first Púnica trial (2 July 2026)</a>",
+    "figures": [
+      ["Francisco Granados", "Former regional minister for the Presidency of the Community of Madrid, former mayor of Valdemoro and former secretary general of the PP in Madrid; sentenced to 2 years and 6 months"],
+      ["José Luis Huerta Valbuena", "Businessman, owner of Waiter Music; died before the trial"],
+      ["José Carlos Boza", "Former mayor of Valdemoro; sentenced to 4 years"],
+      ["José Miguel Moreno", "Former mayor of Valdemoro; sentenced to 2 years"],
+      ["María Ángeles Herrera", "Former mayor of Ciempozuelos; sentenced to 2 years"],
+      ["Carlos Alberto Estrada", "Former mayor of Moraleja de En Medio; sentenced to 2 years"]
+    ],
+    "timeline": [
+      ["2004", "Waiter Music begins its contractual relationship with Valdemoro town hall, which lasts until 2013", null],
+      ["2007", "The awards of festivities to Waiter Music that the ruling finds proven begin (2007–2014)", null],
+      ["October 2014", "Operation Púnica, the municipal corruption megacase, breaks out; Granados remains in pre-trial detention between 2014 and 2017", true],
+      ["First quarter of 2026", "The Audiencia Nacional hears the Waiter Music trial, separate piece 7 of Púnica", null],
+      ["May 2026", "Audiencia Nacional judge Antonio Piña sends Granados, Javier López Madrid and David Marjaliza to trial in separate piece 8", null],
+      ["2 July 2026", "The Audiencia Nacional sentences Granados to 2 years and 6 months in prison for continued fraud and prevarication", true],
+      ["2 July 2026", "Former Valdemoro mayors José Carlos Boza and José Miguel Moreno are sentenced to 4 and 2 years, and the Móstoles mayors are acquitted", null]
+    ],
+    "financial": [
+      "<strong>Hundreds of thousands of euros</strong> were claimed in civil liability from the defendants by the private prosecution of Adade; the Audiencia Nacional does not impose it because it does not find it proven that the town halls paid for expenses not corresponding to services rendered"
+    ],
+    "courts": [
+      ["2 July 2026", "Section One of the Criminal Chamber of the Audiencia Nacional sentences Francisco Granados to 2 years and 6 months in prison and 8 years and 6 months of disqualification for continued fraud and prevarication (separate piece 7 of Púnica)", true],
+      ["2 July 2026", "The same ruling sentences four former mayors and former PP senator David Erguido, acquits the two former mayors of Móstoles and two other defendants and imposes no civil liability", null]
+    ]
+  }
+}

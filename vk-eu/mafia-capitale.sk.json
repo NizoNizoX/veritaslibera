@@ -1,0 +1,52 @@
+{
+  "slug": "mafia-capitale",
+  "emoji": "🏛️",
+  "title": "Mafia Capitale: Mondo di Mezzo",
+  "period": "2014–2022",
+  "desc": "Sieť odhalená vyšetrovaním prokuratúry v Ríme z roku 2014, ktorá podľa súdov ovládala zákazky a služby mesta Rím prostredníctvom úplatkov a nezákonných dohôd. V roku 2022 Kasačný súd potvrdil definitívne tresty pre Salvatoreho Buzziho a Massima Carminatiho.",
+  "kategoria": "Organizovaný zločin",
+  "country": "IT",
+  "themes": ["korupcia", "organizovaný_zločin"],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2014,
+  "rok_koniec": 2022,
+  "videoUrls": [
+    ["HGkJuuvWNaA", "Mondo di Mezzo: Kasačný súd potvrdil tresty", "Video o rozsudku, ktorým Kasačný súd potvrdil definitívne tresty pre Salvatoreho Buzziho a Massima Carminatiho."],
+    ["KPZwqxZ0FsI", "Mafia Capitale: príbeh Mondo di Mezzo", "Video rekonštruujúce vyšetrovanie, od vyšetrovania z roku 2014 po rozsudky."],
+    ["RK2fIh23HWw", "Buzzi zadržaný v Lamezia Terme po rozsudku", "Video o zadržaní Salvatoreho Buzziho a o zvyšku trestu, ktorý musí ešte odsedieť."]
+  ],
+  "sections": {
+    "intro": "<p>Vyšetrovanie známe ako <strong>„Mondo di Mezzo“</strong>, nazývané aj <strong>Mafia Capitale</strong>, sa začalo v roku 2014 vyšetrovaním <strong>prokuratúry v Ríme</strong> a zásahom proti <strong>37 osobám</strong> <strong>2. decembra 2014</strong>. Podľa rekonštrukcie súdov skupinu viedli <strong>Massimo Carminati</strong>, bývalý člen bandy della Magliana a NAR, a <strong>Salvatore Buzzi</strong>, „ras delle cooperative“, a usilovala sa ovplyvňovať verejné zákazky mesta Rím.</p><p>V procese bolo <strong>46 obžalovaných</strong> z vyše <strong>100</strong> pôvodne vyšetrovaných, pričom <strong>80</strong> z nich malo uložené opatrenia. Dňa <strong>22. októbra 2019</strong> Kasačný súd vylúčil art. 416 bis c.p. (mafiánske združenie) a skutky prekvalifikoval na dve obyčajné zločinecké združenia podľa art. 416 c.p.: Buzziho na korupciu, Carminatiho na vydieranie a pouličné trestné činy. Nariadil preto <strong>appello bis</strong> len na prepočítanie trestu.</p><p>Dňa <strong>9. marca 2021</strong> Odvolací súd v Ríme prepočítal tresty na <strong>10 rokov</strong> pre Carminatiho a <strong>12 rokov a 10 mesiacov</strong> pre Buzziho. Dňa <strong>29. septembra 2022</strong> Kasačný súd zamietol odvolania obhajoby a potvrdil tresty ako právoplatné: Buzzi bol v noci zadržaný v <strong>Lamezia Terme</strong> a musí si odsedieť <strong>7 rokov a 3 mesiace</strong> zo zvyšku trestu, kým Carminati môže získať alternatívny trest verejnoprospešných prác. Iba pre bývalého výkonného riaditeľa Ama <strong>Franca Panzironiho</strong> bol nariadený tretí odvolací proces.</p>",
+    "sources_intro": "<a href=\"https://roma.corriere.it/notizie/cronaca/22_settembre_29/mondo-mezzo-cassazione-condanne-confermate-buzzi-carminati-750ef78c-4037-11ed-815f-9b7904035c1c.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — definitívne tresty pre Buzziho a Carminatiho (29. septembra 2022)</a> · <a href=\"https://www.tgcom24.mediaset.it/cronaca/lazio/mondo-di-mezzo-cassazione-conferma-condanne-carminati-e-buzzi-_55410349-202202k.shtml\" target=\"_blank\" rel=\"noopener\">Tgcom24 — Kasačný súd potvrdil tresty (30. septembra 2022)</a> · <a href=\"https://sistemapenale.it/it/scheda/amarelli-visconti-cassazione-18125-2020-mafia-capitale\" target=\"_blank\" rel=\"noopener\">Sistema Penale — z mafia capitale na capitale corrotta (18. júna 2020)</a> · <a href=\"https://roma.corriere.it/notizie/cronaca/19_ottobre_22/mafia-capitale-cassazione-non-fu-associazione-mafiosa-03319772-f4dc-11e9-bd4f-0986d8452d56.shtml\" target=\"_blank\" rel=\"noopener\">Corriere Roma — Kasačný súd: „Nebolo to mafiánske združenie“ (22. októbra 2019)</a>",
+    "figures": [
+      ["Massimo Carminati", "Bývalý člen bandy della Magliana a NAR; podľa Kasačného súdu na čele združenia zameraného na vydieranie a pouličné trestné činy. Definitívny trest: 10 rokov."],
+      ["Salvatore Buzzi", "„Ras delle cooperative“; na čele združenia zameraného na korupciu. Definitívny trest: 12 rokov a 10 mesiacov; zadržaný 29. septembra 2022, musí si odsedieť 7 rokov a 3 mesiace."],
+      ["Franco Panzironi", "Bývalý výkonný riaditeľ Ama; jediný obžalovaný, ktorého odvolanie Kasačný súd prijal a nariadil tretí odvolací proces (trest 3 roky a 6 mesiacov)."],
+      ["Lidia Giorgio", "Zástupkyňa generálneho prokurátora Kasačného súdu; v návrhu žiadala vyhlásiť odvolania Carminatiho a Buzziho za neprípustné a tvrdila, že tresty sú primerané."],
+      ["Giuseppe Pignatone", "Prokurátor v Ríme v čase vyšetrovania."]
+    ],
+    "timeline": [
+      ["2. decembra 2014", "Prvý zásah vyšetrovania „Mondo di Mezzo“: zadržaných 37 osôb na podnet prokuratúry v Ríme.", null],
+      ["jún 2015", "Druhá vlna zadržaní: ďalších 44 osôb.", null],
+      ["2017", "Prvý stupeň: 41 odsúdených a 250 rokov úhrnom; Buzzi 19 rokov, Carminati 20 rokov.", null],
+      ["september 2018", "Prvé odvolanie: Carminati 14 rokov a pol, Buzzi 18 rokov a 4 mesiace.", null],
+      ["22. októbra 2019", "Kasačný súd vylúčil mafiánsku pritážujúcu okolnosť (art. 416 bis) a uznal dve obyčajné zločinecké združenia; nariadil appello bis na prepočítanie trestov.", true],
+      ["12. júna 2020", "Boli uložené dôvody rozsudku č. 18125 šiesteho trestného senátu.", null],
+      ["9. marca 2021", "Appello bis prepočítal tresty: 10 rokov pre Carminatiho, 12 rokov a 10 mesiacov pre Buzziho.", null],
+      ["29. septembra 2022", "Kasačný súd potvrdil tresty ako právoplatné; Buzzi bol zadržaný v Kalábrii so 7 rokmi a 3 mesiacmi zvyšku trestu; pre Panzironiho sa začína appello ter.", true]
+    ],
+    "financial": [
+      "<strong>12 rokov a 10 mesiacov</strong> väzenia: definitívny trest pre Salvatoreho Buzziho, určený v appello bis 9. marca 2021 a potvrdený Kasačným súdom.",
+      "<strong>10 rokov</strong> väzenia: definitívny trest pre Massima Carminatiho.",
+      "<strong>7 rokov a 3 mesiace</strong>: zvyšok Buzziho trestu, ktorý si musí odsedieť po zadržaní 29. septembra 2022.",
+      "<strong>250 rokov</strong> úhrnom v prvom stupni v roku 2017, so 41 odsúdenými.",
+      "<strong>46</strong> obžalovaných v procese, z vyše 100 pôvodne vyšetrovaných a 80 s opatreniami."
+    ],
+    "courts": [
+      ["22. októbra 2019", "Kasačný súd: mafiánske združenie (art. 416 bis c.p.) vylúčené, skutky prekvalifikované na dve obyčajné zločinecké združenia (art. 416 c.p.); tresty treba prepočítať.", true],
+      ["12. júna 2020", "Uložené dôvody rozsudku č. 18125 (šiesty trestný senát).", null],
+      ["9. marca 2021", "Odvolací súd v Ríme, appello bis: 10 rokov pre Carminatiho, 12 rokov a 10 mesiacov pre Buzziho.", null],
+      ["29. septembra 2022", "Kasačný súd: odvolania zamietnuté a tresty potvrdené ako právoplatné; prijaté len odvolanie Panzironiho s odkazom na tretí odvolací proces.", true]
+    ]
+  }
+}

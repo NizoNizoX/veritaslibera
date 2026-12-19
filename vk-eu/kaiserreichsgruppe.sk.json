@@ -1,0 +1,40 @@
+{
+  "slug": "kaiserreichsgruppe",
+  "emoji": "🏴",
+  "title": "Kaiserreich: BGH potvrdil tresty",
+  "period": "2022–2026",
+  "desc": "Združenie z prostredia Reichsbürger označované ako „Kaiserreichsgruppe“ plánovalo násilný prevrat a únos vtedajšieho spolkového ministra zdravotníctva. V roku 2026 Spolkový súdny dvor potvrdil tresty väzenia pre vodcov; rozsudok Vrchného krajinského súdu Koblenec je právoplatný.",
+  "kategoria": "Politika",
+  "country": "DE",
+  "themes": ["bezpecnost", "justícia"],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2022,
+  "rok_koniec": 2026,
+  "videoUrls": [
+    ["YVW0OCLstmI", "Kaiserreichsgruppe: BGH potvrdil tresty väzenia", "Reportáž o rozhodnutí Spolkového súdneho dvora o trestoch väzenia pre vodcov skupiny Kaiserreichsgruppe."],
+    ["Y_0SGET8G3c", "Proces s Reichsbürgermi: rozsudok proti Kaiserreichsgruppe", "Kontext rozsudku Vrchného krajinského súdu Koblenec a prevratových plánov skupiny."]
+  ],
+  "sections": {
+    "intro": "<p>Spolkový súdny dvor (BGH) uznesením z <strong>15. apríla 2026</strong> zamietol odvolania (Revisionen) <strong>štyroch obžalovaných</strong> proti ich odsúdeniu Vrchným krajinským súdom Koblenec (sp. zn. <strong>3 StR 7/26</strong>). Rozsudok proti vedúcim osobám združenia takzvaných Reichsbürger označovaného ako „Kaiserreichsgruppe“ je tým v celom rozsahu právoplatný.</p><p>Vrchný krajinský súd Koblenec odsúdil <strong>6. marca 2025</strong> troch obžalovaných ako vodcov teroristického združenia v jednočinnom súbehu s členstvom v teroristickom združení ako vodca a s prípravou vlastizradného podniku proti spolku na tresty odňatia slobody v trvaní päť rokov a deväť mesiacov, sedem rokov a deväť mesiacov a osem rokov, jedného z nich aj za ďalšie trestné činy. Ďalšieho obžalovaného odsúdil za členstvo, za prípravu vlastizradného podniku proti spolku a za držanie strelných zbraní na <strong>dva roky a desať mesiacov</strong> väzenia. Spoluobžalovaný, ktorý dostal <strong>šesť rokov a šesť mesiacov</strong>, nepodal opravný prostriedok.</p><p>Podľa zistení vrchného krajinského súdu obžalovaní a spoluobžalovaný — štyria muži a jedna žena — odmietali štátne a ústavné zriadenie Spolkovej republiky Nemecko a chceli ho násilne prekonať. Na <strong>máj 2022</strong> boli naplánované zhromaždenie na odvolanie spolkovej vlády, ktoré sa malo následne vysielať v televízii, násilný únos vtedajšieho spolkového ministra zdravotníctva <strong>Karla Lauterbacha</strong> a výbuch stožiarov elektrického vedenia, ktorý mal spôsobiť niekoľko týždňov trvajúci celonemecký výpadok elektriny. Plavba plachetnicou do vôd ruskej enklávy Kaliningrad mala zaistiť ruskú podporu novej vlády; skupina vychádzala z toho, že ríšska ústava z <strong>1871</strong> naďalej platí a je základom znovuzriadený Nemeckej ríše. V polovici <strong>apríla 2022</strong> bolo združenie zlikvidované policajným zásahom.</p>",
+    "sources_intro": "<a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — tlačová správa 073/2026 (15. apríl 2026)</a> · <a href=\"https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/EN/2026/2026073.html\" target=\"_blank\" rel=\"noopener\">BGH — anglická verzia tlačovej správy 073/2026</a> · <a href=\"https://www.deutschlandfunk.de/bundesgerichtshof-bestaetigt-haftstrafen-fuer-anfuehrer-von-sogenannter-kaiserreichsgruppe-104.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk — BGH potvrdil tresty väzenia (apríl 2026)</a> · <a href=\"https://www.aerzteblatt.de/news/umsturz-und-lauterbach-entfuhrung-bgh-bestatigt-haftstrafen-40e98029-9788-4279-89ee-4bc59fa8040e\" target=\"_blank\" rel=\"noopener\">Ärzteblatt — prevrat a únos Lauterbacha: BGH potvrdil tresty</a> · <a href=\"https://xeitung-prod.berliner-zeitung.de/article/urteil-bestaetigt-reichsbuerger-anfuehrer-muessen-fuer-umsturzplaene-ins-gefaengnis-10033007\" target=\"_blank\" rel=\"noopener\">Berliner Zeitung — rozsudok potvrdený: lídri Reichsbürger idú do väzenia</a>",
+    "figures": [
+      ["Karl Lauterbach", "vtedajší spolkový minister zdravotníctva; podľa zistení vrchného krajinského súdu mal byť násilne unesený"],
+      ["Vrchný krajinský súd Koblenec", "odsúdil obžalovaných 6. marca 2025; jeho rozsudok je právoplatný"],
+      ["Spolkový súdny dvor, 3. trestný senát", "zamietol 15. apríla 2026 odvolania štyroch obžalovaných"],
+      ["Združenie „Kaiserreichsgruppe“", "skupina z prostredia Reichsbürger, ktorá plánovala násilný prevrat"]
+    ],
+    "timeline": [
+      ["V polovici apríla 2022", "Policajný zásah: združenie je zlikvidované; členovia už predtým vykonali opatrenia na prípravu výbušných útokov a obstarali vojnové zbrane.", true],
+      ["Máj 2022", "Plánovaný prevrat: zhromaždenie na odvolanie spolkovej vlády, násilný únos vtedajšieho spolkového ministra zdravotníctva a niekoľko týždňov trvajúci celonemecký výpadok elektriny spôsobený výbuchom stožiarov elektrického vedenia.", null],
+      ["6. marca 2025", "Vrchný krajinský súd Koblenec odsudzuje troch obžalovaných ako vodcov na päť rokov a deväť mesiacov, sedem rokov a deväť mesiacov a osem rokov väzenia.", null],
+      ["6. marca 2025", "Ďalší obžalovaný dostáva dva roky a desať mesiacov väzenia; spoluobžalovaný s trestom šesť rokov a šesť mesiacov nepodal opravný prostriedok.", null],
+      ["15. apríla 2026", "Spolkový súdny dvor zamieta odvolania štyroch obžalovaných (3 StR 7/26); rozsudok je právoplatný.", true],
+      ["27. apríla 2026", "Rozhodnutie sa stáva verejne známym; médiá informujú o uznesení, ktoré BGH prijal už 15. apríla.", null]
+    ],
+    "financial": [],
+    "courts": [
+      ["6. marca 2025", "Rozsudok Vrchného krajinského súdu Koblenec (1 St 2 BJs 141/22): traja vodcovia teroristického združenia sú odsúdení na päť rokov a deväť mesiacov, sedem rokov a deväť mesiacov a osem rokov väzenia, ďalší obžalovaný na dva roky a desať mesiacov.", null],
+      ["15. apríla 2026", "Uznesenie Spolkového súdneho dvora (3 StR 7/26): odvolania štyroch obžalovaných sú zamietnuté, pretože 3. trestný senát nezistil právnu chybu v neprospech obžalovaných; rozsudok je v celom rozsahu právoplatný.", true]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "caso-lezo",
+  "emoji": "💧",
+  "title": "Lezo case: the Canal de Isabel II",
+  "period": "2016–",
+  "desc": "An alleged corruption network around the operations of Madrid's public water company Canal de Isabel II. The investigation, opened in 2016, was split into several branches whose trials began in 2026.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "ES",
+  "themes": ["korupcia"],
+  "stav": "behí",
+  "rok_zaciatok": 2016,
+  "rok_koniec": null,
+  "videoUrls": [
+    ["XXUR3G_752Q", "LIVE | Trial of Ignacio González in the Lezo case", "Live stream by elDiario.es of the trial of Ignacio González in the Lezo case."],
+    ["FMmsS5mny8o", "LIVE | Former Madrid premier Ignacio González faces his first 'Lezo case' trial", "El País live stream of the opening of Ignacio González's first trial in the Lezo case."],
+    ["pNty-WG-RUQ", "Ignacio González says he «never» intervened in Canal de Isabel II contract awards", "Europa Press video in which the former Madrid premier denies having intervened in the Canal's contract awards."]
+  ],
+  "sections": {
+    "intro": "<p>The <strong>Lezo case</strong> is an investigation by the <strong>Audiencia Nacional</strong> (National High Court) into an alleged corruption network around the operations of <strong>Canal de Isabel II</strong>, the public water company of the Community of Madrid. The case began in <strong>July 2016</strong> with a complaint filed by the prosecution over possible irregularities in the company's operations and ended up divided into several branches.</p><p>Its political linchpin is <strong>Ignacio González</strong>, former president of the Community of Madrid (2012–2016) and right-hand man of <strong>Esperanza Aguirre</strong>, arrested in 2017 and held in pre-trial detention for about six months. His first trial, held in the autumn of 2026, examined the contract awards linked to the golf course built on top of a Canal reservoir: the Anti-Corruption Prosecution Office ended up seeking <strong>five years in prison</strong> for him and for the other four defendants, and the trial was left ready for judgment on 5 November 2026.</p><p>Earlier, on <strong>7 September 2026</strong>, the first trial had opened, focused on the 2001 purchase of the Colombian company <strong>Inassa</strong> at an alleged overprice, with 22 defendants, including two former ministers of the regional government of Alberto Ruiz-Gallardón. Other branches of the case, such as the 2013 purchase of the Brazilian company Emissao, are still awaiting their turn.</p>",
+    "sources_intro": "<a href=\"https://efe.com/espana/primer-juicio-caso-lezo/\" target=\"_blank\" rel=\"noopener\">EFE — first Lezo trial opens (6 September 2026)</a> · <a href=\"https://www.eldiario.es/politica/ignacio-gonzalez-visto-sentencia-claves-primer-juicio-corrupcion-delfin-esperanza-aguirre_1_13644929.html\" target=\"_blank\" rel=\"noopener\">elDiario.es — key points of González's first trial (6 November 2026)</a> · <a href=\"https://elpais.com/espana/2026-11-05/la-fiscalia-rebaja-la-pena-de-carcel-que-solicita-para-ignacio-gonzalez-en-su-primer-juicio-por-corrupcion.html\" target=\"_blank\" rel=\"noopener\">El País — prosecution lowers sentence request (5 November 2026)</a> · <a href=\"https://www.eldiariodemadrid.es/articulo/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html\" target=\"_blank\" rel=\"noopener\">El Diario de Madrid — golf trial ready for verdict (5 November 2026)</a> · <a href=\"https://www.eldiario.es/temas/caso-lezo/\" target=\"_blank\" rel=\"noopener\">elDiario.es — Lezo case timeline (archive)</a>",
+    "figures": [
+      ["Ignacio González", "Former president of the Community of Madrid (2012–2016) and former president of Canal de Isabel II; defendant in the golf course branch."],
+      ["Esperanza Aguirre", "Former president of the Community of Madrid; Ignacio González was her right-hand man and regional vice-president."],
+      ["Ana Cuenca", "Anti-corruption prosecutor in charge of pressing the Canal de Isabel II cases; she asked the court for an «exemplary» sentence."],
+      ["Ildefonso de Miguel", "Former general manager of Canal de Isabel II and defendant in the golf branch alongside González."],
+      ["Arturo Canalda", "Former president of Madrid's Court of Audit and former manager of the Canal; the prosecution seeks 7 years in prison for him in the Inassa branch."],
+      ["Fernando Andreu", "Examining magistrate presiding over the Audiencia Nacional court that tried the golf branch."]
+    ],
+    "timeline": [
+      ["29 November 2001", "The regional government of the Community of Madrid approves the purchase of 75% of the Colombian company Inassa for 73 million dollars, according to the accusations.", null],
+      ["July 2006", "The Canal's board of directors approves the contract amendment that swaps the heliport and gardens for a golf course with artificial turf.", null],
+      ["December 2006", "The Canal awards the management and operation of the sports facilities to a joint venture including TCT for 3,250,000 euros and five years, according to the Prosecution.", null],
+      ["July 2016", "The Lezo case investigation begins with a complaint by the Prosecution over possible irregularities in Canal de Isabel II operations.", true],
+      ["2017", "Ignacio González is arrested and remanded in custody; he spends about six months in prison.", true],
+      ["2019", "The Anti-Corruption Prosecution Office files its provisional conclusions: it charges 22 people and seeks between 6 and 7 years in prison.", null],
+      ["7 September 2026", "The first Lezo trial opens at the Audiencia Nacional, on the Inassa purchase, with 22 defendants and an alleged overprice of at least 19 million euros.", true],
+      ["13 October 2026", "The trial over the golf course contract awards opens, the first time Ignacio González takes the stand as a defendant in this case.", null],
+      ["5 November 2026", "The Prosecution lowers from six to five years its prison request for González and the other four defendants, citing undue delays, as the golf trial closes.", null]
+    ],
+    "financial": [
+      "<strong>73 million dollars</strong> is what the Canal paid for 75% of Inassa in 2001, according to the accusations.",
+      "<strong>Between 19,066,500 and 29,013,109 euros</strong> of alleged overprice in that purchase, according to the Anti-Corruption Prosecution Office.",
+      "<strong>40,876,128 euros</strong> is what the Canal awarded to Dragados for the works on the reservoir on Avenida de Filipinas.",
+      "<strong>5 years in prison</strong> is the Prosecution's final request for González and the other four defendants, down from 6.",
+      "<strong>500,000 euros</strong> in a fine for bribery is what the Prosecution wants for Ignacio González; the Community of Madrid raises its request to 16 years in prison."
+    ],
+    "courts": [
+      ["2019", "The examining judge removes Ignacio González from the Inassa branch, which is tried without him.", null],
+      ["5 November 2026", "The Audiencia Nacional, with magistrate Fernando Andreu presiding over the court, leaves the golf trial ready for judgment.", null]
+    ]
+  }
+}
