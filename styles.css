@@ -440,3 +440,14 @@ strong, b { color: #fff; }
 .pager { display: flex; gap: .4rem; justify-content: center; align-items: center; margin: 1.4rem 0 .4rem; flex-wrap: wrap; }
 .pager .kchip.disabled { opacity: .35; pointer-events: none; }
 .pager .page-chip { min-width: 2.1rem; text-align: center; }
+
+.tl-row { display: grid; grid-template-columns: 130px 1fr auto; gap: .7rem; padding: .55rem .2rem; border-bottom: 1px solid var(--border); font-size: .9rem; align-items: baseline; }
+.tl-row.key .tl-date { color: var(--accent-foreground, #34d399); font-weight: 700; }
+.tl-date { white-space: nowrap; color: var(--muted-foreground); }
+.tl-txt { line-height: 1.45; }
+.tl-tag { font-size: .75rem; opacity: .7; }
+.tl-link { font-size: .8rem; white-space: nowrap; }
+.timeline-link { margin-left: .5rem; }
+.small-select { width: auto; display: inline-block; padding: .45rem .7rem; margin-right: .5rem; }
+.tl-key { font-size: .85rem; color: var(--muted-foreground); margin-left: .4rem; }
+@media (max-width: 700px) { .tl-row { grid-template-columns: 1fr; gap: .15rem; } }

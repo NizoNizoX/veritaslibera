@@ -38,7 +38,7 @@
       videos: '🎬 Videá a reportáže na YouTube', videosAudio: '🎬 Audionahrávky na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskusie ku kauze:',
       videosAudioIntro: 'Originálne nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', sourcesTitle: '📚 Zdroje a overenie', sourcesNote: 'Kauza spracovaná z uvedených primárnych zdrojov; sporné tvrdenia sú atribúované. Stav faktov: december 2026.', period: 'Obdobie',
+      sources: 'Zdroje:', timeline: '📅 Časová os', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a overenie', sourcesNote: 'Kauza spracovaná z uvedených primárnych zdrojov; sporné tvrdenia sú atribúované. Stav faktov: december 2026.', period: 'Obdobie',
       subtitle: 'Kompletný prehľad kauzy — od počiatkov po súčasné súdne rozhodnutia.',
       related: '📌 Ďalšie kauzy', author: 'Autor:', team: 'Kurátorský tím Veritas Libera',
       verified: 'Všetky informácie majú overiteľné zdroje. Posledná aktualizácia: december 2026.',
@@ -104,7 +104,7 @@
       videos: '🎬 Videos & reports on YouTube', videosAudio: '🎬 Wiretap recordings on YouTube',
       videosIntro: 'Video recordings, reports and discussions about the case:',
       videosAudioIntro: 'Original wiretap recordings of the case available on YouTube:',
-      sources: 'Sources:', sourcesTitle: '📚 Sources & verification', sourcesNote: 'The case is built from the primary sources listed above; contested claims are attributed. Facts as of: December 2026.', period: 'Period',
+      sources: 'Sources:', timeline: 'Timeline', sourcesTitle: '📚 Sources & verification', sourcesNote: 'The case is built from the primary sources listed above; contested claims are attributed. Facts as of: December 2026.', period: 'Period',
       subtitle: 'A complete overview of the case — from its origins to the current court rulings.',
       related: '📌 More cases', author: 'Author:', team: 'The Veritas Libera curation team',
       verified: 'All information has verifiable sources. Last updated: December 2026.',
@@ -170,7 +170,7 @@
       videos: '🎬 Videa a reportáže na YouTube', videosAudio: '🎬 Odposlechy na YouTube',
       videosIntro: 'Videozáznamy, reportáže a diskuse k kauze:',
       videosAudioIntro: 'Původní nahrávky kauzy dostupné na YouTube:',
-      sources: 'Zdroje:', sourcesTitle: '📚 Zdroje a ověření', sourcesNote: 'Kauza je zpracována z uvedených primárních zdrojů; sporná tvrzení jsou atribována. Stav faktů: prosinec 2026.', period: 'Období',
+      sources: 'Zdroje:', timeline: 'Časová os', sourcesTitle: '📚 Zdroje a ověření', sourcesNote: 'Kauza je zpracována z uvedených primárních zdrojů; sporná tvrzení jsou atribována. Stav faktů: prosinec 2026.', period: 'Období',
       subtitle: 'Kompletní přehled kauzy — od počátků po současná soudní rozhodnutí.',
       related: '📌 Další kauzy', author: 'Autor:', team: 'Kátorský tým Veritas Libera',
       verified: 'Všechny informace mají dohledatelné zdroje. Aktualizace: prosinec 2026.',
@@ -234,6 +234,50 @@
   // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
   const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl' };
+  function renderTimelinePage() {
+    const app = document.getElementById('app');
+    const T = { sk: { title: 'Časová os všetkých kauz', sub: 'Kľúčové míľniky a súdne rozhodnutia naprieč archívom. Filtruj podľa roka a mesiaca.', year: 'Rok', month: 'Mesiac', allMonths: 'všetky mesiace', allYears: 'všetky roky', keyOnly: 'len kľúčové míľniky', courtsTag: 'súd' },
+                en: { title: 'Timeline of all cases', sub: 'Key milestones and court rulings across the archive. Filter by year and month.', year: 'Year', month: 'Month', allMonths: 'all months', allYears: 'all years', keyOnly: 'key milestones only', courtsTag: 'court' },
+                cz: { title: 'Časová osa všech kauz', sub: 'Klíčové milníky a soudní rozhodnutí napříč archívem.', year: 'Rok', month: 'Měsíc', allMonths: 'všechny měsíce', allYears: 'všechny roky', keyOnly: 'jen klíčové milníky', courtsTag: 'soud' } };
+    const ui = T[LANG] || T.sk;
+    const MONTHS = ['január','február','marec','apríl','máj','jún','júl','august','september','október','november','december'];
+    ensureVLIndex();
+    const state = { y: 'all', m: 'all', k: false };
+    const TITLE_BY_SLUG = {}; ALL_CASES.map(langCase).forEach(c => { TITLE_BY_SLUG[c.slug] = c.title; });
+    const draw = () => {
+      if (!VL_INDEX) { document.getElementById('tl-body').innerHTML = '<p class="text-muted">…</p>'; return; }
+      let ev = VL_INDEX.events.filter(e => e.d);
+      if (state.y !== 'all') ev = ev.filter(e => e.d.slice(0, 4) === state.y);
+      if (state.m !== 'all') ev = ev.filter(e => e.d.length >= 7 && (e.d + '-00').slice(5, 7) === state.m);
+      if (state.k) ev = ev.filter(e => e.k);
+      const years = [...new Set(VL_INDEX.events.filter(e => e.d).map(e => e.d.slice(0, 4)))].sort().reverse();
+      document.getElementById('tl-filters').innerHTML =
+        `<select id="tl-y" class="search-box small-select"><option value="all">${ui.allYears}</option>` + years.map(y => `<option ${state.y === y ? 'selected' : ''}>${y}</option>`).join('') + `</select>` +
+        `<select id="tl-m" class="search-box small-select"><option value="all">${ui.allMonths}</option>` + MONTHS.map((n, i) => `<option value="${String(i + 1).padStart(2, '0')}" ${state.m === String(i + 1).padStart(2, '0') ? 'selected' : ''}>${n}</option>`).join('') + `</select>` +
+        `<label class="tl-key"><input type="checkbox" ${state.k ? 'checked' : ''}/> ${ui.keyOnly}</label>`;
+      document.getElementById('tl-y').onchange = e => { state.y = e.target.value; draw(); };
+      document.getElementById('tl-m').onchange = e => { state.m = e.target.value; draw(); };
+      document.querySelector('#tl-filters .tl-key input').onchange = e => { state.k = e.target.checked; draw(); };
+      document.getElementById('tl-count').textContent = ev.length + ' záznamov';
+      document.getElementById('tl-body').innerHTML = ev.slice(0, 300).map(e => {
+        const dt = e.d.length === 4 ? e.d : e.d.length === 7 ? e.d.slice(0, 4) + ' ' + MONTHS[+e.d.slice(5, 7) - 1] : (+e.d.slice(8, 10)) + '. ' + MONTHS[+e.d.slice(5, 7) - 1] + ' ' + e.d.slice(0, 4);
+        return `<div class="tl-row${e.k ? ' key' : ''}"><span class="tl-date">${dt}</span><span class="tl-txt">${e.t}${e.court ? ' <em class="tl-tag">' + ui.courtsTag + '</em>' : ''}</span><a class="tl-link" href="#/kauzy/${e.c}">${(FLAGS[e.y] || '') + ' ' + (TITLE_BY_SLUG[e.c] || e.c)}</a></div>`;
+      }).join('') || '<p class="text-muted">Žiadne záznamy.</p>';
+    };
+    app.innerHTML = `
+      <div class="page">
+        <div class="about-hero">
+          <h1 class="heading-xl">📅 ${ui.title}</h1>
+          <p class="hero-subtitle">${ui.sub}</p>
+        </div>
+        <div class="filter-bar" id="tl-filters"></div>
+        <p class="text-small kauzy-count" id="tl-count"></p>
+        <div id="tl-body"></div>
+        <p class="text-small" style="margin-top:1rem"><a href="#/kauzy">← ${ui.title === 'Časová os všetkých kauz' ? 'Späť na kauzy' : '←'}</a></p>
+      </div>`;
+    draw();
+  }
+
   const UI_EXTRA = {
     fr: { intro: 'Introduction', figures: 'Personnages clés', timeline: 'Chronologie', financial: 'Aspects financiers', courts: 'Décisions de justice', videos: '🎬 Vidéos et reportages (YouTube)', videosAudio: '🎬 Enregistrements (YouTube)', videosIntro: 'Enregistrements vidéo, reportages et débats sur l’affaire :', videosAudioIntro: 'Enregistrements originaux de l’affaire disponibles sur YouTube :', sources: 'Sources :', sourcesTitle: '📚 Sources et vérification', sourcesNote: 'Le dossier est établi à partir des sources primaires citées ; les affirmations contestées sont attribuées. État des faits : décembre 2026.', period: 'Période', related: '📌 Autres affaires', subtitle: 'Vue complète de l’affaire — des origines aux décisions de justice actuelles.' },
     de: { intro: 'Einführung', figures: 'Schlüsselfiguren', timeline: 'Zeitleiste', financial: 'Finanzielle Aspekte', courts: 'Gerichtsentscheidungen', videos: '🎬 Videos und Berichte (YouTube)', videosAudio: '🎬 Mitschnitte (YouTube)', videosIntro: 'Videoaufnahmen, Berichte und Diskussionen zum Fall:', videosAudioIntro: 'Originalaufnahmen des Falls auf YouTube:', sources: 'Quellen:', sourcesTitle: '📚 Quellen und Überprüfung', sourcesNote: 'Der Fall basiert auf den genannten Primärquellen; strittige Aussagen sind zugeschrieben. Stand: Dezember 2026.', period: 'Zeitraum', related: '📌 Weitere Fälle', subtitle: 'Kompletter Überblick — von den Anfängen bis zu den aktuellen Gerichtsentscheidungen.' },
@@ -257,7 +301,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218t'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218u'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -301,6 +345,25 @@
   }
   const IDX = { cat: null, q: '', country: null, page: 1 };
   const PAGE_SIZE = 10;
+  var FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺', DK: '🇩🇰', MT: '🇲🇹', MD: '🇲🇩', LV: '🇱🇻' }
+  let VL_INDEX = null, VL_INDEX_BEGUN = false, IDX_MAP = null;
+  function ensureVLIndex() {
+    if (VL_INDEX_BEGUN) return; VL_INDEX_BEGUN = true;
+    fetch('index.json?v=20261218b').then(r => r.json()).then(d => {
+      VL_INDEX = d; IDX_MAP = new Map(d.full.map(f => [f.c, f.b])); renderKauzyIndex();
+    }).catch(() => { VL_INDEX_BEGUN = false; });
+  }
+  function scoreTokens(slug, toks) {
+    const b = IDX_MAP && IDX_MAP.get(slug); if (!b) return -1;
+    let sc = 0;
+    for (const t of toks) {
+      let i = -1, n = 0;
+      while ((i = b.indexOf(t, i + 1)) !== -1) { n++; if (n > 99) break; }
+      if (!n) return -1;
+      sc += n;
+    }
+    return sc;
+  }
   window.vlFilter = function (cat) { IDX.cat = (cat === '__all__' || IDX.cat === cat) ? null : cat; IDX.page = 1; renderKauzyIndex(); };
   window.vlCountry = function (code) { IDX.country = (code === '__all__' || IDX.country === code) ? null : code; IDX.cat = null; IDX.page = 1; renderKauzyIndex(); };
   window.vlSearch = function (q) { IDX.q = q; IDX.page = 1; const s = document.activeElement; renderKauzyIndex(); if (s && s.id === 'kauza-search') { const el = document.getElementById('kauza-search'); el.focus(); el.setSelectionStart ? el.setSelectionStart(q.length) : el.setSelectionRange(q.length, q.length); } };
@@ -327,6 +390,8 @@
       renderCaseArticle(hash);
     } else if (hash === '#/about') {
       renderAboutPage();
+    } else if (hash === '#/cas') {
+      renderTimelinePage();
     } else if (hash === '#/navrh') {
       renderSuggestPage();
     } else {
@@ -450,9 +515,24 @@
     let list = ALL_CASES.map(langCase);
     if (IDX.country) list = list.filter(c => (c.country || 'SK') === IDX.country);
     if (IDX.cat) list = list.filter(c => c.kategoria === IDX.cat);
-    if (IDX.q) { const q = IDX.q.toLowerCase(); list = list.filter(c => (c.title + ' ' + c.desc).toLowerCase().includes(q)); }
-    // Sort: SK first alphabetically, then CZ alphabetically
-    list.sort((a, b) => {
+    if (IDX.q) {
+      const q = IDX.q.toLowerCase();
+      if (VL_INDEX && q.length >= 2) {
+        const fold = x => x.normalize("NFD").replace(/[̀-ͯ]/g, "");
+        const toks = [...new Set([...q.split(/\s+/).filter(Boolean), ...q.split(/\s+/).filter(Boolean).map(fold)])];
+        list = list.map(c => ({ c, s: Math.max(scoreTokens(c.slug, toks), (c.title + ' ' + c.desc).toLowerCase().includes(q) ? 1 : 0) }))
+                   .filter(x => x.s > 0);
+        ensureVLIndex();
+        const scored = list.slice();
+        list = scored.sort((a, b) => b.s - a.s).map(x => x.c);
+        list._scored = true;
+      } else {
+        if (q.length >= 2) ensureVLIndex();
+        list = list.filter(c => (c.title + ' ' + c.desc).toLowerCase().includes(q));
+      }
+    }
+    // Sort: SK first alphabetically, then CZ alphabetically (skip when relevance-ranked)
+    if (!list._scored) list.sort((a, b) => {
       const ca = a.country || 'SK';
       const cb = b.country || 'SK';
       if (ca !== cb) return ca === 'SK' ? -1 : 1;
@@ -490,7 +570,7 @@
           <p class="hero-subtitle">${t('kauzySub')}</p>
         </div>
         
-        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}</div>
+        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}<a class="kchip timeline-link" href="#/cas">📅 ${t("timeline")}</a></div>
         <div class="filter-bar chips-row">${chips}</div>
         <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT}) · str. ${IDX.page}/${totalPages}</p>
         <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>${pager}
