@@ -301,7 +301,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218u'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261218v'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -508,7 +508,7 @@
     const FLAGS = { SK: '🇸🇰', CZ: '🇨🇿', DE: '🇩🇪', PL: '🇵🇱', IT: '🇮🇹', ES: '🇪🇸', FR: '🇫🇷', HU: '🇭🇺', AT: '🇦🇹', RO: '🇷🇴', BG: '🇧🇬', GR: '🇬🇷', PT: '🇵🇹', NL: '🇳🇱', BE: '🇧🇪', EU: '🇪🇺', DK: '🇩🇰', MT: '🇲🇹', MD: '🇲🇩', LV: '🇱🇻' };
     const countryCodes = [...new Set(ALL_CASES.map(c => c.country || 'SK'))];
     const cchips = `<button class="kchip cchip${IDX.country ? '' : ' active'}" onclick="vlCountry('__all__')">${t('allCountries')}</button>` +
-      countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" onclick="vlCountry('${code}')">${FLAGS[code] || '🏳️'} ${code}</button>`).join('');
+      countryCodes.map(code => `<button class="kchip cchip${IDX.country === code ? ' active' : ''}" onclick="vlCountry('${code}')">${code}</button>`).join('');
     const cats = [...new Set(ALL_CASES.map(langCase).map(c => c.kategoria).filter(Boolean))];
     const chips = `<button class="kchip${IDX.cat ? '' : ' active'}" onclick="vlFilter('__all__')">${t('filterAll')}</button>` +
       cats.map(cat => `<button class="kchip${IDX.cat === cat ? ' active' : ''}" onclick="vlFilter('${cat}')">${catLabel(cat)}</button>`).join('');
