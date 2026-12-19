@@ -570,7 +570,7 @@
           <p class="hero-subtitle">${t('kauzySub')}</p>
         </div>
         
-        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}<a class="kchip timeline-link" href="#/cas">📅 ${t("timeline")}</a></div>
+        <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" oninput="vlSearch(this.value)" value="${IDX.q.replace(/"/g, '&quot;')}"/>${cchips}<a class="kchip timeline-link" href="#/cas">${t("timeline")}</a></div>
         <div class="filter-bar chips-row">${chips}</div>
         <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT}) · str. ${IDX.page}/${totalPages}</p>
         <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>${pager}
