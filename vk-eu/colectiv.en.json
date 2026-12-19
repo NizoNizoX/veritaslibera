@@ -1,58 +1,140 @@
 {
-  "slug": "colectiv",
-  "emoji": "🕯️",
-  "title": "Colectiv, 11 years on: nobody held responsible",
-  "period": "2015–",
-  "desc": "Eleven years after the Colectiv club fire of 30 October 2015, which killed 65 people, of the state's representatives only the two ISU firefighters are still serving their sentences, and the medical case file \"Colectiv 2\" — 544 volumes and zero suspects — has missed the September 2026 deadline set by the ÎCCJ.",
-  "kategoria": "Nevyriešené prípady",
-  "kategoria_en": "Unsolved cases",
-  "videoUrls": [
-    ["7yYc5VOcHE8", "Antena 3 CNN", "Colectiv, 11 years on: unfinished investigations and the families' questions."],
-    ["5vYSYxv0dWo", "Aleph News", "Documentary about the fire at the Colectiv club and its victims."]
+ "slug": "colectiv",
+ "emoji": "🕯️",
+ "title": "Colectiv, 11 years on: nobody held responsible",
+ "period": "2015–",
+ "desc": "Eleven years after the Colectiv club fire of 30 October 2015, which killed 65 people, of the state's representatives only the two ISU firefighters are still serving their sentences, and the medical case file \"Colectiv 2\" — 544 volumes and zero suspects — has missed the September 2026 deadline set by the ÎCCJ.",
+ "kategoria": "Nevyriešené prípady",
+ "kategoria_en": "Unsolved cases",
+ "videoUrls": [
+  [
+   "7yYc5VOcHE8",
+   "Antena 3 CNN",
+   "Colectiv, 11 years on: unfinished investigations and the families' questions."
   ],
-  "country": "RO",
-  "sections": {
-    "intro": "<p>On the evening of <strong>30 October 2015</strong>, at the Colectiv club on Tăbăcarilor Street 7 (Sector 4, Bucharest), fireworks set off during a concert by the band Goodbye to Gravity ignited the insulation material on the ceiling. <strong>27 people died</strong> on the night of the fire and another <strong>37</strong> in the following months; in July 2017 a survivor became, according to the victims' association, the <strong>65th</strong> to die. More than 160 injured people were taken to Bucharest hospitals and 34 were transferred to clinics in Austria, Belgium, the Netherlands, Germany, the United Kingdom, Norway, Israel and Switzerland. On 3 November 2015 thousands of protesters demanded the resignation of Prime Minister Victor Ponta, Deputy Prime Minister Gabriel Oprea and Sector 4 mayor Cristian Popescu-Piedone; on <strong>4 November 2015</strong> the Ponta government and Piedone resigned.</p><p>The main case (club owners, pyrotechnicians, firefighters) ended with final rulings on <strong>12 May 2022</strong> at the Bucharest Court of Appeal: Alin George Anastasescu 11 years and 8 months, Costin Mincu 8 years, Paul Gancea <strong>6 years and 4 months</strong>, Piedone <strong>4 years</strong>, and firefighters Antonina Radu and George Matei <strong>8 years and 8 months</strong> each. In 2023 the ÎCCJ upheld Piedone's cassation appeal and acquitted him, finding that the act is not provided for by criminal law; he had been released after one year in prison. Antonina Radu fled to the Republic of Moldova before the ruling, and on 21 May 2026 the Ministry of Justice announced she had been incarcerated there, where she is serving <strong>6 years</strong> instead of 8 years and 8 months.</p><p>The medical case file \"Colectiv 2\" — how the injured were treated, nosocomial infections and transfers abroad — was closed twice and reopened in 2019 and 2025. On <strong>17 March 2026</strong> ÎCCJ judge Alin Sorin Nicolescu upheld the relatives' objections and set a deadline of <strong>17 September 2026</strong> for its completion; on 30 October 2026 the file had <strong>544 volumes and zero suspects</strong>, and the deadline had passed. According to Snoop, of the state's representatives only the two firefighters remain definitively convicted.</p>",
-    "sources_intro": "<a href='https://www.radioconstanta.ro/2026-10-30/se-implinesc-11-ani-de-la-tragicul-eveniment-din-clubul-colectiv/' target='_blank' rel='noopener'>Radio România Constanța — 11 years since the Colectiv club tragedy (30 October 2026)</a> · <a href='https://snoop.ro/11-ani-de-la-colectiv-justitia-romana-a-depasit-termenul-limita-setat-tot-de-justitia-romana-in-dosarul-cu-544-de-volume-si-0-suspecti/' target='_blank' rel='noopener'>Snoop — 544 volumes and 0 suspects, the deadline missed (30 October 2026)</a> · <a href='https://www.radioromania.ro/Actualitate/11-ani-de-la-tragedia-colectiv-65-de-vieti-pierdute-anchete-nefinalizate-si-intrebari-fara-raspuns-id233141.html' target='_blank' rel='noopener'>Radio România — 65 lives lost, unfinished investigations (30 October 2026)</a> · <a href='https://www.gsp.ro/gsp-special/stiri-extrasport/sentintele-definitive-in-dosarul-colectiv-663384.html' target='_blank' rel='noopener'>GSP — the final sentences of 12 May 2022</a> · <a href='https://www.juridice.ro/667926/curtea-de-apel-bucuresti-condamnari-definitive-in-dosarul-colectiv.html' target='_blank' rel='noopener'>Juridice.ro — final convictions in the \"Colectiv\" case</a> · <a href='https://agerpres.ro/justitie/2026/05/22/o-femeie-pompier-condamnata-in-dosarul-colectiv-si-fugita-din-romania-va-executa-o-pedeapsa-mai-mica--1559008' target='_blank' rel='noopener'>Agerpres — Antonina Radu, incarcerated in the Republic of Moldova (22 May 2026)</a>",
-    "figures": [
-      ["Colectiv club", "the club at Tăbăcarilor Street 7, Sector 4, Bucharest, where the fire broke out on 30 October 2015"],
-      ["Alin George Anastasescu", "co-owner of the Colectiv club, finally sentenced to 11 years and 8 months in prison"],
-      ["Paul Gancea", "co-owner of the Colectiv club, finally sentenced to 6 years and 4 months in prison"],
-      ["Cristian Popescu-Piedone", "Sector 4 mayor, sentenced to 4 years in 2022, acquitted by the ÎCCJ in 2023"],
-      ["Antonina Radu", "Bucharest ISU firefighter, sentenced to 8 years and 8 months; incarcerated in the Republic of Moldova, serving 6 years"],
-      ["Asociația Colectiv GTG 3010", "the association of the victims and their families"]
-    ],
-    "timeline": [
-      ["30 October 2015", "Fire at the Colectiv club during a concert by the band Goodbye to Gravity: 27 dead that night, more than 160 injured", true],
-      ["4 November 2015", "After the 3 November protests, the Ponta government and Sector 4 mayor Cristian Popescu-Piedone resign", null],
-      ["28 April 2016", "The club's three owners, the owner and director of the fireworks company and the pyrotechnicians are indicted", null],
-      ["28 October 2016", "DNA military prosecutors indict firefighters Antonina Radu and George Petrică Matei", null],
-      ["July 2017", "The death of a survivor is recorded by the victims' association as the 65th victim of the fire", null],
-      ["12 May 2022", "The Bucharest Court of Appeal hands down final sentences in the main case: Anastasescu 11 years and 8 months, Mincu 8 years, Gancea 6 years and 4 months, Piedone 4 years, Radu and Matei 8 years and 8 months each", true],
-      ["2023", "The ÎCCJ upholds Cristian Popescu-Piedone's cassation appeal and acquits him: the act is not provided for by criminal law", null],
-      ["17 March 2026", "The ÎCCJ sets a deadline of 17 September 2026 for the completion of the medical case file \"Colectiv 2\"", null],
-      ["21 May 2026", "The Ministry of Justice announces that Antonina Radu has been incarcerated in the Republic of Moldova, where she is serving 6 years", null],
-      ["30 October 2026", "Eleven years on, the medical case file has 544 volumes and zero suspects, and the September deadline has been missed", true]
-    ],
-    "financial": [
-      "<strong>65 dead</strong> — 27 on the night of the fire, 37 in the following months and the 65th in July 2017",
-      "<strong>more than 160 injured</strong> — of whom 34 were transferred to clinics abroad",
-      "<strong>more than EUR 50 million</strong> — moral and material damages awarded by the Bucharest Tribunal, jointly with Sector 4 City Hall and ISU București-Ilfov",
-      "<strong>544 volumes, zero suspects</strong> — the size of the medical case file \"Colectiv 2\" eleven years after the tragedy",
-      "<strong>8 years and 8 months vs. 6 years</strong> — Antonina Radu's sentence in Romania and the reduced sentence she is serving in the Republic of Moldova"
-    ],
-    "courts": [
-      ["December 2019", "Bucharest Tribunal: Piedone 8 years and 6 months; the owners 11 years and 8 months each; firefighters Radu and Matei 9 years and 2 months each", null],
-      ["12 May 2022", "Bucharest Court of Appeal, final ruling: Anastasescu 11 years and 8 months, Mincu 8 years, Gancea 6 years and 4 months, Piedone 4 years, Radu and Matei 8 years and 8 months each", true],
-      ["2023", "The ÎCCJ upholds Piedone's cassation appeal and acquits him: the act is not provided for by criminal law", null],
-      ["17 March 2026", "ÎCCJ judge Alin Sorin Nicolescu upholds the relatives' objections and sets a deadline of 17 September 2026 for the completion of the medical case file", true]
-    ]
-  },
-  "themes": [
-    "justícia",
-    "bezpecnost"
+  [
+   "5vYSYxv0dWo",
+   "Aleph News",
+   "Documentary about the fire at the Colectiv club and its victims."
+  ]
+ ],
+ "country": "RO",
+ "sections": {
+  "intro": "<p>On the evening of <strong>30 October 2015</strong>, at the Colectiv club on Tăbăcarilor Street 7 (Sector 4, Bucharest), fireworks set off during a concert by the band Goodbye to Gravity ignited the insulation material on the ceiling. <strong>27 people died</strong> on the night of the fire and another <strong>37</strong> in the following months; in July 2017 a survivor became, according to the victims' association, the <strong>65th</strong> to die. More than 160 injured people were taken to Bucharest hospitals and 34 were transferred to clinics in Austria, Belgium, the Netherlands, Germany, the United Kingdom, Norway, Israel and Switzerland. On 3 November 2015 thousands of protesters demanded the resignation of Prime Minister Victor Ponta, Deputy Prime Minister Gabriel Oprea and Sector 4 mayor Cristian Popescu-Piedone; on <strong>4 November 2015</strong> the Ponta government and Piedone resigned.</p><p>The main case (club owners, pyrotechnicians, firefighters) ended with final rulings on <strong>12 May 2022</strong> at the Bucharest Court of Appeal: Alin George Anastasescu 11 years and 8 months, Costin Mincu 8 years, Paul Gancea <strong>6 years and 4 months</strong>, Piedone <strong>4 years</strong>, and firefighters Antonina Radu and George Matei <strong>8 years and 8 months</strong> each. In 2023 the ÎCCJ upheld Piedone's cassation appeal and acquitted him, finding that the act is not provided for by criminal law; he had been released after one year in prison. Antonina Radu fled to the Republic of Moldova before the ruling, and on 21 May 2026 the Ministry of Justice announced she had been incarcerated there, where she is serving <strong>6 years</strong> instead of 8 years and 8 months.</p><p>The medical case file \"Colectiv 2\" — how the injured were treated, nosocomial infections and transfers abroad — was closed twice and reopened in 2019 and 2025. On <strong>17 March 2026</strong> ÎCCJ judge Alin Sorin Nicolescu upheld the relatives' objections and set a deadline of <strong>17 September 2026</strong> for its completion; on 30 October 2026 the file had <strong>544 volumes and zero suspects</strong>, and the deadline had passed. According to Snoop, of the state's representatives only the two firefighters remain definitively convicted.</p>",
+  "sources_intro": "<a href='https://www.radioconstanta.ro/2026-10-30/se-implinesc-11-ani-de-la-tragicul-eveniment-din-clubul-colectiv/' target='_blank' rel='noopener'>Radio România Constanța — 11 years since the Colectiv club tragedy (30 October 2026)</a> · <a href='https://snoop.ro/11-ani-de-la-colectiv-justitia-romana-a-depasit-termenul-limita-setat-tot-de-justitia-romana-in-dosarul-cu-544-de-volume-si-0-suspecti/' target='_blank' rel='noopener'>Snoop — 544 volumes and 0 suspects, the deadline missed (30 October 2026)</a> · <a href='https://www.radioromania.ro/Actualitate/11-ani-de-la-tragedia-colectiv-65-de-vieti-pierdute-anchete-nefinalizate-si-intrebari-fara-raspuns-id233141.html' target='_blank' rel='noopener'>Radio România — 65 lives lost, unfinished investigations (30 October 2026)</a> · <a href='https://www.gsp.ro/gsp-special/stiri-extrasport/sentintele-definitive-in-dosarul-colectiv-663384.html' target='_blank' rel='noopener'>GSP — the final sentences of 12 May 2022</a> · <a href='https://agerpres.ro/justitie/2026/05/22/o-femeie-pompier-condamnata-in-dosarul-colectiv-si-fugita-din-romania-va-executa-o-pedeapsa-mai-mica--1559008' target='_blank' rel='noopener'>Agerpres — Antonina Radu, incarcerated in the Republic of Moldova (22 May 2026)</a>",
+  "figures": [
+   [
+    "Colectiv club",
+    "the club at Tăbăcarilor Street 7, Sector 4, Bucharest, where the fire broke out on 30 October 2015"
+   ],
+   [
+    "Alin George Anastasescu",
+    "co-owner of the Colectiv club, finally sentenced to 11 years and 8 months in prison"
+   ],
+   [
+    "Paul Gancea",
+    "co-owner of the Colectiv club, finally sentenced to 6 years and 4 months in prison"
+   ],
+   [
+    "Cristian Popescu-Piedone",
+    "Sector 4 mayor, sentenced to 4 years in 2022, acquitted by the ÎCCJ in 2023"
+   ],
+   [
+    "Antonina Radu",
+    "Bucharest ISU firefighter, sentenced to 8 years and 8 months; incarcerated in the Republic of Moldova, serving 6 years"
+   ],
+   [
+    "Asociația Colectiv GTG 3010",
+    "the association of the victims and their families"
+   ]
   ],
-  "rok_zaciatok": 2015,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "30 October 2015",
+    "Fire at the Colectiv club during a concert by the band Goodbye to Gravity: 27 dead that night, more than 160 injured",
+    true
+   ],
+   [
+    "4 November 2015",
+    "After the 3 November protests, the Ponta government and Sector 4 mayor Cristian Popescu-Piedone resign",
+    null
+   ],
+   [
+    "28 April 2016",
+    "The club's three owners, the owner and director of the fireworks company and the pyrotechnicians are indicted",
+    null
+   ],
+   [
+    "28 October 2016",
+    "DNA military prosecutors indict firefighters Antonina Radu and George Petrică Matei",
+    null
+   ],
+   [
+    "July 2017",
+    "The death of a survivor is recorded by the victims' association as the 65th victim of the fire",
+    null
+   ],
+   [
+    "12 May 2022",
+    "The Bucharest Court of Appeal hands down final sentences in the main case: Anastasescu 11 years and 8 months, Mincu 8 years, Gancea 6 years and 4 months, Piedone 4 years, Radu and Matei 8 years and 8 months each",
+    true
+   ],
+   [
+    "2023",
+    "The ÎCCJ upholds Cristian Popescu-Piedone's cassation appeal and acquits him: the act is not provided for by criminal law",
+    null
+   ],
+   [
+    "17 March 2026",
+    "The ÎCCJ sets a deadline of 17 September 2026 for the completion of the medical case file \"Colectiv 2\"",
+    null
+   ],
+   [
+    "21 May 2026",
+    "The Ministry of Justice announces that Antonina Radu has been incarcerated in the Republic of Moldova, where she is serving 6 years",
+    null
+   ],
+   [
+    "30 October 2026",
+    "Eleven years on, the medical case file has 544 volumes and zero suspects, and the September deadline has been missed",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>65 dead</strong> — 27 on the night of the fire, 37 in the following months and the 65th in July 2017",
+   "<strong>more than 160 injured</strong> — of whom 34 were transferred to clinics abroad",
+   "<strong>more than EUR 50 million</strong> — moral and material damages awarded by the Bucharest Tribunal, jointly with Sector 4 City Hall and ISU București-Ilfov",
+   "<strong>544 volumes, zero suspects</strong> — the size of the medical case file \"Colectiv 2\" eleven years after the tragedy",
+   "<strong>8 years and 8 months vs. 6 years</strong> — Antonina Radu's sentence in Romania and the reduced sentence she is serving in the Republic of Moldova"
+  ],
+  "courts": [
+   [
+    "December 2019",
+    "Bucharest Tribunal: Piedone 8 years and 6 months; the owners 11 years and 8 months each; firefighters Radu and Matei 9 years and 2 months each",
+    null
+   ],
+   [
+    "12 May 2022",
+    "Bucharest Court of Appeal, final ruling: Anastasescu 11 years and 8 months, Mincu 8 years, Gancea 6 years and 4 months, Piedone 4 years, Radu and Matei 8 years and 8 months each",
+    true
+   ],
+   [
+    "2023",
+    "The ÎCCJ upholds Piedone's cassation appeal and acquits him: the act is not provided for by criminal law",
+    null
+   ],
+   [
+    "17 March 2026",
+    "ÎCCJ judge Alin Sorin Nicolescu upholds the relatives' objections and sets a deadline of 17 September 2026 for the completion of the medical case file",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "justícia",
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2015,
+ "rok_koniec": null,
+ "stav": "behí"
 }
