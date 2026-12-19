@@ -6,7 +6,7 @@
 
 ## 1. Čo toto je
 
-Kurátorský archív verejných kauz (SK + CZ + HU + EÚ, 120 kariet). Statické SPA bez build-stepu:
+Kurátorský archív verejných kauz (SK + CZ + HU + EÚ, 125 kariet). Statické SPA bez build-stepu:
 `index.html` + `app.js` + `styles.css` + **`cases.json`** (jediný zdroj obsahu), hosting GitHub Pages
 (repo `NizoNizoX/veritaslibera`, branch `main`), doména veritaslibera.eu cez Cloudflare proxy.
 Dátové adresáre kariet: `vk-cases/ vk-en/ vk-cz/ vk-hu/ vk-eu/ vk-dates/` (triedy `vk-*`).
@@ -55,7 +55,7 @@ cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.j
    **NIKDY DashScope/Alibaba qwen modely** — texty s násilím/extrémizmom deterministicky odmietnu (`HTTP 400 data_inspection_failed`) uprostred práce. Toto zablokovalo 2 z 12 dávok pri buildu archívu.
    V prompte subagentovi: presná schéma sekcie 2, tvrdé pravidlá sekcie 3, výsledok zapísať SUBOROM (`write_file`), do odpovede len cesty + validačný riadok (nepchať JSON do kontextu — vie mať státisíce znakov).
 3. **Validácia** (skriptom, nie očami): title<=50, kategoria zo 8, period regex `\d{4}(–\d{4}|–)`, figures 3-6, timeline 6-10 s 1-3× true, financial 0-5, courts 0-5, intro>=2 `<p>`, správny prvý anchor, žiadne cudzie mesiace v SK (POZOR: validačný regex musí byť case-sensitive — `november/december/september/august` sú zhodné SK/EN, case-insensitive dáva false positive), oEmbed 200 pre každé video.
-4. **Záloha dát** (mimo repa, na PC Miloša): `C:\Users\nizo\veritaslibera-cases-master.json` (SK), `C:\Users\nizo\vk-cases\<slug>.json`, `C:\Users\nizo\vk-en\<slug>.json`. Stav 18.12.2026: 55 SK v masteri (54 spisovna + daniel-bombic) + 6 legacy inline bez EN + 7 CZ dossierov → `cases.json` sk:61 / en:62 / cz:7 / sk_cz:7 (spolu 68 kariet, 3jazykovy prepínac).
+4. **Záloha dát** (mimo repa, na PC Miloša): `C:\Users\nizo\veritaslibera-cases-master.json` (SK), `C:\Users\nizo\vk-cases\<slug>.json`, `C:\Users\nizo\vk-en\<slug>.json`. Stav 19.12.2026: `cases.json` sk:65 / en:119 / cz:17 / sk_cz:17 / hu:13 / sk_hu:13 / eu:30 / sk_eu:30 = 125 kariet — autoritatívny súhrn je vždy HANDOFF.md §2 + live, tu len backup cesty.
 5. **Rebuild `cases.json`**: `C:\Users\nizo\build_cases_json.py` (zlúči master + inline + vk-en) alebo append priamo do poľa.
 6. **Commit + push** (sekcia 6).
 
