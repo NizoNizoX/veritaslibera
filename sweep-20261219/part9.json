@@ -1,0 +1,55 @@
+{
+ "batch": 9,
+ "cards": [
+  {
+   "slug": "srebrna-dwie-wieze",
+   "status": "NOCHANGE",
+   "note": "Po 27.11.2026 ziadne meritórne rozhodnutie: Sąd Okręgowy w Warszawie o rozsahu zażalenia zatiaľ nerozhodol (žiadny termín ani postanowienie v zdrojoch); 15.12.2026 medialna odpoveď prokuratúry na tvrdenia R. Giertycha nie je meritórnou udalosťou."
+  },
+  {
+   "slug": "tel-drum-dragnea",
+   "status": "NOCHANGE",
+   "note": "Po 27.11.2026 len procesné: ÎCCJ určila prvý termín k žiadosti o reabilitare na 3.2.2027 (News.ro/24newsro, 9.12.2026); hlavný dosar Tel Drum je stále v camera preliminară, žiadne nové meritórne rozhodnutie."
+  },
+  {
+   "slug": "traghettopoli",
+   "status": "DIFF",
+   "add_timeline": [
+    [
+     "novembre 2026",
+     "La Procura di Genova chiede l'archiviazione per gran parte dei circa 120 indagati, tra cui il sindaco di Olbia Settimo Nizzi, l'ex presidente dell'Autorità portuale della Sardegna Massimo Deiana e Roberto Isidori; la decisione spetta al gip del Tribunale di Genova",
+     null
+    ]
+   ],
+   "set": {
+    "stav": "behí",
+    "rok_koniec": null
+   },
+   "new_sources": [
+    {
+     "url": "https://www.sardegnatomorrow.it/gallura-nord-est/news/traghettopoli-verso-larchiviazione-per-numerosi-indagati-svolta-nellinchiesta-moby/",
+     "label_orig": "Sardegna Tomorrow — Traghettopoli, verso l'archiviazione per numerosi indagati (15 novembre 2026)",
+     "label_en": "Sardegna Tomorrow — Traghettopoli, dismissal sought for numerous defendants (15 November 2026)",
+     "label_sk": "Sardegna Tomorrow — Traghettopoli, navrhované zastavenie pre mnohých obvinených (15. novembra 2026)"
+    },
+    {
+     "url": "https://genova.repubblica.it/cronaca/2026/07/27/news/inchiesta_traghettopoli_nuove_richieste_di_archiviazione_anche_renzo_nisi-425494533/",
+     "label_orig": "la Repubblica (Genova) — Inchiesta Traghettopoli, nuove richieste di archiviazione (27 luglio 2026)",
+     "label_en": "la Repubblica (Genova) — Traghettopoli investigation, new dismissal requests (27 July 2026)",
+     "label_sk": "la Repubblica (Genova) — Vyšetrovanie Traghettopoli, nové návrhy na zastavenie (27. júla 2026)"
+    }
+   ],
+   "note": "Po februari 2026 (Cassazione) žiadne meritórne rozhodnutie gip; novinka je vlna návrhov prokuratúry na archiviazione (júl 2026 ďalších 23 osôb vrátane Renzo Nisiho, november 2026 pre väčšinu z cca 120 obvinených), o ktorých rozhoduje gip Tribunale di Genova. Podložené dvoma nezávislými zdrojmi (Sardegna Tomorrow 15.11.2026, la Repubblica Genova 27.7.2026), oba URL overené 200; stav kauzy zostáva 'behí'."
+  },
+  {
+   "slug": "unios-forrasok-befagyasztasa",
+   "status": "NOCHANGE",
+   "note": "Posledná položka timeline je 2026. december 23. (10 mld EUR prevod) — neskoršia udalosť než dnešný dátum sweepu (19.12.2026), žiadnu novšiu vecnú zmenu nemožno nájsť."
+  },
+  {
+   "slug": "volner-schadl",
+   "status": "NOCHANGE",
+   "note": "Po 16.12.2026 len parlamentné vyšetrovacie výbory (Schadl a Völner vypovedali 16.–18.12.2026, vinu popierajú — 444.hu, Telex, Infostart); trestný proces před Fővárosi Törvényszék pokračuje, žiadny rozsudok ani iné meritórne rozhodnutie."
+  }
+ ]
+}

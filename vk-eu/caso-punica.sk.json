@@ -1,46 +1,119 @@
 {
-  "slug": "caso-punica",
-  "emoji": "🏛️",
-  "title": "Kauza Púnica: madridská sieť",
-  "period": "2014–",
-  "desc": "Makrokauza komunálnej korupcie v Madridskom autonómnom spoločenstve. V prvom veľkom rozsudku odsúdil Národný súd (Audiencia Nacional) Francisca Granadosa na 2 roky a 6 mesiacov väzenia za zvýhodňovanie zákaziek pre Waiter Music v rokoch 2007 až 2014.",
-  "kategoria": "Korupcia",
-  "country": "ES",
-  "themes": ["korupcia"],
-  "stav": "behí",
-  "rok_zaciatok": 2014,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["2A4t_SAQMTc", "Kauza Púnica: odsúdenie Francisca Granadosa", "Video o makrokauze Púnica a rozsudku Národného súdu."],
-    ["bW51go8YV_w", "Púnica: Waiter Music a obstarané zákazky na slávnosti", "Audiovizuálny materiál o sieti zákaziek v mestských úradoch vedených PP."],
-    ["KLOJx0LqiIw", "Sieť Púnica vysvetlená", "Videoprehľad makrokauzy komunálnej korupcie."]
+ "slug": "caso-punica",
+ "emoji": "🏛️",
+ "title": "Kauza Púnica: madridská sieť",
+ "period": "2014–",
+ "desc": "Makrokauza komunálnej korupcie v Madridskom autonómnom spoločenstve. V prvom veľkom rozsudku odsúdil Národný súd (Audiencia Nacional) Francisca Granadosa na 2 roky a 6 mesiacov väzenia za zvýhodňovanie zákaziek pre Waiter Music v rokoch 2007 až 2014.",
+ "kategoria": "Korupcia",
+ "country": "ES",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2014,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "2A4t_SAQMTc",
+   "Kauza Púnica: odsúdenie Francisca Granadosa",
+   "Video o makrokauze Púnica a rozsudku Národného súdu."
   ],
-  "sections": {
-    "intro": "<p><strong>Národný súd (Audiencia Nacional)</strong> odsúdil <strong>2. júla 2026</strong> bývalého člena vlády Madridského autonómneho spoločenstva pre predsedníctvo a bývalého starostu Valdemora <strong>Francisca Granadosa</strong> na <strong>2 roky a 6 mesiacov</strong> väzenia za trestné činy pokračujúceho podvodu a prevaricación (svojvoľné porušenie úradnej povinnosti), k tomu <strong>8 rokov a 6 mesiacov</strong> zákazu výkonu verejnej funkcie alebo zamestnania, za zvýhodňovanie zadávania zákaziek spoločnosti na organizovanie podujatí <strong>Waiter Music</strong> v rokoch 2007 až 2014. Rozsudok prvého senátu Trestného kolégia rieši samostatnú časť 7 makrokauzy <strong>Púnica</strong>, v ktorej sa súdilo 14 osôb, okrem iných starostov a technikov. Rozhodnutie nie je právoplatné.</p><p>Súd považuje za preukázané, že Granados konal ako «hybný a uľahčujúci prvok systému» z pozície politickej moci a určujúceho vplyvu, bez priamej správnej právomoci, a že z toho vzťahu profitoval v podobe «neodplácaných vecných plnení»: súkromných podujatí, ktoré platil podnikateľ <strong>José Luis Huerta Valbuena</strong>, vlastník Waiter Music, zosnulý predtým, ako sa mohol postaviť pred súd, a podľa prokuratúry Granadosov priateľ z čias jeho starostovania. Waiter Music spolupracovala s mestským úradom Valdemoro v rokoch 2004 až 2013 a v rokoch 2007 až 2011 s úradmi Móstoles, San Martín de la Vega, Algete, Chinchón, Ciempozuelos, Torrejón de Velasco a Moraleja de En Medio, všetkými vedenými starostami PP; podľa preukázaných skutočností boli správne spisy, ak vôbec existovali, vopred určené na to, aby slávnostné patrocíniá, karnevaly alebo sprievody Troch kráľov dostala Waiter Music alebo spoločnosti kontrolované podnikateľom.</p><p>Rozsudok odsudzuje aj bývalých starostov Valdemora <strong>José Carlosa Bozu</strong> (4 roky) a <strong>José Miguela Morena</strong> (2 roky), bývalého senátora PP <strong>Davida Erguida</strong> (2 roky) a bývalých starostov Ciempozuelos <strong>Maríu Ángeles Herrera</strong> a Moraleja de En Medio <strong>Carlosa Alberta Estradu</strong> (2 roky každý) a oslobodzuje bývalých starostov Móstoles Estebana Parra a Daniela Ortiza Espeja, jedného mestského poslanca v Algete a Carmen Platu, bývalú riaditeľku Fundación Arpegio. Neukladá občianskoprávnu zodpovednosť, keďže nemá za preukázané, že by mestské úrady platili výdavky nezodpovedajúce vykonaným službám. Operácia Púnica vypukla v októbri 2014; Granados strávil dva a pol roka vo väzbe (2014–2017) a toto je jeho druhé odsúdenie v makrokauze, po dvoch rokoch väzenia za využitie tipu od príslušníka Guardia Civil.</p>",
-    "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion\" target=\"_blank\" rel=\"noopener\">CGPJ — odsúdenie Francisca Granadosa (2. júl 2026)</a> · <a href=\"https://efe.com/espana/2026-07-02/granados-condena-prision-punica/\" target=\"_blank\" rel=\"noopener\">EFE — Granados odsúdený na dva a pol roka (2. júl 2026)</a> · <a href=\"https://www.elespanol.com/espana/tribunales/20260702/granados-condenado-anos-medio-facilitador-politico-amanos-waiter-music/1003744308280_0.html\" target=\"_blank\" rel=\"noopener\">El Español — Granados odsúdený ako politický facilitátor (2. júl 2026)</a> · <a href=\"https://www.lavozdegalicia.es/noticia/espana/2026/07/02/audiencia-nacional-condena-dos-anos-medio-carcel-francisco-granados/00031783005764951502969.htm\" target=\"_blank\" rel=\"noopener\">La Voz de Galicia — rozsudok v prvom procese Púnica (2. júl 2026)</a>",
-    "figures": [
-      ["Francisco Granados", "Bývalý člen vlády Madridského autonómneho spoločenstva pre predsedníctvo, bývalý starosta Valdemora a bývalý generálny tajomník PP v Madride; odsúdený na 2 roky a 6 mesiacov"],
-      ["José Luis Huerta Valbuena", "Podnikateľ, vlastník Waiter Music; zomrel pred procesom"],
-      ["José Carlos Boza", "Bývalý starosta Valdemora; odsúdený na 4 roky"],
-      ["José Miguel Moreno", "Bývalý starosta Valdemora; odsúdený na 2 roky"],
-      ["María Ángeles Herrera", "Bývalá starostka Ciempozuelos; odsúdená na 2 roky"],
-      ["Carlos Alberto Estrada", "Bývalý starosta Moraleja de En Medio; odsúdený na 2 roky"]
-    ],
-    "timeline": [
-      ["2004", "Waiter Music začína zmluvný vzťah s mestským úradom Valdemoro, ktorý trvá do roku 2013", null],
-      ["2007", "Začínajú zadávania slávností pre Waiter Music, ktoré rozsudok označuje za preukázané (2007–2014)", null],
-      ["Október 2014", "Vypuká operácia Púnica, makrokauza komunálnej korupcie; Granados zostáva vo väzbe v rokoch 2014 až 2017", true],
-      ["Prvý štvrťrok 2026", "Národný súd (Audiencia Nacional) pojednáva proces Waiter Music, samostatnú časť 7 kauzy Púnica", null],
-      ["Máj 2026", "Sudca Národného súdu Antonio Piña posiela Granadosa, Javiera Lópeza Madrida a Davida Marjalizu pred súd v samostatnej časti 8", null],
-      ["2. júla 2026", "Národný súd odsudzuje Granadosa na 2 roky a 6 mesiacov väzenia za pokračujúci podvod a prevaricación", true],
-      ["2. júla 2026", "Bývalí starostovia Valdemora José Carlos Boza a José Miguel Moreno dostávajú 4 a 2 roky, starostovia Móstoles sú oslobodení", null]
-    ],
-    "financial": [
-      "<strong>Stovky tisíc eur</strong> žiadala v občianskoprávnej zodpovednosti od obvinených súkromná obžaloba Adade; Národný súd (Audiencia Nacional) ju neukladá, pretože nemá za preukázané, že by mestské úrady platili výdavky nezodpovedajúce vykonaným službám"
-    ],
-    "courts": [
-      ["2. júla 2026", "Prvý senát Trestného kolégia Národného súdu (Audiencia Nacional) odsudzuje Francisca Granadosa na 2 roky a 6 mesiacov väzenia a 8 rokov a 6 mesiacov zákazu výkonu funkcie za pokračujúci podvod a prevaricación (samostatná časť 7 kauzy Púnica)", true],
-      ["2. júla 2026", "Ten istý rozsudok odsudzuje štyroch bývalých starostov a bývalého senátora PP Davida Erguida, oslobodzuje dvoch bývalých starostov Móstoles a ďalších dvoch obvinených a neukladá občianskoprávnu zodpovednosť", null]
-    ]
-  }
+  [
+   "bW51go8YV_w",
+   "Púnica: Waiter Music a obstarané zákazky na slávnosti",
+   "Audiovizuálny materiál o sieti zákaziek v mestských úradoch vedených PP."
+  ],
+  [
+   "KLOJx0LqiIw",
+   "Sieť Púnica vysvetlená",
+   "Videoprehľad makrokauzy komunálnej korupcie."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>Národný súd (Audiencia Nacional)</strong> odsúdil <strong>2. júla 2026</strong> bývalého člena vlády Madridského autonómneho spoločenstva pre predsedníctvo a bývalého starostu Valdemora <strong>Francisca Granadosa</strong> na <strong>2 roky a 6 mesiacov</strong> väzenia za trestné činy pokračujúceho podvodu a prevaricación (svojvoľné porušenie úradnej povinnosti), k tomu <strong>8 rokov a 6 mesiacov</strong> zákazu výkonu verejnej funkcie alebo zamestnania, za zvýhodňovanie zadávania zákaziek spoločnosti na organizovanie podujatí <strong>Waiter Music</strong> v rokoch 2007 až 2014. Rozsudok prvého senátu Trestného kolégia rieši samostatnú časť 7 makrokauzy <strong>Púnica</strong>, v ktorej sa súdilo 14 osôb, okrem iných starostov a technikov. Rozhodnutie nie je právoplatné.</p><p>Súd považuje za preukázané, že Granados konal ako «hybný a uľahčujúci prvok systému» z pozície politickej moci a určujúceho vplyvu, bez priamej správnej právomoci, a že z toho vzťahu profitoval v podobe «neodplácaných vecných plnení»: súkromných podujatí, ktoré platil podnikateľ <strong>José Luis Huerta Valbuena</strong>, vlastník Waiter Music, zosnulý predtým, ako sa mohol postaviť pred súd, a podľa prokuratúry Granadosov priateľ z čias jeho starostovania. Waiter Music spolupracovala s mestským úradom Valdemoro v rokoch 2004 až 2013 a v rokoch 2007 až 2011 s úradmi Móstoles, San Martín de la Vega, Algete, Chinchón, Ciempozuelos, Torrejón de Velasco a Moraleja de En Medio, všetkými vedenými starostami PP; podľa preukázaných skutočností boli správne spisy, ak vôbec existovali, vopred určené na to, aby slávnostné patrocíniá, karnevaly alebo sprievody Troch kráľov dostala Waiter Music alebo spoločnosti kontrolované podnikateľom.</p><p>Rozsudok odsudzuje aj bývalých starostov Valdemora <strong>José Carlosa Bozu</strong> (4 roky) a <strong>José Miguela Morena</strong> (2 roky), bývalého senátora PP <strong>Davida Erguida</strong> (2 roky) a bývalých starostov Ciempozuelos <strong>Maríu Ángeles Herrera</strong> a Moraleja de En Medio <strong>Carlosa Alberta Estradu</strong> (2 roky každý) a oslobodzuje bývalých starostov Móstoles Estebana Parra a Daniela Ortiza Espeja, jedného mestského poslanca v Algete a Carmen Platu, bývalú riaditeľku Fundación Arpegio. Neukladá občianskoprávnu zodpovednosť, keďže nemá za preukázané, že by mestské úrady platili výdavky nezodpovedajúce vykonaným službám. Operácia Púnica vypukla v októbri 2014; Granados strávil dva a pol roka vo väzbe (2014–2017) a toto je jeho druhé odsúdenie v makrokauze, po dvoch rokoch väzenia za využitie tipu od príslušníka Guardia Civil.</p>",
+  "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion\" target=\"_blank\" rel=\"noopener\">CGPJ — odsúdenie Francisca Granadosa (2. júl 2026)</a> · <a href=\"https://efe.com/espana/2026-07-02/granados-condena-prision-punica/\" target=\"_blank\" rel=\"noopener\">EFE — Granados odsúdený na dva a pol roka (2. júl 2026)</a> · <a href=\"https://www.elespanol.com/espana/tribunales/20260702/granados-condenado-anos-medio-facilitador-politico-amanos-waiter-music/1003744308280_0.html\" target=\"_blank\" rel=\"noopener\">El Español — Granados odsúdený ako politický facilitátor (2. júl 2026)</a> · <a href=\"https://www.lavozdegalicia.es/noticia/espana/2026/07/02/audiencia-nacional-condena-dos-anos-medio-carcel-francisco-granados/00031783005764951502969.htm\" target=\"_blank\" rel=\"noopener\">La Voz de Galicia — rozsudok v prvom procese Púnica (2. júl 2026)</a> · <a href=\"https://www.europapress.es/nacional/noticia-supremo-confirma-pena-inhabilitacion-expresidente-diputacion-leon-otras-tres-personas-punica-20260924133833.html\" target=\"_blank\" rel=\"noopener\">Europa Press — Najvyšší súd potvrdil zákaz činnosti pre Martínez Barazóna a ďalších troch (24. septembra 2026)</a>",
+  "figures": [
+   [
+    "Francisco Granados",
+    "Bývalý člen vlády Madridského autonómneho spoločenstva pre predsedníctvo, bývalý starosta Valdemora a bývalý generálny tajomník PP v Madride; odsúdený na 2 roky a 6 mesiacov"
+   ],
+   [
+    "José Luis Huerta Valbuena",
+    "Podnikateľ, vlastník Waiter Music; zomrel pred procesom"
+   ],
+   [
+    "José Carlos Boza",
+    "Bývalý starosta Valdemora; odsúdený na 4 roky"
+   ],
+   [
+    "José Miguel Moreno",
+    "Bývalý starosta Valdemora; odsúdený na 2 roky"
+   ],
+   [
+    "María Ángeles Herrera",
+    "Bývalá starostka Ciempozuelos; odsúdená na 2 roky"
+   ],
+   [
+    "Carlos Alberto Estrada",
+    "Bývalý starosta Moraleja de En Medio; odsúdený na 2 roky"
+   ]
+  ],
+  "timeline": [
+   [
+    "2004",
+    "Waiter Music začína zmluvný vzťah s mestským úradom Valdemoro, ktorý trvá do roku 2013",
+    null
+   ],
+   [
+    "2007",
+    "Začínajú zadávania slávností pre Waiter Music, ktoré rozsudok označuje za preukázané (2007–2014)",
+    null
+   ],
+   [
+    "Október 2014",
+    "Vypuká operácia Púnica, makrokauza komunálnej korupcie; Granados zostáva vo väzbe v rokoch 2014 až 2017",
+    true
+   ],
+   [
+    "Prvý štvrťrok 2026",
+    "Národný súd (Audiencia Nacional) pojednáva proces Waiter Music, samostatnú časť 7 kauzy Púnica",
+    null
+   ],
+   [
+    "Máj 2026",
+    "Sudca Národného súdu Antonio Piña posiela Granadosa, Javiera Lópeza Madrida a Davida Marjalizu pred súd v samostatnej časti 8",
+    null
+   ],
+   [
+    "2. júla 2026",
+    "Národný súd odsudzuje Granadosa na 2 roky a 6 mesiacov väzenia za pokračujúci podvod a prevaricación",
+    true
+   ],
+   [
+    "2. júla 2026",
+    "Bývalí starostovia Valdemora José Carlos Boza a José Miguel Moreno dostávajú 4 a 2 roky, starostovia Móstoles sú oslobodení",
+    null
+   ],
+   [
+    "24. septembra 2026",
+    "Najvyšší súd potvrdil tresty zákazu činnosti za svojvoľné porušenie úradnej povinnosti (prevaricación) uložené exprezidentovi Diputácie v Leóne Marcosovi Martínezovi Barazónovi a ďalším trom osobám — medzi nimi konzultantovi Alejandru de Pedrovi — za nezákonné zadanie zákaziek na inštitucionálnu reklamu v leónskej vetve kauzy Púnica; oslobodenia za podvod, spreneveru a úplatkárstvo potvrdil",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>Stovky tisíc eur</strong> žiadala v občianskoprávnej zodpovednosti od obvinených súkromná obžaloba Adade; Národný súd (Audiencia Nacional) ju neukladá, pretože nemá za preukázané, že by mestské úrady platili výdavky nezodpovedajúce vykonaným službám"
+  ],
+  "courts": [
+   [
+    "2. júla 2026",
+    "Prvý senát Trestného kolégia Národného súdu (Audiencia Nacional) odsudzuje Francisca Granadosa na 2 roky a 6 mesiacov väzenia a 8 rokov a 6 mesiacov zákazu výkonu funkcie za pokračujúci podvod a prevaricación (samostatná časť 7 kauzy Púnica)",
+    true
+   ],
+   [
+    "2. júla 2026",
+    "Ten istý rozsudok odsudzuje štyroch bývalých starostov a bývalého senátora PP Davida Erguida, oslobodzuje dvoch bývalých starostov Móstoles a ďalších dvoch obvinených a neukladá občianskoprávnu zodpovednosť",
+    null
+   ]
+  ]
+ }
 }

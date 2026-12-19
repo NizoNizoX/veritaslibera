@@ -1,0 +1,20 @@
+{
+ "batch": 10,
+ "cards": [
+  {
+   "slug": "wirecard",
+   "status": "NOCHANGE",
+   "note": "Posledná timeline položka je anberašovaný termín 14. Januar 2027 (Urteilsverkündung), teda v budúcnosti. Searche (BR24, FAZ, finance-magazin, WiWo) potvrdzujú len známe skutočnosti: plädoyer obhajoby 17.12.2026 (Freispruch), Schlussanträge Bellenhaus/von Erffa a posledné slová obžalovaných 7.–8.1.2027, Urteil 14.1.2027. Žiadna vecná novinka po 17.12.2026."
+  },
+  {
+   "slug": "zablesk-dph-eppo",
+   "status": "NOCHANGE",
+   "note": "Po obžalobe EPPO z 7.10.2026 (4 obžalovaní + návrh dohôd o vine a treste pre ďalších 4) sa v zdrojoch (EPPO, Novinky, ČTK/ceska-justice, HN, Deník N, sledujkauzy.cz) neobjavilo žiadne rozhodnutie Mestského súdu v Praze o prijatí obžaloby ani schválení dohôd; termín rozhodnutia nie je známy. Žiadna datovateľná novinka po 7.10.2026."
+  },
+  {
+   "slug": "ziobro-fundusz",
+   "status": "NOCHANGE",
+   "note": "Po 9.–11.12.2026 (zarzuty dla 5 osób, areszt Miłosza H.) žiadny meritórny krok v případu Funduszu Sprawiedliwości: žiadne rozhodnutie o ekstradícii z USA, žiadne nové zarzuty, žiadny procesný posun v procese ks. Olszewského. Dve čiastočné udalosti: (1) 11.12.2026 (zverejnené 15.12.) Sąd Okręgowy w Warszawie vyhovel zażaleniu Ziobru a nariadil začať vyšetrovanie postupu prokurátorov (Bodnar, Żurek, odvolanie Barského, vznik Zespołu Śledczego nr 2) – procesné rozhodnutie vo vedľajšom vlákne iniciovanom samotným Ziobrom, nie meritum; (2) 18.12.2026 Sejm uchválil immunitu Ziobru v súkromnej trestnej veci novinárky Doroty Wysockej-Schnepf (výroky na vyšetrovacej komisii k Pegasu) – iná kauza, netýka sa Funduszu. Podľa spec (procesné rozhodnutia / iná kauza) = NOCHANGE."
+  }
+ ]
+}

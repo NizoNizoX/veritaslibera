@@ -1,49 +1,124 @@
 {
-  "slug": "soresa-campania",
-  "emoji": "💶",
-  "title": "Soresa: tangenti e camorra in Campania",
-  "period": "2026–",
-  "desc": "Il 10 novembre 2026 la Dda di Napoli esegue 13 misure cautelari per un sistema di tangenti e infiltrazioni della camorra negli appalti pubblici: in carcere finisce Tommaso Casillo, presidente di Soresa, la centrale acquisti della Regione Campania.",
-  "kategoria": "Korupcia",
-  "country": "IT",
-  "themes": ["korupcia", "organizovaný_zločin"],
-  "stav": "behí",
-  "rok_zaciatok": 2026,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["CBg42PuCkvs", "Soresa, 13 arresti: in carcere il presidente Casillo", "Il servizio sui 13 arresti per tangenti e presunte infiltrazioni della camorra negli appalti campani."],
-    ["_AwjsIIGh6g", "Tangenti a Natale e dopo Pasqua: l'inchiesta Soresa", "Come secondo gli inquirenti sarebbero state consegnate le mazzette a Casillo."],
-    ["VULUC-L_tDU", "Appalti e clan Veneruso: il sistema delle tangenti", "Il quadro investigativo su imprese, politici e funzionari pubblici."]
+ "slug": "soresa-campania",
+ "emoji": "💶",
+ "title": "Soresa: tangenti e camorra in Campania",
+ "period": "2026–",
+ "desc": "Il 10 novembre 2026 la Dda di Napoli esegue 13 misure cautelari per un sistema di tangenti e infiltrazioni della camorra negli appalti pubblici: in carcere finisce Tommaso Casillo, presidente di Soresa, la centrale acquisti della Regione Campania.",
+ "kategoria": "Korupcia",
+ "country": "IT",
+ "themes": [
+  "korupcia",
+  "organizovaný_zločin"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2026,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "CBg42PuCkvs",
+   "Soresa, 13 arresti: in carcere il presidente Casillo",
+   "Il servizio sui 13 arresti per tangenti e presunte infiltrazioni della camorra negli appalti campani."
   ],
-  "sections": {
-    "intro": "<p>All'alba del <strong>10 novembre 2026</strong> la Guardia di Finanza di Napoli, con la Capitaneria di Porto, esegue un'ordinanza del gip del Tribunale di Napoli, <strong>Emilio Minio</strong>: <strong>13 misure cautelari</strong>, 9 in carcere e 4 ai domiciliari, per un sistema di corruzione e di infiltrazioni della camorra negli appalti pubblici tra Napoli e provincia. L'indagine è coordinata dalla Dda di Napoli, pm <strong>Henry John Woodcock</strong> e <strong>Francesca Paola Colonna Romano</strong> con il procuratore aggiunto Sergio Ferrigno. In carcere finisce <strong>Tommaso Casillo</strong>, ex senatore dell'Ulivo e già sottosegretario alle Infrastrutture, presidente di <strong>Soresa</strong>, la centrale di committenza della Regione Campania: per l'accusa avrebbe ricevuto tangenti per <strong>120.000 euro</strong> in due gare.</p><p>Secondo la ricostruzione degli inquirenti, il clan Veneruso — con <strong>Vincenzo Pagano</strong>, detto «'a Cuppulella», ritenuto reggente — avrebbe messo a disposizione influenza e capacità di intimidazione per favorire gli affari degli imprenditori <strong>Mario e Marco Langella</strong>, padre e figlio, attivi nei servizi ambientali e sanitari, in cambio di risorse economiche destinate al sostentamento del clan. Accanto a questo filone la Procura contesta un sistema corruttivo che coinvolge amministratori, dirigenti e funzionari pubblici: <strong>18 indagati</strong> hanno ricevuto l'invito a comparire per l'interrogatorio preventivo, tra cui il sindaco di Volla Giuliano Di Costanzo, il direttore generale dell'Asl Napoli 3 Sud Giuseppe Russo e l'ex deputata M5S Teresa Manzo; <strong>22</strong> le perquisizioni disposte.</p><p>Per Casillo l'accusa parla di due episodi: la gara quinquennale per i rifiuti urbani di Somma Vesuviana, circa <strong>30 milioni di euro</strong>, aggiudicata il <strong>15 dicembre 2025</strong> alla Langella Mario srl, e la gara Soresa da circa 23,8 milioni per il noleggio delle barelle. La tangente da <strong>20.000 euro</strong> sarebbe stata consegnata il <strong>23 dicembre 2025</strong> dentro un pacco natalizio, quella da <strong>100.000 euro</strong> il <strong>30 aprile 2026</strong> in una busta; con l'imprenditore, scrivono gli inquirenti, Casillo aveva incontri al supermercato. Dopo l'arresto il presidente della Regione Roberto Fico ha convocato l'assemblea dei soci di Soresa annunciando un «rinnovamento profondo degli organi di governo», e il <strong>3 dicembre 2026</strong> il Tribunale del Riesame ha accolto il ricorso dei difensori: dal carcere ai domiciliari. Casillo ha respinto le accuse davanti al gip; tutti gli indagati sono presunti innocenti fino a sentenza definitiva.</p>",
-    "sources_intro": "<a href=\"https://www.ilsole24ore.com/art/camorra-e-appalti-13-arresti-napoli-e-provincia-AJhphDBC\" target=\"_blank\" rel=\"noopener\">Il Sole 24 Ore — camorra e appalti, 13 arresti (10 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/10/news/appalti_e_tangenti_inchiesta_a_napoli_13_arresti_in_cella_tommaso_casillo_di_soresa-425712260/amp/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — 13 arresti, in cella il presidente di Soresa (10 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/11/news/soresa_inchiesta_arressti_tangenti_casillo_pacco_natale-425714244/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — le tangenti tra Natale e Pasqua (11 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/12/03/news/inchiesta_appalti_e_favori_tommaso_casillo_va_agli_arresti_domiciliari-425770380/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — Casillo ai domiciliari (3 dicembre 2026)</a> · <a href=\"https://napoli.corriere.it/notizie/cronaca/26_novembre_10/appalti-truccati-per-favorire-il-clan-veneruso-13-arresti-c-e-l-ex-senatore-e-attuale-presidente-di-soresa-tommaso-casillo-0014a2d8-6d4e-4c58-b90c-a715a4391xlk_amp.shtml\" target=\"_blank\" rel=\"noopener\">Corriere del Mezzogiorno — appalti truccati per favorire il clan Veneruso (10 novembre 2026)</a> · <a href=\"https://cronachedi.it/sanita-mazzette-e-appalti-gli-appetiti-sulla-gara-soresa-per-un-appalto-da-346-milioni-di-euro/\" target=\"_blank\" rel=\"noopener\">Cronache di — gli appetiti sulla gara Soresa da 346 milioni (dicembre 2026)</a>",
-    "figures": [
-      ["Tommaso Casillo", "presidente di Soresa, ex senatore dell'Ulivo e già sottosegretario alle Infrastrutture; arrestato il 10 novembre 2026, ai domiciliari dal 3 dicembre 2026"],
-      ["Vincenzo Pagano, detto «'a Cuppulella»", "ritenuto reggente del clan Veneruso tra Volla, Casalnuovo e l'area orientale di Napoli, in carcere"],
-      ["Mario e Marco Langella", "imprenditori padre e figlio attivi nei servizi ambientali e sanitari, in carcere; secondo gli inquirenti avrebbero sostenuto il clan con risorse economiche"],
-      ["Henry John Woodcock e Francesca Paola Colonna Romano", "pubblici ministeri della Dda di Napoli, con il procuratore aggiunto Sergio Ferrigno"],
-      ["Emilio Minio", "gip del Tribunale di Napoli, che ha emesso l'ordinanza"]
-    ],
-    "timeline": [
-      ["10 marzo 2023", "Secondo la ricostruzione degli inquirenti, nello studio medico di Giuseppe Russo a Volla i Langella chiedono al direttore generale dell'Asl Napoli 3 Sud di intervenire su tre strutture sanitarie private.", null],
-      ["15 dicembre 2025", "La gara quinquennale per il servizio di raccolta e trasporto dei rifiuti urbani di Somma Vesuviana, circa 30 milioni di euro, è aggiudicata alla Langella Mario srl.", null],
-      ["23 dicembre 2025", "Per l'accusa la tangente da 20.000 euro a Casillo sarebbe stata consegnata dentro un pacco natalizio.", null],
-      ["30 aprile 2026", "Secondo gli inquirenti Marco Langella raggiunge l'abitazione di Casillo con una busta che avrebbe contenuto i 100.000 euro concordati per la gara del noleggio delle barelle.", null],
-      ["10 novembre 2026", "La Dda di Napoli esegue 13 misure cautelari: 9 in carcere, tra cui Casillo e il ritenuto reggente del clan Vincenzo Pagano, e 4 ai domiciliari; 22 perquisizioni.", true],
-      ["17–19 novembre 2026", "Interrogatori preventivi per 18 indagati, tra cui il sindaco di Volla Giuliano Di Costanzo, il direttore generale dell'Asl Napoli 3 Sud Giuseppe Russo e l'ex deputata M5S Teresa Manzo.", null],
-      ["3 dicembre 2026", "Il Tribunale del Riesame accoglie il ricorso dei difensori: Casillo lascia il carcere e passa agli arresti domiciliari.", true]
-    ],
-    "financial": [
-      "<strong>120.000 euro</strong> — l'importo complessivo delle due tangenti che, secondo l'accusa, Tommaso Casillo avrebbe ricevuto dagli imprenditori Mario e Marco Langella.",
-      "<strong>20.000 euro</strong> — la somma consegnata dentro un pacco natalizio, secondo la ricostruzione degli inquirenti.",
-      "<strong>100.000 euro</strong> — la tangente concordata per la gara Soresa sul noleggio delle barelle, da circa 23,8 milioni di euro.",
-      "<strong>346 milioni di euro</strong> — il valore della gara Soresa per il multiservizio tecnologico delle aziende sanitarie campane, ricostruita da Cronache di in un'altra inchiesta della Dda in cui Casillo è estraneo."
-    ],
-    "courts": [
-      ["10 novembre 2026", "Il gip del Tribunale di Napoli Emilio Minio dispone 13 misure cautelari e il sequestro preventivo di una società con sede a Volla.", true],
-      ["Fine novembre 2026", "Nei giorni precedenti il Tribunale del Riesame conferma la custodia cautelare per altri sei indagati.", null],
-      ["3 dicembre 2026", "Il Riesame accoglie il ricorso dei legali Mario Papa e Vincenzo Maiello e concede gli arresti domiciliari a Casillo, presidente dimissionario di Soresa e indagato per corruzione.", true]
-    ]
-  }
+  [
+   "_AwjsIIGh6g",
+   "Tangenti a Natale e dopo Pasqua: l'inchiesta Soresa",
+   "Come secondo gli inquirenti sarebbero state consegnate le mazzette a Casillo."
+  ],
+  [
+   "VULUC-L_tDU",
+   "Appalti e clan Veneruso: il sistema delle tangenti",
+   "Il quadro investigativo su imprese, politici e funzionari pubblici."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>All'alba del <strong>10 novembre 2026</strong> la Guardia di Finanza di Napoli, con la Capitaneria di Porto, esegue un'ordinanza del gip del Tribunale di Napoli, <strong>Emilio Minio</strong>: <strong>13 misure cautelari</strong>, 9 in carcere e 4 ai domiciliari, per un sistema di corruzione e di infiltrazioni della camorra negli appalti pubblici tra Napoli e provincia. L'indagine è coordinata dalla Dda di Napoli, pm <strong>Henry John Woodcock</strong> e <strong>Francesca Paola Colonna Romano</strong> con il procuratore aggiunto Sergio Ferrigno. In carcere finisce <strong>Tommaso Casillo</strong>, ex senatore dell'Ulivo e già sottosegretario alle Infrastrutture, presidente di <strong>Soresa</strong>, la centrale di committenza della Regione Campania: per l'accusa avrebbe ricevuto tangenti per <strong>120.000 euro</strong> in due gare.</p><p>Secondo la ricostruzione degli inquirenti, il clan Veneruso — con <strong>Vincenzo Pagano</strong>, detto «'a Cuppulella», ritenuto reggente — avrebbe messo a disposizione influenza e capacità di intimidazione per favorire gli affari degli imprenditori <strong>Mario e Marco Langella</strong>, padre e figlio, attivi nei servizi ambientali e sanitari, in cambio di risorse economiche destinate al sostentamento del clan. Accanto a questo filone la Procura contesta un sistema corruttivo che coinvolge amministratori, dirigenti e funzionari pubblici: <strong>18 indagati</strong> hanno ricevuto l'invito a comparire per l'interrogatorio preventivo, tra cui il sindaco di Volla Giuliano Di Costanzo, il direttore generale dell'Asl Napoli 3 Sud Giuseppe Russo e l'ex deputata M5S Teresa Manzo; <strong>22</strong> le perquisizioni disposte.</p><p>Per Casillo l'accusa parla di due episodi: la gara quinquennale per i rifiuti urbani di Somma Vesuviana, circa <strong>30 milioni di euro</strong>, aggiudicata il <strong>15 dicembre 2025</strong> alla Langella Mario srl, e la gara Soresa da circa 23,8 milioni per il noleggio delle barelle. La tangente da <strong>20.000 euro</strong> sarebbe stata consegnata il <strong>23 dicembre 2025</strong> dentro un pacco natalizio, quella da <strong>100.000 euro</strong> il <strong>30 aprile 2026</strong> in una busta; con l'imprenditore, scrivono gli inquirenti, Casillo aveva incontri al supermercato. Dopo l'arresto il presidente della Regione Roberto Fico ha convocato l'assemblea dei soci di Soresa annunciando un «rinnovamento profondo degli organi di governo», e il <strong>3 dicembre 2026</strong> il Tribunale del Riesame ha accolto il ricorso dei difensori: dal carcere ai domiciliari. Casillo ha respinto le accuse davanti al gip; tutti gli indagati sono presunti innocenti fino a sentenza definitiva.</p>",
+  "sources_intro": "<a href=\"https://www.ilsole24ore.com/art/camorra-e-appalti-13-arresti-napoli-e-provincia-AJhphDBC\" target=\"_blank\" rel=\"noopener\">Il Sole 24 Ore — camorra e appalti, 13 arresti (10 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/10/news/appalti_e_tangenti_inchiesta_a_napoli_13_arresti_in_cella_tommaso_casillo_di_soresa-425712260/amp/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — 13 arresti, in cella il presidente di Soresa (10 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/11/news/soresa_inchiesta_arressti_tangenti_casillo_pacco_natale-425714244/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — le tangenti tra Natale e Pasqua (11 novembre 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/12/03/news/inchiesta_appalti_e_favori_tommaso_casillo_va_agli_arresti_domiciliari-425770380/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — Casillo ai domiciliari (3 dicembre 2026)</a> · <a href=\"https://napoli.corriere.it/notizie/cronaca/26_novembre_10/appalti-truccati-per-favorire-il-clan-veneruso-13-arresti-c-e-l-ex-senatore-e-attuale-presidente-di-soresa-tommaso-casillo-0014a2d8-6d4e-4c58-b90c-a715a4391xlk_amp.shtml\" target=\"_blank\" rel=\"noopener\">Corriere del Mezzogiorno — appalti truccati per favorire il clan Veneruso (10 novembre 2026)</a> · <a href=\"https://cronachedi.it/sanita-mazzette-e-appalti-gli-appetiti-sulla-gara-soresa-per-un-appalto-da-346-milioni-di-euro/\" target=\"_blank\" rel=\"noopener\">Cronache di — gli appetiti sulla gara Soresa da 346 milioni (dicembre 2026)</a> · <a href=\"https://internapoli.it/scandalo-soresa-anche-la-contabile-dei-langella-lascia-il-carcere-va-ai-domiciliari-come-casillo/\" target=\"_blank\" rel=\"noopener\">Internapoli — anche la contabile dei Langella lascia il carcere (4 dicembre 2026)</a>",
+  "figures": [
+   [
+    "Tommaso Casillo",
+    "presidente di Soresa, ex senatore dell'Ulivo e già sottosegretario alle Infrastrutture; arrestato il 10 novembre 2026, ai domiciliari dal 3 dicembre 2026"
+   ],
+   [
+    "Vincenzo Pagano, detto «'a Cuppulella»",
+    "ritenuto reggente del clan Veneruso tra Volla, Casalnuovo e l'area orientale di Napoli, in carcere"
+   ],
+   [
+    "Mario e Marco Langella",
+    "imprenditori padre e figlio attivi nei servizi ambientali e sanitari, in carcere; secondo gli inquirenti avrebbero sostenuto il clan con risorse economiche"
+   ],
+   [
+    "Henry John Woodcock e Francesca Paola Colonna Romano",
+    "pubblici ministeri della Dda di Napoli, con il procuratore aggiunto Sergio Ferrigno"
+   ],
+   [
+    "Emilio Minio",
+    "gip del Tribunale di Napoli, che ha emesso l'ordinanza"
+   ]
+  ],
+  "timeline": [
+   [
+    "10 marzo 2023",
+    "Secondo la ricostruzione degli inquirenti, nello studio medico di Giuseppe Russo a Volla i Langella chiedono al direttore generale dell'Asl Napoli 3 Sud di intervenire su tre strutture sanitarie private.",
+    null
+   ],
+   [
+    "15 dicembre 2025",
+    "La gara quinquennale per il servizio di raccolta e trasporto dei rifiuti urbani di Somma Vesuviana, circa 30 milioni di euro, è aggiudicata alla Langella Mario srl.",
+    null
+   ],
+   [
+    "23 dicembre 2025",
+    "Per l'accusa la tangente da 20.000 euro a Casillo sarebbe stata consegnata dentro un pacco natalizio.",
+    null
+   ],
+   [
+    "30 aprile 2026",
+    "Secondo gli inquirenti Marco Langella raggiunge l'abitazione di Casillo con una busta che avrebbe contenuto i 100.000 euro concordati per la gara del noleggio delle barelle.",
+    null
+   ],
+   [
+    "10 novembre 2026",
+    "La Dda di Napoli esegue 13 misure cautelari: 9 in carcere, tra cui Casillo e il ritenuto reggente del clan Vincenzo Pagano, e 4 ai domiciliari; 22 perquisizioni.",
+    true
+   ],
+   [
+    "17–19 novembre 2026",
+    "Interrogatori preventivi per 18 indagati, tra cui il sindaco di Volla Giuliano Di Costanzo, il direttore generale dell'Asl Napoli 3 Sud Giuseppe Russo e l'ex deputata M5S Teresa Manzo.",
+    null
+   ],
+   [
+    "3 dicembre 2026",
+    "Il Tribunale del Riesame accoglie il ricorso dei difensori: Casillo lascia il carcere e passa agli arresti domiciliari.",
+    true
+   ],
+   [
+    "4 dicembre 2026",
+    "Il Tribunale del Riesame sostituisce la custodia in carcere con gli arresti domiciliari per Concetta Iardino, contabile di Mario e Marco Langella",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>120.000 euro</strong> — l'importo complessivo delle due tangenti che, secondo l'accusa, Tommaso Casillo avrebbe ricevuto dagli imprenditori Mario e Marco Langella.",
+   "<strong>20.000 euro</strong> — la somma consegnata dentro un pacco natalizio, secondo la ricostruzione degli inquirenti.",
+   "<strong>100.000 euro</strong> — la tangente concordata per la gara Soresa sul noleggio delle barelle, da circa 23,8 milioni di euro.",
+   "<strong>346 milioni di euro</strong> — il valore della gara Soresa per il multiservizio tecnologico delle aziende sanitarie campane, ricostruita da Cronache di in un'altra inchiesta della Dda in cui Casillo è estraneo."
+  ],
+  "courts": [
+   [
+    "10 novembre 2026",
+    "Il gip del Tribunale di Napoli Emilio Minio dispone 13 misure cautelari e il sequestro preventivo di una società con sede a Volla.",
+    true
+   ],
+   [
+    "Fine novembre 2026",
+    "Nei giorni precedenti il Tribunale del Riesame conferma la custodia cautelare per altri sei indagati.",
+    null
+   ],
+   [
+    "3 dicembre 2026",
+    "Il Riesame accoglie il ricorso dei legali Mario Papa e Vincenzo Maiello e concede gli arresti domiciliari a Casillo, presidente dimissionario di Soresa e indagato per corruzione.",
+    true
+   ]
+  ]
+ }
 }

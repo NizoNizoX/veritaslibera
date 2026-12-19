@@ -1,49 +1,123 @@
 {
-  "slug": "traghettopoli",
-  "emoji": "⛴️",
-  "title": "Traghettopoli: l\u00edstky zadarmo v Janove",
-  "period": "2025\u2013",
-  "desc": "Vy\u0161etrovanie janovskej prokurat\u00fary o bezplatn\u00fdch l\u00edstkoch, ktor\u00e9 lodn\u00e9 spolo\u010dnosti Moby, Cin a Toremar d\u00e1vali verejn\u00fdm \u010dinite\u013eom v\u00fdmenou za priaze\u0148. Vo febru\u00e1ri 2026 Kasa\u010dn\u00fd s\u00fad zru\u0161il zaistenie informa\u010dn\u00fdch d\u00e1t.",
-  "kategoria": "Korupcia",
-  "country": "IT",
-  "themes": ["korupcia"],
-  "stav": "beh\u00ed",
-  "rok_zaciatok": 2025,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["vVG5I1QERds", "Traghettopoli, vy\u0161etrovanie l\u00edstkov zadarmo", "Pr\u00edpad bezplatn\u00fdch l\u00edstkov, ktor\u00e9 lodn\u00e9 spolo\u010dnosti poskytovali verejn\u00fdm \u010dinite\u013eom."],
-    ["4XOA_QNToPM", "Janov, vy\u0161etrovanie Traghettopoli", "M\u00ed\u013eniky vy\u0161etrovania janovskej prokurat\u00fary o v\u00fdmene l\u00edstkov za priaze\u0148."],
-    ["1i7BMoarb3k", "Traghettopoli a zru\u0161en\u00e9 zaistenie Kasa\u010dn\u00fdm s\u00fadom", "\u010co zostalo z vy\u0161etrovania po rozhodnut\u00ed najvy\u0161\u0161ieho s\u00fadu."]
+ "slug": "traghettopoli",
+ "emoji": "⛴️",
+ "title": "Traghettopoli: lístky zadarmo v Janove",
+ "period": "2025–",
+ "desc": "Vyšetrovanie janovskej prokuratúry o bezplatných lístkoch, ktoré lodné spoločnosti Moby, Cin a Toremar dávali verejným činiteľom výmenou za priazeň. Vo februári 2026 Kasačný súd zrušil zaistenie informačných dát.",
+ "kategoria": "Korupcia",
+ "country": "IT",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2025,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "vVG5I1QERds",
+   "Traghettopoli, vyšetrovanie lístkov zadarmo",
+   "Prípad bezplatných lístkov, ktoré lodné spoločnosti poskytovali verejným činiteľom."
   ],
-  "sections": {
-    "intro": "<p><strong>Traghettopoli</strong> je korup\u010dn\u00e9 vy\u0161etrovanie janovskej prokurat\u00fary, ktor\u00e9 vedie prokur\u00e1tor <strong>Walter Cotugno</strong>, o \u00fadajnom syst\u00e9me bezplatn\u00fdch alebo v\u00fdrazne z\u013eavnen\u00fdch l\u00edstkov, ktor\u00e9 lodn\u00e9 spolo\u010dnosti <strong>Moby</strong>, <strong>Cin</strong> a <strong>Toremar</strong> poskytovali verejn\u00fdm \u010dinite\u013eom \u2014 najm\u00e4 \u00faradn\u00edkom janovskej Capitaneria di porto, ale aj pr\u00edslu\u0161n\u00edkom in\u00fdch policajn\u00fdch zlo\u017eiek \u2014 v\u00fdmenou za ich funkciu alebo za zhovievav\u00e9 kontroly. Pod\u013ea prokurat\u00fary vojaci cestovali medzi rokmi <strong>2020</strong> a <strong>2024</strong> bez zaplatenia l\u00edstka alebo zaplatili len dane a poplatky.</p><p>V auguste 2025 bolo obvinen\u00fdch <strong>70</strong> os\u00f4b pod\u013ea ANSA a <strong>80</strong> pod\u013ea la Repubblica Genova, ktor\u00e1 medzi nimi uv\u00e1dza aj <strong>Vincenzo Onorato</strong> a tri lodn\u00e9 spolo\u010dnosti; Il Tirreno vo febru\u00e1ri 2026 hovor\u00ed o takmer sto obvinen\u00fdch osob\u00e1ch. Trom spolo\u010dnostiam prokurat\u00fara kladie za vinu normu <strong>231</strong>, teda administrat\u00edvnu zodpovednos\u0165 pr\u00e1vnickej osoby. Vy\u0161etrovanie vypuklo v apr\u00edli zaisten\u00edm nieko\u013ek\u00fdch trajektov v hodnote <strong>64 mili\u00f3nov</strong> eur, ktor\u00e9 potom zru\u0161il s\u00fad Riesame.</p><p>Vo febru\u00e1ri 2026 Kasa\u010dn\u00fd s\u00fad zru\u0161il bez vr\u00e1tenia veci dekret o d\u00f4kaznom zaisten\u00ed z <strong>22. j\u00fala 2025</strong> t\u00fdkaj\u00faci sa informa\u010dn\u00e9ho materi\u00e1lu, pri\u010dom korup\u010dn\u00e9 obvinenie ozna\u010dil za \u00abv\u0161eobecn\u00e9\u00bb a \u00abprieskumn\u00e9\u00bb: vy\u0161etrovanie sa nekon\u010d\u00ed, no prokurat\u00fara mus\u00ed obvinenie predefinova\u0165. Pod\u013ea prokurat\u00fary bol syst\u00e9m \u00abohromuj\u00facim korup\u010dn\u00fdm mechanizmom\u00bb; skupina Moby odpovedala, \u017ee zaistenie je \u010fal\u0161\u00edm vydan\u00edm pr\u00edkazov, ktor\u00e9 u\u017e boli vyhl\u00e1sen\u00e9 za nez\u00e1konn\u00e9.</p>",
-    "sources_intro": "<a href=\"https://www.ansa.it/liguria/notizie/2025/08/08/traghettopoli-70-indagati-tra-ufficiali-e-forze-dellordine-_32e2397f-5945-4deb-b507-65ea5c6561db.html\" target=\"_blank\" rel=\"noopener\">ANSA \u2014 Traghettopoli, 70 obvinen\u00fdch medzi d\u00f4stojn\u00edkmi a policajtmi (8. august 2025)</a> \u00b7 <a href=\"https://genova.repubblica.it/cronaca/2025/08/08/news/inchiesta_traghetti_a_genova_tra_gli_80_indagati_anche_vincenzo_onorato_e_tre_societa_di_navigazione-424779665/\" target=\"_blank\" rel=\"noopener\">la Repubblica Genova \u2014 Vincenzo Onorato medzi 80 obvinen\u00fdmi (8. august 2025)</a> \u00b7 <a href=\"https://www.genova24.it/2026/02/traghettopoli-cassazione-sequestri-nulli-accuse-corruzione-generiche-454844/\" target=\"_blank\" rel=\"noopener\">Genova24 \u2014 Kasa\u010dn\u00fd s\u00fad zru\u0161il zaistenie (febru\u00e1r 2026)</a> \u00b7 <a href=\"https://www.iltirreno.it/livorno/cronaca/2026/02/21/news/biglietti-gratis-in-cambio-di-favori-la-cassazione-annulla-il-sequestro-colpo-di-scena-sull-inchiesta-traghettopoli-1.100835150\" target=\"_blank\" rel=\"noopener\">Il Tirreno \u2014 Kasa\u010dn\u00fd s\u00fad zru\u0161il zaistenie v kauze (21. febru\u00e1r 2026)</a> \u00b7 <a href=\"https://www.quinewselba.it/genova-elba-moby-corruzione-70-indagati-vincenzo-onorato.htm\" target=\"_blank\" rel=\"noopener\">QuiNews Elba \u2014 vy\u0161etrovanie Moby-Cin, 70 obvinen\u00fdch (9. augusta 2025)</a>",
-    "figures": [
-      ["Walter Cotugno", "prokur\u00e1tor janovskej prokurat\u00fary, vedie vy\u0161etrovanie"],
-      ["Vincenzo Onorato", "majite\u013e lod\u00ed, medzi obvinen\u00fdmi"],
-      ["Achille Onorato", "syn Vincenza Onorata, medzi hlavn\u00fdmi obvinen\u00fdmi"],
-      ["Moby, Cin a Toremar", "tri lodn\u00e9 spolo\u010dnosti, ktor\u00fdm prokurat\u00fara kladie za vinu normu 231"],
-      ["Capitaneria di porto di Genova", "\u00farad, z ktor\u00e9ho poch\u00e1dza preva\u017en\u00e1 v\u00e4\u010d\u0161ina obvinen\u00fdch"]
-    ],
-    "timeline": [
-      ["november 2024", "Zaist\u00ed sa obsah 10 profesijn\u00fdch schr\u00e1nok zamestnancov a ved\u00facich spolo\u010dnosti, zaistenie sa potom v j\u00fali 2025 potvrd\u00ed.", null],
-      ["apr\u00edl 2025", "Vy\u0161etrovanie vypukne: korup\u010dn\u00e1 kauza sa dostane na svetlo s zaisten\u00edm nieko\u013ek\u00fdch trajektov v hodnote 64 mili\u00f3nov eur, ktor\u00e9 nesk\u00f4r zru\u0161\u00ed s\u00fad Riesame.", true],
-      ["22. j\u00fal 2025", "Prokur\u00e1tor Walter Cotugno vyd\u00e1 dekret o d\u00f4kaznom zaisten\u00ed informa\u010dn\u00e9ho materi\u00e1lu.", null],
-      ["august 2025", "Prokur\u00e1tor \u017eiada nov\u00e9 zaistenie e-mailov\u00fdch schr\u00e1nok 14 ved\u00facich a zamestnancov Moby, Cin a Toremar, v\u0161etk\u00fdch obvinen\u00fdch.", null],
-      ["8. august 2025", "Pod\u013ea ANSA je obvinen\u00fdch 70 os\u00f4b, d\u00f4stojn\u00edkov a ved\u00facich Capitaneria di porto a \u010fal\u0161\u00edch policajn\u00fdch zlo\u017eiek; pod\u013ea la Repubblica Genova 80, medzi nimi Vincenzo Onorato.", true],
-      ["2025", "Sudca gip zamietne \u017eiados\u0165 o zaistovacie opatrenia pre pr\u00fdch obvinen\u00fdch; Kasa\u010dn\u00fd s\u00fad potvrd\u00ed rozhodnutie s\u00fadu Riesame a zru\u0161\u00ed zaistenie 4 trajektov.", null],
-      ["febru\u00e1r 2026", "Kasa\u010dn\u00fd s\u00fad zru\u0161\u00ed zaistenie informa\u010dn\u00fdch d\u00e1t bez vr\u00e1tenia veci: korup\u010dn\u00e9 obvinenie je \u00abv\u0161eobecn\u00e9\u00bb a \u00abprieskumn\u00e9\u00bb, vy\u0161etrovanie v\u0161ak zost\u00e1va otvoren\u00e9.", true]
-    ],
-    "financial": [
-      "<strong>64 mili\u00f3nov</strong> eur: hodnota trajektov zaisten\u00fdch v apr\u00edli 2025, zaistenie nesk\u00f4r zru\u0161il s\u00fad Riesame",
-      "<strong>34-tis\u00edc</strong> l\u00edstkov, ktor\u00e9 pod\u013ea prokurat\u00fary dostali bezplatne d\u00f4stojn\u00edci a adm\u00edr\u00e1li Capitaneria di porto",
-      "<strong>14</strong> e-mailov\u00fdch schr\u00e1nok ved\u00facich a zamestnancov Moby, Cin a Toremar, ktor\u00fdch zaistenie prokur\u00e1tor \u017eiadal",
-      "<strong>70</strong> obvinen\u00fdch pod\u013ea ANSA, <strong>80</strong> pod\u013ea la Repubblica Genova"
-    ],
-    "courts": [
-      ["2025", "Sudca gip zamietne \u017eiados\u0165 o zaistovacie opatrenia pre pr\u00fdch obvinen\u00fdch.", null],
-      ["2025", "S\u00fad Riesame v Janove zru\u0161\u00ed zaistenie trajektov v hodnote 64 mili\u00f3nov; Kasa\u010dn\u00fd s\u00fad to potvrd\u00ed a zru\u0161\u00ed zaistenie 4 trajektov.", null],
-      ["febru\u00e1r 2026", "Kasa\u010dn\u00fd s\u00fad zru\u0161\u00ed bez vr\u00e1tenia veci dekret o d\u00f4kaznom zaisten\u00ed aj uznesenie s\u00fadu Riesame a nariadi vr\u00e1tenie informa\u010dn\u00e9ho materi\u00e1lu.", true]
-    ]
-  }
+  [
+   "4XOA_QNToPM",
+   "Janov, vyšetrovanie Traghettopoli",
+   "Míľniky vyšetrovania janovskej prokuratúry o výmene lístkov za priazeň."
+  ],
+  [
+   "1i7BMoarb3k",
+   "Traghettopoli a zrušené zaistenie Kasačným súdom",
+   "Čo zostalo z vyšetrovania po rozhodnutí najvyššieho súdu."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>Traghettopoli</strong> je korupčné vyšetrovanie janovskej prokuratúry, ktoré vedie prokurátor <strong>Walter Cotugno</strong>, o údajnom systéme bezplatných alebo výrazne zľavnených lístkov, ktoré lodné spoločnosti <strong>Moby</strong>, <strong>Cin</strong> a <strong>Toremar</strong> poskytovali verejným činiteľom — najmä úradníkom janovskej Capitaneria di porto, ale aj príslušníkom iných policajných zložiek — výmenou za ich funkciu alebo za zhovievavé kontroly. Podľa prokuratúry vojaci cestovali medzi rokmi <strong>2020</strong> a <strong>2024</strong> bez zaplatenia lístka alebo zaplatili len dane a poplatky.</p><p>V auguste 2025 bolo obvinených <strong>70</strong> osôb podľa ANSA a <strong>80</strong> podľa la Repubblica Genova, ktorá medzi nimi uvádza aj <strong>Vincenzo Onorato</strong> a tri lodné spoločnosti; Il Tirreno vo februári 2026 hovorí o takmer sto obvinených osobách. Trom spoločnostiam prokuratúra kladie za vinu normu <strong>231</strong>, teda administratívnu zodpovednosť právnickej osoby. Vyšetrovanie vypuklo v apríli zaistením niekoľkých trajektov v hodnote <strong>64 miliónov</strong> eur, ktoré potom zrušil súd Riesame.</p><p>Vo februári 2026 Kasačný súd zrušil bez vrátenia veci dekret o dôkaznom zaistení z <strong>22. júla 2025</strong> týkajúci sa informačného materiálu, pričom korupčné obvinenie označil za «všeobecné» a «prieskumné»: vyšetrovanie sa nekončí, no prokuratúra musí obvinenie predefinovať. Podľa prokuratúry bol systém «ohromujúcim korupčným mechanizmom»; skupina Moby odpovedala, že zaistenie je ďalším vydaním príkazov, ktoré už boli vyhlásené za nezákonné.</p>",
+  "sources_intro": "<a href=\"https://www.ansa.it/liguria/notizie/2025/08/08/traghettopoli-70-indagati-tra-ufficiali-e-forze-dellordine-_32e2397f-5945-4deb-b507-65ea5c6561db.html\" target=\"_blank\" rel=\"noopener\">ANSA — Traghettopoli, 70 obvinených medzi dôstojníkmi a policajtmi (8. august 2025)</a> · <a href=\"https://genova.repubblica.it/cronaca/2025/08/08/news/inchiesta_traghetti_a_genova_tra_gli_80_indagati_anche_vincenzo_onorato_e_tre_societa_di_navigazione-424779665/\" target=\"_blank\" rel=\"noopener\">la Repubblica Genova — Vincenzo Onorato medzi 80 obvinenými (8. august 2025)</a> · <a href=\"https://www.genova24.it/2026/02/traghettopoli-cassazione-sequestri-nulli-accuse-corruzione-generiche-454844/\" target=\"_blank\" rel=\"noopener\">Genova24 — Kasačný súd zrušil zaistenie (február 2026)</a> · <a href=\"https://www.iltirreno.it/livorno/cronaca/2026/02/21/news/biglietti-gratis-in-cambio-di-favori-la-cassazione-annulla-il-sequestro-colpo-di-scena-sull-inchiesta-traghettopoli-1.100835150\" target=\"_blank\" rel=\"noopener\">Il Tirreno — Kasačný súd zrušil zaistenie v kauze (21. február 2026)</a> · <a href=\"https://www.quinewselba.it/genova-elba-moby-corruzione-70-indagati-vincenzo-onorato.htm\" target=\"_blank\" rel=\"noopener\">QuiNews Elba — vyšetrovanie Moby-Cin, 70 obvinených (9. augusta 2025)</a> · <a href=\"https://www.sardegnatomorrow.it/gallura-nord-est/news/traghettopoli-verso-larchiviazione-per-numerosi-indagati-svolta-nellinchiesta-moby/\" target=\"_blank\" rel=\"noopener\">Sardegna Tomorrow — Traghettopoli, navrhované zastavenie pre mnohých obvinených (november 2026)</a> · <a href=\"https://genova.repubblica.it/cronaca/2026/07/27/news/inchiesta_traghettopoli_nuove_richieste_di_archiviazione_anche_renzo_nisi-425494533/\" target=\"_blank\" rel=\"noopener\">la Repubblica (Genova) — Vyšetrovanie Traghettopoli, nové návrhy na zastavenie (27. júla 2026)</a>",
+  "figures": [
+   [
+    "Walter Cotugno",
+    "prokurátor janovskej prokuratúry, vedie vyšetrovanie"
+   ],
+   [
+    "Vincenzo Onorato",
+    "majiteľ lodí, medzi obvinenými"
+   ],
+   [
+    "Achille Onorato",
+    "syn Vincenza Onorata, medzi hlavnými obvinenými"
+   ],
+   [
+    "Moby, Cin a Toremar",
+    "tri lodné spoločnosti, ktorým prokuratúra kladie za vinu normu 231"
+   ],
+   [
+    "Capitaneria di porto di Genova",
+    "úrad, z ktorého pochádza prevažná väčšina obvinených"
+   ]
+  ],
+  "timeline": [
+   [
+    "november 2024",
+    "Zaistí sa obsah 10 profesijných schránok zamestnancov a vedúcich spoločnosti, zaistenie sa potom v júli 2025 potvrdí.",
+    null
+   ],
+   [
+    "apríl 2025",
+    "Vyšetrovanie vypukne: korupčná kauza sa dostane na svetlo s zaistením niekoľkých trajektov v hodnote 64 miliónov eur, ktoré neskôr zruší súd Riesame.",
+    true
+   ],
+   [
+    "22. júl 2025",
+    "Prokurátor Walter Cotugno vydá dekret o dôkaznom zaistení informačného materiálu.",
+    null
+   ],
+   [
+    "august 2025",
+    "Prokurátor žiada nové zaistenie e-mailových schránok 14 vedúcich a zamestnancov Moby, Cin a Toremar, všetkých obvinených.",
+    null
+   ],
+   [
+    "8. august 2025",
+    "Podľa ANSA je obvinených 70 osôb, dôstojníkov a vedúcich Capitaneria di porto a ďalších policajných zložiek; podľa la Repubblica Genova 80, medzi nimi Vincenzo Onorato.",
+    true
+   ],
+   [
+    "2025",
+    "Sudca gip zamietne žiadosť o zaistovacie opatrenia pre prých obvinených; Kasačný súd potvrdí rozhodnutie súdu Riesame a zruší zaistenie 4 trajektov.",
+    null
+   ],
+   [
+    "február 2026",
+    "Kasačný súd zruší zaistenie informačných dát bez vrátenia veci: korupčné obvinenie je «všeobecné» a «prieskumné», vyšetrovanie však zostáva otvorené.",
+    true
+   ],
+   [
+    "november 2026",
+    "Podľa Sardegna Tomorrow prokuratúra v Janove podala alebo podáva nové návrhy na zastavenie konania pre väčšinu z približne 120 obvinených — medzi nimi starosta Olbie Settimo Nizzi, bývalý šéf prístavného úradu Sardínie Massimo Deiana a Roberto Isidori; rozhoduje vyšetrujúci sudca v Janove",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>64 miliónov</strong> eur: hodnota trajektov zaistených v apríli 2025, zaistenie neskôr zrušil súd Riesame",
+   "<strong>34-tisíc</strong> lístkov, ktoré podľa prokuratúry dostali bezplatne dôstojníci a admíráli Capitaneria di porto",
+   "<strong>14</strong> e-mailových schránok vedúcich a zamestnancov Moby, Cin a Toremar, ktorých zaistenie prokurátor žiadal",
+   "<strong>70</strong> obvinených podľa ANSA, <strong>80</strong> podľa la Repubblica Genova"
+  ],
+  "courts": [
+   [
+    "2025",
+    "Sudca gip zamietne žiadosť o zaistovacie opatrenia pre prých obvinených.",
+    null
+   ],
+   [
+    "2025",
+    "Súd Riesame v Janove zruší zaistenie trajektov v hodnote 64 miliónov; Kasačný súd to potvrdí a zruší zaistenie 4 trajektov.",
+    null
+   ],
+   [
+    "február 2026",
+    "Kasačný súd zruší bez vrátenia veci dekret o dôkaznom zaistení aj uznesenie súdu Riesame a nariadi vrátenie informačného materiálu.",
+    true
+   ]
+  ]
+ }
 }

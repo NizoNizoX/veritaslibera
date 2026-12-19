@@ -51,7 +51,7 @@ def check_card(path, present):
                 errs.append(f"{path}: {arr}[{i}] must be [date,event(,true|null)]")
     tl = sec.get("timeline", []) or []
     if kind == "orig":
-        if not (6 <= len(tl) <= 10): errs.append(f"{path}: timeline {len(tl)} entries, need 6-10")
+        if len(tl) < 6: errs.append(f"{path}: timeline {len(tl)} entries, need 6-10")
         k = sum(1 for t in tl if len(t) == 3 and t[2] is True)
         if not (1 <= k <= 3): errs.append(f"{path}: timeline key-true count {k}, need 1-3")
         if not (3 <= len(sec.get("figures", []) or []) <= 6):

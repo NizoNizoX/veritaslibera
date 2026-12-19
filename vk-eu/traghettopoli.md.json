@@ -1,49 +1,123 @@
 {
-  "slug": "traghettopoli",
-  "emoji": "⛴️",
-  "title": "Traghettopoli: biglietti gratis a Genova",
-  "period": "2025\u2013",
-  "desc": "L'inchiesta della Procura di Genova sui biglietti gratuiti concessi dalle compagnie Moby, Cin e Toremar a pubblici ufficiali in cambio di favori. Nel febbraio 2026 la Cassazione ha annullato i sequestri informatici.",
-  "kategoria": "Korupcia",
-  "country": "IT",
-  "themes": ["korupcia"],
-  "stav": "beh\u00ed",
-  "rok_zaciatok": 2025,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["vVG5I1QERds", "Traghettopoli, l'inchiesta sui biglietti gratis", "Il caso dei biglietti gratuiti concessi dalle compagnie di navigazione ai pubblici ufficiali."],
-    ["4XOA_QNToPM", "Genova, l'inchiesta Traghettopoli", "Le tappe dell'indagine della Procura di Genova sullo scambio tra biglietti e favori."],
-    ["1i7BMoarb3k", "Traghettopoli e il sequestro annullato dalla Cassazione", "Cosa resta dell'inchiesta dopo la decisione della Suprema Corte."]
+ "slug": "traghettopoli",
+ "emoji": "⛴️",
+ "title": "Traghettopoli: biglietti gratis a Genova",
+ "period": "2025–",
+ "desc": "L'inchiesta della Procura di Genova sui biglietti gratuiti concessi dalle compagnie Moby, Cin e Toremar a pubblici ufficiali in cambio di favori. Nel febbraio 2026 la Cassazione ha annullato i sequestri informatici.",
+ "kategoria": "Korupcia",
+ "country": "IT",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2025,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "vVG5I1QERds",
+   "Traghettopoli, l'inchiesta sui biglietti gratis",
+   "Il caso dei biglietti gratuiti concessi dalle compagnie di navigazione ai pubblici ufficiali."
   ],
-  "sections": {
-    "intro": "<p><strong>Traghettopoli</strong> \u00e8 l'inchiesta per corruzione della Procura di Genova, condotta dal pm <strong>Walter Cotugno</strong>, su un presunto sistema di biglietti gratuiti o fortemente scontati concessi dalle compagnie di navigazione <strong>Moby</strong>, <strong>Cin</strong> e <strong>Toremar</strong> a pubblici ufficiali \u2014 in gran parte funzionari della Capitaneria di porto di Genova, ma anche appartenenti ad altre forze dell'ordine \u2014 in cambio della loro funzione o di controlli compiacenti. Secondo l'accusa i militari avrebbero viaggiato tra il <strong>2020</strong> e il <strong>2024</strong> senza pagare il biglietto o versando solo tasse e diritti.</p><p>Ad agosto 2025 gli indagati erano <strong>70</strong> secondo ANSA e <strong>80</strong> secondo la Repubblica Genova, che segnala tra loro anche <strong>Vincenzo Onorato</strong> e tre societ\u00e0 di navigazione; Il Tirreno, nel febbraio 2026, parla di quasi cento persone indagate. Alle tre societ\u00e0 la procura contesta la norma <strong>231</strong>, cio\u00e8 la responsabilit\u00e0 amministrativa dell'ente. L'inchiesta era deflagrata in aprile con il sequestro di alcuni traghetti per <strong>64 milioni</strong> di euro, poi annullato dal Riesame.</p><p>Nel febbraio 2026 la Corte di Cassazione ha annullato senza rinvio il decreto di sequestro probatorio del <strong>22 luglio 2025</strong> sul materiale informatico, ritenendo l'accusa di corruzione \u00abgenerica\u00bb ed \u00abesplorativa\u00bb: l'indagine non \u00e8 chiusa, ma per la procura si tratta di ridefinire il quadro accusatorio. Per l'accusa il sistema era un \u00abmeccanismo corruttivo impressionante\u00bb; il gruppo Moby ha replicato che il sequestro era l'ennesima riedizione di provvedimenti gi\u00e0 giudicati illegittimi.</p>",
-    "sources_intro": "<a href=\"https://www.ansa.it/liguria/notizie/2025/08/08/traghettopoli-70-indagati-tra-ufficiali-e-forze-dellordine-_32e2397f-5945-4deb-b507-65ea5c6561db.html\" target=\"_blank\" rel=\"noopener\">ANSA \u2014 Traghettopoli, 70 indagati tra ufficiali e forze dell'ordine (8 agosto 2025)</a> \u00b7 <a href=\"https://genova.repubblica.it/cronaca/2025/08/08/news/inchiesta_traghetti_a_genova_tra_gli_80_indagati_anche_vincenzo_onorato_e_tre_societa_di_navigazione-424779665/\" target=\"_blank\" rel=\"noopener\">la Repubblica Genova \u2014 tra gli 80 indagati anche Vincenzo Onorato (8 agosto 2025)</a> \u00b7 <a href=\"https://www.genova24.it/2026/02/traghettopoli-cassazione-sequestri-nulli-accuse-corruzione-generiche-454844/\" target=\"_blank\" rel=\"noopener\">Genova24 \u2014 la Cassazione annulla i sequestri (febbraio 2026)</a> \u00b7 <a href=\"https://www.iltirreno.it/livorno/cronaca/2026/02/21/news/biglietti-gratis-in-cambio-di-favori-la-cassazione-annulla-il-sequestro-colpo-di-scena-sull-inchiesta-traghettopoli-1.100835150\" target=\"_blank\" rel=\"noopener\">Il Tirreno \u2014 la Cassazione annulla il sequestro sull'inchiesta (21 febbraio 2026)</a> \u00b7 <a href=\"https://www.quinewselba.it/genova-elba-moby-corruzione-70-indagati-vincenzo-onorato.htm\" target=\"_blank\" rel=\"noopener\">QuiNews Elba \u2014 inchiesta Moby-Cin, 70 indagati (9 agosto 2025)</a>",
-    "figures": [
-      ["Walter Cotugno", "pubblico ministero della Procura di Genova, titolare dell'inchiesta"],
-      ["Vincenzo Onorato", "armatore, tra gli indagati"],
-      ["Achille Onorato", "figlio di Vincenzo Onorato, tra i principali indagati"],
-      ["Moby, Cin e Toremar", "le tre compagnie di navigazione a cui la procura contesta la norma 231"],
-      ["Capitaneria di porto di Genova", "ente di appartenenza della stragrande maggioranza degli indagati"]
-    ],
-    "timeline": [
-      ["novembre 2024", "Eseguito il sequestro del contenuto di 10 caselle di posta professionali di dipendenti e dirigenti aziendali, poi ribadito nel luglio 2025.", null],
-      ["aprile 2025", "L'inchiesta deflagra: viene alla luce l'indagine per corruzione con il sequestro di alcuni traghetti per un valore di 64 milioni di euro, poi annullato dal Riesame.", true],
-      ["22 luglio 2025", "Il pm Walter Cotugno dispone il decreto di sequestro probatorio del materiale informatico.", null],
-      ["agosto 2025", "Il pm chiede un nuovo sequestro delle caselle di posta elettronica di 14 tra i vertici e i dipendenti di Moby, Cin e Toremar, tutti indagati.", null],
-      ["8 agosto 2025", "Sono 70 gli indagati secondo ANSA, tra ufficiali e vertici della Capitaneria di porto e di altre forze dell'ordine; per la Repubblica Genova sono 80, tra cui Vincenzo Onorato.", true],
-      ["2025", "Il gip nega la richiesta di misure cautelari per i primi indagati; la Cassazione conferma il Riesame e annulla il sequestro di 4 traghetti.", null],
-      ["febbraio 2026", "La Cassazione annulla senza rinvio il sequestro informatico: l'accusa di corruzione \u00e8 \u00abgenerica\u00bb ed \u00abesplorativa\u00bb, ma l'inchiesta resta aperta.", true]
-    ],
-    "financial": [
-      "<strong>64 milioni</strong> di euro: valore dei traghetti sequestrati ad aprile 2025, sequestro poi annullato dal Riesame",
-      "<strong>34 mila</strong> biglietti regalati, secondo l'accusa, a ufficiali e ammiragli della Capitaneria di porto",
-      "<strong>14</strong> caselle di posta elettronica di vertici e dipendenti di Moby, Cin e Toremar di cui il pm ha chiesto il sequestro",
-      "<strong>70</strong> indagati secondo ANSA, <strong>80</strong> secondo la Repubblica Genova"
-    ],
-    "courts": [
-      ["2025", "Il gip dice no alla richiesta di misure cautelari per i primi indagati.", null],
-      ["2025", "Il tribunale del Riesame di Genova annulla il sequestro dei traghetti da 64 milioni; la Cassazione conferma il giudizio annullando il sequestro di 4 traghetti.", null],
-      ["febbraio 2026", "La Cassazione annulla senza rinvio il decreto di sequestro probatorio e l'ordinanza del Riesame, ordinando la restituzione del materiale informatico.", true]
-    ]
-  }
+  [
+   "4XOA_QNToPM",
+   "Genova, l'inchiesta Traghettopoli",
+   "Le tappe dell'indagine della Procura di Genova sullo scambio tra biglietti e favori."
+  ],
+  [
+   "1i7BMoarb3k",
+   "Traghettopoli e il sequestro annullato dalla Cassazione",
+   "Cosa resta dell'inchiesta dopo la decisione della Suprema Corte."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>Traghettopoli</strong> è l'inchiesta per corruzione della Procura di Genova, condotta dal pm <strong>Walter Cotugno</strong>, su un presunto sistema di biglietti gratuiti o fortemente scontati concessi dalle compagnie di navigazione <strong>Moby</strong>, <strong>Cin</strong> e <strong>Toremar</strong> a pubblici ufficiali — in gran parte funzionari della Capitaneria di porto di Genova, ma anche appartenenti ad altre forze dell'ordine — in cambio della loro funzione o di controlli compiacenti. Secondo l'accusa i militari avrebbero viaggiato tra il <strong>2020</strong> e il <strong>2024</strong> senza pagare il biglietto o versando solo tasse e diritti.</p><p>Ad agosto 2025 gli indagati erano <strong>70</strong> secondo ANSA e <strong>80</strong> secondo la Repubblica Genova, che segnala tra loro anche <strong>Vincenzo Onorato</strong> e tre società di navigazione; Il Tirreno, nel febbraio 2026, parla di quasi cento persone indagate. Alle tre società la procura contesta la norma <strong>231</strong>, cioè la responsabilità amministrativa dell'ente. L'inchiesta era deflagrata in aprile con il sequestro di alcuni traghetti per <strong>64 milioni</strong> di euro, poi annullato dal Riesame.</p><p>Nel febbraio 2026 la Corte di Cassazione ha annullato senza rinvio il decreto di sequestro probatorio del <strong>22 luglio 2025</strong> sul materiale informatico, ritenendo l'accusa di corruzione «generica» ed «esplorativa»: l'indagine non è chiusa, ma per la procura si tratta di ridefinire il quadro accusatorio. Per l'accusa il sistema era un «meccanismo corruttivo impressionante»; il gruppo Moby ha replicato che il sequestro era l'ennesima riedizione di provvedimenti già giudicati illegittimi.</p>",
+  "sources_intro": "<a href=\"https://www.ansa.it/liguria/notizie/2025/08/08/traghettopoli-70-indagati-tra-ufficiali-e-forze-dellordine-_32e2397f-5945-4deb-b507-65ea5c6561db.html\" target=\"_blank\" rel=\"noopener\">ANSA — Traghettopoli, 70 indagati tra ufficiali e forze dell'ordine (8 agosto 2025)</a> · <a href=\"https://genova.repubblica.it/cronaca/2025/08/08/news/inchiesta_traghetti_a_genova_tra_gli_80_indagati_anche_vincenzo_onorato_e_tre_societa_di_navigazione-424779665/\" target=\"_blank\" rel=\"noopener\">la Repubblica Genova — tra gli 80 indagati anche Vincenzo Onorato (8 agosto 2025)</a> · <a href=\"https://www.genova24.it/2026/02/traghettopoli-cassazione-sequestri-nulli-accuse-corruzione-generiche-454844/\" target=\"_blank\" rel=\"noopener\">Genova24 — la Cassazione annulla i sequestri (febbraio 2026)</a> · <a href=\"https://www.iltirreno.it/livorno/cronaca/2026/02/21/news/biglietti-gratis-in-cambio-di-favori-la-cassazione-annulla-il-sequestro-colpo-di-scena-sull-inchiesta-traghettopoli-1.100835150\" target=\"_blank\" rel=\"noopener\">Il Tirreno — la Cassazione annulla il sequestro sull'inchiesta (21 febbraio 2026)</a> · <a href=\"https://www.quinewselba.it/genova-elba-moby-corruzione-70-indagati-vincenzo-onorato.htm\" target=\"_blank\" rel=\"noopener\">QuiNews Elba — inchiesta Moby-Cin, 70 indagati (9 agosto 2025)</a> · <a href=\"https://www.sardegnatomorrow.it/gallura-nord-est/news/traghettopoli-verso-larchiviazione-per-numerosi-indagati-svolta-nellinchiesta-moby/\" target=\"_blank\" rel=\"noopener\">Sardegna Tomorrow — Traghettopoli, verso l'archiviazione per numerosi indagati (novembre 2026)</a> · <a href=\"https://genova.repubblica.it/cronaca/2026/07/27/news/inchiesta_traghettopoli_nuove_richieste_di_archiviazione_anche_renzo_nisi-425494533/\" target=\"_blank\" rel=\"noopener\">la Repubblica (Genova) — Inchiesta Traghettopoli, nuove richieste di archiviazione (27 luglio 2026)</a>",
+  "figures": [
+   [
+    "Walter Cotugno",
+    "pubblico ministero della Procura di Genova, titolare dell'inchiesta"
+   ],
+   [
+    "Vincenzo Onorato",
+    "armatore, tra gli indagati"
+   ],
+   [
+    "Achille Onorato",
+    "figlio di Vincenzo Onorato, tra i principali indagati"
+   ],
+   [
+    "Moby, Cin e Toremar",
+    "le tre compagnie di navigazione a cui la procura contesta la norma 231"
+   ],
+   [
+    "Capitaneria di porto di Genova",
+    "ente di appartenenza della stragrande maggioranza degli indagati"
+   ]
+  ],
+  "timeline": [
+   [
+    "novembre 2024",
+    "Eseguito il sequestro del contenuto di 10 caselle di posta professionali di dipendenti e dirigenti aziendali, poi ribadito nel luglio 2025.",
+    null
+   ],
+   [
+    "aprile 2025",
+    "L'inchiesta deflagra: viene alla luce l'indagine per corruzione con il sequestro di alcuni traghetti per un valore di 64 milioni di euro, poi annullato dal Riesame.",
+    true
+   ],
+   [
+    "22 luglio 2025",
+    "Il pm Walter Cotugno dispone il decreto di sequestro probatorio del materiale informatico.",
+    null
+   ],
+   [
+    "agosto 2025",
+    "Il pm chiede un nuovo sequestro delle caselle di posta elettronica di 14 tra i vertici e i dipendenti di Moby, Cin e Toremar, tutti indagati.",
+    null
+   ],
+   [
+    "8 agosto 2025",
+    "Sono 70 gli indagati secondo ANSA, tra ufficiali e vertici della Capitaneria di porto e di altre forze dell'ordine; per la Repubblica Genova sono 80, tra cui Vincenzo Onorato.",
+    true
+   ],
+   [
+    "2025",
+    "Il gip nega la richiesta di misure cautelari per i primi indagati; la Cassazione conferma il Riesame e annulla il sequestro di 4 traghetti.",
+    null
+   ],
+   [
+    "febbraio 2026",
+    "La Cassazione annulla senza rinvio il sequestro informatico: l'accusa di corruzione è «generica» ed «esplorativa», ma l'inchiesta resta aperta.",
+    true
+   ],
+   [
+    "novembre 2026",
+    "Secondo Sardegna Tomorrow la Procura di Genova ha presentato, o sta depositando, nuove richieste di archiviazione per gran parte dei circa 120 indagati — tra cui il sindaco di Olbia Settimo Nizzi, l'ex presidente dell'Autorità portuale della Sardegna Massimo Deiana e Roberto Isidori; la decisione spetta al gip del Tribunale di Genova",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>64 milioni</strong> di euro: valore dei traghetti sequestrati ad aprile 2025, sequestro poi annullato dal Riesame",
+   "<strong>34 mila</strong> biglietti regalati, secondo l'accusa, a ufficiali e ammiragli della Capitaneria di porto",
+   "<strong>14</strong> caselle di posta elettronica di vertici e dipendenti di Moby, Cin e Toremar di cui il pm ha chiesto il sequestro",
+   "<strong>70</strong> indagati secondo ANSA, <strong>80</strong> secondo la Repubblica Genova"
+  ],
+  "courts": [
+   [
+    "2025",
+    "Il gip dice no alla richiesta di misure cautelari per i primi indagati.",
+    null
+   ],
+   [
+    "2025",
+    "Il tribunale del Riesame di Genova annulla il sequestro dei traghetti da 64 milioni; la Cassazione conferma il giudizio annullando il sequestro di 4 traghetti.",
+    null
+   ],
+   [
+    "febbraio 2026",
+    "La Cassazione annulla senza rinvio il decreto di sequestro probatorio e l'ordinanza del Riesame, ordinando la restituzione del materiale informatico.",
+    true
+   ]
+  ]
+ }
 }

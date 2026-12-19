@@ -1,0 +1,40 @@
+{
+ "batch": 3,
+ "cards": [
+  {
+   "slug": "cum-ex",
+   "status": "DIFF",
+   "add_timeline": [
+    ["2. November 2026", "Der BGH verwirft die Revision des früheren Sheridan-Fondsmanagers (Beschluss vom 18. August 2026, 1 StR 305/26) und macht damit das Bonner Urteil von drei Jahren und neun Monaten Haft sowie die Einziehung von rund 1,53 Millionen Euro rechtskräftig", null],
+    ["16. Dezember 2026", "Das Landgericht Bonn stellt am 37. Verhandlungstag die Verfahren gegen zwei frühere leitende Angestellte der M. M. Warburg nach § 153a StPO gegen Geldauflagen von 120.000 und 110.000 Euro vorläufig ein; das Verfahren gegen einen früheren Mitarbeiter aus dem Risikocontrolling war bereits Ende September gegen eine Geldauflage eingestellt worden", null]
+   ],
+   "set": {"stav": "behí", "rok_koniec": null},
+   "new_sources": [
+    {"url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html", "label_orig": "Bundesgerichtshof, Pressemitteilung Nr. 210/2026: Verurteilung eines Fondsmanagers im „Sheridan-Fonds“-Komplex rechtskräftig", "label_en": "Federal Court of Justice, press release No. 210/2026: conviction of a fund manager in the Sheridan fund complex becomes final", "label_sk": "Spolkový súdny dvor, tlačová správa č. 210/2026: odsúdenie správcu fondu v komplexe Sheridan je právoplatné"},
+    {"url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cum-ex/cum-ex-skandal-landgericht-bonn-stellt-verfahren-gegen-ex-warburg-banker-ein/100278245.html", "label_orig": "Handelsblatt, 16. Dezember 2026: Landgericht Bonn stellt Verfahren gegen Ex-Warburg-Banker ein", "label_en": "Handelsblatt, 16 December 2026: Bonn Regional Court discontinues proceedings against ex-Warburg bankers", "label_sk": "Handelsblatt, 16. decembra 2026: Krajinský súd v Bonne zastavil konanie proti bývalým bankárom Warburg"},
+    {"url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/cum-ex-prozess-warburg-banker-kommen-mit-geldauflagen-davon-201781311.html", "label_orig": "FAZ, 16. Dezember 2026: Prozess gegen frühere Warburg-Banker eingestellt", "label_en": "FAZ, 16 December 2026: trial against former Warburg bankers discontinued", "label_sk": "FAZ, 16. decembra 2026: proces proti bývalým bankárom Warburg zastavený"}
+   ],
+   "note": "Obe novinky nad dátumom poslednej položky (Juli 2026). (1) BGH tlačová správa č. 210/2026 zo 2.11.2026 (Beschluss 1 StR 305/26 z 18.8.2026): verdikt nad správcom Sheridan-fondu (3 roky 9 mesiacov, Einziehung 1.533.986,76 €) právoplatný; overené v primárnom zdroji BGH aj v Handelsblatte 2.11.2026. (2) LG Bonn 15. Große Strafkammer, 37. Verhandlungstag, 16.12.2026: dva bývalí vedúci zamestnanci M. M. Warburg (Bernd E., 79, býv. chief legal officer — 120.000 €; W., býv. šéf bilančnej/controlling sekcie — 110.000 €) — vorläufige Einstellung podľa § 153a StPO, so súhlasom prokuratúry; spoluobvinený z risk controllingu dostal peňažnú podmienku už koncom septembra 2026 (FAZ). Škoda 278,6 mil. €, Warburg ju uhradil. Overené FAZ + Handelsblatt 16.12.2026. Karta má už 3× true → nové položky null. POZN. k URL: BGH vracia na curl 000 (bot-wall, obsah overený fetchom), FAZ 302 self-redirect (bot-wall, obsah overený fetchom), Handelsblatt 200."
+  },
+  {
+   "slug": "danske-estonia",
+   "status": "NOCHANGE",
+   "note": "Po 27.5.2026 (Østre Landsret, Ellert 9 rokov / Macenas 6 rokov) žiadny nový rozsudok, obžaloba ani zadržanie. Google News (DK/EN) aj web_search: jediné novšie správy sú retrospektívy (Politiken 23.11.2026 o rozsahu prania) a porovnanie s Nordea (FinansWatch 16.11.2026). Americká probation skončila 12/2025, 7 mil. USD forlig s americkými úradmi je z 9/2024 — oboje pred poslednou položkou. Estónsky proces šiestich bývalých zamestnancov (Harju, od 11/2023) — žiadny verdikt v správach po 27.5.2026."
+  },
+  {
+   "slug": "deutsche-bank-geldwaesche",
+   "status": "NOCHANGE",
+   "note": "Po 29.1.2026 žiadne meritórne rozhodnutie v trestnej veci (razia 28.1.2026 pre vzťah k Abramovičovi). BaFin 15.9.2026 (zverejnené 9.10.2026) posunul Deutsche Bank termíny na odstránenie nedostatkov v AML systémoch — dohľadové opatrenie, nie rozhodnutie vo veci. 17.11.2026 dátový leak 15 mil. dokumentov (DW, Reuters, LTO, ZDF) a výzvy ministra Klingbeila na dôsledky — mediálne a politické, nie procesný krok; dozorný orgán na ochranu dát rieši samotný leak. Razzia 15.7.2026 (Handelsblatt) bola iná vec — podozrenie na spreneveru klientskych peňazí zamestnancom. → bez zmeny timeline."
+  },
+  {
+   "slug": "echo-airpods-eppo",
+   "status": "NOCHANGE",
+   "note": "Po 26.8.2026 (zadržanie 5 osôb v ČR na žiadosť EPPO Mníchov) žiadna obžaloba ani iný meritórny krok v kauze Echo. EPPO 7.10.2026 (4 obžalovaní, elektronika, 4,8 mld. Kč) je kauza Záblesk (EPPO Ostrava), EPPO 19.11.2026 (Midas, 3 zadržania, 23 mil. €, AirPods) je iná kauza; EPPO 23.11.2026 (Mela, 48 mil. €) tiež iná. Google News (cs/en) k Echo len pôvodná správa z 26.8.2026."
+  },
+  {
+   "slug": "elios-tiborcz",
+   "status": "NOCHANGE",
+   "note": "Po 15.12.2026 (presun dohľadu na Fővárosi Főügyészség) žiadna nová udalosť. Články z 18.12.2026 (Telex, 24.hu, hvg.hu, 444, Magyar Hang, Forbes) a 19.12.2026 len referujú o rozhodnutí Legfőbb Ügyészség zo dňa 2026. december 15. (rozhodnutie zo dňa 15.12. — už v karte), prípadne o personálnej zodpovednosti v prospektúre (17.12.2026)."
+  }
+ ]
+}

@@ -1,54 +1,149 @@
 {
-  "slug": "cum-ex",
-  "emoji": "🧾",
-  "title": "Cum-Ex: Der Milliardenbetrug mit Aktien",
-  "period": "2001–",
-  "desc": "Banken, Händler und Berater ließen sich rund um Dividendenstichtage Kapitalertragsteuer erstatten, die niemand gezahlt hatte. Der Schaden in Deutschland wird auf Dutzende Milliarden Euro geschätzt, die Ermittlungen der Kölner Staatsanwaltschaft richten sich gegen mehr als 1 700 Beschuldigte – und 2026 sind weitere Urteile rechtskräftig geworden.",
-  "kategoria": "Organizovaný zločin",
-  "country": "DE",
-  "videoUrls": [
-    ["Q2uRB73_ESc", "CORRECTIV", "Cum-Ex erklärt: wie Banker mit verschobenen Aktien die Staatskasse leerten"],
-    ["lrhUwG2zZFQ", "Crime Vault", "Dokumentation über Aufstieg, Aufdeckung und Strafverfolgung des Cum-Ex-Systems"]
+ "slug": "cum-ex",
+ "emoji": "🧾",
+ "title": "Cum-Ex: Der Milliardenbetrug mit Aktien",
+ "period": "2001–",
+ "desc": "Banken, Händler und Berater ließen sich rund um Dividendenstichtage Kapitalertragsteuer erstatten, die niemand gezahlt hatte. Der Schaden in Deutschland wird auf Dutzende Milliarden Euro geschätzt, die Ermittlungen der Kölner Staatsanwaltschaft richten sich gegen mehr als 1 700 Beschuldigte – und 2026 sind weitere Urteile rechtskräftig geworden.",
+ "kategoria": "Organizovaný zločin",
+ "country": "DE",
+ "videoUrls": [
+  [
+   "Q2uRB73_ESc",
+   "CORRECTIV",
+   "Cum-Ex erklärt: wie Banker mit verschobenen Aktien die Staatskasse leerten"
   ],
-  "sections": {
-    "intro": "<p>Bei <strong>Cum-Ex</strong>-Geschäften wurden rund um den Dividendenstichtag Aktien mit („cum“) und ohne („ex“) Ausschüttungsanspruch zwischen Banken, Händlern und Investoren hin- und hergeschoben. Am Ende erstatteten Finanzämter Kapitalertragsteuer, die nie einbehalten worden war – teils mehrfach. Die Kölner Staatsanwaltschaft, die die Ermittlungen bündelte, sprach zuletzt von mehr als <strong>1 700 Beschuldigten</strong>, über 30 Staatsanwälten und rund 120 Ermittlungsverfahren, von denen erst etwa 20 abgeschlossen waren. Erst eine zum <strong>1. Januar 2012</strong> greifende Gesetzesänderung stoppte das Modell. Nach Berechnungen des Mannheimer Steuerwissenschaftlers Christoph Spengel fanden derartige Geschäfte zwischen 2000 und 2020 in Deutschland, den USA und mindestens zehn weiteren europäischen Ländern statt; der Schaden in Deutschland wird für Cum-Ex und das verwandte Cum-Cum zusammen auf bis zu <strong>36 Milliarden Euro</strong> geschätzt, weltweit auf bis zu 150 Milliarden. Der Bundesgerichtshof stellte am <strong>28. Juli 2021</strong> rechtskräftig fest: Cum-Ex ist strafbare Steuerhinterziehung.</p><p>Das Gesicht des Skandals ist <strong>Hanno Berger</strong>, Steueranwalt und Ideengeber, der sich zehn Jahre in der Schweiz aufhielt. Das Landgericht Bonn verurteilte ihn im Dezember 2022 zu acht Jahren Haft und zur Einziehung von 13,6 Millionen Euro, das Landgericht Wiesbaden im Mai 2023 zu acht Jahren und drei Monaten; der BGH bestätigte beide Urteile. Bei den Banken dauerte die Aufarbeitung länger: Die <strong>M.M. Warburg</strong> musste schon im ersten Cum-Ex-Urteil 176 Millionen Euro einziehen lassen, ihr langjähriger Chef <strong>Christian Olearius</strong> wurde nie verurteilt – das Landgericht Bonn stellte sein Verfahren im Juni 2024 nach 29 Verhandlungstagen wegen dauerhafter Verhandlungsunfähigkeit ein. Der BGH bestätigte die Einstellung am 18. März 2026, ordnete aber an, dass eine andere Kammer prüft, ob Olearius' persönlicher Tatlohn – die Staatsanwaltschaft nennt hier 43,5 Millionen Euro – eingezogen wird; die Bank hatte laut BGH unberechtigte Steuervorteile von mehr als 161 Millionen Euro erlangt.</p><p>2026 laufen die Verfahren weiter. Der Kronzeuge <strong>Kai-Uwe Steck</strong>, ein früherer Geschäftspartner Bergers, kam mit einer Bewährungsstrafe davon: Der BGH verwarf am 8. Juni 2026 die Revision der Staatsanwaltschaft gegen das Bonner Urteil von einem Jahr und zehn Monaten, das damit rechtskräftig ist. Rechtskräftig ist auch die Verurteilung eines Fondsmanagers, der für amerikanische Pensionsfonds und andere ausländische Fonds („Sheridan-Fonds“) tätig war, zu drei Jahren und neun Monaten Haft. Vor dem Landgericht Bonn endete im Juli 2026 das erste Strafverfahren gegen einen früheren Leiter einer Macquarie-Filiale: ein Jahr und acht Monate auf Bewährung und 150 000 Euro Einziehung, weil die geplanten Erstattungen von 319 Millionen Euro nicht mehr ausgezahlt wurden und das Gericht deshalb von versuchter Tat ausging. Macquarie hatte 2016 100 Millionen Euro an die Staatsanwaltschaft gezahlt; gegen rund 100 frühere und aktuelle Beschäftigte der Bank wird laut Reuters noch ermittelt. In der Steuerverwaltung waren zum 31. Dezember 2024 noch 353 Cum-Ex-Verdachtsfälle mit einem Volumen von 3,7 Milliarden Euro in Bearbeitung, 188 Fälle mit 3,1 Milliarden Euro waren rechtskräftig abgeschlossen.</p>",
-    "sources_intro": "<a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026049.html'>BGH — Einziehung von 40 Mio. Euro bei Olearius muss neu geprüft werden (18. März 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/202146.html'>BGH — erstes Cum-Ex-Grundsatzurteil rechtskräftig (28. Juli 2021)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026126.html'>BGH — Bewährungsstrafe für Cum-Ex-Kronzeugen rechtskräftig (13. Juli 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html'>BGH — Verurteilung im „Sheridan-Fonds“-Komplex rechtskräftig (18. August 2026)</a> · <a href='https://www.lto.de/recht/kanzleien-unternehmen/k/entscheidung-revision-cum-ex-kronzeuge-kai-uwe-steck-urteil-lg-bonn-62kls124-beschluss-bgh-1str3526'>LTO — Kronzeuge Steck muss nicht ins Gefängnis (8. Juli 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/olearius-cum-ex-vermoegen-bgh-100.html'>tagesschau — BGH-Urteil: Einziehung von Olearius' Cum-Ex-Gewinnen möglich (18. März 2026)</a> · <a href='https://correctiv.org/aktuelles/cumex-files/2021/07/28/bundesgerichtshof-cum-ex-steuerhinterziehung/'>CORRECTIV — Cum-Ex-Files: BGH urteilt, Cum-Ex ist strafbar (28. Juli 2021)</a> · <a href='https://www.zeit.de/wirtschaft/2024-11/hanno-berger-rechtskraeftig-verurteilt'>ZEIT — Hanno Berger zweites Urteil rechtskräftig (November 2024)</a> · <a href='https://noah-news.com/german-court-condemns-former-macquarie-bank-manager-in-cum-ex-tax-scandal/'>Noah News — Urteil gegen früheren Macquarie-Manager (16. Juli 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/cum-ex-faq-100.html'>tagesschau — Cum-Ex: Wie steht es um die Aufarbeitung?</a> · <a href='https://dserver.bundestag.de/btd/21/027/2102720.pdf'>Deutscher Bundestag — Antrag zu Cum-Ex und Cum-Cum, Drucksache 21/2720</a>",
-    "figures": [
-      ["Hanno Berger", "Steueranwalt und Ideengeber der Cum-Ex-Geschäfte; 2022 vom Landgericht Bonn zu acht Jahren Haft und 13,6 Millionen Euro Einziehung verurteilt, 2023 vom Landgericht Wiesbaden zu acht Jahren und drei Monaten; beide Urteile sind rechtskräftig"],
-      ["Christian Olearius", "langjähriger Chef der Hamburger Warburg-Bank; sein Bonner Strafverfahren wurde im Juni 2024 wegen dauerhafter Verhandlungsunfähigkeit eingestellt, der BGH ließ 2026 offen, ob sein Tatlohn eingezogen wird"],
-      ["Kai-Uwe Steck", "Anwalt und früherer Geschäftspartner Bergers, Kronzeuge der Kölner Staatsanwaltschaft; 2025 zu einem Jahr und zehn Monaten auf Bewährung verurteilt, 2026 vom BGH bestätigt"],
-      ["Anne Brorhilker", "Kölner Oberstaatsanwältin und Chefermittlerin im Cum-Ex-Komplex; kündigte im April 2024 nach zwölf Jahren und wechselte zur Bürgerbewegung Finanzwende, Nachfolger als Chefermittler wurde Tim Engel"],
-      ["Christoph Spengel", "Steuerwissenschaftler an der Universität Mannheim; seine Berechnungen beziffern den Schaden durch Cum-Cum auf 28,5 Milliarden Euro und durch beide Modelle zusammen in Deutschland auf bis zu 36 Milliarden Euro"]
-    ],
-    "timeline": [
-      ["Januar 2012", "Eine Gesetzesänderung, die zum 1. Januar 2012 greift, schließt die Lücke; Cum-Ex-Geschäfte sollen damit effektiv unterbunden werden", null],
-      ["Oktober 2018", "CORRECTIV und 18 internationale Medien veröffentlichen die CumEx Files: mindestens 55 Milliarden Euro Schaden in Europa", null],
-      ["18. März 2020", "Das Landgericht Bonn verurteilt zwei britische Börsenhändler zu Bewährungsstrafen und ordnet die Einziehung von 176 Millionen Euro zu Lasten der M.M. Warburg an", true],
-      ["28. Juli 2021", "Der BGH bestätigt das erste Cum-Ex-Urteil rechtskräftig: Cum-Ex ist strafbare Steuerhinterziehung (1 StR 519/20)", true],
-      ["13. Dezember 2022", "Das Landgericht Bonn verurteilt Hanno Berger zu acht Jahren Haft und 13,6 Millionen Euro Einziehung", true],
-      ["24. Juni 2024", "Das Landgericht Bonn stellt das Verfahren gegen Christian Olearius nach 29 Verhandlungstagen wegen dauerhafter Verhandlungsunfähigkeit ein", null],
-      ["3. Juni 2025", "Das Landgericht Bonn verurteilt den Kronzeugen Kai-Uwe Steck zu einem Jahr und zehn Monaten auf Bewährung", null],
-      ["3. November 2025", "Das Landgericht Bonn verurteilt einen Fondsmanager im „Sheridan-Fonds“-Komplex zu drei Jahren und neun Monaten Haft", null],
-      ["18. März 2026", "Der BGH bestätigt die Einstellung des Verfahrens gegen Olearius, hebt das Urteil aber auf, soweit die Einziehung nicht geprüft wurde; eine andere Kammer muss darüber entscheiden", null],
-      ["Juli 2026", "Das Landgericht Bonn verurteilt einen früheren Leiter einer Macquarie-Filiale zu einem Jahr und acht Monaten auf Bewährung; das Urteil gegen Steck wird wenige Tage zuvor rechtskräftig", null]
-    ],
-    "financial": [
-      "<strong>28,5 Milliarden Euro</strong> – geschätzter Schaden durch Cum-Cum-Geschäfte in Deutschland (Spengel 2021); für Cum-Ex allein werden Schätzungen von rund 7 bis 10 Milliarden Euro genannt",
-      "<strong>bis zu 36 Milliarden Euro</strong> – neuere Schätzung für Cum-Ex und Cum-Cum zusammen in Deutschland; weltweit bis zu 150 Milliarden Euro für die Jahre 2000 bis 2020",
-      "<strong>mindestens 55 Milliarden Euro</strong> – Summe, die die CumEx-Files-Recherche 2018 für den Schaden in ganz Europa nannte",
-      "<strong>3,7 Milliarden Euro in 353 offenen Verdachtsfällen</strong> und 188 abgeschlossene Fälle mit 3,1 Milliarden Euro – Stand der Cum-Ex-Fälle in der Steuerverwaltung zum 31. Dezember 2024",
-      "<strong>161 Millionen Euro</strong> – unberechtigte Steuervorteile der Warburg-Bank laut BGH (März 2026); die Staatsanwaltschaft will 43,5 Millionen Euro persönlichen Tatlohn von Olearius einziehen"
-    ],
-    "courts": [
-      ["18. März 2020", "Landgericht Bonn: Bewährungsstrafen für zwei britische Börsenhändler, Einziehung von 176 Millionen Euro bei der M.M. Warburg", true],
-      ["28. Juli 2021", "BGH (1 StR 519/20): Cum-Ex-Geschäfte sind strafbare Steuerhinterziehung; das erste Urteil wird rechtskräftig", true],
-      ["13. Dezember 2022", "Landgericht Bonn: acht Jahre Haft und 13,6 Millionen Euro Einziehung für Hanno Berger; im September 2023 vom BGH bestätigt", true],
-      ["24. Juni 2024", "Landgericht Bonn: Einstellung des Verfahrens gegen Christian Olearius; der BGH bestätigt dies am 18. März 2026, ordnet aber ein selbständiges Einziehungsverfahren an", null],
-      ["18. August 2026", "BGH (1 StR 305/26): Die Verurteilung eines Fondsmanagers im „Sheridan-Fonds“-Komplex zu drei Jahren und neun Monaten Haft ist rechtskräftig", null]
-    ]
-  },
-  "themes": ["korupcia"],
-  "rok_zaciatok": 2001,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "lrhUwG2zZFQ",
+   "Crime Vault",
+   "Dokumentation über Aufstieg, Aufdeckung und Strafverfolgung des Cum-Ex-Systems"
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Bei <strong>Cum-Ex</strong>-Geschäften wurden rund um den Dividendenstichtag Aktien mit („cum“) und ohne („ex“) Ausschüttungsanspruch zwischen Banken, Händlern und Investoren hin- und hergeschoben. Am Ende erstatteten Finanzämter Kapitalertragsteuer, die nie einbehalten worden war – teils mehrfach. Die Kölner Staatsanwaltschaft, die die Ermittlungen bündelte, sprach zuletzt von mehr als <strong>1 700 Beschuldigten</strong>, über 30 Staatsanwälten und rund 120 Ermittlungsverfahren, von denen erst etwa 20 abgeschlossen waren. Erst eine zum <strong>1. Januar 2012</strong> greifende Gesetzesänderung stoppte das Modell. Nach Berechnungen des Mannheimer Steuerwissenschaftlers Christoph Spengel fanden derartige Geschäfte zwischen 2000 und 2020 in Deutschland, den USA und mindestens zehn weiteren europäischen Ländern statt; der Schaden in Deutschland wird für Cum-Ex und das verwandte Cum-Cum zusammen auf bis zu <strong>36 Milliarden Euro</strong> geschätzt, weltweit auf bis zu 150 Milliarden. Der Bundesgerichtshof stellte am <strong>28. Juli 2021</strong> rechtskräftig fest: Cum-Ex ist strafbare Steuerhinterziehung.</p><p>Das Gesicht des Skandals ist <strong>Hanno Berger</strong>, Steueranwalt und Ideengeber, der sich zehn Jahre in der Schweiz aufhielt. Das Landgericht Bonn verurteilte ihn im Dezember 2022 zu acht Jahren Haft und zur Einziehung von 13,6 Millionen Euro, das Landgericht Wiesbaden im Mai 2023 zu acht Jahren und drei Monaten; der BGH bestätigte beide Urteile. Bei den Banken dauerte die Aufarbeitung länger: Die <strong>M.M. Warburg</strong> musste schon im ersten Cum-Ex-Urteil 176 Millionen Euro einziehen lassen, ihr langjähriger Chef <strong>Christian Olearius</strong> wurde nie verurteilt – das Landgericht Bonn stellte sein Verfahren im Juni 2024 nach 29 Verhandlungstagen wegen dauerhafter Verhandlungsunfähigkeit ein. Der BGH bestätigte die Einstellung am 18. März 2026, ordnete aber an, dass eine andere Kammer prüft, ob Olearius' persönlicher Tatlohn – die Staatsanwaltschaft nennt hier 43,5 Millionen Euro – eingezogen wird; die Bank hatte laut BGH unberechtigte Steuervorteile von mehr als 161 Millionen Euro erlangt.</p><p>2026 laufen die Verfahren weiter. Der Kronzeuge <strong>Kai-Uwe Steck</strong>, ein früherer Geschäftspartner Bergers, kam mit einer Bewährungsstrafe davon: Der BGH verwarf am 8. Juni 2026 die Revision der Staatsanwaltschaft gegen das Bonner Urteil von einem Jahr und zehn Monaten, das damit rechtskräftig ist. Rechtskräftig ist auch die Verurteilung eines Fondsmanagers, der für amerikanische Pensionsfonds und andere ausländische Fonds („Sheridan-Fonds“) tätig war, zu drei Jahren und neun Monaten Haft. Vor dem Landgericht Bonn endete im Juli 2026 das erste Strafverfahren gegen einen früheren Leiter einer Macquarie-Filiale: ein Jahr und acht Monate auf Bewährung und 150 000 Euro Einziehung, weil die geplanten Erstattungen von 319 Millionen Euro nicht mehr ausgezahlt wurden und das Gericht deshalb von versuchter Tat ausging. Macquarie hatte 2016 100 Millionen Euro an die Staatsanwaltschaft gezahlt; gegen rund 100 frühere und aktuelle Beschäftigte der Bank wird laut Reuters noch ermittelt. In der Steuerverwaltung waren zum 31. Dezember 2024 noch 353 Cum-Ex-Verdachtsfälle mit einem Volumen von 3,7 Milliarden Euro in Bearbeitung, 188 Fälle mit 3,1 Milliarden Euro waren rechtskräftig abgeschlossen.</p>",
+  "sources_intro": "<a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026049.html'>BGH — Einziehung von 40 Mio. Euro bei Olearius muss neu geprüft werden (18. März 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/202146.html'>BGH — erstes Cum-Ex-Grundsatzurteil rechtskräftig (28. Juli 2021)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026126.html'>BGH — Bewährungsstrafe für Cum-Ex-Kronzeugen rechtskräftig (13. Juli 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html'>BGH — Verurteilung im „Sheridan-Fonds“-Komplex rechtskräftig (18. August 2026)</a> · <a href='https://www.lto.de/recht/kanzleien-unternehmen/k/entscheidung-revision-cum-ex-kronzeuge-kai-uwe-steck-urteil-lg-bonn-62kls124-beschluss-bgh-1str3526'>LTO — Kronzeuge Steck muss nicht ins Gefängnis (8. Juli 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/olearius-cum-ex-vermoegen-bgh-100.html'>tagesschau — BGH-Urteil: Einziehung von Olearius' Cum-Ex-Gewinnen möglich (18. März 2026)</a> · <a href='https://correctiv.org/aktuelles/cumex-files/2021/07/28/bundesgerichtshof-cum-ex-steuerhinterziehung/'>CORRECTIV — Cum-Ex-Files: BGH urteilt, Cum-Ex ist strafbar (28. Juli 2021)</a> · <a href='https://www.zeit.de/wirtschaft/2024-11/hanno-berger-rechtskraeftig-verurteilt'>ZEIT — Hanno Berger zweites Urteil rechtskräftig (November 2024)</a> · <a href='https://noah-news.com/german-court-condemns-former-macquarie-bank-manager-in-cum-ex-tax-scandal/'>Noah News — Urteil gegen früheren Macquarie-Manager (16. Juli 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/cum-ex-faq-100.html'>tagesschau — Cum-Ex: Wie steht es um die Aufarbeitung?</a> · <a href='https://dserver.bundestag.de/btd/21/027/2102720.pdf'>Deutscher Bundestag — Antrag zu Cum-Ex und Cum-Cum, Drucksache 21/2720</a> · <a href=\"https://www.handelsblatt.com/finanzen/banken-versicherungen/cum-ex/cum-ex-skandal-landgericht-bonn-stellt-verfahren-gegen-ex-warburg-banker-ein/100278245.html\" target=\"_blank\" rel=\"noopener\">Handelsblatt — Landgericht Bonn stellt Verfahren gegen Ex-Warburg-Banker ein (16. Dezember 2026)</a> · <a href=\"https://www.faz.net/aktuell/finanzen/finanzmarkt/cum-ex-prozess-warburg-banker-kommen-mit-geldauflagen-davon-201781311.html\" target=\"_blank\" rel=\"noopener\">FAZ — Prozess gegen frühere Warburg-Banker eingestellt (16. Dezember 2026)</a>",
+  "figures": [
+   [
+    "Hanno Berger",
+    "Steueranwalt und Ideengeber der Cum-Ex-Geschäfte; 2022 vom Landgericht Bonn zu acht Jahren Haft und 13,6 Millionen Euro Einziehung verurteilt, 2023 vom Landgericht Wiesbaden zu acht Jahren und drei Monaten; beide Urteile sind rechtskräftig"
+   ],
+   [
+    "Christian Olearius",
+    "langjähriger Chef der Hamburger Warburg-Bank; sein Bonner Strafverfahren wurde im Juni 2024 wegen dauerhafter Verhandlungsunfähigkeit eingestellt, der BGH ließ 2026 offen, ob sein Tatlohn eingezogen wird"
+   ],
+   [
+    "Kai-Uwe Steck",
+    "Anwalt und früherer Geschäftspartner Bergers, Kronzeuge der Kölner Staatsanwaltschaft; 2025 zu einem Jahr und zehn Monaten auf Bewährung verurteilt, 2026 vom BGH bestätigt"
+   ],
+   [
+    "Anne Brorhilker",
+    "Kölner Oberstaatsanwältin und Chefermittlerin im Cum-Ex-Komplex; kündigte im April 2024 nach zwölf Jahren und wechselte zur Bürgerbewegung Finanzwende, Nachfolger als Chefermittler wurde Tim Engel"
+   ],
+   [
+    "Christoph Spengel",
+    "Steuerwissenschaftler an der Universität Mannheim; seine Berechnungen beziffern den Schaden durch Cum-Cum auf 28,5 Milliarden Euro und durch beide Modelle zusammen in Deutschland auf bis zu 36 Milliarden Euro"
+   ]
+  ],
+  "timeline": [
+   [
+    "Januar 2012",
+    "Eine Gesetzesänderung, die zum 1. Januar 2012 greift, schließt die Lücke; Cum-Ex-Geschäfte sollen damit effektiv unterbunden werden",
+    null
+   ],
+   [
+    "Oktober 2018",
+    "CORRECTIV und 18 internationale Medien veröffentlichen die CumEx Files: mindestens 55 Milliarden Euro Schaden in Europa",
+    null
+   ],
+   [
+    "18. März 2020",
+    "Das Landgericht Bonn verurteilt zwei britische Börsenhändler zu Bewährungsstrafen und ordnet die Einziehung von 176 Millionen Euro zu Lasten der M.M. Warburg an",
+    true
+   ],
+   [
+    "28. Juli 2021",
+    "Der BGH bestätigt das erste Cum-Ex-Urteil rechtskräftig: Cum-Ex ist strafbare Steuerhinterziehung (1 StR 519/20)",
+    true
+   ],
+   [
+    "13. Dezember 2022",
+    "Das Landgericht Bonn verurteilt Hanno Berger zu acht Jahren Haft und 13,6 Millionen Euro Einziehung",
+    true
+   ],
+   [
+    "24. Juni 2024",
+    "Das Landgericht Bonn stellt das Verfahren gegen Christian Olearius nach 29 Verhandlungstagen wegen dauerhafter Verhandlungsunfähigkeit ein",
+    null
+   ],
+   [
+    "3. Juni 2025",
+    "Das Landgericht Bonn verurteilt den Kronzeugen Kai-Uwe Steck zu einem Jahr und zehn Monaten auf Bewährung",
+    null
+   ],
+   [
+    "3. November 2025",
+    "Das Landgericht Bonn verurteilt einen Fondsmanager im „Sheridan-Fonds“-Komplex zu drei Jahren und neun Monaten Haft",
+    null
+   ],
+   [
+    "18. März 2026",
+    "Der BGH bestätigt die Einstellung des Verfahrens gegen Olearius, hebt das Urteil aber auf, soweit die Einziehung nicht geprüft wurde; eine andere Kammer muss darüber entscheiden",
+    null
+   ],
+   [
+    "Juli 2026",
+    "Das Landgericht Bonn verurteilt einen früheren Leiter einer Macquarie-Filiale zu einem Jahr und acht Monaten auf Bewährung; das Urteil gegen Steck wird wenige Tage zuvor rechtskräftig",
+    null
+   ],
+   [
+    "2. November 2026",
+    "Der BGH verwirft die Revision des früheren Sheridan-Fondsmanagers (Beschluss vom 18. August 2026, 1 StR 305/26) und macht damit das Bonner Urteil von drei Jahren und neun Monaten Haft sowie die Einziehung von rund 1,53 Millionen Euro rechtskräftig",
+    null
+   ],
+   [
+    "16. Dezember 2026",
+    "Das Landgericht Bonn stellt am 37. Verhandlungstag die Verfahren gegen zwei frühere leitende Angestellte der M. M. Warburg nach § 153a StPO gegen Geldauflagen von 120.000 und 110.000 Euro vorläufig ein; das Verfahren gegen einen früheren Mitarbeiter aus dem Risikocontrolling war bereits Ende September gegen eine Geldauflage eingestellt worden",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>28,5 Milliarden Euro</strong> – geschätzter Schaden durch Cum-Cum-Geschäfte in Deutschland (Spengel 2021); für Cum-Ex allein werden Schätzungen von rund 7 bis 10 Milliarden Euro genannt",
+   "<strong>bis zu 36 Milliarden Euro</strong> – neuere Schätzung für Cum-Ex und Cum-Cum zusammen in Deutschland; weltweit bis zu 150 Milliarden Euro für die Jahre 2000 bis 2020",
+   "<strong>mindestens 55 Milliarden Euro</strong> – Summe, die die CumEx-Files-Recherche 2018 für den Schaden in ganz Europa nannte",
+   "<strong>3,7 Milliarden Euro in 353 offenen Verdachtsfällen</strong> und 188 abgeschlossene Fälle mit 3,1 Milliarden Euro – Stand der Cum-Ex-Fälle in der Steuerverwaltung zum 31. Dezember 2024",
+   "<strong>161 Millionen Euro</strong> – unberechtigte Steuervorteile der Warburg-Bank laut BGH (März 2026); die Staatsanwaltschaft will 43,5 Millionen Euro persönlichen Tatlohn von Olearius einziehen"
+  ],
+  "courts": [
+   [
+    "18. März 2020",
+    "Landgericht Bonn: Bewährungsstrafen für zwei britische Börsenhändler, Einziehung von 176 Millionen Euro bei der M.M. Warburg",
+    true
+   ],
+   [
+    "28. Juli 2021",
+    "BGH (1 StR 519/20): Cum-Ex-Geschäfte sind strafbare Steuerhinterziehung; das erste Urteil wird rechtskräftig",
+    true
+   ],
+   [
+    "13. Dezember 2022",
+    "Landgericht Bonn: acht Jahre Haft und 13,6 Millionen Euro Einziehung für Hanno Berger; im September 2023 vom BGH bestätigt",
+    true
+   ],
+   [
+    "24. Juni 2024",
+    "Landgericht Bonn: Einstellung des Verfahrens gegen Christian Olearius; der BGH bestätigt dies am 18. März 2026, ordnet aber ein selbständiges Einziehungsverfahren an",
+    null
+   ],
+   [
+    "18. August 2026",
+    "BGH (1 StR 305/26): Die Verurteilung eines Fondsmanagers im „Sheridan-Fonds“-Komplex zu drei Jahren und neun Monaten Haft ist rechtskräftig",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia"
+ ],
+ "rok_zaciatok": 2001,
+ "rok_koniec": null,
+ "stav": "behí"
 }

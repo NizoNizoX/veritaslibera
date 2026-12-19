@@ -1,0 +1,38 @@
+{
+ "batch": 7,
+ "cards": [
+  {
+   "slug": "projekt-forum-simeckova",
+   "status": "DIFF",
+   "add_timeline": [
+    ["28. október 2026", "Krajská prokuratúra v Bratislave ruší odmietnutie trestného oznámenia Nadácie Zastavme korupciu a nariaďuje, aby polícia riadne prešetrila postup Kriminálneho úradu finančnej správy pri vyšetrovaní združenia; prokurátor zdôraznil, že všeobecné oprávnenie finančnej správy preverovať daňové predpisy nestačí na odôvodnenie operatívno-pátracej činnosti", null]
+   ],
+   "set": {"stav": "behí", "rok_koniec": null},
+   "new_sources": [
+    {"url": "https://standard.sk/1349266/prokurator-nariadil-preverit-postup-financnej-spravy-v-kauze-simeckovej", "label_orig": "Štandard, 29. októbra 2026: Prokurátor dal preveriť postup finančníkov v kauze Šimečkovej", "label_en": "Štandard, 29 October 2026: Prosecutor orders review of tax investigators' conduct in the Šimečková case", "label_sk": "Štandard, 29. októbra 2026: Prokurátor dal preveriť postup finančníkov v kauze Šimečkovej"},
+    {"url": "https://www.aktuality.sk/clanok/Q7fAxtU/preverovanie-simeckovej-neziskovky-presetri-policia-prokurator-dal-za-pravdu-nadacii-zastavme-korupciu/", "label_orig": "Aktuality.sk, 28. októbra 2026: Daniari pri Šimečkovej neziskovke narazili. Po podnete Zastavme korupciu ich postup prešetrí polícia", "label_en": "Aktuality.sk, 28 October 2026: Tax investigators ran into trouble over Šimečková's NGO; following Zastavme korupciu's complaint, the police will review their conduct", "label_sk": "Aktuality.sk, 28. októbra 2026: Daniari pri Šimečkovej neziskovke narazili. Po podnete Zastavme korupciu ich postup prešetrí polícia"}
+   ],
+   "note": "Dozorový prokurátor Krajskej prokuratúry v Bratislave zrušil odmietnutie trestného oznámenia nadácie a vrátil vec polícii; oznam 28.10. (Aktuality), správy 29.10.2026 (Štandard, Pravda, Topky). Karta má 3 true, nová položka null. Bez zmeny stavu (stále behí)."
+  },
+  {
+   "slug": "qatargate",
+   "status": "NOCHANGE",
+   "note": "Po 27.11.2026 len výročný sumár (Sudinfo 12.12.2026: štyri roky od perquisícií; Kaili hovorí pre Rai/Corriere) a procesný termín – dva dátumy vytýčené k návrhu na recusatio sudkyne Monteiro Barreto (Sudinfo 12.12.2026). Žiadne meritórne rozhodnutie ani nová obžaloba. Pozn. pre orchestrátora: 19.10.2026 talianska justícia zastavila (non-lieu) milánske vyšetrovanie prania špinavých peňazí okolo Equality Consultancy (Panzeri/Giorgi) – udalosť je PRED poslednou položkou timeline (27.11.2026), preto nepridávaná."
+  },
+  {
+   "slug": "quaestor-tarsoly",
+   "status": "NOCHANGE",
+   "note": "Po 17.11.2026 len organizačné správy: druhý stupeň má 7 tárgyalási napov, verdikt sa očakáva koncom januára 2027 (mfor, infostart, sunshine, 17.–18.11.2026); 24.11.2026 nadobudol nový majiteľ Tarsolyho vilu (civilná vec, hvg 26.11.2026). Žiadny meritórny posun."
+  },
+  {
+   "slug": "russian-laundromat",
+   "status": "NOCHANGE",
+   "note": "Po 23.11.2026 žiadna novinka k Laundromatu. 18.12.2026 prokurátor žiadal 12 rokov pre Platona v samostatnom prípade falošnej bankovej karty na meno bývalej sudkyne SCJ Svetlany Novac (Infotag 18.12.2026) – iný prípad, nejde o Laundromat, nepridávané; Logos-Press článok o 7 odsúdených sudcoch je ten istý príbeh ako položka z 23.11.2026 (dátum stránky 18.12.2026 je len re-dátum)."
+  },
+  {
+   "slug": "sanita-lombardia",
+   "status": "NOCHANGE",
+   "note": "Po 28.7.2026 žiadny nový úkon vo veci San Raffaele/Auxilium Care: Il Giorno ani iné zdroje nevykazujú posun po správe ministrových inšpektorov u pm Filippiniho (ilgiorno tag San Raffaele – posledný článok k inkvizícii 28.7.2026). Nálezy z 12.11.2026 (Galli oslobodený v apelácii, Concorsopoli) a z 27.11./12.12.2025 (fascicolo conoscitivo) sa tejto karty netýkajú, resp. sú staré."
+  }
+ ]
+}

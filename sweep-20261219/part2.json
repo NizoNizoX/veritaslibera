@@ -1,0 +1,45 @@
+{
+ "batch": 2,
+ "cards": [
+  {
+   "slug": "caso-lezo",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 5.11.2026 (Fiscalía 5 rokov, juicio del golf visto para sentencia; rovnaký záver potvrdzuje aj Cadena SER 6.11.2026 a El Obrero). Po tomto dátume žiadne meritórne rozhodnutie: rozsudok za golf zatiaľ nebol zverejnený, prvá pieza Inassa (22 obžalovaných, 7.9.–10.2026) skončila bez publikovaného rozsudku (El Obrero, cut-off 25.11.2026: „no se ha localizado una sentencia publicada“). Emissão je len vytýčené na 12.1.2027 – termín, nie udalosť. 3 searchy (El País, EFE, elDiario, RTVE, eldiariodemadrid) nenašli nič po 5.11.2026."
+  },
+  {
+   "slug": "caso-plus-ultra",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 19.12.2026 (dcéry odovzdali faktúry za vyše milióna eur). Detail z El País 18.12.2026 (127 faktúr a 3 zmluvy, 1 081 740 € s IVA: 239 580 € od Análisis Relevante + 842 160 € od Inteligencia Prospectiva) je tá istá udalosť, len podrobnejšie – nedopĺňa sa ako nová položka. Nič novšie než 19.12.2026 neexistuje (dnešný dátum)."
+  },
+  {
+   "slug": "caso-punica",
+   "status": "DIFF",
+   "add_timeline": [
+    [
+     "24 de septiembre de 2026",
+     "El Tribunal Supremo confirma las penas de inhabilitación por prevaricación dictadas contra el expresidente de la Diputación de León Marcos Martínez Barazón y otras tres personas —entre ellas el consultor Alejandro de Pedro— por la adjudicación irregular de publicidad institucional, en la rama leonesa de la Púnica; mantiene las absoluciones por fraude, malversación y cohecho",
+     null
+    ]
+   ],
+   "new_sources": [
+    {
+     "url": "https://www.europapress.es/nacional/noticia-supremo-confirma-pena-inhabilitacion-expresidente-diputacion-leon-otras-tres-personas-punica-20260924133833.html",
+     "label_orig": "Europa Press — el Supremo confirma la inhabilitación de Marcos Martínez Barazón y otras tres personas por la Púnica (24 septiembre 2026)",
+     "label_en": "Europa Press — Supreme Court upholds disqualification of Marcos Martínez Barazón and three others in the Púnica case (24 September 2026)",
+     "label_sk": "Europa Press — Najvyšší súd potvrdil zákaz činnosti pre Marcosa Martíneza Barazóna a ďalších troch v kauze Púnica (24. septembra 2026)"
+    }
+   ],
+   "note": "Po 2.7.2026 (rozsudok pieza 7 – Waiter Music) jediná overená meritórna udalosť: 24.9.2026 Supremo definitívne potvrdil sankcie z leónskej vetvy Púnice (DP León, publicidad institucional/Madiva) – Martínez Barazón 8,5 roka zákazu činnosti, Alejandro de Pedro 4 roky 3 mesiace, ďalší dvaja úradníci; absolúcie za fraude/malveración/cohecho potvrdené (Europa Press 24.9.2026, curl 200; nezávisle potvrdzuje El Obrero, aktualizácia 19.12.2026). Poznámka: ide o leónsku vetvu Púnice, nie o madridskú časť karty – ak sa má karta držať len Madridu, položku vynechať. Pieza 8 (Arpegio/Mintra) je podľa El Obrero k 25.11.2026 stále „a la espera de juicio“, žiadny proces nebol – nič sa nepridáva; Cofely a Marjaliza (12/2025, 2/2026) sú pred poslednou položkou."
+  },
+  {
+   "slug": "colectiv",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 30.10.2026 (544 zväzkov, 0 podozrivých, termín 17.9.2026 prekročený). Po tomto dátume žiadna nová vecná udalosť: 2.–3.11.2026 len opakované výročové články (Special Arad, Radio Romania, DNews24), žiadna nová obžaloba, podozrivý ani rozhodnutie; parchet stále len „dosar în lucru“ (odpoveď z 21.10.2026). 2 searchy (rumunské médiá, Snoop/HotNews/Recorder) nič novšie."
+  },
+  {
+   "slug": "csad-misszio-orban-gaspar",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 2026. december 11. (Fővárosi Nyomozó Ügyészség – nyomozás hivatali visszaélés miatt, gyanúsított nélkül). Po nej len 444.hu 2026.12.14. (Orbán Gáspár belépőkártyája a KKM épületébe – nie je úkon v trestnom konaní), žiadny nový gyanúsított, kihallgatás ani rozhodnutie; vyšetrovanie je podľa KNF stále v štádiu bez podozrivého. Skorší hang.hu článok (feljelentés-kiegészítés) je pred 11.12.2026."
+  }
+ ]
+}

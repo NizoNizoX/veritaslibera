@@ -1,54 +1,149 @@
 {
-  "slug": "cum-ex",
-  "emoji": "🧾",
-  "title": "Cum-Ex: miliardový daňový podvod s dividendami",
-  "period": "2001–",
-  "desc": "Banky, obchodníci a poradcovia si okolo dňa dividend Nemecka nechávali vracať daň z kapitálových výnosov, ktorú nikto nikdy nezaplatil. Škodu v Nemecku odhady rátajú na desiatky miliárd eur, kolínski prokurátori vyšetrujú viac ako 1 700 podozrivých – a v roku 2026 nadobudli právoplatnosť ďalšie verdikty.",
-  "kategoria": "Organizovaný zločin",
-  "country": "DE",
-  "videoUrls": [
-    ["Q2uRB73_ESc", "CORRECTIV", "Cum-Ex vysvetlený: ako bankári s prehadzovanými akciami vybielili štátnu kasu"],
-    ["lrhUwG2zZFQ", "Crime Vault", "Dokument o vzniku, odhalení a stíhaní schémy Cum-Ex"]
+ "slug": "cum-ex",
+ "emoji": "🧾",
+ "title": "Cum-Ex: miliardový daňový podvod s dividendami",
+ "period": "2001–",
+ "desc": "Banky, obchodníci a poradcovia si okolo dňa dividend Nemecka nechávali vracať daň z kapitálových výnosov, ktorú nikto nikdy nezaplatil. Škodu v Nemecku odhady rátajú na desiatky miliárd eur, kolínski prokurátori vyšetrujú viac ako 1 700 podozrivých – a v roku 2026 nadobudli právoplatnosť ďalšie verdikty.",
+ "kategoria": "Organizovaný zločin",
+ "country": "DE",
+ "videoUrls": [
+  [
+   "Q2uRB73_ESc",
+   "CORRECTIV",
+   "Cum-Ex vysvetlený: ako bankári s prehadzovanými akciami vybielili štátnu kasu"
   ],
-  "sections": {
-    "intro": "<p>Pri <strong>Cum-Ex</strong> obchodoch sa okolo dňa dividend presúvali akcie s nárokom na dividendu („cum“) a bez neho („ex“) medzi bankami, obchodníkmi a investormi. Daňové úrady potom vracali daň z kapitálových výnosov z dividend, ktoré nikto nevyplatil – niekedy aj viackrát. Kolínska prokuratúra, ktorá vyšetrovanie viedla, hovorila naposledy o viac ako <strong>1 700 podozrivých</strong>, vyše 30 prokurátoroch a približne 120 vyšetrovaniach, z ktorých bolo uzavretých len asi 20. Schému zastavila až zmena zákona účinná od <strong>1. januára 2012</strong>. Podľa výpočtov mannheimskeho daňového ekonóma Christopha Spengela sa takéto obchody medzi rokmi 2000 a 2020 uskutočnili v Nemecku, v USA a najmenej v desiatich ďalších európskych krajinách; škoda v Nemecku sa pri Cum-Ex a príbuznom Cum-Cum spolu odhaduje na až <strong>36 miliárd eur</strong>, celosvetovo na až 150 miliárd. Spolkový súdny dvor <strong>28. júla 2021</strong> právoplatne rozhodol: Cum-Ex je trestné daňové podvody.</p><p>Tvárou škandálu je <strong>Hanno Berger</strong>, daňový advokát a autor myšlienky, ktorý sa desať rokov zdržiaval vo Švajčiarsku. Krajinský súd v Bonne ho v decembri 2022 odsúdil na osem rokov väzenia a prepadnutie 13,6 milióna eur, krajinský súd vo Wiesbadene v máji 2023 na osem rokov a tri mesiace; BGH potvrdil oba verdikty. Pri bankách to trvalo dlhšie: <strong>M.M. Warburg</strong> musela už v prvom verdikte o Cum-Ex zniesť prepadnutie 176 miliónov eur, jej dlhoročný šéf <strong>Christian Olearius</strong> odsúdený nebol – krajinský súd v Bonne mu v júni 2024 po 29 pojednávaniach zastavil konanie pre trvalú nespôsobilosť stáť pred súdom. BGH to 18. marca 2026 potvrdil, no nariadil, aby iný senát preskúmal, či sa má prepadnúť Oleariov osobný prospech – prokuratúra uvádza 43,5 milióna eur; banka podľa BGH získala neoprávnené daňové výhody vyše 161 milióna eur.</p><p>V roku 2026 konania pokračovali. Korunný svedok <strong>Kai-Uwe Steck</strong>, niekdajší Bergerov obchodný partner, vyviazol s podmienečným trestom: BGH 8. júna 2026 zamietol odvolanie prokuratúry proti bonnskému verdiktu na jeden rok a desať mesiacov, ktorý je tým právoplatný. Právoplatné je aj odsúdenie fondového manažéra, ktorý pracoval pre americké penzijné fondy a ďalšie zahraničné fondy („Sheridan“), na tri roky a deväť mesiacov. V júli 2026 sa na krajinskom súde v Bonne skončil prvý trestný proces s bývalým šéfom pobočky Macquarie Bank: jeden rok a osem mesiacov podmienečne a prepadnutie 150 000 eur, pretože plánované vrátenie 319 miliónov eur sa už nevyplatilo a súd preto išiel z pokusu. Macquarie v roku 2016 zaplatila prokuratúre 100 miliónov eur; podľa Reuters sa stále vyšetruje približne 100 bývalých a súčasných zamestnancov. V daňovej správe bolo k 31. decembru 2024 v spracovaní ešte 353 podozrivých prípadov Cum-Ex v objeme 3,7 miliardy eur, 188 prípadov za 3,1 miliardy eur bolo právoplatne uzavretých.</p>",
-    "sources_intro": "<a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026049.html'>BGH — prepadnutie 40 mil. eur od Olearia treba opäť preskúmať (18. marec 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/202146.html'>BGH — prvý precedens Cum-Ex právoplatný (28. júl 2021)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026126.html'>BGH — podmienečný trest pre korunného svedka právoplatný (13. júl 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html'>BGH — odsúdenie v komplexe „Sheridan“ právoplatné (18. august 2026)</a> · <a href='https://www.lto.de/recht/kanzleien-unternehmen/k/entscheidung-revision-cum-ex-kronzeuge-kai-uwe-steck-urteil-lg-bonn-62kls124-beschluss-bgh-1str3526'>LTO — korunný svedok Steck nepôjde do väzenia (8. júl 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/olearius-cum-ex-vermoegen-bgh-100.html'>tagesschau — verdikt BGH: Oleariove zisky z Cum-Ex možno prepadnúť (18. marec 2026)</a> · <a href='https://correctiv.org/aktuelles/cumex-files/2021/07/28/bundesgerichtshof-cum-ex-steuerhinterziehung/'>CORRECTIV — Cum-Ex Files: BGH rozhodol, Cum-Ex je trestný (28. júl 2021)</a> · <a href='https://www.zeit.de/wirtschaft/2024-11/hanno-berger-rechtskraeftig-verurteilt'>ZEIT — druhé odsúdenie Hanna Bergera právoplatné (november 2024)</a> · <a href='https://noah-news.com/german-court-condemns-former-macquarie-bank-manager-in-cum-ex-tax-scandal/'>Noah News — verdikt nad bývalým manažérom Macquarie (16. júl 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/cum-ex-faq-100.html'>tagesschau — Cum-Ex: ako to je s vyúčtovaním?</a> · <a href='https://dserver.bundestag.de/btd/21/027/2102720.pdf'>Nemecký spolkový snem — návrh k Cum-Ex a Cum-Cum, tlačivo 21/2720</a>",
-    "figures": [
-      ["Hanno Berger", "daňový advokát a autor myšlienky Cum-Ex obchodov; v roku 2022 ho krajinský súd v Bonne odsúdil na osem rokov a prepadnutie 13,6 milióna eur, v roku 2023 súd vo Wiesbadene na osem rokov a tri mesiace; oba verdikty sú právoplatné"],
-      ["Christian Olearius", "dlhoročný šéf hamburskej Warburg Bank; jeho proces v Bonne v júni 2024 zastavili pre trvalú nespôsobilosť stáť pred súdom a v roku 2026 BGH nechal otvorené, či sa jeho prospech prepadne"],
-      ["Kai-Uwe Steck", "advokát a Bergerov bývalý obchodný partner, korunný svedok kolínskej prokuratúry; v roku 2025 dostal jeden rok a desať mesiacov podmienečne, v roku 2026 to potvrdil BGH"],
-      ["Anne Brorhilker", "kolínska vrchná prokurátorka a šéfka vyšetrovania Cum-Ex; v apríli 2024 po dvanástich rokoch odišla a prešla k občianskej iniciatíve Finanzwende, novým šéfom vyšetrovania sa stal Tim Engel"],
-      ["Christoph Spengel", "daňový vedec na Univerzite v Mannheime; jeho odhady rátajú škodu z Cum-Cum na 28,5 miliardy eur a z oboch schém spolu v Nemecku na až 36 miliárd eur"]
-    ],
-    "timeline": [
-      ["január 2012", "Zmena zákona účinná od 1. januára 2012 uzatvára dieru; Cum-Ex obchody má účinne zastaviť", null],
-      ["október 2018", "CORRECTIV a 18 zahraničných médií zverejnia CumEx Files: škoda v Európe najmenej 55 miliárd eur", null],
-      ["18. marec 2020", "Krajinský súd v Bonne udelí dvom britským obchodníkom podmienečné tresty a nariadi prepadnutie 176 miliónov eur v prospech M.M. Warburg", true],
-      ["28. júl 2021", "BGH potvrdí prvý verdikt o Cum-Ex právoplatne: Cum-Ex je trestné daňové podvody (1 StR 519/20)", true],
-      ["13. december 2022", "Krajinský súd v Bonne odsúdi Hanna Bergera na osem rokov väzenia a prepadnutie 13,6 milióna eur", true],
-      ["24. jún 2024", "Krajinský súd v Bonne zastaví konanie proti Christianovi Oleariovi po 29 pojednávaniach pre trvalú nespôsobilosť stáť pred súdom", null],
-      ["3. jún 2025", "Krajinský súd v Bonne odsúdi korunného svedka Kai-Uwe Stecka na jeden rok a desať mesiacov podmienečne", null],
-      ["3. november 2025", "Krajinský súd v Bonne odsúdi fondového manažéra v komplexe „Sheridan“ na tri roky a deväť mesiacov väzenia", null],
-      ["18. marec 2026", "BGH potvrdí zastavenie konania proti Oleariovi, verdikt však zruší v časti, kde sa neskúmalo prepadnutie; rozhodovať musí iný senát", null],
-      ["júl 2026", "Krajinský súd v Bonne odsúdi bývalého šéfa pobočky Macquarie na jeden rok a osem mesiacov podmienečne; o niekoľko dní predtým nadobudne právoplatnosť verdikt proti Steckovi", null]
-    ],
-    "financial": [
-      "<strong>28,5 miliardy eur</strong> – odhadovaná škoda z Cum-Cum obchodov v Nemecku (Spengel 2021); pri samotnom Cum-Ex sa uvádzajú odhady okolo 7 až 10 miliárd eur",
-      "<strong>až 36 miliárd eur</strong> – novší odhad pre Cum-Ex a Cum-Cum spolu v Nemecku; celosvetovo až 150 miliárd eur za roky 2000 až 2020",
-      "<strong>najmenej 55 miliárd eur</strong> – suma, ktorú v roku 2018 uviedlo vyšetrovanie CumEx Files pre škodu v celej Európe",
-      "<strong>3,7 miliardy eur v 353 otvorených prípadoch</strong> a 188 právoplatne uzavretých prípadov za 3,1 miliardy eur – stav agenda Cum-Ex v daňovej správe k 31. decembru 2024",
-      "<strong>161 miliónov eur</strong> – neoprávnené daňové výhody Warburg Bank podľa BGH (marec 2026); prokuratúra chce Oleariovi prepadnúť 43,5 milióna eur osobného prospechu"
-    ],
-    "courts": [
-      ["18. marec 2020", "Krajinský súd v Bonne: podmienečné tresty pre dvoch britských obchodníkov, prepadnutie 176 miliónov eur v prospech M.M. Warburg", true],
-      ["28. júl 2021", "BGH (1 StR 519/20): Cum-Ex obchody sú trestné daňové podvody; prvý verdikt nadobúda právoplatnosť", true],
-      ["13. december 2022", "Krajinský súd v Bonne: osem rokov väzenia a prepadnutie 13,6 milióna eur pre Hanna Bergera; v septembri 2023 potvrdil BGH", true],
-      ["24. jún 2024", "Krajinský súd v Bonne: zastavenie konania proti Christianovi Oleariovi; BGH to 18. marca 2026 potvrdzuje, no nariaďuje samostatné konanie o prepadnutí", null],
-      ["18. august 2026", "BGH (1 StR 305/26): odsúdenie fondového manažéra v komplexe „Sheridan“ na tri roky a deväť mesiacov nadobúda právoplatnosť", null]
-    ]
-  },
-  "themes": ["korupcia"],
-  "rok_zaciatok": 2001,
-  "rok_koniec": null,
-  "stav": "behí"
+  [
+   "lrhUwG2zZFQ",
+   "Crime Vault",
+   "Dokument o vzniku, odhalení a stíhaní schémy Cum-Ex"
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Pri <strong>Cum-Ex</strong> obchodoch sa okolo dňa dividend presúvali akcie s nárokom na dividendu („cum“) a bez neho („ex“) medzi bankami, obchodníkmi a investormi. Daňové úrady potom vracali daň z kapitálových výnosov z dividend, ktoré nikto nevyplatil – niekedy aj viackrát. Kolínska prokuratúra, ktorá vyšetrovanie viedla, hovorila naposledy o viac ako <strong>1 700 podozrivých</strong>, vyše 30 prokurátoroch a približne 120 vyšetrovaniach, z ktorých bolo uzavretých len asi 20. Schému zastavila až zmena zákona účinná od <strong>1. januára 2012</strong>. Podľa výpočtov mannheimskeho daňového ekonóma Christopha Spengela sa takéto obchody medzi rokmi 2000 a 2020 uskutočnili v Nemecku, v USA a najmenej v desiatich ďalších európskych krajinách; škoda v Nemecku sa pri Cum-Ex a príbuznom Cum-Cum spolu odhaduje na až <strong>36 miliárd eur</strong>, celosvetovo na až 150 miliárd. Spolkový súdny dvor <strong>28. júla 2021</strong> právoplatne rozhodol: Cum-Ex je trestné daňové podvody.</p><p>Tvárou škandálu je <strong>Hanno Berger</strong>, daňový advokát a autor myšlienky, ktorý sa desať rokov zdržiaval vo Švajčiarsku. Krajinský súd v Bonne ho v decembri 2022 odsúdil na osem rokov väzenia a prepadnutie 13,6 milióna eur, krajinský súd vo Wiesbadene v máji 2023 na osem rokov a tri mesiace; BGH potvrdil oba verdikty. Pri bankách to trvalo dlhšie: <strong>M.M. Warburg</strong> musela už v prvom verdikte o Cum-Ex zniesť prepadnutie 176 miliónov eur, jej dlhoročný šéf <strong>Christian Olearius</strong> odsúdený nebol – krajinský súd v Bonne mu v júni 2024 po 29 pojednávaniach zastavil konanie pre trvalú nespôsobilosť stáť pred súdom. BGH to 18. marca 2026 potvrdil, no nariadil, aby iný senát preskúmal, či sa má prepadnúť Oleariov osobný prospech – prokuratúra uvádza 43,5 milióna eur; banka podľa BGH získala neoprávnené daňové výhody vyše 161 milióna eur.</p><p>V roku 2026 konania pokračovali. Korunný svedok <strong>Kai-Uwe Steck</strong>, niekdajší Bergerov obchodný partner, vyviazol s podmienečným trestom: BGH 8. júna 2026 zamietol odvolanie prokuratúry proti bonnskému verdiktu na jeden rok a desať mesiacov, ktorý je tým právoplatný. Právoplatné je aj odsúdenie fondového manažéra, ktorý pracoval pre americké penzijné fondy a ďalšie zahraničné fondy („Sheridan“), na tri roky a deväť mesiacov. V júli 2026 sa na krajinskom súde v Bonne skončil prvý trestný proces s bývalým šéfom pobočky Macquarie Bank: jeden rok a osem mesiacov podmienečne a prepadnutie 150 000 eur, pretože plánované vrátenie 319 miliónov eur sa už nevyplatilo a súd preto išiel z pokusu. Macquarie v roku 2016 zaplatila prokuratúre 100 miliónov eur; podľa Reuters sa stále vyšetruje približne 100 bývalých a súčasných zamestnancov. V daňovej správe bolo k 31. decembru 2024 v spracovaní ešte 353 podozrivých prípadov Cum-Ex v objeme 3,7 miliardy eur, 188 prípadov za 3,1 miliardy eur bolo právoplatne uzavretých.</p>",
+  "sources_intro": "<a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026049.html'>BGH — prepadnutie 40 mil. eur od Olearia treba opäť preskúmať (18. marec 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2021/202146.html'>BGH — prvý precedens Cum-Ex právoplatný (28. júl 2021)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026126.html'>BGH — podmienečný trest pre korunného svedka právoplatný (13. júl 2026)</a> · <a href='https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026210.html'>BGH — odsúdenie v komplexe „Sheridan“ právoplatné (18. august 2026)</a> · <a href='https://www.lto.de/recht/kanzleien-unternehmen/k/entscheidung-revision-cum-ex-kronzeuge-kai-uwe-steck-urteil-lg-bonn-62kls124-beschluss-bgh-1str3526'>LTO — korunný svedok Steck nepôjde do väzenia (8. júl 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/olearius-cum-ex-vermoegen-bgh-100.html'>tagesschau — verdikt BGH: Oleariove zisky z Cum-Ex možno prepadnúť (18. marec 2026)</a> · <a href='https://correctiv.org/aktuelles/cumex-files/2021/07/28/bundesgerichtshof-cum-ex-steuerhinterziehung/'>CORRECTIV — Cum-Ex Files: BGH rozhodol, Cum-Ex je trestný (28. júl 2021)</a> · <a href='https://www.zeit.de/wirtschaft/2024-11/hanno-berger-rechtskraeftig-verurteilt'>ZEIT — druhé odsúdenie Hanna Bergera právoplatné (november 2024)</a> · <a href='https://noah-news.com/german-court-condemns-former-macquarie-bank-manager-in-cum-ex-tax-scandal/'>Noah News — verdikt nad bývalým manažérom Macquarie (16. júl 2026)</a> · <a href='https://www.tagesschau.de/wirtschaft/cum-ex-faq-100.html'>tagesschau — Cum-Ex: ako to je s vyúčtovaním?</a> · <a href='https://dserver.bundestag.de/btd/21/027/2102720.pdf'>Nemecký spolkový snem — návrh k Cum-Ex a Cum-Cum, tlačivo 21/2720</a> · <a href=\"https://www.handelsblatt.com/finanzen/banken-versicherungen/cum-ex/cum-ex-skandal-landgericht-bonn-stellt-verfahren-gegen-ex-warburg-banker-ein/100278245.html\" target=\"_blank\" rel=\"noopener\">Handelsblatt — Krajinský súd Bonn zastavil konanie proti ex-warburským bankárom (16. decembra 2026)</a> · <a href=\"https://www.faz.net/aktuell/finanzen/finanzmarkt/cum-ex-prozess-warburg-banker-kommen-mit-geldauflagen-davon-201781311.html\" target=\"_blank\" rel=\"noopener\">FAZ — proces proti bývalým bankárom Warburgu zastavený (16. decembra 2026)</a>",
+  "figures": [
+   [
+    "Hanno Berger",
+    "daňový advokát a autor myšlienky Cum-Ex obchodov; v roku 2022 ho krajinský súd v Bonne odsúdil na osem rokov a prepadnutie 13,6 milióna eur, v roku 2023 súd vo Wiesbadene na osem rokov a tri mesiace; oba verdikty sú právoplatné"
+   ],
+   [
+    "Christian Olearius",
+    "dlhoročný šéf hamburskej Warburg Bank; jeho proces v Bonne v júni 2024 zastavili pre trvalú nespôsobilosť stáť pred súdom a v roku 2026 BGH nechal otvorené, či sa jeho prospech prepadne"
+   ],
+   [
+    "Kai-Uwe Steck",
+    "advokát a Bergerov bývalý obchodný partner, korunný svedok kolínskej prokuratúry; v roku 2025 dostal jeden rok a desať mesiacov podmienečne, v roku 2026 to potvrdil BGH"
+   ],
+   [
+    "Anne Brorhilker",
+    "kolínska vrchná prokurátorka a šéfka vyšetrovania Cum-Ex; v apríli 2024 po dvanástich rokoch odišla a prešla k občianskej iniciatíve Finanzwende, novým šéfom vyšetrovania sa stal Tim Engel"
+   ],
+   [
+    "Christoph Spengel",
+    "daňový vedec na Univerzite v Mannheime; jeho odhady rátajú škodu z Cum-Cum na 28,5 miliardy eur a z oboch schém spolu v Nemecku na až 36 miliárd eur"
+   ]
+  ],
+  "timeline": [
+   [
+    "január 2012",
+    "Zmena zákona účinná od 1. januára 2012 uzatvára dieru; Cum-Ex obchody má účinne zastaviť",
+    null
+   ],
+   [
+    "október 2018",
+    "CORRECTIV a 18 zahraničných médií zverejnia CumEx Files: škoda v Európe najmenej 55 miliárd eur",
+    null
+   ],
+   [
+    "18. marec 2020",
+    "Krajinský súd v Bonne udelí dvom britským obchodníkom podmienečné tresty a nariadi prepadnutie 176 miliónov eur v prospech M.M. Warburg",
+    true
+   ],
+   [
+    "28. júl 2021",
+    "BGH potvrdí prvý verdikt o Cum-Ex právoplatne: Cum-Ex je trestné daňové podvody (1 StR 519/20)",
+    true
+   ],
+   [
+    "13. december 2022",
+    "Krajinský súd v Bonne odsúdi Hanna Bergera na osem rokov väzenia a prepadnutie 13,6 milióna eur",
+    true
+   ],
+   [
+    "24. jún 2024",
+    "Krajinský súd v Bonne zastaví konanie proti Christianovi Oleariovi po 29 pojednávaniach pre trvalú nespôsobilosť stáť pred súdom",
+    null
+   ],
+   [
+    "3. jún 2025",
+    "Krajinský súd v Bonne odsúdi korunného svedka Kai-Uwe Stecka na jeden rok a desať mesiacov podmienečne",
+    null
+   ],
+   [
+    "3. november 2025",
+    "Krajinský súd v Bonne odsúdi fondového manažéra v komplexe „Sheridan“ na tri roky a deväť mesiacov väzenia",
+    null
+   ],
+   [
+    "18. marec 2026",
+    "BGH potvrdí zastavenie konania proti Oleariovi, verdikt však zruší v časti, kde sa neskúmalo prepadnutie; rozhodovať musí iný senát",
+    null
+   ],
+   [
+    "júl 2026",
+    "Krajinský súd v Bonne odsúdi bývalého šéfa pobočky Macquarie na jeden rok a osem mesiacov podmienečne; o niekoľko dní predtým nadobudne právoplatnosť verdikt proti Steckovi",
+    null
+   ],
+   [
+    "2. novembra 2026",
+    "Spolkový súdny dvor zamietol revíziu bývalého správcu fondu Sheridan (uznesenie z 18. augusta 2026, 1 StR 305/26), čím sa bonnský rozsudok troch rokov a deviatich mesiacov väzenia a prepadnutie približne 1,53 milióna eur stal právoplatným",
+    null
+   ],
+   [
+    "16. decembra 2026",
+    "Krajinský súd v Bonne na 37. dni pojednávania predbežne zastavil konanie proti dvom bývalým vedúcim pracovníkom M. M. Warburg podľa § 153a StPO proti peňažným podmienkam 120 000 a 110 000 eur; konanie proti bývalému zamestnancovi z rizikového controllingu bolo už koncom septembra zastavené za peňažnú podmienku",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>28,5 miliardy eur</strong> – odhadovaná škoda z Cum-Cum obchodov v Nemecku (Spengel 2021); pri samotnom Cum-Ex sa uvádzajú odhady okolo 7 až 10 miliárd eur",
+   "<strong>až 36 miliárd eur</strong> – novší odhad pre Cum-Ex a Cum-Cum spolu v Nemecku; celosvetovo až 150 miliárd eur za roky 2000 až 2020",
+   "<strong>najmenej 55 miliárd eur</strong> – suma, ktorú v roku 2018 uviedlo vyšetrovanie CumEx Files pre škodu v celej Európe",
+   "<strong>3,7 miliardy eur v 353 otvorených prípadoch</strong> a 188 právoplatne uzavretých prípadov za 3,1 miliardy eur – stav agenda Cum-Ex v daňovej správe k 31. decembru 2024",
+   "<strong>161 miliónov eur</strong> – neoprávnené daňové výhody Warburg Bank podľa BGH (marec 2026); prokuratúra chce Oleariovi prepadnúť 43,5 milióna eur osobného prospechu"
+  ],
+  "courts": [
+   [
+    "18. marec 2020",
+    "Krajinský súd v Bonne: podmienečné tresty pre dvoch britských obchodníkov, prepadnutie 176 miliónov eur v prospech M.M. Warburg",
+    true
+   ],
+   [
+    "28. júl 2021",
+    "BGH (1 StR 519/20): Cum-Ex obchody sú trestné daňové podvody; prvý verdikt nadobúda právoplatnosť",
+    true
+   ],
+   [
+    "13. december 2022",
+    "Krajinský súd v Bonne: osem rokov väzenia a prepadnutie 13,6 milióna eur pre Hanna Bergera; v septembri 2023 potvrdil BGH",
+    true
+   ],
+   [
+    "24. jún 2024",
+    "Krajinský súd v Bonne: zastavenie konania proti Christianovi Oleariovi; BGH to 18. marca 2026 potvrdzuje, no nariaďuje samostatné konanie o prepadnutí",
+    null
+   ],
+   [
+    "18. august 2026",
+    "BGH (1 StR 305/26): odsúdenie fondového manažéra v komplexe „Sheridan“ na tri roky a deväť mesiacov nadobúda právoplatnosť",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia"
+ ],
+ "rok_zaciatok": 2001,
+ "rok_koniec": null,
+ "stav": "behí"
 }

@@ -1,46 +1,119 @@
 {
-  "slug": "caso-punica",
-  "emoji": "🏛️",
-  "title": "Caso Púnica: la trama de Madrid",
-  "period": "2014–",
-  "desc": "Macrocausa de corrupción municipal en la Comunidad de Madrid. En su primera gran sentencia, la Audiencia Nacional condenó a Francisco Granados a 2 años y 6 meses de cárcel por favorecer contratos a Waiter Music entre 2007 y 2014.",
-  "kategoria": "Korupcia",
-  "country": "ES",
-  "themes": ["korupcia"],
-  "stav": "behí",
-  "rok_zaciatok": 2014,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["2A4t_SAQMTc", "Caso Púnica: la condena de Francisco Granados", "Vídeo sobre la macrocausa Púnica y la sentencia de la Audiencia Nacional."],
-    ["bW51go8YV_w", "Púnica: Waiter Music y los amaños de festejos", "Pieza audiovisual sobre la red de contratos en ayuntamientos gobernados por el PP."],
-    ["KLOJx0LqiIw", "La trama Púnica, explicada", "Resumen en vídeo de la macrocausa de corrupción municipal."]
+ "slug": "caso-punica",
+ "emoji": "🏛️",
+ "title": "Caso Púnica: la trama de Madrid",
+ "period": "2014–",
+ "desc": "Macrocausa de corrupción municipal en la Comunidad de Madrid. En su primera gran sentencia, la Audiencia Nacional condenó a Francisco Granados a 2 años y 6 meses de cárcel por favorecer contratos a Waiter Music entre 2007 y 2014.",
+ "kategoria": "Korupcia",
+ "country": "ES",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2014,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "2A4t_SAQMTc",
+   "Caso Púnica: la condena de Francisco Granados",
+   "Vídeo sobre la macrocausa Púnica y la sentencia de la Audiencia Nacional."
   ],
-  "sections": {
-    "intro": "<p>La <strong>Audiencia Nacional</strong> condenó el <strong>2 de julio de 2026</strong> al exconsejero de Presidencia de la Comunidad de Madrid y exalcalde de Valdemoro <strong>Francisco Granados</strong> a <strong>2 años y 6 meses</strong> de cárcel por delitos de fraude continuado y prevaricación, con <strong>8 años y 6 meses</strong> de inhabilitación especial para empleo o cargo público, por favorecer la adjudicación de contratos a la empresa de espectáculos <strong>Waiter Music</strong> entre 2007 y 2014. La sentencia de la Sección Primera de la Sala Penal resuelve la pieza separada 7 de la macrocausa <strong>Púnica</strong>, en la que se enjuiciaba a 14 personas entre alcaldes y técnicos. La resolución no es firme.</p><p>El tribunal considera probado que Granados actuó como «elemento impulsor y facilitador del sistema» desde una posición de poder político e influencia determinante, sin competencia administrativa directa, y que se benefició de «prestaciones en especie no retribuidas»: eventos privados sufragados por el empresario <strong>José Luis Huerta Valbuena</strong>, propietario de Waiter Music, fallecido antes de sentarse en el banquillo y amigo de Granados desde su etapa como alcalde según la Fiscalía. Waiter Music trabajó con el Ayuntamiento de Valdemoro entre 2004 y 2013 y entre 2007 y 2011 con los de Móstoles, San Martín de la Vega, Algete, Chinchón, Ciempozuelos, Torrejón de Velasco y Moraleja de En Medio, todos gobernados por alcaldes del PP; según los hechos probados, los expedientes administrativos, cuando existían, estaban predeterminados para adjudicar fiestas patronales, carnavales o cabalgatas de Reyes a Waiter Music o a empresas controladas por el empresario.</p><p>La sentencia condena también a los exalcaldes de Valdemoro <strong>José Carlos Boza</strong> (4 años) y <strong>José Miguel Moreno</strong> (2 años), al exsenador del PP <strong>David Erguido</strong> (2 años) y a los exalcaldes de Ciempozuelos, <strong>María Ángeles Herrera</strong>, y de Moraleja de En Medio, <strong>Carlos Alberto Estrada</strong> (2 años cada uno), y absuelve a los exalcaldes de Móstoles Esteban Parro y Daniel Ortiz Espejo, a un concejal de Algete y a Carmen Plata, exdirectora gerente de la Fundación Arpegio. No impone responsabilidad civil, al no considerar probado que los ayuntamientos abonaran gasto que no se corresponda a servicios realizados. La operación Púnica estalló en octubre de 2014; Granados pasó dos años y medio en prisión preventiva (2014–2017) y esta es su segunda condena por la macrocausa, tras dos años de cárcel por servirse de un chivatazo de un guardia civil.</p>",
-    "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion\" target=\"_blank\" rel=\"noopener\">CGPJ — condena a Francisco Granados (2 julio 2026)</a> · <a href=\"https://efe.com/espana/2026-07-02/granados-condena-prision-punica/\" target=\"_blank\" rel=\"noopener\">EFE — Granados, condenado a dos años y medio (2 julio 2026)</a> · <a href=\"https://www.elespanol.com/espana/tribunales/20260702/granados-condenado-anos-medio-facilitador-politico-amanos-waiter-music/1003744308280_0.html\" target=\"_blank\" rel=\"noopener\">El Español — Granados, condenado como facilitador político (2 julio 2026)</a> · <a href=\"https://www.lavozdegalicia.es/noticia/espana/2026/07/02/audiencia-nacional-condena-dos-anos-medio-carcel-francisco-granados/00031783005764951502969.htm\" target=\"_blank\" rel=\"noopener\">La Voz de Galicia — condena en el primer juicio de la Púnica (2 julio 2026)</a>",
-    "figures": [
-      ["Francisco Granados", "Exconsejero de Presidencia de la Comunidad de Madrid, exalcalde de Valdemoro y exsecretario general del PP de Madrid; condenado a 2 años y 6 meses"],
-      ["José Luis Huerta Valbuena", "Empresario, propietario de Waiter Music; falleció antes del juicio"],
-      ["José Carlos Boza", "Exalcalde de Valdemoro; condenado a 4 años"],
-      ["José Miguel Moreno", "Exalcalde de Valdemoro; condenado a 2 años"],
-      ["María Ángeles Herrera", "Exalcaldesa de Ciempozuelos; condenada a 2 años"],
-      ["Carlos Alberto Estrada", "Exalcalde de Moraleja de En Medio; condenado a 2 años"]
-    ],
-    "timeline": [
-      ["2004", "Waiter Music inicia su relación contractual con el Ayuntamiento de Valdemoro, que se prolonga hasta 2013", null],
-      ["2007", "Comienzan las adjudicaciones de festejos a Waiter Music que la sentencia declara probadas (2007–2014)", null],
-      ["Octubre de 2014", "Estalla la operación Púnica, macrocausa de corrupción municipal; Granados permanece en prisión preventiva entre 2014 y 2017", true],
-      ["Primer trimestre de 2026", "La Audiencia Nacional celebra el juicio por Waiter Music, la pieza separada 7 de Púnica", null],
-      ["Mayo de 2026", "El juez de la Audiencia Nacional Antonio Piña envía a juicio a Granados, Javier López Madrid y David Marjaliza por la pieza separada 8", null],
-      ["2 de julio de 2026", "La Audiencia Nacional condena a Granados a 2 años y 6 meses de cárcel por fraude continuado y prevaricación", true],
-      ["2 de julio de 2026", "Condena a los exalcaldes de Valdemoro José Carlos Boza y José Miguel Moreno a 4 y 2 años y absolución de los de Móstoles", null]
-    ],
-    "financial": [
-      "<strong>Cientos de miles de euros</strong> reclamaba en responsabilidad civil la acusación particular de Adade a los distintos acusados; la Audiencia Nacional no la impone porque no considera probado que los ayuntamientos hayan abonado gasto que no se corresponda a servicios realizados"
-    ],
-    "courts": [
-      ["2 de julio de 2026", "La Sección Primera de la Sala Penal de la Audiencia Nacional condena a Francisco Granados a 2 años y 6 meses de cárcel y 8 años y 6 meses de inhabilitación por fraude continuado y prevaricación (pieza separada 7 de Púnica)", true],
-      ["2 de julio de 2026", "La misma sentencia condena a cuatro exalcaldes y al exsenador del PP David Erguido, absuelve a los dos exalcaldes de Móstoles y a otros dos acusados y no impone responsabilidad civil", null]
-    ]
-  }
+  [
+   "bW51go8YV_w",
+   "Púnica: Waiter Music y los amaños de festejos",
+   "Pieza audiovisual sobre la red de contratos en ayuntamientos gobernados por el PP."
+  ],
+  [
+   "KLOJx0LqiIw",
+   "La trama Púnica, explicada",
+   "Resumen en vídeo de la macrocausa de corrupción municipal."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>La <strong>Audiencia Nacional</strong> condenó el <strong>2 de julio de 2026</strong> al exconsejero de Presidencia de la Comunidad de Madrid y exalcalde de Valdemoro <strong>Francisco Granados</strong> a <strong>2 años y 6 meses</strong> de cárcel por delitos de fraude continuado y prevaricación, con <strong>8 años y 6 meses</strong> de inhabilitación especial para empleo o cargo público, por favorecer la adjudicación de contratos a la empresa de espectáculos <strong>Waiter Music</strong> entre 2007 y 2014. La sentencia de la Sección Primera de la Sala Penal resuelve la pieza separada 7 de la macrocausa <strong>Púnica</strong>, en la que se enjuiciaba a 14 personas entre alcaldes y técnicos. La resolución no es firme.</p><p>El tribunal considera probado que Granados actuó como «elemento impulsor y facilitador del sistema» desde una posición de poder político e influencia determinante, sin competencia administrativa directa, y que se benefició de «prestaciones en especie no retribuidas»: eventos privados sufragados por el empresario <strong>José Luis Huerta Valbuena</strong>, propietario de Waiter Music, fallecido antes de sentarse en el banquillo y amigo de Granados desde su etapa como alcalde según la Fiscalía. Waiter Music trabajó con el Ayuntamiento de Valdemoro entre 2004 y 2013 y entre 2007 y 2011 con los de Móstoles, San Martín de la Vega, Algete, Chinchón, Ciempozuelos, Torrejón de Velasco y Moraleja de En Medio, todos gobernados por alcaldes del PP; según los hechos probados, los expedientes administrativos, cuando existían, estaban predeterminados para adjudicar fiestas patronales, carnavales o cabalgatas de Reyes a Waiter Music o a empresas controladas por el empresario.</p><p>La sentencia condena también a los exalcaldes de Valdemoro <strong>José Carlos Boza</strong> (4 años) y <strong>José Miguel Moreno</strong> (2 años), al exsenador del PP <strong>David Erguido</strong> (2 años) y a los exalcaldes de Ciempozuelos, <strong>María Ángeles Herrera</strong>, y de Moraleja de En Medio, <strong>Carlos Alberto Estrada</strong> (2 años cada uno), y absuelve a los exalcaldes de Móstoles Esteban Parro y Daniel Ortiz Espejo, a un concejal de Algete y a Carmen Plata, exdirectora gerente de la Fundación Arpegio. No impone responsabilidad civil, al no considerar probado que los ayuntamientos abonaran gasto que no se corresponda a servicios realizados. La operación Púnica estalló en octubre de 2014; Granados pasó dos años y medio en prisión preventiva (2014–2017) y esta es su segunda condena por la macrocausa, tras dos años de cárcel por servirse de un chivatazo de un guardia civil.</p>",
+  "sources_intro": "<a href=\"https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion\" target=\"_blank\" rel=\"noopener\">CGPJ — condena a Francisco Granados (2 julio 2026)</a> · <a href=\"https://efe.com/espana/2026-07-02/granados-condena-prision-punica/\" target=\"_blank\" rel=\"noopener\">EFE — Granados, condenado a dos años y medio (2 julio 2026)</a> · <a href=\"https://www.elespanol.com/espana/tribunales/20260702/granados-condenado-anos-medio-facilitador-politico-amanos-waiter-music/1003744308280_0.html\" target=\"_blank\" rel=\"noopener\">El Español — Granados, condenado como facilitador político (2 julio 2026)</a> · <a href=\"https://www.lavozdegalicia.es/noticia/espana/2026/07/02/audiencia-nacional-condena-dos-anos-medio-carcel-francisco-granados/00031783005764951502969.htm\" target=\"_blank\" rel=\"noopener\">La Voz de Galicia — condena en el primer juicio de la Púnica (2 julio 2026)</a> · <a href=\"https://www.europapress.es/nacional/noticia-supremo-confirma-pena-inhabilitacion-expresidente-diputacion-leon-otras-tres-personas-punica-20260924133833.html\" target=\"_blank\" rel=\"noopener\">Europa Press — el Supremo confirma la inhabilitación de Martínez Barazón y otras tres personas (24 septiembre 2026)</a>",
+  "figures": [
+   [
+    "Francisco Granados",
+    "Exconsejero de Presidencia de la Comunidad de Madrid, exalcalde de Valdemoro y exsecretario general del PP de Madrid; condenado a 2 años y 6 meses"
+   ],
+   [
+    "José Luis Huerta Valbuena",
+    "Empresario, propietario de Waiter Music; falleció antes del juicio"
+   ],
+   [
+    "José Carlos Boza",
+    "Exalcalde de Valdemoro; condenado a 4 años"
+   ],
+   [
+    "José Miguel Moreno",
+    "Exalcalde de Valdemoro; condenado a 2 años"
+   ],
+   [
+    "María Ángeles Herrera",
+    "Exalcaldesa de Ciempozuelos; condenada a 2 años"
+   ],
+   [
+    "Carlos Alberto Estrada",
+    "Exalcalde de Moraleja de En Medio; condenado a 2 años"
+   ]
+  ],
+  "timeline": [
+   [
+    "2004",
+    "Waiter Music inicia su relación contractual con el Ayuntamiento de Valdemoro, que se prolonga hasta 2013",
+    null
+   ],
+   [
+    "2007",
+    "Comienzan las adjudicaciones de festejos a Waiter Music que la sentencia declara probadas (2007–2014)",
+    null
+   ],
+   [
+    "Octubre de 2014",
+    "Estalla la operación Púnica, macrocausa de corrupción municipal; Granados permanece en prisión preventiva entre 2014 y 2017",
+    true
+   ],
+   [
+    "Primer trimestre de 2026",
+    "La Audiencia Nacional celebra el juicio por Waiter Music, la pieza separada 7 de Púnica",
+    null
+   ],
+   [
+    "Mayo de 2026",
+    "El juez de la Audiencia Nacional Antonio Piña envía a juicio a Granados, Javier López Madrid y David Marjaliza por la pieza separada 8",
+    null
+   ],
+   [
+    "2 de julio de 2026",
+    "La Audiencia Nacional condena a Granados a 2 años y 6 meses de cárcel por fraude continuado y prevaricación",
+    true
+   ],
+   [
+    "2 de julio de 2026",
+    "Condena a los exalcaldes de Valdemoro José Carlos Boza y José Miguel Moreno a 4 y 2 años y absolución de los de Móstoles",
+    null
+   ],
+   [
+    "24 de septiembre de 2026",
+    "El Tribunal Supremo confirma las penas de inhabilitación por prevaricación dictadas contra el expresidente de la Diputación de León Marcos Martínez Barazón y otras tres personas —entre ellas el consultor Alejandro de Pedro— por la adjudicación irregular de publicidad institucional, en la rama leonesa de la Púnica; mantiene las absoluciones por fraude, malversación y cohecho",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>Cientos de miles de euros</strong> reclamaba en responsabilidad civil la acusación particular de Adade a los distintos acusados; la Audiencia Nacional no la impone porque no considera probado que los ayuntamientos hayan abonado gasto que no se corresponda a servicios realizados"
+  ],
+  "courts": [
+   [
+    "2 de julio de 2026",
+    "La Sección Primera de la Sala Penal de la Audiencia Nacional condena a Francisco Granados a 2 años y 6 meses de cárcel y 8 años y 6 meses de inhabilitación por fraude continuado y prevaricación (pieza separada 7 de Púnica)",
+    true
+   ],
+   [
+    "2 de julio de 2026",
+    "La misma sentencia condena a cuatro exalcaldes y al exsenador del PP David Erguido, absuelve a los dos exalcaldes de Móstoles y a otros dos acusados y no impone responsabilidad civil",
+    null
+   ]
+  ]
+ }
 }

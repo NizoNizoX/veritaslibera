@@ -1,50 +1,125 @@
 {
-  "slug": "soresa-campania",
-  "emoji": "💶",
-  "title": "Soresa: bribes and the Camorra in Campania",
-  "period": "2026–",
-  "desc": "On 10 November 2026 the Naples DDA carried out 13 precautionary measures against a system of bribes and Camorra infiltration in public contracts: among those jailed is Tommaso Casillo, president of Soresa, the purchasing agency of the Campania region.",
-  "kategoria": "Korupcia",
-  "kategoria_en": "Corruption",
-  "country": "IT",
-  "themes": ["korupcia", "organizovaný_zločin"],
-  "stav": "behí",
-  "rok_zaciatok": 2026,
-  "rok_koniec": null,
-  "videoUrls": [
-    ["CBg42PuCkvs", "Soresa, 13 arrests: president Casillo in prison", "The report on the 13 arrests over bribes and alleged Camorra infiltration in Campanian public contracts."],
-    ["_AwjsIIGh6g", "Bribes at Christmas and after Easter: the Soresa investigation", "How, according to investigators, the bribes were handed to Casillo."],
-    ["VULUC-L_tDU", "Public contracts and the Veneruso clan: the system of bribes", "The investigative picture of companies, politicians and public officials."]
+ "slug": "soresa-campania",
+ "emoji": "💶",
+ "title": "Soresa: bribes and the Camorra in Campania",
+ "period": "2026–",
+ "desc": "On 10 November 2026 the Naples DDA carried out 13 precautionary measures against a system of bribes and Camorra infiltration in public contracts: among those jailed is Tommaso Casillo, president of Soresa, the purchasing agency of the Campania region.",
+ "kategoria": "Korupcia",
+ "kategoria_en": "Corruption",
+ "country": "IT",
+ "themes": [
+  "korupcia",
+  "organizovaný_zločin"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2026,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "CBg42PuCkvs",
+   "Soresa, 13 arrests: president Casillo in prison",
+   "The report on the 13 arrests over bribes and alleged Camorra infiltration in Campanian public contracts."
   ],
-  "sections": {
-    "intro": "<p>At dawn on <strong>10 November 2026</strong> the Guardia di Finanza of Naples, with the Coast Guard, served an order issued by the gip of the Naples court, <strong>Emilio Minio</strong>: <strong>13 precautionary measures</strong>, 9 in prison and 4 under house arrest, over a system of corruption and Camorra infiltration in public contracts between Naples and its province. The investigation is coordinated by the Naples Dda, prosecutors <strong>Henry John Woodcock</strong> and <strong>Francesca Paola Colonna Romano</strong> with deputy chief prosecutor Sergio Ferrigno. Among those jailed is <strong>Tommaso Casillo</strong>, former Ulivo senator and former junior minister for Infrastructure, president of <strong>Soresa</strong>, the contracting authority of the Campania region: according to the prosecution he received <strong>120,000 euros</strong> in bribes over two tenders.</p><p>According to the investigators' reconstruction, the Veneruso clan — with <strong>Vincenzo Pagano</strong>, known as «'a Cuppulella», believed to be its regent — placed its influence and capacity for intimidation at the service of the business interests of entrepreneurs <strong>Mario and Marco Langella</strong>, father and son, active in environmental and health services, in exchange for economic resources meant to sustain the clan. Alongside this line of inquiry, prosecutors allege a corrupt system involving administrators, managers and public officials: <strong>18 suspects</strong> received a summons to appear for preventive questioning, among them the mayor of Volla Giuliano Di Costanzo, the director general of Asl Napoli 3 Sud Giuseppe Russo and former M5S MP Teresa Manzo; <strong>22</strong> searches were ordered.</p><p>For Casillo the prosecution describes two episodes: the five-year tender for urban waste in Somma Vesuviana, around <strong>30 million euros</strong>, awarded on <strong>15 December 2025</strong> to Langella Mario srl, and the Soresa tender worth around 23.8 million for the rental of stretchers. The 20,000 euro bribe was allegedly handed over on <strong>23 December 2025</strong> inside a Christmas parcel, the <strong>100,000 euro</strong> one on <strong>30 April 2026</strong> in an envelope; with the entrepreneur, the investigators write, Casillo held meetings at a supermarket. After the arrest the president of the Region Roberto Fico convened the shareholders' meeting of Soresa, announcing a «deep renewal of the governing bodies», and on <strong>3 December 2026</strong> the Tribunale del Riesame granted the defence appeal: from prison to house arrest. Casillo rejected the accusations before the gip; all suspects are presumed innocent until a final judgment.</p>",
-    "sources_intro": "<a href=\"https://www.ilsole24ore.com/art/camorra-e-appalti-13-arresti-napoli-e-provincia-AJhphDBC\" target=\"_blank\" rel=\"noopener\">Il Sole 24 Ore — Camorra and contracts, 13 arrests (10 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/10/news/appalti_e_tangenti_inchiesta_a_napoli_13_arresti_in_cella_tommaso_casillo_di_soresa-425712260/amp/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — 13 arrests, Soresa president jailed (10 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/11/news/soresa_inchiesta_arressti_tangenti_casillo_pacco_natale-425714244/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — bribes between Christmas and Easter (11 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/12/03/news/inchiesta_appalti_e_favori_tommaso_casillo_va_agli_arresti_domiciliari-425770380/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — Casillo placed under house arrest (3 December 2026)</a> · <a href=\"https://napoli.corriere.it/notizie/cronaca/26_novembre_10/appalti-truccati-per-favorire-il-clan-veneruso-13-arresti-c-e-l-ex-senatore-e-attuale-presidente-di-soresa-tommaso-casillo-0014a2d8-6d4e-4c58-b90c-a715a4391xlk_amp.shtml\" target=\"_blank\" rel=\"noopener\">Corriere del Mezzogiorno — rigged tenders to favour the Veneruso clan (10 November 2026)</a> · <a href=\"https://cronachedi.it/sanita-mazzette-e-appalti-gli-appetiti-sulla-gara-soresa-per-un-appalto-da-346-milioni-di-euro/\" target=\"_blank\" rel=\"noopener\">Cronache di — appetites around the 346 million euro Soresa tender (December 2026)</a>",
-    "figures": [
-      ["Tommaso Casillo", "president of Soresa, former Ulivo senator and former junior minister for Infrastructure; arrested on 10 November 2026, under house arrest since 3 December 2026"],
-      ["Vincenzo Pagano, known as «'a Cuppulella»", "believed to be the regent of the Veneruso clan between Volla, Casalnuovo and the eastern area of Naples, in prison"],
-      ["Mario and Marco Langella", "entrepreneurs, father and son, active in environmental and health services, in prison; according to investigators they sustained the clan with economic resources"],
-      ["Henry John Woodcock and Francesca Paola Colonna Romano", "prosecutors of the Naples Dda, with deputy chief prosecutor Sergio Ferrigno"],
-      ["Emilio Minio", "gip of the Naples court, who issued the order"]
-    ],
-    "timeline": [
-      ["10 March 2023", "According to the investigators' reconstruction, in Giuseppe Russo's medical office in Volla the Langellas ask the director general of Asl Napoli 3 Sud to intervene with three private health facilities.", null],
-      ["15 December 2025", "The five-year tender for the collection and transport of urban waste in Somma Vesuviana, around 30 million euros, is awarded to Langella Mario srl.", null],
-      ["23 December 2025", "According to the prosecution the 20,000 euro bribe to Casillo was handed over inside a Christmas parcel.", null],
-      ["30 April 2026", "According to investigators Marco Langella reaches Casillo's home with an envelope that allegedly contained the 100,000 euros agreed for the stretcher rental tender.", null],
-      ["10 November 2026", "The Naples Dda serves 13 precautionary measures: 9 in prison, including Casillo and the alleged regent of the clan Vincenzo Pagano, and 4 under house arrest; 22 searches.", true],
-      ["17–19 November 2026", "Preventive questioning of 18 suspects, including the mayor of Volla Giuliano Di Costanzo, the director general of Asl Napoli 3 Sud Giuseppe Russo and former M5S MP Teresa Manzo.", null],
-      ["3 December 2026", "The Tribunale del Riesame grants the defence appeal: Casillo leaves prison and is placed under house arrest.", true]
-    ],
-    "financial": [
-      "<strong>120,000 euros</strong> — the total amount of the two bribes that, according to the prosecution, Tommaso Casillo received from the entrepreneurs Mario and Marco Langella.",
-      "<strong>20,000 euros</strong> — the sum handed over inside a Christmas parcel, according to the investigators' reconstruction.",
-      "<strong>100,000 euros</strong> — the bribe agreed for the Soresa tender on the rental of stretchers, worth around 23.8 million euros.",
-      "<strong>346 million euros</strong> — the value of the Soresa tender for technological multi-services for the Campanian health companies, reconstructed by Cronache di in another Dda investigation in which Casillo is not involved."
-    ],
-    "courts": [
-      ["10 November 2026", "The gip of the Naples court Emilio Minio orders 13 precautionary measures and the preventive seizure of a company based in Volla.", true],
-      ["Late November 2026", "In the preceding days the Tribunale del Riesame confirmed the custodial measure for six other suspects.", null],
-      ["3 December 2026", "The Riesame grants the appeal of lawyers Mario Papa and Vincenzo Maiello and places Casillo, who has resigned as president of Soresa and is a suspect for corruption, under house arrest.", true]
-    ]
-  }
+  [
+   "_AwjsIIGh6g",
+   "Bribes at Christmas and after Easter: the Soresa investigation",
+   "How, according to investigators, the bribes were handed to Casillo."
+  ],
+  [
+   "VULUC-L_tDU",
+   "Public contracts and the Veneruso clan: the system of bribes",
+   "The investigative picture of companies, politicians and public officials."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>At dawn on <strong>10 November 2026</strong> the Guardia di Finanza of Naples, with the Coast Guard, served an order issued by the gip of the Naples court, <strong>Emilio Minio</strong>: <strong>13 precautionary measures</strong>, 9 in prison and 4 under house arrest, over a system of corruption and Camorra infiltration in public contracts between Naples and its province. The investigation is coordinated by the Naples Dda, prosecutors <strong>Henry John Woodcock</strong> and <strong>Francesca Paola Colonna Romano</strong> with deputy chief prosecutor Sergio Ferrigno. Among those jailed is <strong>Tommaso Casillo</strong>, former Ulivo senator and former junior minister for Infrastructure, president of <strong>Soresa</strong>, the contracting authority of the Campania region: according to the prosecution he received <strong>120,000 euros</strong> in bribes over two tenders.</p><p>According to the investigators' reconstruction, the Veneruso clan — with <strong>Vincenzo Pagano</strong>, known as «'a Cuppulella», believed to be its regent — placed its influence and capacity for intimidation at the service of the business interests of entrepreneurs <strong>Mario and Marco Langella</strong>, father and son, active in environmental and health services, in exchange for economic resources meant to sustain the clan. Alongside this line of inquiry, prosecutors allege a corrupt system involving administrators, managers and public officials: <strong>18 suspects</strong> received a summons to appear for preventive questioning, among them the mayor of Volla Giuliano Di Costanzo, the director general of Asl Napoli 3 Sud Giuseppe Russo and former M5S MP Teresa Manzo; <strong>22</strong> searches were ordered.</p><p>For Casillo the prosecution describes two episodes: the five-year tender for urban waste in Somma Vesuviana, around <strong>30 million euros</strong>, awarded on <strong>15 December 2025</strong> to Langella Mario srl, and the Soresa tender worth around 23.8 million for the rental of stretchers. The 20,000 euro bribe was allegedly handed over on <strong>23 December 2025</strong> inside a Christmas parcel, the <strong>100,000 euro</strong> one on <strong>30 April 2026</strong> in an envelope; with the entrepreneur, the investigators write, Casillo held meetings at a supermarket. After the arrest the president of the Region Roberto Fico convened the shareholders' meeting of Soresa, announcing a «deep renewal of the governing bodies», and on <strong>3 December 2026</strong> the Tribunale del Riesame granted the defence appeal: from prison to house arrest. Casillo rejected the accusations before the gip; all suspects are presumed innocent until a final judgment.</p>",
+  "sources_intro": "<a href=\"https://www.ilsole24ore.com/art/camorra-e-appalti-13-arresti-napoli-e-provincia-AJhphDBC\" target=\"_blank\" rel=\"noopener\">Il Sole 24 Ore — Camorra and contracts, 13 arrests (10 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/10/news/appalti_e_tangenti_inchiesta_a_napoli_13_arresti_in_cella_tommaso_casillo_di_soresa-425712260/amp/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — 13 arrests, Soresa president jailed (10 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/11/11/news/soresa_inchiesta_arressti_tangenti_casillo_pacco_natale-425714244/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — bribes between Christmas and Easter (11 November 2026)</a> · <a href=\"https://napoli.repubblica.it/cronaca/2026/12/03/news/inchiesta_appalti_e_favori_tommaso_casillo_va_agli_arresti_domiciliari-425770380/\" target=\"_blank\" rel=\"noopener\">la Repubblica Napoli — Casillo placed under house arrest (3 December 2026)</a> · <a href=\"https://napoli.corriere.it/notizie/cronaca/26_novembre_10/appalti-truccati-per-favorire-il-clan-veneruso-13-arresti-c-e-l-ex-senatore-e-attuale-presidente-di-soresa-tommaso-casillo-0014a2d8-6d4e-4c58-b90c-a715a4391xlk_amp.shtml\" target=\"_blank\" rel=\"noopener\">Corriere del Mezzogiorno — rigged tenders to favour the Veneruso clan (10 November 2026)</a> · <a href=\"https://cronachedi.it/sanita-mazzette-e-appalti-gli-appetiti-sulla-gara-soresa-per-un-appalto-da-346-milioni-di-euro/\" target=\"_blank\" rel=\"noopener\">Cronache di — appetites around the 346 million euro Soresa tender (December 2026)</a> · <a href=\"https://internapoli.it/scandalo-soresa-anche-la-contabile-dei-langella-lascia-il-carcere-va-ai-domiciliari-come-casillo/\" target=\"_blank\" rel=\"noopener\">Internapoli — the Langellas' accountant also leaves prison (4 December 2026)</a>",
+  "figures": [
+   [
+    "Tommaso Casillo",
+    "president of Soresa, former Ulivo senator and former junior minister for Infrastructure; arrested on 10 November 2026, under house arrest since 3 December 2026"
+   ],
+   [
+    "Vincenzo Pagano, known as «'a Cuppulella»",
+    "believed to be the regent of the Veneruso clan between Volla, Casalnuovo and the eastern area of Naples, in prison"
+   ],
+   [
+    "Mario and Marco Langella",
+    "entrepreneurs, father and son, active in environmental and health services, in prison; according to investigators they sustained the clan with economic resources"
+   ],
+   [
+    "Henry John Woodcock and Francesca Paola Colonna Romano",
+    "prosecutors of the Naples Dda, with deputy chief prosecutor Sergio Ferrigno"
+   ],
+   [
+    "Emilio Minio",
+    "gip of the Naples court, who issued the order"
+   ]
+  ],
+  "timeline": [
+   [
+    "10 March 2023",
+    "According to the investigators' reconstruction, in Giuseppe Russo's medical office in Volla the Langellas ask the director general of Asl Napoli 3 Sud to intervene with three private health facilities.",
+    null
+   ],
+   [
+    "15 December 2025",
+    "The five-year tender for the collection and transport of urban waste in Somma Vesuviana, around 30 million euros, is awarded to Langella Mario srl.",
+    null
+   ],
+   [
+    "23 December 2025",
+    "According to the prosecution the 20,000 euro bribe to Casillo was handed over inside a Christmas parcel.",
+    null
+   ],
+   [
+    "30 April 2026",
+    "According to investigators Marco Langella reaches Casillo's home with an envelope that allegedly contained the 100,000 euros agreed for the stretcher rental tender.",
+    null
+   ],
+   [
+    "10 November 2026",
+    "The Naples Dda serves 13 precautionary measures: 9 in prison, including Casillo and the alleged regent of the clan Vincenzo Pagano, and 4 under house arrest; 22 searches.",
+    true
+   ],
+   [
+    "17–19 November 2026",
+    "Preventive questioning of 18 suspects, including the mayor of Volla Giuliano Di Costanzo, the director general of Asl Napoli 3 Sud Giuseppe Russo and former M5S MP Teresa Manzo.",
+    null
+   ],
+   [
+    "3 December 2026",
+    "The Tribunale del Riesame grants the defence appeal: Casillo leaves prison and is placed under house arrest.",
+    true
+   ],
+   [
+    "4 December 2026",
+    "The Riesame court replaces the prison custody with house arrest for Concetta Iardino, accountant of Mario and Marco Langella",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>120,000 euros</strong> — the total amount of the two bribes that, according to the prosecution, Tommaso Casillo received from the entrepreneurs Mario and Marco Langella.",
+   "<strong>20,000 euros</strong> — the sum handed over inside a Christmas parcel, according to the investigators' reconstruction.",
+   "<strong>100,000 euros</strong> — the bribe agreed for the Soresa tender on the rental of stretchers, worth around 23.8 million euros.",
+   "<strong>346 million euros</strong> — the value of the Soresa tender for technological multi-services for the Campanian health companies, reconstructed by Cronache di in another Dda investigation in which Casillo is not involved."
+  ],
+  "courts": [
+   [
+    "10 November 2026",
+    "The gip of the Naples court Emilio Minio orders 13 precautionary measures and the preventive seizure of a company based in Volla.",
+    true
+   ],
+   [
+    "Late November 2026",
+    "In the preceding days the Tribunale del Riesame confirmed the custodial measure for six other suspects.",
+    null
+   ],
+   [
+    "3 December 2026",
+    "The Riesame grants the appeal of lawyers Mario Papa and Vincenzo Maiello and places Casillo, who has resigned as president of Soresa and is a suspect for corruption, under house arrest.",
+    true
+   ]
+  ]
+ }
 }

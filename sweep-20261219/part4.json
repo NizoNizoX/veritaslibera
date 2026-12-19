@@ -1,0 +1,51 @@
+{
+  "batch": 4,
+  "cards": [
+    {
+      "slug": "eppo-zdravotnictvi",
+      "status": "NOCHANGE",
+      "note": "Po 1. červnu 2026 žiadna vecná novinka v kauze zakázok ON Příbram (3 searche: žiadna obžaloba, žiadne meritórne rozhodnutie). Nájdené správy z 1. 10. 2026 (odchod Petra Hoňka z čela nemocnice) sa týkajú inej kauzy (VZP, únik zdravotníckych dát), nie EPPO vyšetrovania zakázok; správy z apríla a mája 2026 sú už v karte."
+    },
+    {
+      "slug": "georgescu-potra",
+      "status": "NOCHANGE",
+      "note": "Po 2. decembri 2026 žiadny nový termín ani meritórne rozhodnutie v dosare lovitura de stat; ďalší termín je 12 ianuarie 2027 (už v karte). Ponuka „judecat în lipsă” je z 11. 11. 2026 a ďalšie správy (15. 12. 2026 Tribunalul Ilfov – arest la domiciliu, 12. 11. 2026 tretí obvinenie za înșelăciune) sa týkajú iných dosiarov."
+    },
+    {
+      "slug": "getback",
+      "status": "NOCHANGE",
+      "note": "Po 16. grudniu 2026 žiadna nová udalosť: Money.pl a Puls Biznesu z 18. 12. 2026 len referujú o prvom rozsudku z 16. 12. 2026 (už v karte). Vrátenie aktu oskarżenia wobec ludzi Abrisu je zo septembra/listopada 2026 (pred poslednou položkou) a nový akt oskarżenia przeciw byłym szefom Trigon TFI je datovaný 16. 12. 2026, teda nie po poslednej položke."
+    },
+    {
+      "slug": "ibiza-strache",
+      "status": "NOCHANGE",
+      "note": "Po 25. novembri 2026 (začiatok procesu v Causa Casinos, vertagung na neurčito) žiadny nový termín ani rozhodnutie; 2 searche (ORF, Der Standard, Krone, Falter, FAZ) potvrdzujú len stav z 25. 11. 2026, ktorý je už v karte."
+    },
+    {
+      "slug": "integrity-authority-orban",
+      "status": "DIFF",
+      "add_timeline": [
+        ["2026. december 9.", "A Fővárosi Ítélőtábla hatályon kívül helyezi az elsőfokú bíróság eljárást megszüntető végzését, és új eljárás lefolytatására, új határozat meghozatalára utasítja a Fővárosi Törvényszéket: az Állami Számvevőszék elnökének a Biró Ferenc Pál elmozdítását célzó keresete ismét bíróság elé kerül (a döntést a Fővárosi Ítélőtábla a HVG-nek jelentette be; az elsőfokú bíróság október 5-én elkésettségre hivatkozva szüntette meg a pert)", null]
+      ],
+      "set": {
+        "stav": "behí",
+        "rok_koniec": null
+      },
+      "new_sources": [
+        {
+          "url": "https://444.hu/2026/12/18/windisch-laszlo-ismet-nekimehet-biro-ferencnek-az-integritas-hatosag-elnokenek",
+          "label_orig": "444.hu — Windisch László ismét nekimehet Biró Ferencnek, az Integritás Hatóság elnökének (2026. december 18.)",
+          "label_en": "444.hu — Windisch moves against Integrity Authority head Biró Ferenc again (18 December 2026)",
+          "label_sk": "444.hu — Windisch opäť útočí na šéfa Úradu pre integritu Biróa Ferenca (18. decembra 2026)"
+        },
+        {
+          "url": "https://hang.hu/belfold/uj-eljaras-indulhat-az-integritas-hatosag-elnokenek-elmozditasa-ugyeben-194766",
+          "label_orig": "Magyar Hang — Új eljárás indulhat az Integritás Hatóság elnökének elmozdítása ügyében (2026. december 18.)",
+          "label_en": "Magyar Hang — New proceedings possible in the case to remove the head of the Integrity Authority (18 December 2026)",
+          "label_sk": "Magyar Hang — V prípade odvolania šéfa Úradu pre integritu môže začať nové konanie (18. decembra 2026)"
+        }
+      ],
+      "note": "Fővárosi Ítélőtábla 9. 12. 2026 zrušil uznesenie prvého stč. o zastavení konania pre omeškanie (5. 10. 2026, už v karte) a nariadil nové konanie; oznámené 18. 12. 2026 (444.hu, hang.hu, portfolio.hu, privatbankar.hu). Nejde o rozhodnutie vo veci samej (Biró zostáva vo funkcii), ale mení stav súdneho sporu o jeho odvolanie — preto nový timeline záznam. Karta už má 3 true, nový záznam je null. Overené: 444.hu a hang.hu 200. Trestný proces voči Biró (váda z 5. 6. 2026) — po 5. 10. 2026 žiadna nová informácia."
+    }
+  ]
+}

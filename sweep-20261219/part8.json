@@ -1,0 +1,66 @@
+{
+ "batch": 8,
+ "cards": [
+  {
+   "slug": "sarkozy-libya",
+   "status": "DIFF",
+   "add_timeline": [
+    [
+     "11 décembre 2026",
+     "Cinq pourvois en cassation sont formés — Nicolas Sarkozy, Claude Guéant, Brice Hortefeux, Éric Woerth et Bechir Saleh — ce qui suspend l'exécution des peines ; Alexandre Djouhri et Wahib Nacer y renoncent, leurs condamnations devenant définitives",
+     null
+    ]
+   ],
+   "new_sources": [
+    {
+     "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-nicolas-sarkozy-ses-ex-ministres-et-bechir-saleh-ont-forme-un-pourvoi-en-cassation-1115acc8-f481-11f1-9da8-b471bf7a4477",
+     "label_orig": "Ouest-France — Sarkozy, ses ex-ministres et Bechir Saleh ont formé un pourvoi en cassation (11 décembre 2026)",
+     "label_en": "Ouest-France — Sarkozy, his former ministers and Bechir Saleh file cassation appeals (11 December 2026)",
+     "label_sk": "Ouest-France — Sarkozy, jeho exministri a Bechir Saleh podali dovolanie (11. decembra 2026)"
+    },
+    {
+     "url": "https://www.ladepeche.fr/2026/12/09/nicolas-sarkozy-condamne-dans-laffaire-des-financements-libyens-lex-president-et-ses-anciens-ministres-se-pourvoient-en-cassation-13694730.php",
+     "label_orig": "La Dépêche — Sarkozy et ses anciens ministres se pourvoient en cassation (9 décembre 2026)",
+     "label_en": "La Dépêche — Sarkozy and his former ministers appeal to the Court of Cassation (9 December 2026)",
+     "label_sk": "La Dépêche — Sarkozy a jeho bývalí ministri podali dovolanie (9. decembra 2026)"
+    }
+   ],
+   "note": "Po 30.11.2026 (appel) uzavreté: 5 z 10 obžalovaných podalo dovolanie (Sarkozy, Guéant, Hortefeux, Woerth, Bechir Saleh), Djouhri a Nacer sa vzdali → ich rozsudok je právoplatný. Súd vraj neuvážil dovolanie generálnej prokuratúry. Trestné sadzby sa nemení; stav zostáva behí (dovolanie nerozhodnuté). Overené: Ouest-France 11.12.2026 (403 bot-wall, obsah cez web_extract), La Dépêche 9.12.2026 (200)."
+  },
+  {
+   "slug": "scheuer-maut-prozess",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 17.12.2026 (LG Berlin, 6 mesiacov s podmienkou, Revision angekündigt). Po nej len komentáre/analýzy (web.de 18.12, Deutschlandfunk, BR24) — žiadne nové meritórne rozhodnutie ani podané opravné prostriedky."
+  },
+  {
+   "slug": "siemens-krim-turbinen",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 7.1.2026 (oslobodenie LG Hamburg). 3 searchy (NDR, juve, Zeit, WiWo, stern) nenašli nič po tomto dátume — žiadna správa o Reverzii/BGH ani novom konaní (jeden výsledok 'BGH kippt Freispruch' je z roku 2016, iný prípad)."
+  },
+  {
+   "slug": "socinolab-hlas-dotacie",
+   "status": "NOCHANGE",
+   "note": "Posledná položka 11.6.2026 (SME Index). 3 searchy našli len marcové/júnové články (Zastavme korupciu 16.3., PS trestné oznámenie 21.3., TASR 16.3.) a staršie výzvy MPSVR (január 2026) — žiadna nová vecná udalosť (obvinenie, rozhodnutie, právoplatnosť) po 11.6.2026."
+  },
+  {
+   "slug": "soresa-campania",
+   "status": "DIFF",
+   "add_timeline": [
+    [
+     "4 dicembre 2026",
+     "Il Tribunale del Riesame sostituisce la custodia in carcere con gli arresti domiciliari per Concetta Iardino, contabile di Mario e Marco Langella",
+     null
+    ]
+   ],
+   "new_sources": [
+    {
+     "url": "https://internapoli.it/scandalo-soresa-anche-la-contabile-dei-langella-lascia-il-carcere-va-ai-domiciliari-come-casillo/",
+     "label_orig": "Internapoli — anche la contabile dei Langella lascia il carcere (4 dicembre 2026)",
+     "label_en": "Internapoli — the Langellas' accountant also leaves prison (4 December 2026)",
+     "label_sk": "Internapoli — z väzenia odchádza aj účtovníčka rodiny Langella (4. decembra 2026)"
+    }
+   ],
+   "note": "Po 3.12.2026 (Riesame → Casillo ai domiciliari) ďalšie rozhodnutie Riesame: aj účtovníčka Concetta Iardino z väzenia na domáce väzenie (4.12.2026). Iné nálezy (seizure hodiniek Rolex 10.12., články Stylo24 16.–18.12.) sú len investigatívny detail, nie meritórne rozhodnutie. Overené curl 200."
+  }
+ ]
+}

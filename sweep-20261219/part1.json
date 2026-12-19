@@ -1,0 +1,30 @@
+{
+ "batch": 1,
+ "cards": [
+  {
+   "slug": "afd-spendenskandal",
+   "status": "NOCHANGE",
+   "note": "Hľadané po Oktober 2026 (AfD-Datenleck/CORRECTIV): žiadna nová udalosť (rozsudok OVG Berlin-Brandenburg, rozhodnutie o Berufung, nový Bescheid) nenájdená. Berufung proti rozsudku VG Berlin (VG 2 K 410/25) bola podaná 18. 6. 2026 (Tagesspiegel/Zeit), teda pred poslednou timeline položkou — nedopĺňa sa. OVG o veci zatiaľ nerozhodlo (žiadny zdroj)."
+  },
+  {
+   "slug": "afera-wizowa",
+   "status": "NOCHANGE",
+   "note": "Po 30. 12. 2025 žiadny nový meritórny úkon: zoznam komunikátov PK (gov.pl/web/prokuratura-krajowa/aw) obsahuje len komunikáty po 17. 4. 2025, prvý akt oskarżenia 14. 8. 2025 a druhý 30. 12. 2025; Aferoteka (aktualizácia 13. 9. 2026) uvádza, že v zhromaždených zdrojoch nie je žiadny rozsudok. December 2026: len výsluch svedkov pred sejmovou vyšetrovacou komisiou (TVP, 7. 12. 2026) — nie meritórne rozhodnutie, preto NOCHANGE."
+  },
+  {
+   "slug": "arafat-smurd",
+   "status": "NOCHANGE",
+   "note": "Po 20. 11. 2026 (registrácia veci na Curtea de Apel București, č. 7526/2/2026) žiadna overiteľná nová udalosť. Vyhľadávač v popise k článku AGERPRES z 20. 11. 2026 zobrazoval vetu „Dezbaterile în cauză s-au încheiat, instanța stabilind termen pentru pronunțare pe data de 4 ianuarie 2027“; overenie celého článku (web_extract) ju neobsahuje — ide o obsah iného článku/odkazovej sekcie, prípadne inú kauzu, preto nedatované a nepoužité."
+  },
+  {
+   "slug": "capi-hnizdo",
+   "status": "NOCHANGE",
+   "note": "Po 8. 12. 2026 (dovolanie Nagyovej k Nejvyššímu soudu) žiadne rozhodnutie NS — vec je len podaná, NS zatiaľ nerozhodol (žiadny zdroj). Blesk 17. 12. 2026 sa týka novely trestného řádu (legislatíva, súvislosť s kauzou len politická), nie meritórna udalosť. Babišovo stíhanie naďalej prerušené pre imunitu."
+  },
+  {
+   "slug": "caso-koldo",
+   "status": "NOCHANGE",
+   "note": "Reálna posledná udalosť 15. 12. 2026 (Predvolanie na odovzdanie diskov, už v timeline; dátumy 2040/2042 = koniec trestu, nie udalosť). Po 15. 12. 2026 nič nové: TC zatiaľ nerozhodol o pripustení amparo (informe letrado z 5. 12. navrhuje nepripustiť, nepotvrdené rozhodnutie), Fiscalía PP vyšetruje od 4. 12. (iná kauza, pred poslednou položkou). Zdroj: EFE 11. 12. 2026 (prórroga do 25. 6. 2027), Confilegal 12. 12. 2026."
+  }
+ ]
+}

@@ -1,59 +1,150 @@
 {
-  "slug": "sarkozy-libya",
-  "emoji": "⚖️",
-  "title": "Sarkozy: five years in prison upheld on appeal",
-  "period": "2007–",
-  "desc": "On 30 November 2026 the Paris Court of Appeal confirmed Nicolas Sarkozy's five-year prison sentence for criminal conspiracy in the case of the Libyan financing of his 2007 campaign. The court recognised a 'corruption pact' for the first time but declared it covered by presidential immunity; Sarkozy has appealed to the Court of Cassation.",
-  "kategoria": "Politika",
-  "kategoria_en": "Politics",
-  "videoUrls": [
-    ["-gutWlcVBcM", "France TV - Grands Formats", "Investigation into the allegations that Libya financed the 2007 campaign."],
-    ["oGqglXh4sfI", "BFM Documentaires", "Documentary on the Libyan financing affair and Sarkozy's trial."]
+ "slug": "sarkozy-libya",
+ "emoji": "⚖️",
+ "title": "Sarkozy: five years in prison upheld on appeal",
+ "period": "2007–",
+ "desc": "On 30 November 2026 the Paris Court of Appeal confirmed Nicolas Sarkozy's five-year prison sentence for criminal conspiracy in the case of the Libyan financing of his 2007 campaign. The court recognised a 'corruption pact' for the first time but declared it covered by presidential immunity; Sarkozy has appealed to the Court of Cassation.",
+ "kategoria": "Politika",
+ "kategoria_en": "Politics",
+ "videoUrls": [
+  [
+   "-gutWlcVBcM",
+   "France TV - Grands Formats",
+   "Investigation into the allegations that Libya financed the 2007 campaign."
   ],
-  "country": "FR",
-  "sections": {
-    "intro": "<p>The suspicion goes back to the <strong>2007</strong> presidential campaign. In <strong>April 2012</strong> Mediapart published a note attributed to Libyan intelligence speaking of an 'agreement in principle' to 'support the candidate's election campaign' to the tune of <strong>€50 million</strong>. On <strong>15 November 2016</strong> the French-Lebanese businessman <strong>Ziad Takieddine</strong> said in a video published by Mediapart that he had handed over five million euros in cash from Libya to Nicolas Sarkozy and Claude Guéant in 2006 and 2007. The Paris prosecutor's office had opened a judicial investigation against persons unknown on <strong>19 April 2013</strong>, and Le Canard enchaîné revealed at the same time a €500,000 transfer from abroad into a Claude Guéant account. Sarkozy was charged with corruption, illegal campaign financing, receiving misappropriated Libyan public funds and criminal conspiracy.</p><p>The trial opened on <strong>6 January 2025</strong> before the 32nd chamber of the Paris criminal court with eleven other defendants, including <strong>Claude Guéant</strong>, former secretary general of the Élysée, <strong>Brice Hortefeux</strong>, former minister, and the intermediary <strong>Alexandre Djouhri</strong>. On <strong>25 September 2025</strong> the court sentenced Sarkozy to <strong>five years' imprisonment</strong> for criminal conspiracy, with a deferred committal warrant and immediate enforcement, acquitting him of the three other charges (passive corruption, illegal campaign financing, receiving misappropriated Libyan public funds); seven other defendants were convicted alongside him. It was an unprecedented detention for a former head of state, who spent <strong>twenty days</strong> at the Santé prison. In May 2026 the advocate general sought seven years on appeal.</p><p>On <strong>30 November 2026</strong> the Paris Court of Appeal upheld the sentence, this time without a committal warrant: <strong>five years' imprisonment</strong>, a €100,000 fine, a five-year ban on holding public office and a five-year ban on voting, with immediate enforcement. Above all the court held that 'once elected President of the Republic, Nicolas Sarkozy did conclude a corrupt pact with the Libyan authorities', but that the pact is 'entirely covered by presidential immunity'; it also cited the 'exceptional gravity of the facts', said he was the 'sole beneficiary' of the conspiracy and that he had taken the risk of harming national independence. Brice Hortefeux (two years), Claude Guéant (five years), Éric Woerth (six months suspended), Wahib Nacer (four years, two of them firm) and Alexandre Djouhri (five years, two with probation, €3 million fine) were convicted too, and the first three are jointly ordered to pay five million euros to the Libyan state. His lawyers announced an appeal to the Court of Cassation, which suspends the sentence. Two further convictions are already final: the 'Paul Bismuth' wiretapping case (three years, one firm, served under electronic tag from 7 February to 14 May 2025) and Bygmalion (one year, six months firm, over the 2012 campaign accounts, upheld by the Court of Cassation on 26 November 2025).</p>",
-    "sources_intro": "<a href='https://www.nouvelobs.com/justice/20261130.OBS121465/nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-l-affaire-du-financement-libyen.html' target='_blank' rel='noopener'>Le Nouvel Obs — sentenced to five years firm on appeal (30 November 2026)</a> · <a href='https://www.reuters.com/fr/actualites/france-sarkozy-reconnu-coupable-en-appel-dassociation-de-malfaiteurs-2026-11-30/' target='_blank' rel='noopener'>Reuters — convicted, Sarkozy appeals to the Court of Cassation (30 November 2026)</a> · <a href='https://www.lemonde.fr/les-decodeurs/article/2026/11/30/ou-en-sont-les-affaires-concernant-nicolas-sarkozy_6071603_4355771.html' target='_blank' rel='noopener'>Le Monde — where do the cases against Nicolas Sarkozy stand (30 November 2026)</a> · <a href='https://www.tf1info.fr/justice-faits-divers/financement-libyen-cinq-ans-de-prison-ferme-pour-nicolas-sarkozy-en-appel-le-detail-des-condamnations-2479039.html' target='_blank' rel='noopener'>TF1 Info — the detail of the sentences (30 November 2026)</a> · <a href='https://information.tv5monde.com/international/soupcons-de-financement-libyen-de-la-campagne-2007-de-sarkozy-les-grandes-dates-de' target='_blank' rel='noopener'>TV5MONDE — the key dates of the affair</a> · <a href='https://www.lexbase.fr/article-juridique/114070005-nicolassarkozydefinitivementcondamnedanslaffairebismuth' target='_blank' rel='noopener'>Lexbase — appeal rejected in the Bismuth case (18 December 2024)</a>",
-    "figures": [
-      ["Nicolas Sarkozy", "former President of the Republic (2007-2012), sentenced on appeal to five years in prison for criminal conspiracy"],
-      ["Claude Guéant", "former secretary general of the Élysée, sentenced on appeal to five years in prison for criminal conspiracy and corruption"],
-      ["Brice Hortefeux", "former minister, sentenced on appeal to two years in prison, to be served at home"],
-      ["Éric Woerth", "treasurer of the 2007 campaign, sentenced on appeal to six months suspended for complicity in illegal campaign financing"],
-      ["Alexandre Djouhri", "intermediary, sentenced to five years in prison, two with probation, and a €3 million fine"],
-      ["Ziad Takieddine", "French-Lebanese businessman; said in November 2016 that he had handed five million euros in cash to Sarkozy and Guéant"]
-    ],
-    "timeline": [
-      ["28 April 2012", "Mediapart publishes a note attributed to Libyan intelligence about an agreement in principle to finance the 2007 campaign with €50 million", true],
-      ["19 April 2013", "The Paris prosecutor's office opens a judicial investigation against persons unknown for active and passive corruption, trafficking in influence, forgery, misuse of company assets and money laundering", null],
-      ["15 November 2016", "Ziad Takieddine says in a video published by Mediapart that he handed over five million euros in cash from Libya to Nicolas Sarkozy and Claude Guéant", null],
-      ["1 March 2021", "The Paris criminal court sentences Sarkozy to three years, one of them firm, for corruption and trafficking in influence in the 'Paul Bismuth' wiretapping case", null],
-      ["18 December 2024", "The Court of Cassation rejects his appeal: the Bismuth conviction becomes final; the sentence is served under electronic tag from 7 February to 14 May 2025", null],
-      ["6 January 2025", "The trial over the Libyan financing opens before the 32nd chamber of the Paris criminal court, with eleven other defendants", null],
-      ["25 September 2025", "The court sentences Sarkozy to five years in prison with a deferred committal warrant and immediate enforcement; he spends twenty days at the Santé prison", true],
-      ["26 November 2025", "The Court of Cassation rejects his appeal in the Bygmalion case: one year in prison, six months of it firm, becomes final (2012 campaign accounts)", null],
-      ["May 2026", "At the appeal trial the advocate general seeks seven years in prison against Sarkozy", null],
-      ["30 November 2026", "The Paris Court of Appeal upholds five years in prison without a committal warrant, recognises a 'corrupt pact' while saying it is covered by presidential immunity; appeal to the Court of Cassation announced", true]
-    ],
-    "financial": [
-      "<strong>€50 million</strong> – the amount of financing mentioned in the note published by Mediapart in April 2012 and attributed to an agreement in principle with the Libyan regime",
-      "<strong>€5 million in cash</strong> – the sum Ziad Takieddine said he handed to Nicolas Sarkozy and Claude Guéant in 2006-2007",
-      "<strong>€500,000</strong> – the transfer from abroad discovered in 2013 on an account of Claude Guéant and revealed by Le Canard enchaîné",
-      "<strong>€5 million</strong> – the sum Nicolas Sarkozy, Brice Hortefeux and Claude Guéant are jointly ordered to pay to the Libyan state",
-      "<strong>€100,000</strong> – the fine imposed on Sarkozy on appeal, with a five-year ban on voting and immediate enforcement"
-    ],
-    "courts": [
-      ["1 March 2021", "The Paris criminal court sentences Sarkozy to three years, one of them firm, and three years' ineligibility for corruption and trafficking in influence ('Paul Bismuth' wiretaps)", null],
-      ["18 December 2024", "The Court of Cassation rejects his appeal: the conviction in the Bismuth case becomes final", null],
-      ["25 September 2025", "The Paris criminal court sentences Sarkozy to five years in prison for criminal conspiracy, with a deferred committal warrant and immediate enforcement", true],
-      ["26 November 2025", "The Court of Cassation rejects his appeal in the Bygmalion case: one year in prison, six months firm, becomes final", null],
-      ["30 November 2026", "The Paris Court of Appeal upholds five years in prison for criminal conspiracy without a committal warrant and acquits Sarkozy of the three other charges; appeal to the Court of Cassation announced", true]
-    ]
-  },
-  "themes": [
-    "korupcia",
-    "bezpecnost"
+  [
+   "oGqglXh4sfI",
+   "BFM Documentaires",
+   "Documentary on the Libyan financing affair and Sarkozy's trial."
+  ]
+ ],
+ "country": "FR",
+ "sections": {
+  "intro": "<p>The suspicion goes back to the <strong>2007</strong> presidential campaign. In <strong>April 2012</strong> Mediapart published a note attributed to Libyan intelligence speaking of an 'agreement in principle' to 'support the candidate's election campaign' to the tune of <strong>€50 million</strong>. On <strong>15 November 2016</strong> the French-Lebanese businessman <strong>Ziad Takieddine</strong> said in a video published by Mediapart that he had handed over five million euros in cash from Libya to Nicolas Sarkozy and Claude Guéant in 2006 and 2007. The Paris prosecutor's office had opened a judicial investigation against persons unknown on <strong>19 April 2013</strong>, and Le Canard enchaîné revealed at the same time a €500,000 transfer from abroad into a Claude Guéant account. Sarkozy was charged with corruption, illegal campaign financing, receiving misappropriated Libyan public funds and criminal conspiracy.</p><p>The trial opened on <strong>6 January 2025</strong> before the 32nd chamber of the Paris criminal court with eleven other defendants, including <strong>Claude Guéant</strong>, former secretary general of the Élysée, <strong>Brice Hortefeux</strong>, former minister, and the intermediary <strong>Alexandre Djouhri</strong>. On <strong>25 September 2025</strong> the court sentenced Sarkozy to <strong>five years' imprisonment</strong> for criminal conspiracy, with a deferred committal warrant and immediate enforcement, acquitting him of the three other charges (passive corruption, illegal campaign financing, receiving misappropriated Libyan public funds); seven other defendants were convicted alongside him. It was an unprecedented detention for a former head of state, who spent <strong>twenty days</strong> at the Santé prison. In May 2026 the advocate general sought seven years on appeal.</p><p>On <strong>30 November 2026</strong> the Paris Court of Appeal upheld the sentence, this time without a committal warrant: <strong>five years' imprisonment</strong>, a €100,000 fine, a five-year ban on holding public office and a five-year ban on voting, with immediate enforcement. Above all the court held that 'once elected President of the Republic, Nicolas Sarkozy did conclude a corrupt pact with the Libyan authorities', but that the pact is 'entirely covered by presidential immunity'; it also cited the 'exceptional gravity of the facts', said he was the 'sole beneficiary' of the conspiracy and that he had taken the risk of harming national independence. Brice Hortefeux (two years), Claude Guéant (five years), Éric Woerth (six months suspended), Wahib Nacer (four years, two of them firm) and Alexandre Djouhri (five years, two with probation, €3 million fine) were convicted too, and the first three are jointly ordered to pay five million euros to the Libyan state. His lawyers announced an appeal to the Court of Cassation, which suspends the sentence. Two further convictions are already final: the 'Paul Bismuth' wiretapping case (three years, one firm, served under electronic tag from 7 February to 14 May 2025) and Bygmalion (one year, six months firm, over the 2012 campaign accounts, upheld by the Court of Cassation on 26 November 2025).</p>",
+  "sources_intro": "<a href='https://www.nouvelobs.com/justice/20261130.OBS121465/nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-l-affaire-du-financement-libyen.html' target='_blank' rel='noopener'>Le Nouvel Obs — sentenced to five years firm on appeal (30 November 2026)</a> · <a href='https://www.reuters.com/fr/actualites/france-sarkozy-reconnu-coupable-en-appel-dassociation-de-malfaiteurs-2026-11-30/' target='_blank' rel='noopener'>Reuters — convicted, Sarkozy appeals to the Court of Cassation (30 November 2026)</a> · <a href='https://www.lemonde.fr/les-decodeurs/article/2026/11/30/ou-en-sont-les-affaires-concernant-nicolas-sarkozy_6071603_4355771.html' target='_blank' rel='noopener'>Le Monde — where do the cases against Nicolas Sarkozy stand (30 November 2026)</a> · <a href='https://www.tf1info.fr/justice-faits-divers/financement-libyen-cinq-ans-de-prison-ferme-pour-nicolas-sarkozy-en-appel-le-detail-des-condamnations-2479039.html' target='_blank' rel='noopener'>TF1 Info — the detail of the sentences (30 November 2026)</a> · <a href='https://information.tv5monde.com/international/soupcons-de-financement-libyen-de-la-campagne-2007-de-sarkozy-les-grandes-dates-de' target='_blank' rel='noopener'>TV5MONDE — the key dates of the affair</a> · <a href='https://www.lexbase.fr/article-juridique/114070005-nicolassarkozydefinitivementcondamnedanslaffairebismuth' target='_blank' rel='noopener'>Lexbase — appeal rejected in the Bismuth case (18 December 2024)</a> · <a href=\"https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-nicolas-sarkozy-ses-ex-ministres-et-bechir-saleh-ont-forme-un-pourvoi-en-cassation-1115acc8-f481-11f1-9da8-b471bf7a4477\" target=\"_blank\" rel=\"noopener\">Ouest-France — Sarkozy, his former ministers and Bechir Saleh file cassation appeals (11 December 2026)</a> · <a href=\"https://www.ladepeche.fr/2026/12/09/nicolas-sarkozy-condamne-dans-laffaire-des-financements-libyens-lex-president-et-ses-anciens-ministres-se-pourvoient-en-cassation-13694730.php\" target=\"_blank\" rel=\"noopener\">La Dépêche — Sarkozy and his former ministers appeal to the Court of Cassation (9 December 2026)</a>",
+  "figures": [
+   [
+    "Nicolas Sarkozy",
+    "former President of the Republic (2007-2012), sentenced on appeal to five years in prison for criminal conspiracy"
+   ],
+   [
+    "Claude Guéant",
+    "former secretary general of the Élysée, sentenced on appeal to five years in prison for criminal conspiracy and corruption"
+   ],
+   [
+    "Brice Hortefeux",
+    "former minister, sentenced on appeal to two years in prison, to be served at home"
+   ],
+   [
+    "Éric Woerth",
+    "treasurer of the 2007 campaign, sentenced on appeal to six months suspended for complicity in illegal campaign financing"
+   ],
+   [
+    "Alexandre Djouhri",
+    "intermediary, sentenced to five years in prison, two with probation, and a €3 million fine"
+   ],
+   [
+    "Ziad Takieddine",
+    "French-Lebanese businessman; said in November 2016 that he had handed five million euros in cash to Sarkozy and Guéant"
+   ]
   ],
-  "rok_zaciatok": 2007,
-  "rok_koniec": null,
-  "stav": "behí"
+  "timeline": [
+   [
+    "28 April 2012",
+    "Mediapart publishes a note attributed to Libyan intelligence about an agreement in principle to finance the 2007 campaign with €50 million",
+    true
+   ],
+   [
+    "19 April 2013",
+    "The Paris prosecutor's office opens a judicial investigation against persons unknown for active and passive corruption, trafficking in influence, forgery, misuse of company assets and money laundering",
+    null
+   ],
+   [
+    "15 November 2016",
+    "Ziad Takieddine says in a video published by Mediapart that he handed over five million euros in cash from Libya to Nicolas Sarkozy and Claude Guéant",
+    null
+   ],
+   [
+    "1 March 2021",
+    "The Paris criminal court sentences Sarkozy to three years, one of them firm, for corruption and trafficking in influence in the 'Paul Bismuth' wiretapping case",
+    null
+   ],
+   [
+    "18 December 2024",
+    "The Court of Cassation rejects his appeal: the Bismuth conviction becomes final; the sentence is served under electronic tag from 7 February to 14 May 2025",
+    null
+   ],
+   [
+    "6 January 2025",
+    "The trial over the Libyan financing opens before the 32nd chamber of the Paris criminal court, with eleven other defendants",
+    null
+   ],
+   [
+    "25 September 2025",
+    "The court sentences Sarkozy to five years in prison with a deferred committal warrant and immediate enforcement; he spends twenty days at the Santé prison",
+    true
+   ],
+   [
+    "26 November 2025",
+    "The Court of Cassation rejects his appeal in the Bygmalion case: one year in prison, six months of it firm, becomes final (2012 campaign accounts)",
+    null
+   ],
+   [
+    "May 2026",
+    "At the appeal trial the advocate general seeks seven years in prison against Sarkozy",
+    null
+   ],
+   [
+    "30 November 2026",
+    "The Paris Court of Appeal upholds five years in prison without a committal warrant, recognises a 'corrupt pact' while saying it is covered by presidential immunity; appeal to the Court of Cassation announced",
+    true
+   ],
+   [
+    "11 December 2026",
+    "Nicolas Sarkozy, Claude Guéant, Brice Hortefeux and Éric Woerth filed appeals to the Court of Cassation, suspending the execution of their sentences; according to Ouest-France, Bechir Saleh filed one as well; Alexandre Djouhri and Wahib Nacer withdrew theirs, making their convictions final",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>€50 million</strong> – the amount of financing mentioned in the note published by Mediapart in April 2012 and attributed to an agreement in principle with the Libyan regime",
+   "<strong>€5 million in cash</strong> – the sum Ziad Takieddine said he handed to Nicolas Sarkozy and Claude Guéant in 2006-2007",
+   "<strong>€500,000</strong> – the transfer from abroad discovered in 2013 on an account of Claude Guéant and revealed by Le Canard enchaîné",
+   "<strong>€5 million</strong> – the sum Nicolas Sarkozy, Brice Hortefeux and Claude Guéant are jointly ordered to pay to the Libyan state",
+   "<strong>€100,000</strong> – the fine imposed on Sarkozy on appeal, with a five-year ban on voting and immediate enforcement"
+  ],
+  "courts": [
+   [
+    "1 March 2021",
+    "The Paris criminal court sentences Sarkozy to three years, one of them firm, and three years' ineligibility for corruption and trafficking in influence ('Paul Bismuth' wiretaps)",
+    null
+   ],
+   [
+    "18 December 2024",
+    "The Court of Cassation rejects his appeal: the conviction in the Bismuth case becomes final",
+    null
+   ],
+   [
+    "25 September 2025",
+    "The Paris criminal court sentences Sarkozy to five years in prison for criminal conspiracy, with a deferred committal warrant and immediate enforcement",
+    true
+   ],
+   [
+    "26 November 2025",
+    "The Court of Cassation rejects his appeal in the Bygmalion case: one year in prison, six months firm, becomes final",
+    null
+   ],
+   [
+    "30 November 2026",
+    "The Paris Court of Appeal upholds five years in prison for criminal conspiracy without a committal warrant and acquits Sarkozy of the three other charges; appeal to the Court of Cassation announced",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "bezpecnost"
+ ],
+ "rok_zaciatok": 2007,
+ "rok_koniec": null,
+ "stav": "behí"
 }
