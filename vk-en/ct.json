@@ -1,0 +1,99 @@
+{
+ "slug": "ct",
+ "emoji": "🏥",
+ "title": "The CT Scanner Case",
+ "period": "2020–",
+ "desc": "Purchase of a CT scanner for the Piešťany hospital at double the price, which cost Health Minister Zvolenská, Speaker Paška and Zmajkovičová their posts.",
+ "videoUrls": [
+  [
+   "qaLFyebdDN4",
+   "Eva Horváthová on the CT purchase case in Piešťany",
+   "Statement of the former state secretary of the health ministry on the indictment."
+  ],
+  [
+   "5KgjSlkWOC0",
+   "Paška hid from journalists for half an hour",
+   "Denník N — a snapshot of how the Speaker of the National Council of the Slovak Republic evaded the media during the CT case."
+  ],
+  [
+   "H9rpiwrFB6k",
+   "Tim Robbed: People like Pavol Paška don't die…",
+   "Discussion commentary on the death of P. Paška (2020), linked to the company from the tender."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>The <strong>CT Scanner Case</strong> uncovered purchases of an overpriced computed tomography scanner for the Alexander Winter Hospital in Piešťany. In 2012, the hospital selected a CT scanner from Siemens in a public procurement for approximately <strong>1 million EUR</strong>, but ultimately did not buy it.</p>\n        <p>In March 2014, the competition was reopened. It was won by <strong>Medical Group</strong> for approximately <strong>1.6 million EUR</strong> — that is, 600 000 EUR more than Siemens had previously offered. Medical Group had only one competitor in the electronic auction — the Nitra-based company Meditecona. The difference between the bids was roughly <strong>300 EUR</strong> (two hundredths of a percent).</p>\n        <p>After the circumstances of the purchase were made public, <strong>Health Minister Zuzana Zvolenská</strong>, the chair of the supervisory board <strong>Renáta Zmajkovičová</strong>, and the Speaker of Parliament <strong>Pavol Paška</strong> left their posts.</p>",
+  "sources_intro": "<a href=\"https://www.cas.sk/spravy/domace-spravy/kauza-piestanskeho-ct-cka-nemocnica-zrusila-zmluvu-o-jeho-nakupe\" target=\"_blank\" rel=\"noopener\">Cas.sk</a> · <a href=\"https://www.aktuality.sk/clanok/304225/kauza-ct-vysetrovatel-obvinil-v-pripade-piestanskej-nemocnice-osem-ludi/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://www.tyzden.sk/casopis/17553/kauza-ct-pol-roka-po/\" target=\"_blank\" rel=\"noopener\">Týždeň</a> · <a href=\"https://e.dennikn.sk/386623/deviatou-obvinenou-kauze-ct-zena-ktora-pripravovala-tender/\" target=\"_blank\" rel=\"noopener\">Denník N</a>",
+  "figures": [
+   [
+    "Zuzana Zvolenská",
+    "Minister of Health (Smer), resigned"
+   ],
+   [
+    "Pavol Paška",
+    "Speaker of the National Council of the Slovak Republic (Smer), former shareholder of Medical Group, resigned"
+   ],
+   [
+    "Renáta Zmajkovičová",
+    "Deputy Speaker of the National Council of the Slovak Republic and chair of the hospital's supervisory board, resigned"
+   ],
+   [
+    "Martin Senčák",
+    "Head of the SZ service office, left the post"
+   ],
+   [
+    "Medical Group",
+    "Company that won the tender for 1.6 mil. EUR"
+   ]
+  ],
+  "timeline": [
+   [
+    "2012",
+    "The hospital announced a public procurement. Siemens won for ~1 mil. EUR."
+   ],
+   [
+    "March 2014",
+    "New tender in the Gazette of the Slovak Republic. Winner: Medical Group for ~1.6 mil. EUR."
+   ],
+   [
+    "October 2014",
+    "Purchase contract signed on 9 October."
+   ],
+   [
+    "November 2014",
+    "Media report overpricing. The hospital cancels the contract.",
+    true
+   ],
+   [
+    "End of 2014",
+    "Resignation of Zvolenská, Zmajkovičová and Paška.",
+    true
+   ],
+   [
+    "2015",
+    "Investigator charged eight people in the CT case with a particularly serious crime."
+   ],
+   [
+    "2016",
+    "The ninth accused was the woman who prepared the tender."
+   ]
+  ],
+  "financial": [
+   "Price of the CT scanner: <strong>~1.6 million EUR</strong> (vs. Siemens's previous offer of ~1 mil. EUR).",
+   "Difference in the auction bids: <strong>approx. 300 EUR</strong>.",
+   "The hospital restored operation of an older dismantled CT scanner."
+  ],
+  "courts": [
+   [
+    "2015",
+    "Investigator charged eight people with the particularly serious crime of breach of duty."
+   ],
+   [
+    "2016",
+    "The ninth accused was the woman preparing the tender."
+   ]
+  ]
+ },
+ "kategoria": "Korupcia",
+ "kategoria_en": "Corruption"
+}

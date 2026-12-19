@@ -1,0 +1,65 @@
+{
+ "slug": "sasanka",
+ "emoji": "👂",
+ "title": "The Sasanka Affair",
+ "period": "2010–2012",
+ "desc": "SMS communication and video recordings from Marian Kočner's house between Richard Sulík and Kočner about government backstage dealings.",
+ "videoUrls": [
+  [
+   "jTzf4opWy4c",
+   "M. Kočner's press briefing on the Sasanka affair",
+   "TA3, 28. 2. 2012 — Kočner responds to Sulík's denial of communication."
+  ],
+  [
+   "vbx6W5h7aNc",
+   "How Kočner controlled Slovakia",
+   "ABY SI VEDEL documentary series on Kočner's ties to politicians."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>The Sasanka Affair</strong> exposed the ties between SaS leader <strong>Richard Sulík</strong> and the controversial businessman <strong>Marian Kočner</strong>. In late January 2012, transcripts of SMS messages from November 2010 surfaced on the web, and video recordings from Kočner's house appeared later.</p>\n        <p>In the text messages, Sulík discussed matters of the government's backstage with Kočner, including the election of the general prosecutor, the situation of Prime Minister Radičová, and the potential replacement of Mikuláš Dzurinda. Kočner was to help Sulík obtain information about \"coalition traitors\".</p>\n        <p>Sulík admitted the authenticity of the SMS messages, but denied the mentions of Radičová and Trnka. He considered the video to have been recorded without his knowledge.</p>",
+  "sources_intro": "<a href=\"https://hnonline.sk/focus/politika-s-spolocnost/1878799-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">HNonline</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/386415-co-bola-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">Pravda</a> · <a href=\"https://sita.sk/richard-sulik-o-kauze-sasanka-klame-tvrdi-marian-kocner/\" target=\"_blank\" rel=\"noopener\">SITA</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/505475-zname-kauzy-mariana-kocnera\" target=\"_blank\" rel=\"noopener\">Pravda — Kočner's affairs</a>",
+  "figures": [
+   [
+    "Richard Sulík",
+    "SaS chairman, Speaker of the National Council, communicated with Kočner via SMS"
+   ],
+   [
+    "Marian Kočner",
+    "controversial businessman, his house in Sasanka was the recording location"
+   ],
+   [
+    "Dobroslav Trnka",
+    "former general prosecutor, pressure on him was exerted through Kočner"
+   ]
+  ],
+  "timeline": [
+   [
+    "2 November 2010",
+    "SMS: Kočner – \"Hello sir. Well then, tomorrow we'll see.\" Sulík replies about the GP election."
+   ],
+   [
+    "3 November 2010",
+    "SMS: Sulík reports the result of the vote on the general prosecutor to Kočner."
+   ],
+   [
+    "January 2012",
+    "Someone posted transcripts of the SMS messages between Sulík and Kočner on the web.",
+    true
+   ],
+   [
+    "February 2012",
+    "Video recordings of the Sulík and Kočner meeting at the house in Sasanka also appeared."
+   ],
+   [
+    "28 February 2012",
+    "Kočner claims that Sulík is lying about the Sasanka affair.",
+    true
+   ]
+  ],
+  "financial": [],
+  "courts": []
+ },
+ "kategoria": "Politika",
+ "kategoria_en": "Politics"
+}

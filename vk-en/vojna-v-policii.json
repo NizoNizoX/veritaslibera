@@ -1,0 +1,79 @@
+{
+ "slug": "vojna-v-policii",
+ "emoji": "⚔️",
+ "title": "War in the Police and Section 363",
+ "period": "2020–2024",
+ "desc": "Conflict between NAKA and the Special Prosecutor's Office against SIS and the General Prosecutor's Office. Witness manipulation, targeted prosecutions and massive use of § 363 to annul charges.",
+ "videoUrls": [
+  [
+   "mUOhBn7VpEo",
+   "Dénouement without a dénouement | Michal Aláč",
+   "Kanal1 — interview with the former director of SIS about the case and its termination."
+  ],
+  [
+   "HkYz1ajskHc",
+   "Dénouement — cover for the Čurilla team or abuse of SIS?",
+   "Kanal1 — interview with former SIS chief Vladimír Pčolinský."
+  ],
+  [
+   "nXMr6Dyfimw",
+   "Vladimír Pčolinský: According to Kliment, everyone is stupid…",
+   "Interview by M. Šramová about Section 363 and the war in the police."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>\"War in the police\"</strong> refers to the open conflict between investigators of <strong>NAKA</strong> and the <strong>Special Prosecutor's Office</strong> (ŠP) on one side and the leadership of the <strong>Slovak Information Service</strong> (SIS) and part of the <strong>General Prosecutor's Office</strong> (GP) on the other.</p>\n        <p>Both sides accused each other of <strong>witness manipulation</strong>, targeted prosecutions and political influence over the investigation of high-profile cases.</p>\n        <p>Part of the dispute was also the frequent use of <strong>§ 363 of the Criminal Procedure Code</strong> by General Prosecutor <strong>Maroš Žilinka</strong> to annul charges in high-profile cases — which allowed citizens to escape justice.</p>",
+  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a>",
+  "figures": [
+   [
+    "Maroš Žilinka",
+    "General Prosecutor (ŠP), frequent use of § 363 to annul charges"
+   ],
+   [
+    "Daniel Lipšic",
+    "Head of NAKA, conflict with SIS and GP"
+   ],
+   [
+    "Peter Thumann",
+    "Director of SIS, conflict with NAKA and ŠP"
+   ],
+   [
+    "Alexander Nemec",
+    "Chief of NAKA, witness in the conflict between agencies"
+   ],
+   [
+    "NR SR",
+    "Parliament, which followed the debate and prepared legislative changes"
+   ]
+  ],
+  "timeline": [
+   [
+    "2020–2022",
+    "Outbreak of open conflict between investigators of NAKA/ŠP and SIS/GP.",
+    true
+   ],
+   [
+    "2020+",
+    "Mutual accusations of witness manipulation and targeted prosecutions."
+   ],
+   [
+    "2022–2023",
+    "Maroš Žilinka uses § 363 to annul charges in high-profile cases.",
+    true
+   ],
+   [
+    "2023–2024",
+    "Debate on the need to reform the prosecution service and police agencies."
+   ],
+   [
+    "2024",
+    "Abolition of the Special Prosecutor's Office as the \"finale of the war\".",
+    true
+   ]
+  ],
+  "financial": [],
+  "courts": []
+ },
+ "kategoria": "Politika",
+ "kategoria_en": "Politics"
+}

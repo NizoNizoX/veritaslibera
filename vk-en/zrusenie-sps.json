@@ -1,0 +1,80 @@
+{
+ "slug": "zrusenie-sps",
+ "emoji": "🏛️",
+ "title": "Special Prosecutor's Office abolished, Penal Code",
+ "period": "2020–",
+ "desc": "Fast-track legislative procedure: lower criminal penalties, shorter limitation periods and the abolition of the Special Prosecutor's Office — massive protests and criticism from the European Commission.",
+ "videoUrls": [
+  [
+   "4y6CpSpD-vs",
+   "Stop them! Seventh protest, live from SNP Square",
+   "Aktuality.sk — live broadcast against the abolition of the Special Prosecutor's Office and the amendment to the Criminal Code."
+  ],
+  [
+   "lTqbC_dMtlM",
+   "Massive protests against the changes to the criminal codes and the abolition of the Special Prosecutor's Office",
+   "Martin Daňo — crowd report from the protest actions."
+  ],
+  [
+   "kXw8IRoB7SU",
+   "Opposition protest against the government's amendment to the Criminal Code",
+   "HNtelevízia — report from the protest."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Robert Fico's government pushed through radical changes to the criminal codes in an <strong>abbreviated legislative procedure</strong> and abolished the <strong>Special Prosecutor's Office</strong>.</p>\n        <p>The changes included <strong>lower criminal penalties</strong> for property and economic crime, <strong>shorter limitation periods</strong> and the abolition of the Special Prosecutor's Office — an institution created specifically to investigate corruption and organised crime.</p>\n        <p>These steps triggered <strong>massive protests</strong> from the opposition and the public, as well as sharp <strong>criticism from the European Commission</strong> and international organisations for the support of justice.</p>",
+  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.ta3.com/\" target=\"_blank\" rel=\"noopener\">TA3</a>",
+  "figures": [
+   [
+    "Robert Fico",
+    "prime minister (Smer), pushed through the abbreviated legislative procedure"
+   ],
+   [
+    "Peter Pellegrini",
+    "interior minister, supported the changes"
+   ],
+   [
+    "Maroš Žilinka",
+    "prosecutor general, the abolition of the Special Prosecutor's Office meant the end of his office"
+   ],
+   [
+    "European Commission",
+    "criticised the changes as a step backwards in the fight against corruption"
+   ]
+  ],
+  "timeline": [
+   [
+    "2024",
+    "Robert Fico's government pushes through the changes in an abbreviated legislative procedure."
+   ],
+   [
+    "2024",
+    "Lower criminal penalties for property and economic crime.",
+    true
+   ],
+   [
+    "2024",
+    "Shortened limitation periods for many criminal offences.",
+    true
+   ],
+   [
+    "2024",
+    "Abolition of the Special Prosecutor's Office.",
+    true
+   ],
+   [
+    "2024",
+    "Massive protests by the opposition and the public across Slovakia.",
+    true
+   ],
+   [
+    "2024",
+    "Criticism from the European Commission and foreign institutions."
+   ]
+  ],
+  "financial": [],
+  "courts": []
+ },
+ "kategoria": "Politika",
+ "kategoria_en": "Politics"
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "pandemicka-obstaravania",
+ "emoji": "💉",
+ "title": "Pandemic public procurement",
+ "period": "2020–2022",
+ "desc": "Purchases of antigen tests via companies with no track record, Sputnik V vaccines without tenders, non-transparent conditions.",
+ "videoUrls": [
+  [
+   "lEe4Z2wTgDM",
+   "Matovič welcomes Sputnik V at Košice airport",
+   "February 2021 — the symbolic arrival of the Russian vaccine in Slovakia."
+  ],
+  [
+   "LICMpybq608",
+   "Matovič explains Sputnik (full press conference)",
+   "SME — an almost two-hour press conference on the circumstances of the vaccine's purchase and return."
+  ],
+  [
+   "hoLrtZwN39Q",
+   "Supreme Audit Office (NKÚ SR): audit of vaccine purchase, storage and disposal",
+   "Presentation of the audit findings on the pandemic vaccination strategy."
+  ],
+  [
+   "30OY7m97Gzs",
+   "STVR: Covid pandemic — secret contracts, billion-euro purchases",
+   "Odpovede discussion (2026) on non-transparent pandemic procurement."
+  ],
+  [
+   "o1BwOzvilzU",
+   "NKÚ — the Malacky vaccine factory case",
+   "Richard Sulík on the audit of subsidies for the planned vaccine factory."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>During the COVID-19 pandemic, purchases of <strong>antigen tests</strong>, protective equipment and vaccines under <strong>non-transparent conditions</strong> were repeatedly criticised. Many contracts were not awarded in standard competitive tendering.</p>\n        <p>Purchases through small companies <strong>with no prior track record</strong> and the <strong>Sputnik V vaccine</strong>, which Slovakia bought without standard tenders and under politically motivated conditions, were especially problematic.</p>\n        <p>Critics noted that these purchases bypassed the basic principles of public procurement — transparency, competition and verification of the supplier's capability.</p>",
+  "sources_intro": "<a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a> · <a href=\"https://aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a>",
+  "figures": [
+   [
+    "Igor Matovič",
+    "prime minister (OĽANO), introduced the lockdown and the purchases"
+   ],
+   [
+    "Eduard Heger",
+    "minister of health, responsible for vaccine purchases"
+   ],
+   [
+    "Robert Mach",
+    "head of the purchasing centre at the Ministry of Health"
+   ],
+   [
+    "Marek Praženský",
+    "entrepreneur linked to the purchase of antigen tests"
+   ]
+  ],
+  "timeline": [
+   [
+    "March 2020",
+    "Start of the pandemic. Slovakia begins urgent purchases of PPE.",
+    true
+   ],
+   [
+    "April 2020",
+    "Purchase of antigen tests through companies with no prior track record.",
+    true
+   ],
+   [
+    "July 2021",
+    "Sputnik V — purchase of the vaccine without a tender.",
+    true
+   ],
+   [
+    "August 2021",
+    "Release of information about overpriced test contracts.",
+    true
+   ],
+   [
+    "2021–2022",
+    "Repeated calls following a review of pandemic contracts."
+   ]
+  ],
+  "financial": [
+   "Purchase of antigen tests through companies with no track record.",
+   "Sputnik V vaccine bought without a standard tender.",
+   "Criticism of overpriced contracts and missing transparency."
+  ],
+  "courts": []
+ },
+ "kategoria": "Korupcia",
+ "kategoria_en": "Corruption"
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "ktag",
+ "emoji": "💰",
+ "title": "The KTAG tax fraud case",
+ "period": "2017–2024",
+ "desc": "A firm from Prešov owned by Andrej Kiska shortchanged taxes in connection with the costs of his presidential campaign. Kiska has been convicted by a final judgment.",
+ "videoUrls": [
+  [
+   "eZXxwXAvfNs",
+   "The case in which Fico was to be fleeced of millions has been buried",
+   "Zastavme korupciu Foundation — the state of the KTAG tax case."
+  ],
+  [
+   "BNCRDAiiToI",
+   "A lucrative spot for a beautician and the end of the most famous tax",
+   "360tka — a summary of the KTAG case and its end without any charges."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>The KTAG case</strong> concerns a tax fraud by the family firm KTAG, s.r.o., Poprad, linked to former president <strong>Andrej Kiska</strong>. The company was accused of unlawfully claiming a VAT refund in connection with the invoicing of costs for Kiska's election campaign.</p>\n        <p>The case broke in <strong>2017</strong>, when an anonymous source published documents from the Financial Administration about a tax inspection at KTAG. Those were subject to tax secrecy.</p>\n        <p>Kiska paid for his campaign, worth <strong>1.3 million EUR</strong>, from his own money, which he lent to his company. Later, the tax office disputed the legitimacy of KTAG's VAT refund of 146 000 EUR. The company eventually paid the disputed sum including penalties.</p>",
+  "sources_intro": "<a href=\"https://www.teraz.sk/slovensko/najvyssi-sud-odmietol-dovolanie-a-k/1010024-clanok.html\" target=\"_blank\" rel=\"noopener\">Teraz.sk</a> · <a href=\"https://www.ta3.com/slovensko/clanek/1082559/exprezident-kiska-prehral-dalsi-pravny-boj-najvyssi-sud-odmietol-jeho-mimoriadny-opravny-prostriedok\" target=\"_blank\" rel=\"noopener\">TA3</a> · <a href=\"https://www.startitup.sk/exprezident-kiska-je-vinny-verdikt-je-definitivny/\" target=\"_blank\" rel=\"noopener\">StartItUp</a> · <a href=\"https://zssambra.sk/blog/kiska-uplatnil-narok-vratenie-dph/\" target=\"_blank\" rel=\"noopener\">ZSS Ambra</a>",
+  "figures": [
+   [
+    "Andrej Kiska",
+    "former president of Slovakia (2014–2019), organiser of the tax fraud"
+   ],
+   [
+    "Eduard Kučkovský",
+    "managing director of KTAG, co-defendant"
+   ],
+   [
+    "KTAG s.r.o.",
+    "Andrej Kiska's company, Poprad"
+   ]
+  ],
+  "timeline": [
+   [
+    "2013–2014",
+    "KTAG claims an unlawful VAT refund of ~155 000 EUR in connection with the campaign."
+   ],
+   [
+    "2014",
+    "The tax office disputes the legitimacy of the VAT refund of 146 000 EUR. Penalty: 15 543 EUR."
+   ],
+   [
+    "February 2017",
+    "An anonymous source published documents from the Financial Administration on the tax inspection at KTAG.",
+    true
+   ],
+   [
+    "October 2023",
+    "The Poprad District Court found Kiska guilty of continuing tax fraud.",
+    true
+   ],
+   [
+    "October 2024",
+    "Regional Court in Prešov: Kiska given a one-year sentence with a suspended term.",
+    true
+   ],
+   [
+    "November 2024",
+    "The Supreme Court rejected Kiska's appeal.",
+    true
+   ]
+  ],
+  "financial": [
+   "Disputed VAT refund: <strong>approx. 155 000 EUR</strong>.",
+   "Penalty imposed on the company: <strong>15 543 EUR</strong>.",
+   "Campaign: <strong>1.3 million EUR</strong>."
+  ],
+  "courts": [
+   [
+    "October 2023",
+    "Poprad District Court: Kiska guilty of continuing tax fraud."
+   ],
+   [
+    "31 October 2024",
+    "Regional Court in Prešov: a one-year sentence with a suspended term of 2 years.",
+    true
+   ],
+   [
+    "24 November 2024",
+    "The Supreme Court rejected Kiska's appeal. The verdict is final.",
+    true
+   ]
+  ]
+ },
+ "kategoria": "Verejné financie",
+ "kategoria_en": "Public finances"
+}
