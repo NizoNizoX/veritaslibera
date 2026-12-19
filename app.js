@@ -78,7 +78,7 @@
           <p>Obsah je kurátorovaný — nie je používateľsky generovaný a nejde o právne poradenstvo. Stav faktov: december 2026.</p>
         </div>`,
       homeBtn: 'Domov',
-      allCountries: '🌍 Všetky krajiny',
+      allCountries: 'Všetky krajiny',
       suggestTitle: 'Navrhnúť kauzu',
       suggestLead: 'Navrhni kauzu na overenie. Nezverejňujeme priamo — každý návrh spracujeme ako kauzu radaru: overíme zdroje a pridáme len preverený dossier.',
       suggestName: 'Názov kauzy',
@@ -144,7 +144,7 @@
           <p>Content is curated — not user-generated — and is not legal advice. Facts as of: December 2026.</p>
         </div>`,
       homeBtn: 'Home',
-      allCountries: '🌍 All countries',
+      allCountries: 'All countries',
       suggestTitle: 'Suggest a case',
       suggestLead: 'Suggest a case for verification. We do not publish submissions directly — every suggestion goes through the radar process: we verify the sources and add only a verified dossier.',
       suggestName: 'Case title',
@@ -205,7 +205,7 @@
           <p>Obsah je kurátorovaný — není uživatelsky generovaný a nejde o právní poradenství. Stav faktů: prosinec 2026.</p>
         </div>`,
       homeBtn: 'Domů',
-      allCountries: '🌍 Všechny země',
+      allCountries: 'Všechny země',
       suggestTitle: 'Navrhnout kauzu',
       suggestLead: 'Navrhněte kauzu k ověření. Nezveřejňujeme přímo — každý návrh zpracujeme jako kauzu radaru: ověříme zdroje a přidáme jen prověřený dossier.',
       suggestName: 'Název kauzy', suggestCountry: 'Země (SK/CZ/EU)',
