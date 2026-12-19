@@ -1,0 +1,99 @@
+{
+  "slug": "agrofert",
+  "emoji": "🌾",
+  "title": "Babiš conflict of interest and Agrofert subsidies",
+  "period": "2025–",
+  "desc": "European prosecutors are investigating the politicians and officials who, despite Andrej Babiš's potential conflict of interest, allowed billions in subsidies to flow to Agrofert. EPPO opened criminal proceedings on 24 May 2026.",
+  "kategoria": "Politics",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>European prosecutors have begun investigating the politicians and officials who, despite <strong>Andrej Babiš</strong>'s potential conflict of interest, are allowing billions in subsidies to be paid to <strong>Agrofert</strong>. According to a document obtained by Seznam Zprávy, European Delegated Prosecutor <strong>Daniela Bártíková</strong> issued a decision on <strong>24 May 2026</strong> opening criminal proceedings and tasked <strong>NCOZ</strong> with the investigation. She was responding to a hundred-page criminal complaint filed in February by the opposition Pirate Party against an unknown perpetrator for possible damage to the EU's financial interests, abuse of power by a public official and breach of the duty to manage another's property.</p><p>Prime Minister Babiš (ANO) claims he resolved his conflict of interest by placing Agrofert into a trust fund. The <strong>State Agricultural Intervention Fund (SZIF)</strong> sided with his view, unblocking billions in subsidies for Agrofert in April and, despite court rulings, refusing to recover most of the roughly <strong>seven billion</strong> the holding received while Babiš was last in government. SZIF director <strong>Petr Dlouhý</strong> argues on the basis of opinions from external law firms, especially AK Portos, whose founder was close to Babiš.</p><p>The European Commission, however, expressly denied that it had approved the subsidy payments – according to it, this was only an operational email about an accounting technicality. Entitlement-based subsidies for Agrofert, according to earlier financial statements, amount to roughly <strong>two billion a year</strong>. The case is also being examined by <strong>OLAF</strong> and the European Parliament's <strong>CONT</strong> committee; the Czech High Public Prosecutor's Office in Prague, by contrast, disagrees with the division of the case.</p>",
+    "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-kdo-a-proc-podepsal-dotace-agrofertu-evropska-zalobkyne-zahajila-trestni-rizeni-310535'>Seznam Zprávy – Who signed off on the Agrofert subsidies, and why?</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-babisuv-mozny-stret-zajmu-zacal-proverovat-evropsky-urad-proti-podvodum-308824'>Seznam Zprávy – OLAF began examining the conflict of interest</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-eu-pozastavila-dotace-pro-firmy-spojene-s-babisem-platilo-by-je-cesko-306963'>Seznam Zprávy – EU suspended subsidies for companies linked to Babiš</a>",
+    "figures": [
+      [
+        "Andrej Babiš",
+        "prime minister (ANO); claims he resolved the conflict of interest by placing Agrofert into a trust fund"
+      ],
+      [
+        "Daniela Bártíková",
+        "European Delegated Prosecutor; opened criminal proceedings on 24 May 2026 and tasked NCOZ"
+      ],
+      [
+        "Petr Dlouhý",
+        "director of SZIF; unblocked Agrofert's agricultural subsidies in April 2026"
+      ],
+      [
+        "Zdeněk Štěpánek",
+        "High Public Prosecutor in Prague; disagrees with the division of the case between EPPO and national authorities"
+      ],
+      [
+        "Alena Schillerová",
+        "finance minister (ANO); claimed DG AGRI had confirmed the conflict of interest was resolved"
+      ]
+    ],
+    "timeline": [
+      [
+        "December 2025",
+        "Babiš returns to head the government and claims he resolved his conflict of interest by placing Agrofert into a trust fund",
+        null
+      ],
+      [
+        "February 2026",
+        "The opposition Pirate Party files a hundred-page criminal complaint against an unknown perpetrator",
+        null
+      ],
+      [
+        "April 2026",
+        "SZIF director Petr Dlouhý unblocks Agrofert's agricultural subsidies despite warnings from Brussels",
+        true
+      ],
+      [
+        "24 May 2026",
+        "European Delegated Prosecutor Daniela Bártíková issues a decision opening criminal proceedings and tasks NCOZ",
+        true
+      ],
+      [
+        "June 2026",
+        "Finance Minister Schillerová claims DG AGRI confirmed the conflict of interest was resolved; Seznam Zprávy finds it was only an operational email",
+        null
+      ],
+      [
+        "July 2026",
+        "The Commission expressly denies having approved the subsidy payments; the CONT committee asks EU Commissioner Piotr Serafin for answers",
+        null
+      ],
+      [
+        "14 July 2026",
+        "Seznam Zprávy publishes its findings on the criminal proceedings; the High Public Prosecutor's Office in Prague disagrees with EPPO's procedure",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>roughly CZK 7 billion</strong> – the amount Agrofert received while Babiš was last in government; SZIF refused to recover most of it",
+      "<strong>about CZK 2 billion a year</strong> – how much Agrofert draws in entitlement subsidies according to earlier financial statements",
+      "<strong>CZK 200 million</strong> – entitlement subsidies which, according to SZIF, the Commission paid out for May; according to the Commission these are old 2025 applications filed before Babiš was appointed prime minister",
+      "<strong>CZK 50 million</strong> – the subsidy in the Čapí hnízdo case, which OLAF investigated in 2017 and referred to the Czech authorities"
+    ],
+    "courts": [
+      [
+        "2017",
+        "OLAF investigated the Čapí hnízdo case and referred it to the Czech authorities on suspicion of subsidy fraud",
+        null
+      ],
+      [
+        "July 2026",
+        "EPPO's criminal proceedings (opened on 24 May 2026) have not yet produced any charges; the High Public Prosecutor's Office in Prague proposes a joint proceeding",
+        null
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "politics",
+    "EU_funds",
+    "corruption"
+  ],
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "stav": "unresolved"
+}

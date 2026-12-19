@@ -1,0 +1,113 @@
+{
+  "slug": "kontrola-nku-hrad",
+  "emoji": "🏰",
+  "title": "NKÚ audit finds mismanagement at the Castle",
+  "period": "2019–2025",
+  "desc": "NKÚ audit report No. 22/32 of 5 November 2025 documents errors in the management of the Presidential Office, the Prague Castle Administration and the Lány Forest Administration during Miloš Zeman's presidency. Transparency International ČR initiated the audit with a complaint in July 2021.",
+  "kategoria": "Public finances",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>On <strong>5 November 2025</strong> the Supreme Audit Office (NKÚ) published audit report No. 22/32 on the management of the Presidential Office (KPR) and the state contributory organisations Prague Castle Administration (SPH) and Lány Forest Administration (LSL) during Miloš Zeman's presidency. The audit was initiated by Transparency International ČR (TI) with a complaint in <strong>July 2021</strong>; the audit ran from February to October 2022 and the report was approved by the NKÚ Board in January 2023. Publication of the report had until then been blocked by an investigation by the National Centre Against Organised Crime, which had requested the document years earlier – the criminal justice authorities shelved the Castle cases in October 2025. The audited period was <strong>2019 to 2021</strong>, with preceding and subsequent years where relevant.</p><p>According to its own conclusions, the NKÚ found that in some cases KPR had not managed state property and state budget funds economically and in accordance with legal regulations, and that SPH and LSL had in some cases managed in breach of legal regulations, with LSL additionally doing so uneconomically. KPR paid <strong>CZK 149,000</strong> for the president's legal representation in a court dispute, which should have come from the represented person's own resources, did not record state honours lent to it in its accounts, and made errors in inventory and bookkeeping. SPH paid two suppliers <strong>CZK 83,000</strong> for the same subject of performance and likewise did not account for all its assets. LSL unlawfully split contracts for planting material, paid out <strong>CZK 1,195,500</strong> without legal grounds, accepted cash for fee hunting above the legal limit, set rent below the usual level, and its director concluded a house lease contract with himself.</p><p>According to its statement, TI decided to file the complaint also because these institutions had in managerial positions people who were at the time charged with corruption offences, or finally convicted of economic crimes committed directly in the performance of a managerial function at LSL. \"The report shows not only the incompetence and sloppiness of the people around President Zeman, but also an obvious effort to privatise the office for its own interests and little deals,\" said lawyer and TI board member Petr Leyer. According to TI, the suspicion of manipulation of Castle property by the then head of KPR <strong>Vratislav Mynář</strong> could not be proven, and the High Public Prosecutor's Office in Prague also rejected the complaint of President Petr Pavel's office against the discontinuation of the investigation. Mynář was indicted in April 2024 in a separate subsidy case concerning the construction of a wellness guesthouse in Osvětimany; in January 2025 the Regional Court in Zlín acquitted him non-finally, and in March 2025, after the prosecutor decided not to appeal, the acquittal became final.</p>",
+    "sources_intro": "<a href='https://www.transparency.cz/kontrola-nku-odhalila-pochybeni-v-hospodareni-hradu-za-prezidentovani-milose-zemana/' target='_blank' rel='noopener'>Transparency International ČR — NKÚ audit uncovered errors in the Castle's management</a> · <a href='https://www.nku.cz/cz/pro-media/tiskove-zpravy/zverejneni-kontrolniho-zaveru-nku-c--22-32-hospodareni-kancelare-prezidenta-republiky-a-prispevkovych-organizaci-sprava-prazskeho-hradu-a-lesni-sprava-id15090/' target='_blank' rel='noopener'>NKÚ — press release on audit report No. 22/32</a> · <a href='https://www.transparency.cz/transparency-se-podnetem-obraci-na-nku-aby-proveril-hospodareni-hradu/' target='_blank' rel='noopener'>TI — complaint to the NKÚ to examine the Castle's management</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-mynar-je-z-hradnich-kauz-definitivne-venku-rozhodli-po-dva-a-pul-roce-zalobci-289407' target='_blank' rel='noopener'>Seznam Zprávy — Mynář is definitively out of the Castle cases</a>",
+    "figures": [
+      [
+        "Miloš Zeman",
+        "president of the republic during the audited period 2019–2021"
+      ],
+      [
+        "Vratislav Mynář",
+        "former head of the Presidential Office; the suspicion of manipulation of Castle property could not be proven"
+      ],
+      [
+        "David Kotora",
+        "executive director of Transparency International ČR"
+      ],
+      [
+        "Petr Leyer",
+        "lawyer and member of the board of Transparency International ČR"
+      ],
+      [
+        "Petr Pavel",
+        "president; his office filed a complaint against the discontinuation of the investigation, which the High Public Prosecutor's Office in Prague rejected"
+      ]
+    ],
+    "timeline": [
+      [
+        "July 2021",
+        "Transparency International ČR submits a complaint to the NKÚ to examine the management of the Presidential Office",
+        true
+      ],
+      [
+        "February 2022",
+        "The NKÚ begins the audit, which runs until October 2022",
+        null
+      ],
+      [
+        "January 2023",
+        "The NKÚ Board approves audit report No. 22/32",
+        true
+      ],
+      [
+        "April 2024",
+        "The public prosecutor indicts Vratislav Mynář in the subsidy case of the wellness guesthouse in Osvětimany",
+        null
+      ],
+      [
+        "January 2025",
+        "The Regional Court in Zlín acquits Mynář non-finally",
+        null
+      ],
+      [
+        "March 2025",
+        "The prosecutor does not file an appeal; the acquittal becomes final",
+        null
+      ],
+      [
+        "October 2025",
+        "The criminal justice authorities shelve the Castle cases",
+        null
+      ],
+      [
+        "5 November 2025",
+        "The NKÚ publishes audit report No. 22/32",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>CZK 149,000</strong> – the amount KPR paid from state budget funds for the president's legal representation in a court dispute, even though the represented person should have borne it",
+      "<strong>CZK 83,000</strong> – a double payment to two construction suppliers for the same subject of performance at the Prague Castle Administration",
+      "<strong>CZK 1,195,500</strong> – the amount the Lány Forest Administration paid out without legal grounds"
+    ],
+    "courts": [
+      [
+        "January 2025",
+        "The Regional Court in Zlín acquits Vratislav Mynář non-finally of subsidy fraud",
+        null
+      ],
+      [
+        "March 2025",
+        "The prosecutor decided not to file an appeal; the acquittal became final",
+        null
+      ],
+      [
+        "October 2025",
+        "The criminal justice authorities shelved the Castle cases; according to TI, the suspicion of criminal activity by the former chancellor could not be proven",
+        true
+      ],
+      [
+        "2025",
+        "The High Public Prosecutor's Office in Prague rejected the complaint of President Petr Pavel's office against the discontinuation of the investigation",
+        null
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "corruption",
+    "public_finance",
+    "politics"
+  ],
+  "rok_zaciatok": 2019,
+  "rok_koniec": 2025,
+  "stav": "closed"
+}

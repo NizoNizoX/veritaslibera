@@ -1,0 +1,117 @@
+{
+  "slug": "kauza-autostrada",
+  "emoji": "🛣️",
+  "title": "The Autostráda case",
+  "period": "2023–",
+  "desc": "Since November 2023 NCOZ has been investigating manipulation of road contracts in the Olomouc Region. Former head of the ŘSD Olomouc administration Martin Smolka was among those charged; in September 2026 the high public prosecutor's office indicted eight people and one company.",
+  "kategoria": "Corruption",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>In <strong>November 2023</strong> NCOZ raided the Olomouc regional office, the Přerov town hall, construction firms and the Olomouc Region Road Administration, and charged <strong>thirteen people</strong>. According to the indictment, the group influenced road contracts in the region for several years: the conditions of some tenders were to be set so as to favour preselected construction companies, and the contracts were also allegedly skimped on – less material was used or the prescribed technological procedures were not followed. The defendants are prosecuted, among other things, for corruption and for participation in an organised criminal group.</p><p>For five of those originally charged, the court subsequently approved plea bargains with suspended and financial penalties as well as bans on activity – they concerned the co-owner of the construction firm Frekomos, <strong>Dušan Cimala</strong>, and lobbyist and ODS sponsor <strong>Robert Knobloch</strong>. In November 2024 the case expanded to include a contract in <strong>Kostelec na Hané</strong> in the Prostějov district, where NCOZ charged another eight people and one company.</p><p>At the end of April 2026 NCOZ announced criminal proceedings against one natural person; according to Czech Television this is <strong>Martin Smolka</strong>, former director of the Olomouc administration of the Road and Motorway Directorate (ŘSD). According to Radek Bartoš, deputy high public prosecutor in Olomouc, the accused was to accept a bribe of <strong>one million koruna</strong> for favouring a contract for construction work worth more than <strong>CZK 155 million</strong>, in 2020 to 2022. Smolka denies guilt and his complaint against the opening of proceedings was rejected by the prosecutor. In September 2026 the High Public Prosecutor's Office in Olomouc indicted another eight people and one company; according to ČTK, eight people and one company are indicted in the case and three of the defendants have cooperating status. The Regional Court in Olomouc scheduled the main trial for 8 to 12 March; the file runs to roughly <strong>20,000 pages</strong>.</p>",
+    "sources_intro": "<a href='https://www.idnes.cz/olomouc/zpravy/martin-smolka-kauza-autostrada-rsd-ncoz.A260918_162402_olomouc-zpravy_hava' target='_blank' rel='noopener'>iDNES — former head of the Olomouc ŘSD charged over a rigged contract</a> · <a href='https://www.metro.cz/kraje/olomoucky-kraj/kauza-autostrada-miri-pred-soud-uz-v-breznu-obzaloba-mluvi-o-manipulaci-zakazek-korupci-i-organizova.A261208_171535_metro-olomouc-zpravy_air' target='_blank' rel='noopener'>Metro/ČTK — the case heads to court, five days set aside</a> · <a href='https://www.irozhlas.cz/zpravy-domov/ncoz-obvinila-v-kauze-olomouckych-dopravnich-zakazek-v-kostelci-na-hane-dalsiho_2612041448_lhv' target='_blank' rel='noopener'>iROZHLAS — NCOZ charged another person in Kostelec na Hané</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policie-navrhla-obzalovat-osm-lidi-a-firmu-v-kauze-zakazek-v-olomouckem-kraji-304973' target='_blank' rel='noopener'>Seznam Zprávy — police proposed indicting eight people and a company</a>",
+    "figures": [
+      [
+        "Martin Smolka",
+        "former director of the ŘSD Olomouc administration, charged with accepting a million-koruna bribe for influencing a contract"
+      ],
+      [
+        "Michal Zácha",
+        "former deputy governor of the Olomouc Region for transport and Přerov councillor; according to Metro he is indicted"
+      ],
+      [
+        "David Štěpánek",
+        "removed director of the Olomouc Region Road Administration; according to Metro he is indicted"
+      ],
+      [
+        "Roman Láčík",
+        "then manager of the Porr construction group; according to Seznam Zprávy the prosecutor proposed 8.5 years in prison for him"
+      ],
+      [
+        "Dušan Cimala",
+        "co-owner of the construction firm Frekomos, reached a plea bargain with the court"
+      ],
+      [
+        "Robert Knobloch",
+        "lobbyist and ODS sponsor, reached a plea bargain with the court"
+      ]
+    ],
+    "timeline": [
+      [
+        "November 2023",
+        "NCOZ raids the regional office, the Přerov town hall, construction firms and the Olomouc Region Road Administration; 13 people charged",
+        true
+      ],
+      [
+        "November 2024",
+        "The case expands to include a contract in Kostelec na Hané; NCOZ charged eight people and one company",
+        null
+      ],
+      [
+        "February 2025",
+        "The Olomouc District Court approves Dušan Cimala's plea bargain",
+        null
+      ],
+      [
+        "end of April 2026",
+        "NCOZ announces criminal proceedings against one natural person; according to Czech Television it is Martin Smolka",
+        true
+      ],
+      [
+        "September 2025",
+        "The court approves lobbyist Robert Knobloch's plea bargain",
+        null
+      ],
+      [
+        "September 2026",
+        "The High Public Prosecutor's Office in Olomouc indicts another eight people and one company",
+        true
+      ],
+      [
+        "November 2026",
+        "NCOZ charged another person in the Kostelec branch; eight natural persons and one legal entity are being prosecuted",
+        null
+      ],
+      [
+        "8 December 2026",
+        "The Regional Court in Olomouc scheduled the main trial for 8 to 12 March; the file runs to about 20,000 pages",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>CZK 1 million</strong> – the bribe Martin Smolka was to accept for favouring a contract, according to the indictment",
+      "<strong>over CZK 155 million</strong> – the value of the above-threshold construction contract at issue",
+      "<strong>8.5 years in prison</strong> for Roman Láčík and seven years for Michal Zácha, as proposed by the prosecutor according to Seznam Zprávy"
+    ],
+    "courts": [
+      [
+        "February 2025",
+        "The Olomouc District Court approved Dušan Cimala's plea bargain — a suspended sentence, a financial penalty and a ban on activity",
+        null
+      ],
+      [
+        "February 2025",
+        "On the basis of a complaint, the prosecutor discontinued criminal proceedings against one person in the Kostelec branch",
+        null
+      ],
+      [
+        "September 2025",
+        "The court approved Robert Knobloch's plea bargain",
+        null
+      ],
+      [
+        "December 2026",
+        "The Regional Court in Olomouc scheduled the main trial for 8–12 March; three defendants have cooperating status, some do not accept the indictment",
+        true
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "corruption",
+    "organized_crime",
+    "public_procurement"
+  ],
+  "rok_zaciatok": 2023,
+  "rok_koniec": null,
+  "stav": "unresolved"
+}

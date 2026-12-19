@@ -1,0 +1,99 @@
+{
+  "slug": "motol",
+  "emoji": "🏥",
+  "title": "Corruption in FN Motol procurement",
+  "period": "2025–",
+  "desc": "EPPO is investigating bid rigging in public procurement at Motol University Hospital. In February 2025, 22 people were detained and the value of the affected projects exceeds 160 million euros.",
+  "kategoria": "Corruption",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>The <strong>European Public Prosecutor's Office (EPPO)</strong> announced on 24 February 2025 an operation in a case involving contracts at <strong>Motol University Hospital</strong>, the largest hospital in Czechia. According to EPPO, <strong>22 people</strong> were detained during the searches and <strong>16 suspects</strong> were charged with systematically abusing public procurement and demanding and providing unlawful financial advantages. The operation was led by EPPO in České Budějovice with the support of NCOZ and its Rapid Response Unit.</p><p>According to the investigation, serious corruption may have affected projects financed or co-financed by the EU from the <strong>National Recovery Plan</strong> and the <strong>Cohesion Fund</strong> (Environment OP 2014–2020) with a total value of over <strong>160 million euros</strong> (CZK 4 billion). The searches were carried out by more than <strong>350 police officers</strong> – at the hospital, at business premises and at a law firm.</p><p>The case continues with further EPPO action in Prague: in October 2025 the office announced the freezing of <strong>EUR 7.9 million</strong> and additional charges in a case of manipulation of medical supply contracts. According to EPPO, an organised group had been operating since at least 2022, favouring preselected suppliers and paying <strong>10% kickbacks</strong> for winning contracts through an intermediary. All those involved are presumed innocent until proven guilty before the competent Czech courts, according to EPPO.</p>",
+    "sources_intro": "<a href='https://www.eppo.europa.eu/media/news/czechia-eppo-uncovers-heavy-corruption-and-eur160-million-eu-subsidy-fraud-healthcare-sector-2025-02-24_en'>EPPO – Czechia: EPPO uncovers heavy corruption and €160 million EU subsidy fraud in healthcare sector</a>, <a href='https://www.eppo.europa.eu/media/news/czechia-eppo-seizes-eur79-million-brings-additional-charges-investigation-hospital-medical-supply-2025-10-24_en'>EPPO – EPPO seizes €7.9 million, brings additional charges</a>, <a href='https://www.eppo.europa.eu/media/news/czechia-ten-arrested-probe-corruption-ring-involving-medical-supplies-hospitals-2024-02-19_en'>EPPO – Ten arrested in probe into corruption ring involving medical supplies</a>",
+    "figures": [
+      [
+        "EPPO – European Public Prosecutor's Office",
+        "leads the investigation; offices in České Budějovice and Prague"
+      ],
+      [
+        "NCOZ – National Centre Against Organised Crime",
+        "carries out operations, searches and asset seizures"
+      ],
+      [
+        "Rapid Response Unit (URNA)",
+        "tactical support during the February 2025 searches"
+      ],
+      [
+        "Motol University Hospital",
+        "the largest hospital in Czechia; the contracts affected"
+      ],
+      [
+        "Organised group (at least since 2022)",
+        "according to EPPO systematically manipulated contracts; led by an intermediary"
+      ]
+    ],
+    "timeline": [
+      [
+        "2022",
+        "According to EPPO, the suspected organised group has been active at least since this year",
+        null
+      ],
+      [
+        "19 February 2024",
+        "EPPO in Prague: 36 searches in 11 towns, 10 people detained including the hospital's director general and supplier directors",
+        null
+      ],
+      [
+        "24 February 2025",
+        "Operation led by EPPO in České Budějovice: 22 detained, 46 searches, 16 people charged; the affected projects are worth over EUR 160 million (CZK 4 billion)",
+        true
+      ],
+      [
+        "February 2025",
+        "Searches at the hospital, at business premises and at a law firm; support from NCOZ and the Rapid Response Unit, more than 350 police officers",
+        null
+      ],
+      [
+        "24 October 2025",
+        "EPPO in Prague: EUR 7.9 million frozen, additional charges against 8 of the 10 previously charged, two new suspects and seven companies",
+        true
+      ],
+      [
+        "October 2025",
+        "NCOZ seized bank accounts, real estate, cash and luxury watches; according to EPPO this involved 10% kickbacks through an intermediary and fictitious invoices",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>EUR 160 million</strong> (roughly CZK 4 billion) – the total value of the projects that, according to EPPO, may have been affected by serious corruption (National Recovery Plan and Cohesion Fund, Environment OP 2014–2020)",
+      "<strong>EUR 7.9 million</strong> – the value of the assets frozen, according to EPPO (October 2025)",
+      "<strong>10%</strong> – the kickback as a share of the contract price that, according to EPPO, the intermediary at the head of the organised group was to receive",
+      "<strong>nearly EUR 1 million</strong> – the damage to the EU budget quantified so far by police in the Prague branch of the case (February 2024)"
+    ],
+    "courts": [
+      [
+        "February 2024",
+        "10 people charged; the European Delegated Prosecutor considered seeking remand for some of them",
+        null
+      ],
+      [
+        "February 2025",
+        "16 people charged with corruption, subsidy fraud, damage to the EU's financial interests and money laundering",
+        null
+      ],
+      [
+        "October 2025",
+        "Additional charges: 8 of the 10 previously charged, 2 new suspects and 7 companies",
+        null
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "corruption",
+    "EU_funds",
+    "organized_crime"
+  ],
+  "rok_zaciatok": 2025,
+  "rok_koniec": null,
+  "stav": "unresolved"
+}

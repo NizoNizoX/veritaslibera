@@ -1,0 +1,95 @@
+{
+  "slug": "msk-silnice-korupce",
+  "emoji": "🛣️",
+  "title": "Corruption in Moravian-Silesian contracts",
+  "period": "2024–",
+  "desc": "An NCOZ raid at the Moravian-Silesian Regional Office brought charges against five people and one company over manipulated road-cleaning and marketing contracts. Some contracts were funded by the EU, so the European Public Prosecutor's Office oversees the case.",
+  "kategoria": "Corruption",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>Detectives from the <strong>National Centre Against Organised Crime (NCOZ)</strong> charged five people and one company in October 2024 in connection with a raid at the <strong>Moravian-Silesian Region</strong> regional office. According to NCOZ spokesman <strong>Jaroslav Ibehej</strong>, the case concerns small-scale public contracts awarded by the <strong>Moravian-Silesian Energy Centre</strong> which, according to police findings, involved favouring preselected bidders who handed over bribes to be awarded the contracts.</p><p>According to the <strong>European Public Prosecutor's Office (EPPO)</strong>, the case also concerns contracts of the <strong>Moravian-Silesian Region Road Administration</strong>, specifically tenders for cleaning roads. \"The tender was manipulated to favour preselected bidders who paid bribes,\" EPPO said. It is precisely because part of the marketing contracts was financed with European Union money that EPPO oversees the case.</p><p>The five defendants are prosecuted on suspicion of four offences: favouring a bidder in a public contract award, abuse of power by a public official, accepting a bribe and bribery. According to police, four of them face up to eight years in prison; the fifth accused person is, according to Seznam Zprávy, former deputy governor <strong>Jakub Unucka</strong>, who faces up to ten years if convicted. Unucka suspended his ODS membership because of the charges. All the accused are being investigated at liberty; the prosecutor found no grounds for remand.</p>",
+    "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policiste-obvinili-z-korupce-byvaleho-namestka-hejtmana-262167'>Seznam Zprávy – Police charged a former deputy governor with corruption</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-politika-namestek-hejtmana-moravskoslezskeho-kraje-unucka-rezignuje-z-voleb-i-na-funkci-257829'>Seznam Zprávy – Moravian-Silesian deputy governor Unucka resigns from the elections and from his post</a>",
+    "figures": [
+      [
+        "Jakub Unucka",
+        "former deputy governor of the Moravian-Silesian Region; charged with abuse of power by a public official and accepting a bribe, faces up to 10 years in prison"
+      ],
+      [
+        "Jaroslav Ibehej",
+        "spokesman for the National Centre Against Organised Crime; confirmed the charges against five people and one company"
+      ],
+      [
+        "Jakub Skyva",
+        "ODS spokesman; announced that Unucka had suspended his party membership because of the charges"
+      ],
+      [
+        "Radek Nohl",
+        "Seznam Zprávy reporter; together with Vojtěch Blažek he confirmed the identity of the accused deputy governor"
+      ],
+      [
+        "Vojtěch Blažek",
+        "Seznam Zprávy reporter who took part in confirming the identity of the accused former deputy governor"
+      ]
+    ],
+    "timeline": [
+      [
+        "15 August 2024",
+        "According to Seznam Zprávy, Jakub Unucka resigns from the elections and as deputy governor of the Moravian-Silesian Region; he left the post in August 2024",
+        null
+      ],
+      [
+        "7 October 2024",
+        "NCOZ detectives raid 14 sites in the Moravian-Silesian Region, including the regional office building; police detain eight people in total",
+        true
+      ],
+      [
+        "8 October 2024",
+        "NCOZ announces charges against five people and one company for four offences; three of those detained were not charged",
+        true
+      ],
+      [
+        "8 October 2024",
+        "EPPO confirms it oversees the case because of EU funding for part of the marketing contracts; according to Ibehej the contracts concerned are worth several million koruna",
+        null
+      ],
+      [
+        "8 October 2024",
+        "Seznam Zprávy confirms that the accused former deputy governor is Jakub Unucka; ODS suspends his membership and his phone has been unreachable since Monday",
+        true
+      ],
+      [
+        "8 October 2024",
+        "Police release the accused; all will be investigated at liberty, the prosecutor found no grounds for remand",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>several million CZK</strong> – the value of the public contracts the criminal proceedings concern, according to the NCOZ spokesman",
+      "<strong>up to 10 years</strong> – the prison sentence the former deputy governor faces if convicted",
+      "<strong>up to 8 years</strong> – the sentence police say the other four accused persons face",
+      "<strong>4 offences</strong> – favouring a bidder in a public contract award, abuse of power by a public official, accepting a bribe and bribery"
+    ],
+    "courts": [
+      [
+        "8 October 2024",
+        "The prosecutor found no grounds for remand; all the accused are being investigated at liberty and police released them",
+        null
+      ],
+      [
+        "from 8 October 2024",
+        "The case is overseen by the European Public Prosecutor's Office because part of the marketing contracts was financed with European Union money",
+        true
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "corruption",
+    "EU_funds",
+    "organized_crime",
+    "politics"
+  ],
+  "rok_zaciatok": 2024,
+  "rok_koniec": null,
+  "stav": "ongoing"
+}

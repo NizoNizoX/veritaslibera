@@ -1,0 +1,26 @@
+name: validate-card-batch
+on:
+  pull_request:
+    paths:
+      - 'vk-*/**'
+      - 'scripts/validate_pr.py'
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Changed card files
+        id: files
+        run: |
+          git fetch origin ${{ github.base_ref }}
+          mapfile -t F < <(git diff --name-only origin/${{ github.base_ref }}...HEAD -- 'vk-*' | grep -E '\.json$' || true)
+          printf 'files=%s\n' "${F[*]}" >> "$GITHUB_OUTPUT"
+          [ ${#F[@]} -gt 0 ] || echo "none=true" >> "$GITHUB_OUTPUT"
+      - name: Validate
+        if: steps.files.outputs.none != 'true'
+        run: python scripts/validate_pr.py ${{ steps.files.outputs.files }}

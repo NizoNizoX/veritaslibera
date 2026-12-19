@@ -1,0 +1,123 @@
+{
+  "slug": "rop-severozapad",
+  "emoji": "🗺️",
+  "title": "ROP Severozápad: the biggest subsidy fraud",
+  "period": "2011–",
+  "desc": "Manipulation of European subsidies in northwestern Bohemia, where according to the public prosecutor projects worth more than CZK 14 billion were influenced. Twenty-seven defendants are on trial.",
+  "kategoria": "Corruption",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>Given the quantified damage and the number of defendants, the <strong>ROP Severozápad</strong> subsidy case is, according to Seznam Zprávy, probably the largest case of misuse of European subsidies in the Czech Republic. <strong>27 people</strong> are on trial; according to the public prosecutor the case involves influencing projects worth more than <strong>CZK 14 billion</strong>. Police and prosecutors have been dealing with the case for more than ten years.</p><p>The central figure is <strong>Petr Kušnierz</strong>, former head of the subsidy office in northwestern Bohemia. In October 2015 he began telling detectives from the Unit for Combating Organised Crime how subsidies were manipulated in the Karlovy Vary and Ústí regions. He admitted that as director he carried out the will of businessmen <strong>Daniel Ježek</strong> and <strong>Alexandr Novák</strong>, and became a cooperating defendant.</p><p>When he testified in court as the last of the defendants, after an argument with his lawyer <strong>Markéta Tukinská</strong>, he described the documents in which he had earlier described the criminal activity as untrue. In March 2023 he completely reversed his testimony. According to Seznam Zprávy's sources he may lose his status as a cooperating defendant; prosecutor <strong>Tomáš Minx</strong> considers it premature to judge.</p>",
+    "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nejvetsi-dotacni-prusvih-v-historii-ztraci-korunniho-svedka-217066'>Seznam Zprávy – The biggest subsidy fiasco in history loses its crown witness</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vyhrozovali-mi-zabitim-svedek-proti-kmotrum-popsal-podvody-s-dotacemi-216683'>Seznam Zprávy – They threatened to kill me, a witness against the godfathers described subsidy fraud</a>",
+    "figures": [
+      [
+        "Petr Kušnierz",
+        "former director of the ROP Severozápad subsidy office; key cooperating defendant who reversed his testimony in court"
+      ],
+      [
+        "Daniel Ježek",
+        "businessman; according to Kušnierz's testimony one of those who influenced how subsidies were distributed"
+      ],
+      [
+        "Alexandr Novák",
+        "businessman; defendant in the case"
+      ],
+      [
+        "Tomáš Minx",
+        "public prosecutor in the case"
+      ],
+      [
+        "Jiří Blažek",
+        "judge who presided over the trial"
+      ],
+      [
+        "Markéta Tukinská",
+        "Kušnierz's former lawyer; an argument with her preceded his about-face"
+      ]
+    ],
+    "timeline": [
+      [
+        "2009",
+        "Petr Kušnierz becomes director of the ROP Severozápad subsidy office",
+        null
+      ],
+      [
+        "March 2011",
+        "Kušnierz is arrested; according to the later indictment he demanded ten-percent commissions from subsidy applicants",
+        true
+      ],
+      [
+        "July 2012",
+        "Charged in another case and held in remand for three months; given a non-final aggregate sentence of 7 years",
+        null
+      ],
+      [
+        "January 2013",
+        "Given a final sentence of five years in prison, of which he served 20 months; he denies guilt",
+        null
+      ],
+      [
+        "October 2015",
+        "Kušnierz begins describing the subsidy manipulations to detectives from the Unit for Combating Organised Crime",
+        true
+      ],
+      [
+        "February 2016",
+        "Shortly before the verdict he changes his testimony and describes the criminal activity in detail; he is granted cooperating defendant status",
+        null
+      ],
+      [
+        "October 2020",
+        "The Regional Court in Ústí nad Labem begins hearing the case",
+        null
+      ],
+      [
+        "October 2021",
+        "Petr Kušnierz begins testifying in court as the last of the 27 defendants",
+        null
+      ],
+      [
+        "March 2023",
+        "After an argument with his lawyer he calls his original testimony untrue and completely reverses it; the judge gives him a week to find a new defence lawyer",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>more than CZK 14 billion</strong> – the volume of projects that, according to the public prosecutor, were influenced; roughly CZK 14 billion in European money was to be distributed through the manipulations",
+      "<strong>10%</strong> – the commission Kušnierz, according to the later indictment, demanded from subsidy applicants",
+      "<strong>1,530 days</strong> – the total time Kušnierz spent in remand and in prison in one of the cases",
+      "<strong>7 years</strong> – the non-final aggregate sentence Kušnierz received"
+    ],
+    "courts": [
+      [
+        "January 2013",
+        "Kušnierz given a final sentence of five years in prison; he did not confess to the criminal activity",
+        null
+      ],
+      [
+        "February 2016",
+        "Kušnierz changed his testimony and was granted cooperating defendant status",
+        null
+      ],
+      [
+        "October 2020",
+        "The Regional Court in Ústí nad Labem began hearing the case against 27 defendants; the trial had to be moved to Litoměřice because of capacity",
+        null
+      ],
+      [
+        "March 2023",
+        "Kušnierz completely reversed his testimony in court; he may lose his cooperating defendant status",
+        true
+      ]
+    ]
+  },
+  "country": "CZ",
+  "themes": [
+    "EU_funds",
+    "corruption",
+    "organized_crime"
+  ],
+  "rok_zaciatok": 2011,
+  "rok_koniec": null,
+  "stav": "unresolved"
+}
