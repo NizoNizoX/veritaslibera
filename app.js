@@ -302,7 +302,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219a'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219b'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -606,7 +606,7 @@
           <header>
             <span class="text-overline">${t('heroTag')}</span>
             <h1 class="heading-xl">${caseData.emoji} ${caseData.title}</h1>
-            <p class="text-subtitle">${t('period')}: <strong>${caseData.period}</strong> — ${t('subtitle')}</p>
+            <p class="text-subtitle">${ta('period', caseData)}: <strong>${caseData.period}</strong> — ${ta('subtitle', caseData)}</p>
           </header>
           
           ${articleBody}
