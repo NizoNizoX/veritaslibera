@@ -1,0 +1,38 @@
+{
+ "slug": "test-kauza",
+ "emoji": "🧪",
+ "title": "Testovacia kauta s chybami",
+ "period": "2022-2026",
+ "desc": "Táto karta má zámerne chyby a PR musí spadnúť.",
+ "kategoria": "Korupce",
+ "country": "PL",
+ "stav": "behí",
+ "rok_zaciatok": 2022,
+ "themes": [
+  "korupcia"
+ ],
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p>jen jeden odstavec.</p>",
+  "sources_intro": "<a href=\"https://example.sk\">Jeden zdroj</a>",
+  "figures": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "c",
+    "d"
+   ]
+  ],
+  "timeline": [
+   [
+    "2022",
+    "x",
+    true
+   ]
+  ],
+  "financial": [],
+  "courts": []
+ }
+}
