@@ -9,6 +9,8 @@ CZ2SK = {"Korupce":"Korupcia","Veřejné finance":"Verejné financie","Politika"
 EN2SK = {"Corruption":"Korupcia","Politics":"Politika","Public finances":"Verejné financie","Justice":"Justícia","Organized crime":"Organizovaný zločin"}
 EN_ORIG = {"daphne-caruana-galizia", "russian-laundromat", "ibiza-strache"}  # EN originals; DE April/Mai overlap
 EN_ONLY = re.compile(r'\b(January|February|March|April|May|June|July|October)\b')
+# DE/AT originals legitimately share these spellings with English (April, August, September, November)
+DE_SAFE_MONTHS = re.compile(r'\b(April|August|September|November)\b')
 TITLE_FIX = {
  ("kauza-dozimetr","en"): "Dozimetr: corruption at Prague transit firm",
  ("tenisovy-svaz-kaderka","en"): "Czech Tennis Association: Kaderka frauds",
@@ -113,7 +115,10 @@ def check(c, mode):
     if not re.fullmatch(r"\d{4}(\u2013\d{4}|\u2013)", c.get("period","")): e.append("period:" + c.get("period",""))
     if mode != "en" and c.get("slug") not in EN_ORIG:
         tl = c.get("sections",{}).get("timeline",[]) + c.get("sections",{}).get("courts",[])
-        if EN_ONLY.search(json.dumps([t[0] for t in tl], ensure_ascii=False)): e.append("en-months")
+        blob = json.dumps([t[0] for t in tl], ensure_ascii=False)
+        if mode == "orig" and c.get("country") in ("DE","AT"):
+            blob = DE_SAFE_MONTHS.sub("", blob)
+        if EN_ONLY.search(blob): e.append("en-months")
     return [(c.get("slug"), mode, x) for x in e]
 for c in sk_list + cz + hu + eu: problems += check(c, "orig")
 for c in sk_cz + sk_hu + sk_eu: problems += check(c, "sk")

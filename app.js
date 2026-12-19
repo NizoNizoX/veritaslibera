@@ -302,7 +302,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219b'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219c'));
       const j = await r.json();
       
       // Load Slovak originals

@@ -14,9 +14,9 @@
 
 ## 2. Stav archívu (overené live)
 
-- **120 kariet:** 65 SK · 17 CZ · 13 HU · 25 EÚ (7 PL, 5 RO, 2 DE, 3 FR, 1 each IT/ES/AT/BE/DK/MT/MD)
+- **125 kariet:** 65 SK · 17 CZ · 13 HU · 30 EÚ (7 PL, 5 RO, 7 DE, 3 FR, 1 each IT/ES/AT/BE/DK/MT/MD)
 - Non-SK karta = triplet `vk-<región>/<slug>.{md,en,sk}.json` + sidecar `vk-dates/<slug>.dates.json`
-- `index.json`: 1512 timeline eventov, 673 osôb, fulltext 120 (bez diakritiky, NFD normalizácia)
+- `index.json`: 1565 timeline eventov, 697 osôb, fulltext 125 (bez diakritiky, NFD normalizácia)
 - Jazyky weba: **Originál / English / Slovensky** (žiadne CZ UI — čeština je originál CZ kariet)
 - `app.js`: `COUNTRY_LANG` (PL→pl, RO→ro…), `UI_EXTRA` má dictá `pl`, `ro`; nadpisy kariet idú
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
@@ -49,11 +49,17 @@
 
 ## 5. Radar — čo ďalej
 
+- **Kolo4 DE hotové (PR #4, 19.12.2026)**: afd-spendenskandal, nord-stream-prozess,
+  siemens-krim-turbinen, deutsche-bank-geldwaesche, scheuer-maut-prozess.
+  Bonusy neumiestnené: B1 EPPO/immunita (príliš čerstvé, sledovať hlasovanie EP),
+  B2 Kaiserreich (BGH 073/2026 — pevný kandidát budúce kola), B3 Bundesrentenbank.
+  Sledovať: Nord Stream proces beží (termíny do 2/2027), VG Berlin → OVG Berufung AfD,
+  Deutsche Bank (bez obžaloby — stav kolo4 "behí" aktualizovať pri zmienke).
 - **`procana` (RO): THIN_SOURCES** — 3+ kvalitné zdroje sa nenašli (deepseek agent ani ručne);
   karta zámerně NEVYTVORENÁ. Skúsiť znova, ak vyskočí G4Media/Reportería investigation.
 - Kolo3 digest: `radar-digest-kolo3.md` (v repi) — 11 kandidátov PL/RO, 10 spracovaných + Wirecard navyše.
-- Tenké krajiny: DE má len Wirecard + Cum-Ex — kandidáti: Stegmann/AfD financovanie (BKA),
-  Siemens/Gazprom plynová kauza; IT: Sanitky/Padania; ES: Koldo/Barçenas.
+- Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
+- Tenké krajiny: IT: Sanitky/Padania; ES: Koldo/Barçenas.
 - `og-cover.png` je ešte z tmavej éry — vygenerovať novú Editorial Light verziu.
 
 ## 6. Rýchle overenie stavu
