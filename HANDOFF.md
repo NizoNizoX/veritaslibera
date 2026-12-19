@@ -36,15 +36,17 @@
 
 ## 2. Stav archívu (overené live)
 
-- **125 kariet:** 65 SK · 17 CZ · 13 HU · 30 EÚ (7 PL, 5 RO, 7 DE, 3 FR, 1 each IT/ES/AT/BE/DK/MT/MD)
+- **136 kariet:** 65 SK · 17 CZ · 13 HU · 41 EÚ (8 DE, 7 PL, 5 RO, 3 FR, 6 ES, 6 IT, 1 each CZ/DK/MT/AT/BE/MD)
 - Non-SK karta = triplet `vk-<región>/<slug>.{md,en,sk}.json` + sidecar `vk-dates/<slug>.dates.json`
-- `index.json`: 1565 timeline eventov, 697 osôb, fulltext 125 (bez diakritiky, NFD normalizácia)
+- `index.json`: 1677 timeline eventov, 758 osôb, fulltext 136 (bez diakritiky, NFD normalizácia)
+- Kolo5 (PR #5, 19.12.2026): ES caso-koldo, operacion-kitchen, caso-lezo, caso-punica, caso-plus-ultra; IT sanita-lombardia, soresa-campania, liguria-toti, mafia-capitale, traghettopoli; DE kaiserreichsgruppe (+ digest `radar-digest-kolo5.md`, `vk-kolo5-SPEC.md`)
+- 6 legacy SK kariet bez EN (`ct, ktag, pandemicka-obstaravania, sasanka, vojna-v-policii, zrusenie-sps`) — fronta na doplnenie (lacné, neprioritné)
 - Jazyky weba: **Originál / English / Slovensky** (žiadne CZ UI — čeština je originál CZ kariet)
 - `app.js`: `COUNTRY_LANG` (PL→pl, RO→ro…), `UI_EXTRA` má dictá `pl`, `ro`; nadpisy kariet idú
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`)
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219f**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 
@@ -79,10 +81,18 @@
   Deutsche Bank (bez obžaloby — stav kolo4 "behí" aktualizovať pri zmienke).
 - **`procana` (RO): THIN_SOURCES** — 3+ kvalitné zdroje sa nenašli (deepseek agent ani ručne);
   karta zámerně NEVYTVORENÁ. Skúsiť znova, ak vyskočí G4Media/Reportería investigation.
+- **Kolo5 IT/ES + DE hotové (PR #5, 19.12.2026, 11 kariet)**: caso-koldo, operacion-kitchen,
+  caso-lezo, caso-punica, caso-plus-ultra, sanita-lombardia, soresa-campania, liguria-toti,
+  mafia-capitale, traghettopoli, kaiserreichsgruppe. Neumiestnené/neskôr: Croce Nera (jediný
+  zdroj Fanpage), Difesa/Terna/RFI (3/2026), Amaie Sanremo, Euroferry Olympia, Bárcenas (kolízia
+  s guertel). Sledovať: Plus Ultra (inštrukcia), Nord Stream proces (termíny do 2/2027),
+  Kaiserreich hotové (právoplatné), Toti/Cozzani proces (IT).
+- **Otvorené úlohy:** DATA-FLAGS.md (19 nesúladov period vs. timeline → update kolo podľa
+  UPDATE-WORKFLOW, append-only, diff digest → schválenie); `og-cover.png` starý tmavý (Editorial
+  Light verzia); 6× EN doplnok; weekly sweep `stav: behí`; `procana` (RO) THIN_SOURCES.
 - Kolo3 digest: `radar-digest-kolo3.md` (v repi) — 11 kandidátov PL/RO, 10 spracovaných + Wirecard navyše.
 - Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
-- Tenké krajiny: IT: Sanitky/Padania; ES: Koldo/Barçenas.
-- `og-cover.png` je ešte z tmavej éry — vygenerovať novú Editorial Light verziu.
+- Kolo5 digest: `radar-digest-kolo5.md` (v repi) — IT/ES kandidáti + B2 Kaiserreich.
 
 ## 6. Rýchle overenie stavu
 
