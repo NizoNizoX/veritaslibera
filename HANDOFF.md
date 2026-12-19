@@ -16,7 +16,9 @@
   (`default-src 'self'`, `frame-src youtube.com`, `connect-src workers.dev inbox`), XFO/XCTO/RP/PP/COOP/CORP,
   HSTS override s includeSubDomains. Min TLS 1.2. CAA: pki.goog + letsencrypt.org.
   DMARC `p=quarantine` (domain je receive-only cez Email Routing). DNSSEC: pending — DS
-  `2371 13 2 4463CE5A…AE4E3B` čaka na vloženie u registra .eu (inac signed status nepride).
+  `2371 13 2 4463CE5A…AE4E3B` čaka na vloženie u registra .eu = **Hostinger**
+  (hPanel → DNS/Nameservers → DNSSEC: Flags 257, Algorithm 13, Protocol 3, Public Key=digest),
+  inak signed status nepride.
   REZERVOVANE vedome: COEP (rozbíja YouTube embeds), HSTS preload (nevratné, needs explicit go).
   app.js nesmie obsahovať inline `onclick`/`oninput` — CSP `script-src 'self'` by ich zablokoval;
   UI via data-* + delegácia (commit 20261219d). `.nojekyll` na root je nutný, inak Pages filtruje `.well-known/`.
