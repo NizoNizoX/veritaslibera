@@ -273,7 +273,7 @@
         <div class="filter-bar" id="tl-filters"></div>
         <p class="text-small kauzy-count" id="tl-count"></p>
         <div id="tl-body"></div>
-        <p class="text-small" style="margin-top:1rem"><a href="#/kauzy">← ${ui.title === 'Časová os všetkých kauz' ? 'Späť na kauzy' : '←'}</a></p>
+        <p class="text-small mt-1"><a href="#/kauzy">← ${ui.title === 'Časová os všetkých kauz' ? 'Späť na kauzy' : '←'}</a></p>
       </div>`;
     draw();
   }
@@ -302,7 +302,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219d'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261219e'));
       const j = await r.json();
       
       // Load Slovak originals
@@ -391,6 +391,8 @@
       renderCaseArticle(hash);
     } else if (hash === '#/about') {
       renderAboutPage();
+    } else if (hash === '#/soukromie') {
+      renderPrivacyPage();
     } else if (hash === '#/cas') {
       renderTimelinePage();
     } else if (hash === '#/navrh') {
@@ -445,7 +447,7 @@
 
     // Videos (all cases with videoUrls)
     if (showVideos && vids.length > 0) {
-      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudio', caseData) : ta('videos', caseData)}</h2><p>${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudioIntro', caseData) : ta('videosIntro', caseData)}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
+      html += `<section class="article-section fade-in-up"><h2 class="heading-md">${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudio', caseData) : ta('videos', caseData)}</h2><p>${['gorila','kauza-gorila'].includes(caseData.slug) ? ta('videosAudioIntro', caseData) : ta('videosIntro', caseData)}</p><div class="video-grid">${vids.map(v => `<div class="video-card"><iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/${v[0]}" title="${v[1]}" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>${v[1]}</h3><p class="text-small">${v[2]}</p><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">Original →</a></div>`).join('')}</div></section>`;
     }
 
       // ── Sources section (parsed anchors, styled list) ──
@@ -485,11 +487,11 @@
         </div>
         
         <section class="section-gap">
-          <h2 class="heading-md" style="text-align:center;">${t('allcases')}</h2>
+          <h2 class="heading-md tc">${t('allcases')}</h2>
           <div class="features-grid">
             ${featuredCases}
           </div>
-          <div style="text-align:center;margin-top:1.5rem;">
+          <div class="tc mt-15">
             <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
           </div>
         </section>
@@ -575,9 +577,9 @@
         <div class="filter-bar"><input id="kauza-search" class="search-box" type="search" placeholder="${t('searchPh')}" data-search="1" value="${IDX.q.replace(/"/g, '&quot;')}"/></div>
         <div class="filter-bar chips-row">${chips}</div>
         <p class="text-small kauzy-count">${list.length} / ${ALL_CASES.length} kauz (${CC_TEXT}) · str. ${IDX.page}/${totalPages}</p>
-        <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary" style="align-self:center;justify-content:center;text-align:center;">➕ ${t('suggestTitle')}</a></div>${pager}
+        <div class="kauza-grid">${cards}<a href="#/navrh" class="btn btn-secondary as-ac jc-c tc">➕ ${t('suggestTitle')}</a></div>${pager}
         
-        <div class="cta-row" style="margin-top:2rem;">
+        <div class="cta-row mt-2">
           <a href="#/" class="btn btn-secondary">← Domov</a>
         </div>
       </div>
@@ -631,7 +633,7 @@
             <div class="article-footer-content">
               <p class="text-large"><strong>${t('author')}</strong> ${t('team')}</p>
               <p class="text-small">${t('verified')}</p>${(LANG === 'en' || (LANG === 'sk' && caseData.country === 'CZ') || (LANG === 'orig' && false)) ? `<p class="text-small text-muted">${(function(){ if (LANG === 'en') return ta('originals', caseData); var o = caseData.country === 'CZ' ? 'čeština' : 'slovenčina'; return 'Pôvodný text: ' + o + ' — strojovo preložené do slovenčiny.'; })()}</p>` : ''}
-              <div class="cta-row" style="margin-top:1rem;">
+              <div class="cta-row mt-1">
                 <a href="#/" class="btn btn-secondary">${t('home')}</a>
                 <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
                 <a href="#/about" class="btn btn-secondary">${t('about')}</a>
@@ -656,6 +658,29 @@
   }
 
   // ─── About Page ───────────────────────────────────────────
+  function renderPrivacyPage() {
+    const app = document.getElementById('app');
+    const en = LANG === 'en';
+    const body = en ? `
+      <h1 class="heading-xl">🔒 Privacy & cookies</h1>
+      <p class="hero-subtitle">Veritas Libera is a static archive. This page is the shortest privacy policy on the internet — because there is almost nothing to say.</p>
+      <section class="article-section"><h2 class="heading-md">What we do NOT do</h2><p>No cookies, no local storage beyond your language choice, no analytics, no advertising, no tracking pixels, no third-party scripts. An independent scan confirms: the site sets no cookies and makes no external requests on the main pages.</p></section>
+      <section class="article-section"><h2 class="heading-md">The one exception: video embeds</h2><p>Case articles embed YouTube videos via <strong>youtube-nocookie.com</strong> (no tracking cookies). Loading a video sends your IP address to Google — unavoidable for any embedded video. You can verify this is the only third-party origin in our Content-Security-Policy header.</p></section>
+      <section class="article-section"><h2 class="heading-md">Suggestions form (#/navrh)</h2><p>Text you submit is stored in a Cloudflare Workers KV inbox (content, timestamp) and processed solely to consider it for publication. Legal basis: legitimate interest of maintaining public debate (Art. 6(1)(f) GDPR). We do not hand it to third parties. Ask by e-mail and we delete it.</p></section>
+      <section class="article-section"><h2 class="heading-md">Server logs</h2><p>Hosting (Cloudflare, GitHub Pages) keeps standard security logs (IP, user agent) as required for operating any public website.</p></section>
+      <section class="article-section"><h2 class="heading-md">Your rights</h2><p>Access, rectification, erasure, objection — write to <a href="mailto:milos.niznansky@gmail.com">milos.niznansky@gmail.com</a>. Controller: Miloš Nižňanský. No DPO required (no large-scale processing). Complaint authority: Office for Personal Data Protection of the SR, Hraničná 12, Bratislava.</p></section>
+      <div class="cta-row mt-2"><a href="#/" class="btn btn-primary">${en ? 'Home' : 'Domov'}</a><a href="#/kauzy" class="btn btn-secondary">${en ? 'Cases' : 'Kauzy'}</a></div>` : `
+      <h1 class="heading-xl">🔒 Ochrana súkromia a cookies</h1>
+      <p class="hero-subtitle">Veritas Libera je statický archív. Táto stránka je najkratšie zdôvodnenie súkromia na internete — lebo nie je čo hlásiť.</p>
+      <section class="article-section"><h2 class="heading-md">Čo nerobíme</h2><p>Žiadne cookies, žiadne analytics, žiadne reklamy, žiadne sledovacie pixely, žiadne cudzie skripty. Nezávislý scan potvrdil: web nenastavuje cookies a na hlavných stránkach neposiela externé požiadavky. Jediné, čo si prehliadač pamätá, je voľba jazyka (localStorage).</p></section>
+      <section class="article-section"><h2 class="heading-md">Jediná výnimka: videá</h2><p>Články o kauzách vkladajú YouTube videa cez <strong>youtube-nocookie.com</strong> (bez sledovacích cookies). Pri načítaní videa sa Google odovzdáva tvoja IP adresa — pri akomkoľvek vloženom videu nevyhnutné. Overiteľné: je to jediná cudzia domena v našej CSP hlavičke.</p></section>
+      <section class="article-section"><h2 class="heading-md">Formulár návrhov (#/navrh)</h2><p>Text návrhu sa ukladá do inboxu (Cloudflare Workers KV: obsah, čas), spracúva sa výhradne na zváženie publikovania. Právny základ: oprávnený záujem na verejnej diskusii (čl. 6(1)(f) GDPR). Tretím stranám nič neposkytujeme; na požiadanie mažeme.</p></section>
+      <section class="article-section"><h2 class="heading-md">Serverové logy</h2><p>Hosting (Cloudflare, GitHub Pages) vedie štandardné bezpečnostné logy (IP, user agent), nevyhnutné pre prevádzku verejného webu.</p></section>
+      <section class="article-section"><h2 class="heading-md">Tvoje práva</h2><p>Prístup, oprava, vymazanie, námietky — napíš na <a href="mailto:milos.niznansky@gmail.com">milos.niznansky@gmail.com</a>. Prevádzkovateľ: Miloš Nižňanský. DPO nie je potrebný (nespracúvame veľké objemy osobných údajov). Dozorový orgán: Úrad na ochranu osobných údajov SR, Hraničná 12, Bratislava.</p></section>
+      <div class="cta-row mt-2"><a href="#/" class="btn btn-primary">Domov</a><a href="#/kauzy" class="btn btn-secondary">Kauzy</a></div>`;
+    app.innerHTML = `<div class="page"><div class="about-hero">${body}</div></div>`;
+  }
+
   function renderAboutPage() {
     const app = document.getElementById('app');
     app.innerHTML = `
@@ -665,7 +690,7 @@
           <p class="hero-subtitle">${t('aboutLead')}</p>
         </div>
         ${t('aboutBody').replace('{N}', ALL_CASES.length).replace('{C}', [...new Set(ALL_CASES.map(c => c.country || 'SK'))].join(', '))}
-        <div class="cta-row" style="margin-top:2rem;">
+        <div class="cta-row mt-2">
           <a href="#/" class="btn btn-primary">${t('homeBtn')}</a>
           <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
         </div>
@@ -703,16 +728,17 @@
             <label for="suggest-contact">${t('suggestContact')}</label>
             <input id="suggest-contact" name="contact" type="text" maxlength="80" autocomplete="email"/>
           </div>
-          <div class="form-group" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+          <div class="form-group hp-offscreen" aria-hidden="true">
             <label for="suggest-website">Website</label>
             <input id="suggest-website" name="website" type="text" tabindex="-1" autocomplete="off"/>
           </div>
           <div class="form-actions">
             <button type="submit" class="btn btn-primary" id="suggest-submit">${t('suggestBtn')}</button>
           </div>
-          <p id="suggest-status" class="text-small" role="status" aria-live="polite" style="margin-top:1rem;"></p>
+          <p id="suggest-status" class="text-small mt-1" role="status" aria-live="polite"></p>
+          <p class="text-small mt-1">${LANG === 'en' ? 'By submitting you agree to the <a href="#/soukromie">privacy policy</a> — the text is stored only in our moderation inbox.' : 'Odoslaním súhlasíš so <a href="#/soukromie">spracovaním</a> — text sa ukladá len do nášho moderačného inboxu.'}</p>
         </form>
-        <div class="cta-row" style="margin-top:2rem;">
+        <div class="cta-row mt-2">
           <a href="#/kauzy" class="btn btn-secondary">${t('viewAll')}</a>
           <a href="#/" class="btn btn-secondary">${t('home')}</a>
         </div>
@@ -774,7 +800,7 @@
           <h1 class="heading-xl">📥 Inbox návrhov</h1>
           <p class="hero-subtitle">Skrytá triážna stránka. Zadaj admin token — návrhy sa menia na stav priamo v KV.</p>
         </div>
-        <div class="form-group" style="max-width:520px;">
+        <div class="form-group mw-520">
           <input id="inbox-token" type="password" placeholder="Admin token" autocomplete="off"/>
           <button class="btn btn-primary" id="inbox-load" type="button">Načítať návrhy</button>
         </div>

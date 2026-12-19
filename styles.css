@@ -201,3 +201,13 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
   .tl-row { grid-template-columns: 1fr; gap: .15rem; }
   .tl-link { white-space: normal; }
 }
+
+/* CSP utilities — nahradzajú inline style atributy (strict style-src) */
+.mt-1 { margin-top: 1rem; }
+.mt-15 { margin-top: 1.5rem; }
+.mt-2 { margin-top: 2rem; }
+.tc { text-align: center; }
+.as-ac { align-self: center; }
+.jc-c { justify-content: center; }
+.hp-offscreen { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.mw-520 { max-width: 520px; }
