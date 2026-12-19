@@ -20,6 +20,12 @@
   (hPanel → DNS/Nameservers → DNSSEC: Flags 257, Algorithm 13, Protocol 3, Public Key=digest),
   inak signed status nepride.
   REZERVOVANE vedome: COEP (rozbíja YouTube embeds), HSTS preload (nevratné, needs explicit go).
+  Round-2 (GDPR/PCI scan): CSP dotiahnutá na plnú strict (inline style atributy -> utility triedy
+  v styles.css, `style-src-attr unsafe-inline` odstránený), NEL/Report-To headery stiahnuté
+  transform pravidlom (nie sú zone-setting), embedy presunuté na youtube-nocookie.com,
+  súkromie: stránka `#/soukromie` (SK+EN) + odkaz v footeri + consent note pri #/navrh.
+  PCI 6.4: "Cloudflare Managed Free Ruleset" (50 pravidiel) je na zóne enabled automaticky —
+  netreba nič zakladať; legacy `waf` setting je pre zónu zamknutý (deprecated).
   app.js nesmie obsahovať inline `onclick`/`oninput` — CSP `script-src 'self'` by ich zablokoval;
   UI via data-* + delegácia (commit 20261219d). `.nojekyll` na root je nutný, inak Pages filtruje `.well-known/`.
 
