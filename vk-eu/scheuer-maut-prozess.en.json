@@ -1,0 +1,116 @@
+{
+  "slug": "scheuer-maut-prozess",
+  "emoji": "🛣️",
+  "title": "Car toll: Scheuer's trial and suspended sentence",
+  "period": "2019–",
+  "desc": "The failed car toll contract leads to a criminal trial against former minister Andreas Scheuer. The Berlin Regional Court (Landgericht Berlin) convicts him of false unsworn testimony and gives him a suspended sentence.",
+  "kategoria": "Justícia",
+  "kategoria_en": "Justice",
+  "videoUrls": [
+    [
+      "vVsZwEJMb3s",
+      "tagesschau",
+      "tagesschau video on the verdict against Scheuer for false testimony"
+    ],
+    [
+      "G29MRO4swnw",
+      "WELT Nachrichtensender",
+      "WELT video: ex-minister Scheuer given a suspended sentence"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>The planned car toll failed in <strong>2019</strong> when the CJEU declared it discriminatory. In <strong>November 2021</strong> an arbitration award confirmed the claim of the operators CTS Eventim and Kapsch TrafficCom to compensation; the Federal Republic paid <strong>€243 million</strong>. The operators had demanded a total of <strong>€560 million</strong>.</p><p>At the centre of the criminal proceedings is the question whether Scheuer testified falsely before the investigative committee in <strong>October 2020</strong> that he did not remember a \"postponement offer\" from the managers of <strong>29 November 2018</strong>. According to the indictment, this constitutes \"false unsworn testimony\" (case no. <strong>538 KLs 16/25</strong>).</p><p>On <strong>17 December 2026</strong> the Berlin Regional Court (Landgericht Berlin) sentenced Scheuer and former state secretary Gerhard Schulz to <strong>six months</strong> each, suspended. The defence announced an appeal to the BGH; Scheuer wrote on X: \"The verdict is wrong!\"</p>",
+    "sources_intro": "<a href='https://www.hallo-muenchen.de/politik/urteil-gegen-andreas-scheuer-bewaehrung-nach-maut-aussage-zr-94643742.html' target='_blank' rel='noopener'>Münchner Merkur/hallo — Scheuer verdict: suspended sentence (case LG Berlin 538 KLs 16/25, 17 Dec 2026)</a> · <a href='https://www.mittelbayerische.de/nachrichten/tagesthemen/scheuer-verurteilt-vermeintlich-kleine-luege-22648706' target='_blank' rel='noopener'>Mittelbayerische — 'seemingly small lie': Scheuer convicted (17 Dec 2026)</a> · <a href='https://www.radiosiegen.de/dpa/maut-prozess-staatsanwalt-fordert-geldstrafe-fuer-scheuer-2829376' target='_blank' rel='noopener'>dpa — toll trial: prosecutor seeks a fine for Scheuer (10 Dec 2026)</a> · <a href='https://www.abendzeitung-muenchen.de/politik/maut-prozess-scheuer-wegen-falschaussage-verurteilt-art-1180138' target='_blank' rel='noopener'>Abendzeitung — Scheuer convicted of false testimony</a> · <a href='https://www.tagesschau.de/inland/pkw-maut-schadenersatz-101.html' target='_blank' rel='noopener'>tagesschau — toll operators entitled to damages</a> · <a href='https://orf.at/stories/3322878/' target='_blank' rel='noopener'>ORF.at — €243 million in damages: the toll fiasco</a>",
+    "figures": [
+      [
+        "Andreas Scheuer",
+        "CSU, former Federal Minister of Transport"
+      ],
+      [
+        "Gerhard Schulz",
+        "former state secretary, co-defendant"
+      ],
+      [
+        "Bernhard Mix",
+        "senior public prosecutor"
+      ],
+      [
+        "Kapsch TrafficCom / CTS Eventim",
+        "toll operators (joint venture)"
+      ]
+    ],
+    "timeline": [
+      [
+        "29 November 2018",
+        "Managers of Kapsch and CTS Eventim offer a \"postponement offer\"; according to the managers, Scheuer rejects it.",
+        null
+      ],
+      [
+        "2019",
+        "The CJEU declares the toll discriminatory.",
+        null
+      ],
+      [
+        "December 2019",
+        "The toll investigative committee begins its work; it ends in summer 2021.",
+        null
+      ],
+      [
+        "October 2020",
+        "Scheuer and Schulz testify before the investigative committee that they do not remember the postponement offer.",
+        null
+      ],
+      [
+        "November 2021",
+        "Arbitration award: the operators are entitled to compensation; €243 million is paid.",
+        null
+      ],
+      [
+        "2025",
+        "Indictment at the Berlin Regional Court (Landgericht Berlin) (case no. 538 KLs 16/25) for \"false unsworn testimony\".",
+        null
+      ],
+      [
+        "10 December 2026",
+        "Closing arguments: senior public prosecutor Mix demands fines for Scheuer and Schulz.",
+        null
+      ],
+      [
+        "17 December 2026",
+        "The Berlin Regional Court (Landgericht Berlin) sentences Scheuer and Schulz to six months each, suspended; appeal announced.",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>€243 million</strong> — compensation money paid to the operators in 2021",
+      "<strong>€560 million</strong> — claims of the toll operators",
+      "<strong>€54,000</strong> — fine demanded for Scheuer (180 daily rates × €300)",
+      "<strong>€32,400</strong> — fine demanded for Schulz"
+    ],
+    "courts": [
+      [
+        "November 2021",
+        "Arbitration award: entitlement to compensation (civil law part).",
+        null
+      ],
+      [
+        "10 December 2026",
+        "Prosecution closing arguments: fines demanded.",
+        null
+      ],
+      [
+        "17 December 2026",
+        "Berlin Regional Court (Landgericht Berlin) (538 KLs 16/25): Scheuer and Schulz six months each, suspended, for false testimony; appeal announced.",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2019,
+  "rok_koniec": null,
+  "stav": "behí"
+}

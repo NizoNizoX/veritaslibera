@@ -1,0 +1,103 @@
+{
+  "slug": "siemens-krim-turbinen",
+  "emoji": "⚙️",
+  "title": "Siemens Gas Turbines: The Crimea Embargo Debacle",
+  "period": "2017–",
+  "desc": "Four Siemens gas turbines were meant to go to southern Russia but surfaced in annexed Crimea in 2017. In 2026, the Hamburg Regional Court acquitted two former employees.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>After the annexation of Crimea in 2014, the EU and the US imposed sanctions, including a ban on direct contacts. In <strong>2015</strong>, a joint venture of Siemens and the Russian Power Machines delivered four gas turbines to the Russian state-owned Technopromexport (TPE) as general contractor; according to the information provided, the turbines were intended for the GRES Taman power plant in southern Russia.</p><p>Between <strong>November 2015 and January 2016</strong>, the turbines were exported via the Port of Hamburg to St. Petersburg. In <strong>June/July 2017</strong>, at least two turbines were discovered in occupied Crimea. On <strong>10 July 2017</strong>, Siemens filed a criminal complaint against TPE and brought a lawsuit in Moscow; the company stated that the turbines had reached Crimea \"against our will\".</p><p>The Hamburg Public Prosecutor's Office brought charges against <strong>five people</strong>, including former and current Siemens employees, a manager of the joint venture and intermediaries. According to the indictment, they knew of the planned sanctions-violating transport, withheld information in approval procedures and failed to use internal controls regarding the final destination; the indictment cites personal gain from the sale and service contract as the motive. In <strong>July 2025</strong>, the main trial began before the Hamburg Regional Court (Landgericht Hamburg) against two defendants whom the defence described as \"scapegoats\". On <strong>7 January 2026</strong>, the court acquitted both: there had been no secret agreements, everyone had trusted the Russian partner; the presiding judge said that in retrospect this had been naive. The Federal Ministry for Economic Affairs, the Federal Foreign Office and the Chancellery had been involved in the deal without objections.</p>",
+    "sources_intro": "<a href='https://dserver.bundestag.de/btd/18/136/1813639.pdf' target='_blank' rel='noopener'>Bundestag — Drucksache 18/13639: government reply to the small inquiry on Crimea turbine deliveries (2017)</a> · <a href='https://www.manager-magazin.de/unternehmen/energie/staatsanwaltschaft-erhebt-anklage-wegen-unerlaubten-exports-von-siemens-gasturbinen-a-19aa67ea-194b-4b3a-b4ff-e2d40bc62d3d' target='_blank' rel='noopener'>manager magazin — indictment over illegal export of Siemens gas turbines</a> · <a href='https://www.ndr.de/nachrichten/hamburg/hamburg-freisprueche-im-prozess-um-turbinen-lieferung-auf-die-krim,prozess-274.html' target='_blank' rel='noopener'>NDR — acquittals in the Hamburg turbine trial (7 Jan 2026)</a> · <a href='https://www.derstandard.at/consent/tcf/story/2000061086638/siemens-turbinen-trotz-sanktionen-auf-der-krim-strafanzeige' target='_blank' rel='noopener'>DER STANDARD — Siemens turbines on Crimea despite sanctions: criminal complaint (July 2017)</a> · <a href='https://www.wiwo.de/unternehmen/energie/geschaefte-mit-russland-verstoss-gegen-krim-embargo-gericht-spricht-ex-siemens-mitarbeiter-frei/100188673.html' target='_blank' rel='noopener'>WirtschaftsWoche — court acquits former Siemens employees</a> · <a href='https://www.juve.de/verfahren/ehemalige-siemens-mitarbeiter-freigesprochen/' target='_blank' rel='noopener'>JUVE — former Siemens employees acquitted</a>",
+    "figures": [
+      [
+        "Siemens / Siemens JV Power Machines",
+        "Joint venture that delivered the four gas turbines"
+      ],
+      [
+        "Technopromexport (TPE)",
+        "Russian state-owned company and general contractor of the deal"
+      ],
+      [
+        "Hamburg Public Prosecutor's Office",
+        "brought charges against five people"
+      ],
+      [
+        "two former employees",
+        "defendants in the proceedings before the Hamburg Regional Court (Landgericht Hamburg), acquitted on 7 January 2026"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "Annexation of Crimea; EU and US impose sanctions, including a ban on direct contacts",
+        null
+      ],
+      [
+        "2015",
+        "Siemens/Power Machines joint venture delivers four gas turbines to TPE; intended for GRES Taman",
+        null
+      ],
+      [
+        "November 2015 – January 2016",
+        "Export of the turbines via the Port of Hamburg to St. Petersburg",
+        null
+      ],
+      [
+        "June/July 2017",
+        "At least two turbines are discovered in occupied Crimea",
+        null
+      ],
+      [
+        "10 July 2017",
+        "Siemens files a criminal complaint against TPE and brings a lawsuit in Moscow",
+        true
+      ],
+      [
+        "July 2017",
+        "Turbines are brought to Crimea by inland vessel",
+        null
+      ],
+      [
+        "October 2017",
+        "Bundestag: Drucksache 18/13639, Federal Government's answer on the turbine delivery to Crimea",
+        null
+      ],
+      [
+        "July 2025",
+        "Start of the main trial before the Hamburg Regional Court (Landgericht Hamburg) against two defendants",
+        null
+      ],
+      [
+        "7 January 2026",
+        "Hamburg Regional Court (Landgericht Hamburg) acquits the two defendants",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>more than €111 million</strong> purchase price for four turbines according to the indictment"
+    ],
+    "courts": [
+      [
+        "7 January 2026",
+        "Hamburg Regional Court (Landgericht Hamburg): acquittal of two former employees",
+        true
+      ],
+      [
+        "2017",
+        "Moscow: Siemens lawsuit against TPE (according to manager magazin later lost)",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "energetika",
+    "bezpecnost",
+    "korupcia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

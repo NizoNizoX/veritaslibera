@@ -1,0 +1,128 @@
+{
+  "slug": "nord-stream-prozess",
+  "emoji": "🌊",
+  "title": "Nord Stream: Trial over the Pipeline Blast",
+  "period": "2022–",
+  "desc": "After the detonations on the Nord Stream pipelines in September 2022, the Federal Prosecutor General investigates; since October 2026, the state security trial against a Ukrainian former officer has been underway in Hamburg.",
+  "kategoria": "Nevyriešené prípady",
+  "kategoria_en": "Unsolved cases",
+  "videoUrls": [
+    [
+      "7ZdVAXO8GVs",
+      "WELT Nachrichtensender",
+      "WELT video: Ukrainian ex-officer on trial in Hamburg"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>On <strong>26 September 2022</strong>, the Nord Stream 1 and Nord Stream 2 pipelines were damaged by detonations at a depth of around <strong>80 metres</strong> near Bornholm. Nord Stream 1 had previously covered about half of Germany's annual natural gas consumption for energy supply.</p><p>The investigations are led by the Federal Prosecutor General and the BKA; the Federal Prosecutor's Office has exclusive jurisdiction under the VStGB. On <strong>30 June 2026</strong>, the Federal Prosecutor General filed charges against the Ukrainian Serhii K. before the state security senate of the Hamburg Higher Regional Court (Hanseatisches OLG). The indictment accuses him, among other things, of a war crime of attacking civilian objects, explosive detonation and disruption of public operations.</p><p>The state security senate opened the main proceedings on <strong>2 September 2026</strong> (case no. 3 St 2/26); the first day of the trial was <strong>14 October 2026</strong>. The defendant remained silent, and the defence applied for the proceedings to be discontinued due to a restriction of the defence; the application was rejected on <strong>27 October 2026</strong>.</p>",
+    "sources_intro": "<a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-07-2026.html' target='_blank' rel='noopener'>Federal Public Prosecutor — press release: indictment over the Nord Stream bombing (2 July 2026)</a> · <a href='https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/anklage-wegen-der-sprengung-der-nord-stream-gaspipelines-1215728' target='_blank' rel='noopener'>Hamburg Higher Regional Court — main proceedings 3 St 2/26 opened (2 Sep 2026)</a> · <a href='https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-19-08-2026.html' target='_blank' rel='noopener'>Federal Public Prosecutor — arrest of Vladimir Z. in Pula (19 Aug 2026)</a> · <a href='https://www.tagesschau.de/investigativ/ndr-wdr/nordstream-anschlag-prozess-olg-hamburg-100.html' target='_blank' rel='noopener'>tagesschau/NDR/WDR — the evidence against the alleged saboteur (8 Oct 2026)</a> · <a href='https://www.ndr.de/nachrichten/hamburg/nord-stream-prozess-in-hamburg-beginnt-darum-gehts,nord-stream-prozess-auftakt-100.html' target='_blank' rel='noopener'>NDR — trial begins in Hamburg (14 Oct 2026)</a> · <a href='https://www.lto.de/recht/nachrichten/n/prozess-olg-hanseatisches-pipeline-nord-stream-sprengung-nebenklage-gazprom-toechter/print.html' target='_blank' rel='noopener'>LTO — Gazprom subsidiaries denied co-prosecutor status (30 Sep 2026)</a>",
+    "figures": [
+      [
+        "Serhii K.",
+        "Defendant, former officer of the Ukrainian special forces, entrepreneur in the energy sector"
+      ],
+      [
+        "Vladimir Z.",
+        "second arrested person, arrested in Pula (Croatia)"
+      ],
+      [
+        "Jens Meyer-Lohkamp",
+        "Defence lawyer"
+      ],
+      [
+        "Bundesanwaltschaft / BKA",
+        "Investigating authorities"
+      ],
+      [
+        "Presiding judge of the OLG senate",
+        "Head of the state security senate"
+      ]
+    ],
+    "timeline": [
+      [
+        "26 September 2022",
+        "Detonations on Nord Stream 1 and Nord Stream 2 near Bornholm at a depth of around 80 metres",
+        null
+      ],
+      [
+        "3 June 2024",
+        "Investigating judge of the BGH issues a European arrest warrant against Vladimir Z.",
+        null
+      ],
+      [
+        "21 August 2025",
+        "Serhii K. is arrested in the province of Rimini (Italy) on the basis of the European arrest warrant",
+        null
+      ],
+      [
+        "November 2025",
+        "Transfer of Serhii K. to Germany, followed by pre-trial detention",
+        null
+      ],
+      [
+        "30 June 2026",
+        "Federal Prosecutor General files charges before the state security senate of the Hamburg Higher Regional Court (Hanseatisches OLG)",
+        true
+      ],
+      [
+        "August 2026",
+        "Diver Vladimir Z. is arrested in Pula (Croatia) on the basis of the European arrest warrant",
+        null
+      ],
+      [
+        "2 September 2026",
+        "State security senate opens the main proceedings (case no. 3 St 2/26)",
+        null
+      ],
+      [
+        "14 October 2026",
+        "First day of the trial: defendant remains silent, defence applies for discontinuation of the proceedings",
+        null
+      ],
+      [
+        "27 October 2026",
+        "Senate rejects the application for discontinuation; BKA expert: six explosions, four leak points",
+        null
+      ],
+      [
+        "16 December 2026",
+        "15th day of the trial: testimony of the “road trip” driver with contradictions",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>~12,000 €</strong> charter of the yacht “Andromeda” (charter from Rostock/Warnemünde on Rügen)",
+      "<strong>~half</strong> of Germany's annual natural gas consumption for energy supply was covered by Nord Stream 1 before the detonations"
+    ],
+    "courts": [
+      [
+        "30 June 2026",
+        "Federal Prosecutor General files charges before the Hamburg Higher Regional Court (Hanseatisches OLG)",
+        true
+      ],
+      [
+        "2 September 2026",
+        "OLG opens the main proceedings (case no. 3 St 2/26)",
+        null
+      ],
+      [
+        "30 September 2026",
+        "OLG does not admit the Gazprom subsidiaries Nord Stream AG and Nord Stream 2 AG as joint plaintiffs",
+        null
+      ],
+      [
+        "27 October 2026",
+        "OLG rejects the application for discontinuation of the proceedings",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "energetika",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2022,
+  "rok_koniec": null,
+  "stav": "behí"
+}

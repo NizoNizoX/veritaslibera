@@ -1,0 +1,108 @@
+{
+  "slug": "deutsche-bank-geldwaesche",
+  "emoji": "🏦",
+  "title": "Deutsche Bank: razzia BKA pre pranie peňazí",
+  "period": "2026–",
+  "desc": "Dňa 28. januára 2026 prehľadal Spolkový úrad pre kriminalitu centrálu Deutsche Bank vo Frankfurte a kancelárie v Berlíne. Vyšetruje sa pre podozrenie z prania špinavých peňazí v súvislosti s transakciami z rokov 2013–2018.",
+  "kategoria": "Korupcia",
+  "videoUrls": [
+    [
+      "BDoXY-kQTZc",
+      "Tagesspiegel",
+      "Video Tagesspiegel o prehliadkach BKA v Deutsche Bank"
+    ],
+    [
+      "snPsJg57HjI",
+      "DIE ZEIT",
+      "Video ZEIT: podozrenie z prania peňazí pri Deutsche Bank"
+    ],
+    [
+      "fvqNDZFzn0U",
+      "WELT Nachrichtensender",
+      "Video WELT: razzia a Abramovičova stopa"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>Dňa <strong>28. januára 2026</strong> prehľadali príslušníci Spolkového úradu pre kriminalitu na príkaz Štátneho zastupiteľstva Frankfurt nad Mohanom centrálu <strong>Deutsche Bank</strong> vo Frankfurte a kancelárie v Berlíne. Podľa vyšetrovateľov bolo v akcii od približne 10:00 hod. nasadených okolo <strong>30 príslušníkov v civile</strong>; ako prvý o opatrení informoval spravodajský magazín <strong>Spiegel</strong>.</p><p>Vyšetrovanie sa podľa prokuratúry zameriava na doteraz neznámych zodpovedných pracovníkov a zamestnancov banky. V centre pozornosti je podozrenie, že banka udržiavala obchodné vzťahy so zahraničnými spoločnosťami, ktoré boli údajne „na účely prania špinavých peňazí“ využívané. Podľa informácií magazínu manager magazin ide o transakcie z rokov <strong>2013–2018</strong> a o firmy spájané s ruským oligarchom <strong>Romanom Abramovičom</strong>; Abramovič je od jari 2022 na sankčnom zozname EÚ. Túto súvislosť ako prvá spomenula Süddeutsche Zeitung.</p><p>Deutsche Bank opatrenie potvrdila a vyhlásila „plnú“ spoluprácu s úradmi; akcia banky dočasne klesla približne o <strong>3 percentá</strong>. Deň po prehliadkach, 29. januára 2026, banka za rok 2025 oznámila rekordný zisk pred zdanením približne <strong>9,7 miliardy eur</strong> a prebytok <strong>6,1 miliardy eur</strong>.</p>",
+    "sources_intro": "<a href='https://www.spiegel.de/wirtschaft/frankfurt-und-berlin-bka-durchsucht-deutsche-bank-a-6bafde5c-3eb3-4797-990e-aaafa8406357' target='_blank' rel='noopener'>Spiegel — BKA prehľadáva Deutsche Bank (28. januára 2026)</a> · <a href='https://www.faz.net/aktuell/wirtschaft/verdacht-der-geldwaesche-bka-durchsucht-zentrale-der-deutschen-bank-in-frankfurt-200483336.html' target='_blank' rel='noopener'>FAZ — podozrenie z prania špinavých peňazí: prehliadka sídla</a> · <a href='https://www.manager-magazin.de/unternehmen/banken/deutsche-bank-verdacht-auf-geldwaesche-razzia-in-frankfurter-raeumen-a-8a8e6ac2-ab25-431a-af55-1261ce1d4172' target='_blank' rel='noopener'>manager magazin — razzia: transakcie 2013–2018, Abramovičova stopa</a> · <a href='https://www.sueddeutsche.de/wirtschaft/deutsche-bank-razzia-staatsanwaltschaft-geldwaesche-roman-abramowitsch-li.3375868' target='_blank' rel='noopener'>Süddeutsche Zeitung — prehliadky pre pranie peňazí, Abramovič</a> · <a href='https://frankfurt.t-online.de/region/frankfurt-am-main/id_101105056/deutsche-bank-erzielt-rekordgewinn-2025-ermittlungen-wegen-geldwaesche.html' target='_blank' rel='noopener'>t-online/dpa — rekordný zisk za 2025 tieňujú vyšetrovania</a> · <a href='https://www.tagesschau.de/investigativ/ndr-wdr/dws-118.html' target='_blank' rel='noopener'>tagesschau/NDR/WDR — DWS: miliardy bez protipraňových kontrol</a>",
+    "figures": [
+      [
+        "Christian Sewing",
+        "generálny riaditeľ Deutsche Bank od apríla 2018"
+      ],
+      [
+        "Roman Abramovič",
+        "ruský oligarcha, od jari 2022 na sankčnom zozname EÚ"
+      ],
+      [
+        "Štátne zastupiteľstvo Frankfurt nad Mohanom",
+        "špecializované štátne zastupiteľstvo pre hospodárske trestné veci, vedie vyšetrovanie"
+      ],
+      [
+        "BKA",
+        "Spolkový úrad pre kriminalitu, vykonal prehliadky"
+      ],
+      [
+        "Deutsche Bank",
+        "adresát prehliadok, potvrdzuje plnú spoluprácu"
+      ],
+      [
+        "DWS",
+        "fondová dcéra Deutsche Bank, podľa investigatívnych správ v centre podozrení z porušenia AML predpisov"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013–2018",
+        "Obdobie transakcií, ktoré sú v centre vyšetrovania",
+        null
+      ],
+      [
+        "jar 2022",
+        "Roman Abramovič je zaradený na sankčný zoznam EÚ",
+        null
+      ],
+      [
+        "koniec apríla 2022",
+        "Už skôr prehliadky centrály štátnym zastupiteľstvom, BKA a BaFin v súvislosti s témami AML",
+        null
+      ],
+      [
+        "28. januára 2026",
+        "BKA prehľadáva centrálu Deutsche Bank vo Frankfurte a kancelárie v Berlíne; približne 30 príslušníkov v civile od asi 10:00 hod.",
+        true
+      ],
+      [
+        "28. januára 2026",
+        "Spiegel ako prvý informuje o razii; banka opatrenie potvrdzuje a oznamuje plnú spoluprácu",
+        null
+      ],
+      [
+        "28. januára 2026",
+        "Akcia Deutsche Bank dočasne klesá približne o 3 percentá",
+        null
+      ],
+      [
+        "29. januára 2026",
+        "Banka za rok 2025 oznamuje rekordný zisk pred zdanením približne 9,7 miliardy eur a prebytok 6,1 miliardy eur",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>9,7 miliardy eur</strong> zisk pred zdanením v roku 2025 (rekord)",
+      "<strong>6,1 miliardy eur</strong> prebytok v roku 2025",
+      "<strong>5,3 miliardy eur</strong> zisk pred zdanením v roku 2024",
+      "<strong>2,7 miliardy eur</strong> podielový prebytok v roku 2024",
+      "<strong>2013–2018</strong> roky relevantných transakcií"
+    ],
+    "courts": []
+  },
+  "themes": [
+    "korupcia",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2026,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "deutsche-bank-geldwaesche",
+  "emoji": "🏦",
+  "title": "Deutsche Bank: BKA raid over money laundering",
+  "period": "2026–",
+  "desc": "On 28 January 2026, the BKA searched the headquarters of Deutsche Bank in Frankfurt and offices in Berlin. The investigation concerns suspected money laundering in connection with transactions from 2013–2018.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    [
+      "BDoXY-kQTZc",
+      "Tagesspiegel",
+      "Tagesspiegel video on the BKA raid at Deutsche Bank"
+    ],
+    [
+      "snPsJg57HjI",
+      "DIE ZEIT",
+      "ZEIT video: money-laundering suspicion and the Deutsche Bank raid"
+    ],
+    [
+      "fvqNDZFzn0U",
+      "WELT Nachrichtensender",
+      "WELT video: the raid and the Abramovich trail"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>On <strong>28 January 2026</strong>, officers of the Federal Criminal Police Office, acting on behalf of the Frankfurt am Main public prosecutor's office, searched the headquarters of <strong>Deutsche Bank</strong> in Frankfurt as well as offices in Berlin. According to the investigators, around <strong>30 plainclothes officers</strong> were deployed from about 10:00; the news magazine <strong>Spiegel</strong> was first to report on the measure.</p><p>According to the prosecution, the investigation is directed against as yet unidentified executives and employees of the bank. At the centre is the suspicion that business relationships were maintained with foreign companies that were allegedly used \"for the purpose of money laundering\". According to manager magazin, the matter concerns transactions from <strong>2013–2018</strong> and companies linked to the Russian oligarch <strong>Roman Abramovich</strong>; Abramovich has been on the EU sanctions list since spring 2022. The Süddeutsche Zeitung was first to raise this connection.</p><p>Deutsche Bank confirmed the measure and declared \"full\" cooperation with the authorities; the share price fell by around <strong>3 percent</strong> at times. One day after the searches, on 29 January 2026, the bank reported for 2025 a record pre-tax profit of around <strong>9.7 billion euros</strong> and a net profit of <strong>6.1 billion euros</strong>.</p>",
+    "sources_intro": "<a href='https://www.spiegel.de/wirtschaft/frankfurt-und-berlin-bka-durchsucht-deutsche-bank-a-6bafde5c-3eb3-4797-990e-aaafa8406357' target='_blank' rel='noopener'>Spiegel — BKA raids Deutsche Bank (28 Jan 2026)</a> · <a href='https://www.faz.net/aktuell/wirtschaft/verdacht-der-geldwaesche-bka-durchsucht-zentrale-der-deutschen-bank-in-frankfurt-200483336.html' target='_blank' rel='noopener'>FAZ — money-laundering suspicion: headquarters raided</a> · <a href='https://www.manager-magazin.de/unternehmen/banken/deutsche-bank-verdacht-auf-geldwaesche-razzia-in-frankfurter-raeumen-a-8a8e6ac2-ab25-431a-af55-1261ce1d4172' target='_blank' rel='noopener'>manager magazin — raid: 2013–2018 transactions, Abramovich trail</a> · <a href='https://www.sueddeutsche.de/wirtschaft/deutsche-bank-razzia-staatsanwaltschaft-geldwaesche-roman-abramowitsch-li.3375868' target='_blank' rel='noopener'>Süddeutsche Zeitung — raid over money laundering, Abramovich angle</a> · <a href='https://frankfurt.t-online.de/region/frankfurt-am-main/id_101105056/deutsche-bank-erzielt-rekordgewinn-2025-ermittlungen-wegen-geldwaesche.html' target='_blank' rel='noopener'>t-online/dpa — record 2025 profit overshadowed by the probe</a> · <a href='https://www.tagesschau.de/investigativ/ndr-wdr/dws-118.html' target='_blank' rel='noopener'>tagesschau/NDR/WDR — DWS: billions without money-laundering controls</a>",
+    "figures": [
+      [
+        "Christian Sewing",
+        "CEO of Deutsche Bank since April 2018"
+      ],
+      [
+        "Roman Abramovich",
+        "Russian oligarch, on the EU sanctions list since spring 2022"
+      ],
+      [
+        "Frankfurt am Main public prosecutor's office",
+        "specialist public prosecutor's office for economic crime, leading the investigation"
+      ],
+      [
+        "BKA",
+        "Federal Criminal Police Office, carried out the searches"
+      ],
+      [
+        "Deutsche Bank",
+        "target of the searches, confirms full cooperation"
+      ],
+      [
+        "DWS",
+        "fund subsidiary of Deutsche Bank, reportedly in the focus of AML allegations"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013–2018",
+        "Period of the transactions at the centre of the investigation",
+        null
+      ],
+      [
+        "Spring 2022",
+        "Roman Abramovich is placed on the EU sanctions list",
+        null
+      ],
+      [
+        "End of April 2022",
+        "Earlier searches of the headquarters by the public prosecutor's office, BKA and BaFin in connection with AML issues",
+        null
+      ],
+      [
+        "28 January 2026",
+        "BKA searches Deutsche Bank headquarters in Frankfurt and offices in Berlin; around 30 plainclothes officers from about 10:00",
+        true
+      ],
+      [
+        "28 January 2026",
+        "Spiegel is first to report on the raid; the bank confirms the measure and announces full cooperation",
+        null
+      ],
+      [
+        "28 January 2026",
+        "Deutsche Bank share price falls by around 3 percent at times",
+        null
+      ],
+      [
+        "29 January 2026",
+        "The bank reports for 2025 a record pre-tax profit of around 9.7 billion euros and a net profit of 6.1 billion euros",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>9.7 billion euros</strong> pre-tax profit in 2025 (record)",
+      "<strong>6.1 billion euros</strong> net profit in 2025",
+      "<strong>5.3 billion euros</strong> pre-tax profit in 2024",
+      "<strong>2.7 billion euros</strong> attributable net profit in 2024",
+      "<strong>2013–2018</strong> years of the relevant transactions"
+    ],
+    "courts": []
+  },
+  "themes": [
+    "korupcia",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2026,
+  "rok_koniec": null,
+  "stav": "behí"
+}

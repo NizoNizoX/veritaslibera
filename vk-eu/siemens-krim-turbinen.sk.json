@@ -1,0 +1,102 @@
+{
+  "slug": "siemens-krim-turbinen",
+  "emoji": "⚙️",
+  "title": "Siemens: plynové turbíny a embargo na Kryme",
+  "period": "2017–",
+  "desc": "Štyri plynové turbíny Siemens mali ísť do južného Ruska, v roku 2017 sa však objavili na anektovanom Kryme. V roku 2026 Krajský súd v Hamburgu oslobodil dvoch bývalých zamestnancov.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>Po anexii Krymu v roku 2014 zaviedli EÚ a USA sankcie, vrátane zákazu priamych kontaktov. <strong>V roku 2015</strong> dodal spoločný podnik Siemens a ruskej Power Machines štyri plynové turbíny ruskému štátnemu koncernu Technopromexport (TPE) ako generálnemu dodávateľovi; turbíny mali podľa uvedených údajov ísť do elektrárne GRES Taman na juhu Ruska.</p><p>Medzi <strong>novembrom 2015 a januárom 2016</strong> boli turbíny exportované cez hamburský prístav do Petrohradu. V <strong>júni/júli 2017</strong> boli na okupovanom Kryme objavené najmenej dve turbíny. <strong>10. júla 2017</strong> podal Siemens trestné oznámenie na TPE a podal žalobu v Moskve; spoločnosť vyhlásila, že turbíny sa na Krym dostali „proti našej vôli“.</p><p>Štátne zastupiteľstvo v Hamburgu podalo obžalobu na <strong>päť osôb</strong>, medzi nimi bývalých a súčasných zamestnancov Siemensu, manažéra spoločného podniku a sprostredkovateľov. Podľa obžaloby poznali plánovaný transport v rozpore so sankciami, zadržiavali informácie v povoľovacích konaniach a nevyužili interné kontroly konečného určenia; ako motív uvádza obžaloba vlastný prospech z predaja a servisnej zmluvy. V <strong>júli 2025</strong> sa začalo hlavné pojednávanie pred Krajským súdom v Hamburgu proti dvom obžalovaným, ktorých obhajoba označila za „obetných baránkov“. <strong>7. januára 2026</strong> súd oboch oslobodil: neexistovali žiadne tajné dohody, všetci dôverovali ruskému partnerovi; predseda senátu povedal, že spätne to bolo naivné. Na obchode sa podieľali Spolkové ministerstvo hospodárstva, Ministerstvo zahraničných vecí a Úrad kancelára, bez námietok.</p>",
+    "sources_intro": "<a href='https://dserver.bundestag.de/btd/18/136/1813639.pdf' target='_blank' rel='noopener'>Spolkový snem — tlač 18/13639: odpoveď vlády na interpeláciu o dodávkach turbín na Krym (2017)</a> · <a href='https://www.manager-magazin.de/unternehmen/energie/staatsanwaltschaft-erhebt-anklage-wegen-unerlaubten-exports-von-siemens-gasturbinen-a-19aa67ea-194b-4b3a-b4ff-e2d40bc62d3d' target='_blank' rel='noopener'>manager magazin — obžaloba pre nelegálny export turbín Siemens</a> · <a href='https://www.ndr.de/nachrichten/hamburg/hamburg-freisprueche-im-prozess-um-turbinen-lieferung-auf-die-krim,prozess-274.html' target='_blank' rel='noopener'>NDR — oslobodenia v hamburskom procese s turbínami (7. januára 2026)</a> · <a href='https://www.derstandard.at/consent/tcf/story/2000061086638/siemens-turbinen-trotz-sanktionen-auf-der-krim-strafanzeige' target='_blank' rel='noopener'>DER STANDARD — turbíny Siemens na Kryme napriek sankciám: trestné oznámenie (júl 2017)</a> · <a href='https://www.wiwo.de/unternehmen/energie/geschaefte-mit-russland-verstoss-gegen-krim-embargo-gericht-spricht-ex-siemens-mitarbeiter-frei/100188673.html' target='_blank' rel='noopener'>WirtschaftsWoche — súd oslobodil exzamestnancov Siemensu</a> · <a href='https://www.juve.de/verfahren/ehemalige-siemens-mitarbeiter-freigesprochen/' target='_blank' rel='noopener'>JUVE — bývalí pracovníci Siemensu oslobodení</a>",
+    "figures": [
+      [
+        "Siemens / spoločný podnik Siemens Power Machines",
+        "spoločný podnik, ktorý dodal štyri plynové turbíny"
+      ],
+      [
+        "Technopromexport (TPE)",
+        "ruský štátny koncern a generálny dodávateľ obchodu"
+      ],
+      [
+        "Štátne zastupiteľstvo v Hamburgu",
+        "podalo obžalobu na päť osôb"
+      ],
+      [
+        "dvaja bývalí zamestnanci",
+        "obžalovaní v konaní pred Krajským súdom v Hamburgu, 7. januára 2026 oslobodení"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "Anexia Krymu; EÚ a USA zaviedli sankcie, vrátane zákazu priamych kontaktov",
+        null
+      ],
+      [
+        "2015",
+        "Spoločný podnik Siemens/Power Machines dodal štyri plynové turbíny TPE; určené pre GRES Taman",
+        null
+      ],
+      [
+        "november 2015 – január 2016",
+        "Export turbín cez hamburský prístav do Petrohradu",
+        null
+      ],
+      [
+        "jún/júl 2017",
+        "Na okupovanom Kryme boli objavené najmenej dve turbíny",
+        null
+      ],
+      [
+        "10. júla 2017",
+        "Siemens podal trestné oznámenie na TPE a podal žalobu v Moskve",
+        true
+      ],
+      [
+        "júl 2017",
+        "Turbíny boli vnútrozemskou loďou dopravené na Krym",
+        null
+      ],
+      [
+        "október 2017",
+        "Spolkový snem: tlač 18/13639, odpoveď spolkovej vlády k dodávke turbín na Krym",
+        null
+      ],
+      [
+        "júl 2025",
+        "Začiatok hlavného pojednávania pred Krajským súdom v Hamburgu proti dvom obžalovaným",
+        null
+      ],
+      [
+        "7. januára 2026",
+        "Krajský súd v Hamburgu oslobodil oboch obžalovaných",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>viac ako 111 mil. €</strong> kúpna cena za štyri turbíny podľa obžaloby"
+    ],
+    "courts": [
+      [
+        "7. januára 2026",
+        "Krajský súd v Hamburgu: oslobodenie dvoch bývalých zamestnancov",
+        true
+      ],
+      [
+        "2017",
+        "Moskva: žaloba Siemensu proti TPE (podľa manager magazin neskôr prehraná)",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "energetika",
+    "bezpecnost",
+    "korupcia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

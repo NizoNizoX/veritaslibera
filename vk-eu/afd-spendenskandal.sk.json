@@ -1,0 +1,114 @@
+{
+  "slug": "afd-spendenskandal",
+  "emoji": "🪧",
+  "title": "AfD-Spendenskandal: plagátová aféra",
+  "period": "2017–",
+  "desc": "AfD prijala pred spolkovými voľbami 2025 veľký dar v podobe plagátov. Správny súd v Berlíne vyhlásil dar v roku 2026 za neprípustný.",
+  "kategoria": "Politika",
+  "videoUrls": [
+    [
+      "OGUGCe6PLhI",
+      "tvberlin",
+      "Reportáž rbb o súdnom spore o plagátový dar pre AfD"
+    ],
+    [
+      "stxDHjs_xKo",
+      "Kronen Zeitung",
+      "Video Kronen Zeitung o rakúskom pozadí daru"
+    ]
+  ],
+  "country": "DE",
+  "sections": {
+    "intro": "<p>Vo februári 2025 nahlásila AfD <strong>vecný dar</strong> v podobe veľkoplošných plagátov: <strong>6 395 plôch</strong> v hodnote <strong>2 349 906,62 €</strong>. Ako darca vystupoval rakúsky štátny občan <strong>Gerhard Dingler</strong>, bývalý krajinský politik FPÖ. Plagáty boli žlté namiesto modrých a niesli mierne zmenenú skratku „bürgerliche Alternative“.</p><p>Dňa <strong>19. februára 2025</strong> médiá informovali o podozrení z konštrukcie s nastrčenou osobou: skutočným financovateľom mal byť podľa Spiegel, ZDF a tagesschau nemecký miliardár <strong>Henning Conle</strong>. Rakúska Financial Intelligence Unit informovala správu Spolkového snemu, že Dingler krátko predtým dostal od Conleho „dar“ vo výške <strong>2,6 mil. €</strong>; suma bola podľa Správneho súdu v Berlíne prevedená 24./27. decembra 2024.</p><p>Dňa <strong>7. mája 2026</strong> rozhodol Správny súd v Berlíne (VG 2 K 410/25), že plagátový dar bol neprípustný a AfD sa proti rozhodnutiu predsedníčky Spolkového snemu nemohla úspešne brániť. Odvolanie na Vrchný správny súd Berlín-Brandenbursko bolo povolené.</p>",
+    "sources_intro": "<a href='https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php' target='_blank' rel='noopener'>VG Berlín — tlačová správa 25/2026: plagátový dar bol nezákonný (7. mája 2026)</a> · <a href='https://www.tagesschau.de/inland/bundestagswahl/parteien/afd-spende-100.html' target='_blank' rel='noopener'>tagesschau — Nelegálny veľký dar pre AfD? (19. februára 2025)</a> · <a href='https://www.zdfheute.de/politik/deutschland/afd-parteispendenaffaere-plakate-gerichtsprozess-100.html' target='_blank' rel='noopener'>ZDF — Kto zaplatil 2,35 milióna eur?</a> · <a href='https://www.n-tv.de/politik/AfD-kassiert-Schlappe-im-Verfahren-um-Millionenspende-id30797626.html' target='_blank' rel='noopener'>n-tv — AfD prehrala spor o miliónový dar</a> · <a href='https://www.tagesschau.de/inland/innenpolitik/afd-spende-klage-rueckgabe-wahlplakate-bundeswahlkampf-100.html' target='_blank' rel='noopener'>tagesschau — AfD žaluje o vrátenie daru (31. októbra 2025)</a> · <a href='https://correctiv.org/themen/afd-leak/' target='_blank' rel='noopener'>CORRECTIV — dossier: únik dát AfD</a>",
+    "figures": [
+      [
+        "Henning Conle",
+        "nemecký miliardár, podľa Spiegel/ZDF skutočný financovateľ"
+      ],
+      [
+        "Gerhard Dingler",
+        "rakúsky ex-politik FPÖ, oficiálny darca"
+      ],
+      [
+        "Julia Klöckner",
+        "predsedníčka Spolkového snemu, rozhodnutie 2025"
+      ],
+      [
+        "Carsten Hütter",
+        "pokladník AfD, „povinnosť starostlivosti splnená“"
+      ],
+      [
+        "Správa Spolkového snemu / BfV",
+        "inštitúcie, ktoré prípad preverovali"
+      ]
+    ],
+    "timeline": [
+      [
+        "2017",
+        "Pokusy o utajené financovanie cez spolky a nastrčenú osobu, Conle podľa médií zapojený",
+        null
+      ],
+      [
+        "2020",
+        "Pokuta Správy Spolkového snemu vo výške približne 400 000 €",
+        null
+      ],
+      [
+        "december 2024",
+        "Prevod 2,6 mil. € s poznámkou „Schenkung“, podklady BfV",
+        null
+      ],
+      [
+        "február 2025",
+        "Plagátová kampaň, AfD prijíma dar",
+        true
+      ],
+      [
+        "apríl 2025",
+        "AfD prevádza približne 2,35 mil. € „preventívne“ Správe Spolkového snemu",
+        null
+      ],
+      [
+        "august 2025",
+        "Rozhodnutie predsedníčky Spolkového snemu Klöckner",
+        null
+      ],
+      [
+        "október 2025",
+        "AfD žaluje o vrátenie peňazí",
+        null
+      ],
+      [
+        "máj 2026",
+        "Správny súd v Berlíne: plagátový dar neprípustný, žaloba AfD zamietnutá",
+        true
+      ],
+      [
+        "október 2026",
+        "Únik dát v AfD, CORRECTIV zverejňuje analýzu",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>2 349 906,62 €</strong> hodnota plagátového daru",
+      "<strong>2,6 mil. €</strong> „dar“ od Conleho pre Dinglera",
+      "<strong>~400 000 €</strong> pokuta 2020 v súvislosti s pozadím z roku 2017",
+      "<strong>1,1 mil. €</strong> súčet pokút AfD, stav august 2025"
+    ],
+    "courts": [
+      [
+        "7. mája 2026",
+        "Správny súd v Berlíne: plagátový dar neprípustný, žaloba AfD zamietnutá",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "bezpecnost"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}
