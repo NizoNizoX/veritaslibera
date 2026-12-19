@@ -41,13 +41,14 @@
 - `index.json`: 1685 timeline eventov, 758 osôb, fulltext 136 (bez diakritiky, NFD normalizácia)
 - Sweep `behí` 19.12.2026: 48 kariet → 41 NOCHANGE, 7 DIFF zapísaných (append-only): caso-punica, cum-ex, integrity-authority-orban, projekt-forum-simeckova, sarkozy-libya, soresa-campania, traghettopoli; `sweep-20261219/` (plan, SWEEP-SPEC, part1–10.json); timeline nad 10: cum-ex 12, sarkozy 11, integrity 11 → `scripts/validate_pr.py` uvoľnený na min 6 (bez hornej hranice); tokenový diff v legacy karte projekt-forum-simeckova je pred-existujúci (HEAD)
 - Kolo5 (PR #5, 19.12.2026): ES caso-koldo, operacion-kitchen, caso-lezo, caso-punica, caso-plus-ultra; IT sanita-lombardia, soresa-campania, liguria-toti, mafia-capitale, traghettopoli; DE kaiserreichsgruppe (+ digest `radar-digest-kolo5.md`, `vk-kolo5-SPEC.md`)
+- Enum repair 19.12.2026: `STAV_MAP` v `build_cases_full.py` (nevyresene→nevyriešené, uzavrene/uzavreté→uzavreté (právoplatné), bežíci/bežiaci→behí) + prepísané `vk-cz` zdroje; **backfill facetov SK kariet**: 61 SK kariet dostalo `stav`/`themes`/`rok_zaciatok`/`rok_koniec` (master + inline; `quickwin/skfac/`); SK stav: behí 30 / uzavreté 27 / nevyriešené 8; 40 kariet má period≠timeline rozsah → to je DATA-FLAGS dlh (rieši update kolo)
 - Všetky SK karty majú EN (`en` 136 / 136; 6 legacy kariet `ct, ktag, pandemicka-obstaravania, sasanka, vojna-v-policii, zrusenie-sps` doplnené 19.12.2026 v `vk-en/<slug>.json`, `kategoria_en` pridané)
 - Jazyky weba: **Originál / English / Slovensky** (žiadne CZ UI — čeština je originál CZ kariet)
 - `app.js`: `COUNTRY_LANG` (PL→pl, RO→ro…), `UI_EXTRA` má dictá `pl`, `ro`; nadpisy kariet idú
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219h**
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261219i**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 

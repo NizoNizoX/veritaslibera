@@ -1,113 +1,113 @@
 {
-  "slug": "kontrola-nku-hrad",
-  "emoji": "🏰",
-  "title": "NKÚ odhalil pochybení v hospodaření Hradu",
-  "period": "2019–2025",
-  "desc": "Kontrolní závěr NKÚ č. 22/32 z 5. listopadu 2025 dokumentuje chyby v hospodaření Kanceláře prezidenta republiky, Správy Pražského hradu a Lesní správy Lány za prezidentování Miloše Zemana. Kontrolu iniciovalo Transparency International ČR podnětem v červenci 2021.",
-  "kategoria": "Veřejné finance",
-  "videoUrls": [],
-  "sections": {
-    "intro": "<p><strong>5. listopadu 2025</strong> zveřejnil Nejvyšší kontrolní úřad (NKÚ) kontrolní závěr č. 22/32 k hospodaření Kanceláře prezidenta republiky (KPR) a příspěvkových organizací Správa Pražského hradu (SPH) a Lesní správa Lány (LSL) v době prezidentování Miloše Zemana. Kontrolní řízení iniciovala Transparency International ČR (TI) podnětem v <strong>červenci 2021</strong>; kontrola probíhala od února do října 2022 a závěr schválilo Kolegium NKÚ v lednu 2023. Zveřejnění zprávy do té doby blokovalo vyšetřování Národní centrály proti organizovanému zločinu, která si dokument před lety vyžádala – orgány činné v trestním řízení hradní kauzy odložily v říjnu 2025. Kontrolovaným obdobím byly roky <strong>2019 až 2021</strong>, ve věcných souvislostech i roky předcházející a navazující.</p><p>NKÚ podle vlastních závěrů zjistil, že KPR v některých případech nepostupovala při hospodaření s majetkem státu a peněžními prostředky státního rozpočtu hospodárně a v souladu s právními předpisy a že SPH a LSL hospodařily v některých případech v rozporu s právními předpisy, LSL navíc i nehospodárně. KPR uhradila <strong>149 tisíc korun</strong> za právní zastoupení prezidenta v soudním sporu, které mělo jít z vlastních zdrojů zastupované osoby, nevedla v účetnictví propůjčená státní vyznamenání a chybovala při inventarizaci i účtování. SPH zaplatila dvěma dodavatelům <strong>83 tisíc korun</strong> za stejný předmět plnění a rovněž nezaúčtovala veškerý majetek. LSL neoprávněně rozdělila zakázky na sadební materiál, proplatila <strong>1 195 500 korun</strong> bez právního důvodu, přijala hotovost za poplatkový lov nad zákonný limit, stanovila nájemné pod obvyklou úrovní a její ředitel uzavřel smlouvu o nájmu domu sám se sebou.</p><p>TI se podle svého vyjádření rozhodla podnět podat i proto, že v těchto institucích zastávaly řídící funkce osoby tehdy obviněné z korupční trestné činnosti, případně pravomocně odsouzené za hospodářskou trestnou činnost spáchanou přímo při výkonu vedoucí funkce v LSL. „Zpráva ukazuje nejen nekompetentnost a lajdáctví lidí okolo prezidenta Zemana, ale též očividnou snahu si úřad zprivatizovat pro své vlastní zájmy a kšeftíky,“ uvedl právník a člen správní rady TI Petr Leyer. Podezření na manipulace s majetkem Hradu ze strany tehdejšího vedoucího KPR <strong>Vratislava Mynáře</strong> se podle TI nepodařilo prokázat a Vrchní státní zastupitelství v Praze zamítlo i stížnost kanceláře prezidenta Petra Pavla proti zastavení vyšetřování. Mynář byl v dubnu 2024 obžalován v samostatné dotační kauze kvůli stavbě wellness penzionu v Osvětimanech, v lednu 2025 ho Krajský soud ve Zlíně nepravomocně zprostil a v březnu 2025 po rozhodnutí žalobce nepodat odvolání zprošťující rozsudek nabyl právní moci.</p>",
-    "sources_intro": "<a href='https://www.transparency.cz/kontrola-nku-odhalila-pochybeni-v-hospodareni-hradu-za-prezidentovani-milose-zemana/' target='_blank' rel='noopener'>Transparency International ČR — kontrola NKÚ odhalila pochybení v hospodaření Hradu</a> · <a href='https://www.nku.cz/cz/pro-media/tiskove-zpravy/zverejneni-kontrolniho-zaveru-nku-c--22-32-hospodareni-kancelare-prezidenta-republiky-a-prispevkovych-organizaci-sprava-prazskeho-hradu-a-lesni-sprava-id15090/' target='_blank' rel='noopener'>NKÚ — tisková zpráva ke kontrolnímu závěru č. 22/32</a> · <a href='https://www.transparency.cz/transparency-se-podnetem-obraci-na-nku-aby-proveril-hospodareni-hradu/' target='_blank' rel='noopener'>TI — podnět NKÚ na prověření hospodaření Hradu</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-mynar-je-z-hradnich-kauz-definitivne-venku-rozhodli-po-dva-a-pul-roce-zalobci-289407' target='_blank' rel='noopener'>Seznam Zprávy — Mynář je z hradních kauz definitivně venku</a>",
-    "figures": [
-      [
-        "Miloš Zeman",
-        "prezident republiky v kontrolovaném období 2019–2021"
-      ],
-      [
-        "Vratislav Mynář",
-        "bývalý vedoucí Kanceláře prezidenta republiky; podezření na manipulace s majetkem Hradu se nepodařilo prokázat"
-      ],
-      [
-        "David Kotora",
-        "výkonný ředitel Transparency International ČR"
-      ],
-      [
-        "Petr Leyer",
-        "právník a člen správní rady Transparency International ČR"
-      ],
-      [
-        "Petr Pavel",
-        "prezident; jeho kancelář podala stížnost proti zastavení vyšetřování, VSZ v Praze ji zamítlo"
-      ]
-    ],
-    "timeline": [
-      [
-        "červenec 2021",
-        "Transparency International ČR podává NKÚ podnět k prověření hospodaření Kanceláře prezidenta republiky",
-        true
-      ],
-      [
-        "únor 2022",
-        "NKÚ zahajuje kontrolu, která trvá do října 2022",
-        null
-      ],
-      [
-        "leden 2023",
-        "Kolegium NKÚ schvaluje kontrolní závěr č. 22/32",
-        true
-      ],
-      [
-        "duben 2024",
-        "Státní zástupce obžaloval Vratislava Mynáře v dotační kauze wellness penzionu v Osvětimanech",
-        null
-      ],
-      [
-        "leden 2025",
-        "Krajský soud ve Zlíně Mynáře nepravomocně zprostil obžaloby",
-        null
-      ],
-      [
-        "březen 2025",
-        "Žalobce se nevzdal odvolání, zprošťující rozsudek nabývá právní moci",
-        null
-      ],
-      [
-        "říjen 2025",
-        "Orgány činné v trestním řízení hradní kauzy odkládají",
-        null
-      ],
-      [
-        "5. listopad 2025",
-        "NKÚ zveřejňuje kontrolní závěr č. 22/32",
-        true
-      ]
-    ],
-    "financial": [
-      "<strong>149 tisíc korun</strong> – částka, kterou KPR uhradila z prostředků státního rozpočtu za právní zastoupení prezidenta v soudním sporu, přestože ji měla nést zastupovaná osoba",
-      "<strong>83 tisíce korun</strong> – dvojí platba dvěma dodavatelům stavebních prací za stejný předmět plnění u Správy Pražského hradu",
-      "<strong>1 195 500 korun</strong> – částka, kterou Lesní správa Lány proplatila bez právního důvodu"
-    ],
-    "courts": [
-      [
-        "leden 2025",
-        "Krajský soud ve Zlíně nepravomocně zprostil Vratislava Mynáře obžaloby pro dotační podvod",
-        null
-      ],
-      [
-        "březen 2025",
-        "Žalobce se rozhodl nepodat odvolání, zprošťující rozsudek nabyl právní moci",
-        null
-      ],
-      [
-        "říjen 2025",
-        "Orgány činné v trestním řízení hradní kauzy odložily; podezření na trestnou činnost exkancléře se podle TI nepodařilo prokázat",
-        true
-      ],
-      [
-        "2025",
-        "Vrchní státní zastupitelství v Praze zamítlo stížnost kanceláře prezidenta Petra Pavla proti zastavení vyšetřování",
-        null
-      ]
-    ]
-  },
-  "country": "CZ",
-  "themes": [
-    "korupce",
-    "verejne_finance",
-    "politika"
+ "slug": "kontrola-nku-hrad",
+ "emoji": "🏰",
+ "title": "NKÚ odhalil pochybení v hospodaření Hradu",
+ "period": "2019–2025",
+ "desc": "Kontrolní závěr NKÚ č. 22/32 z 5. listopadu 2025 dokumentuje chyby v hospodaření Kanceláře prezidenta republiky, Správy Pražského hradu a Lesní správy Lány za prezidentování Miloše Zemana. Kontrolu iniciovalo Transparency International ČR podnětem v červenci 2021.",
+ "kategoria": "Veřejné finance",
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p><strong>5. listopadu 2025</strong> zveřejnil Nejvyšší kontrolní úřad (NKÚ) kontrolní závěr č. 22/32 k hospodaření Kanceláře prezidenta republiky (KPR) a příspěvkových organizací Správa Pražského hradu (SPH) a Lesní správa Lány (LSL) v době prezidentování Miloše Zemana. Kontrolní řízení iniciovala Transparency International ČR (TI) podnětem v <strong>červenci 2021</strong>; kontrola probíhala od února do října 2022 a závěr schválilo Kolegium NKÚ v lednu 2023. Zveřejnění zprávy do té doby blokovalo vyšetřování Národní centrály proti organizovanému zločinu, která si dokument před lety vyžádala – orgány činné v trestním řízení hradní kauzy odložily v říjnu 2025. Kontrolovaným obdobím byly roky <strong>2019 až 2021</strong>, ve věcných souvislostech i roky předcházející a navazující.</p><p>NKÚ podle vlastních závěrů zjistil, že KPR v některých případech nepostupovala při hospodaření s majetkem státu a peněžními prostředky státního rozpočtu hospodárně a v souladu s právními předpisy a že SPH a LSL hospodařily v některých případech v rozporu s právními předpisy, LSL navíc i nehospodárně. KPR uhradila <strong>149 tisíc korun</strong> za právní zastoupení prezidenta v soudním sporu, které mělo jít z vlastních zdrojů zastupované osoby, nevedla v účetnictví propůjčená státní vyznamenání a chybovala při inventarizaci i účtování. SPH zaplatila dvěma dodavatelům <strong>83 tisíc korun</strong> za stejný předmět plnění a rovněž nezaúčtovala veškerý majetek. LSL neoprávněně rozdělila zakázky na sadební materiál, proplatila <strong>1 195 500 korun</strong> bez právního důvodu, přijala hotovost za poplatkový lov nad zákonný limit, stanovila nájemné pod obvyklou úrovní a její ředitel uzavřel smlouvu o nájmu domu sám se sebou.</p><p>TI se podle svého vyjádření rozhodla podnět podat i proto, že v těchto institucích zastávaly řídící funkce osoby tehdy obviněné z korupční trestné činnosti, případně pravomocně odsouzené za hospodářskou trestnou činnost spáchanou přímo při výkonu vedoucí funkce v LSL. „Zpráva ukazuje nejen nekompetentnost a lajdáctví lidí okolo prezidenta Zemana, ale též očividnou snahu si úřad zprivatizovat pro své vlastní zájmy a kšeftíky,“ uvedl právník a člen správní rady TI Petr Leyer. Podezření na manipulace s majetkem Hradu ze strany tehdejšího vedoucího KPR <strong>Vratislava Mynáře</strong> se podle TI nepodařilo prokázat a Vrchní státní zastupitelství v Praze zamítlo i stížnost kanceláře prezidenta Petra Pavla proti zastavení vyšetřování. Mynář byl v dubnu 2024 obžalován v samostatné dotační kauze kvůli stavbě wellness penzionu v Osvětimanech, v lednu 2025 ho Krajský soud ve Zlíně nepravomocně zprostil a v březnu 2025 po rozhodnutí žalobce nepodat odvolání zprošťující rozsudek nabyl právní moci.</p>",
+  "sources_intro": "<a href='https://www.transparency.cz/kontrola-nku-odhalila-pochybeni-v-hospodareni-hradu-za-prezidentovani-milose-zemana/' target='_blank' rel='noopener'>Transparency International ČR — kontrola NKÚ odhalila pochybení v hospodaření Hradu</a> · <a href='https://www.nku.cz/cz/pro-media/tiskove-zpravy/zverejneni-kontrolniho-zaveru-nku-c--22-32-hospodareni-kancelare-prezidenta-republiky-a-prispevkovych-organizaci-sprava-prazskeho-hradu-a-lesni-sprava-id15090/' target='_blank' rel='noopener'>NKÚ — tisková zpráva ke kontrolnímu závěru č. 22/32</a> · <a href='https://www.transparency.cz/transparency-se-podnetem-obraci-na-nku-aby-proveril-hospodareni-hradu/' target='_blank' rel='noopener'>TI — podnět NKÚ na prověření hospodaření Hradu</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-mynar-je-z-hradnich-kauz-definitivne-venku-rozhodli-po-dva-a-pul-roce-zalobci-289407' target='_blank' rel='noopener'>Seznam Zprávy — Mynář je z hradních kauz definitivně venku</a>",
+  "figures": [
+   [
+    "Miloš Zeman",
+    "prezident republiky v kontrolovaném období 2019–2021"
+   ],
+   [
+    "Vratislav Mynář",
+    "bývalý vedoucí Kanceláře prezidenta republiky; podezření na manipulace s majetkem Hradu se nepodařilo prokázat"
+   ],
+   [
+    "David Kotora",
+    "výkonný ředitel Transparency International ČR"
+   ],
+   [
+    "Petr Leyer",
+    "právník a člen správní rady Transparency International ČR"
+   ],
+   [
+    "Petr Pavel",
+    "prezident; jeho kancelář podala stížnost proti zastavení vyšetřování, VSZ v Praze ji zamítlo"
+   ]
   ],
-  "rok_zaciatok": 2019,
-  "rok_koniec": 2025,
-  "stav": "uzavrene"
+  "timeline": [
+   [
+    "červenec 2021",
+    "Transparency International ČR podává NKÚ podnět k prověření hospodaření Kanceláře prezidenta republiky",
+    true
+   ],
+   [
+    "únor 2022",
+    "NKÚ zahajuje kontrolu, která trvá do října 2022",
+    null
+   ],
+   [
+    "leden 2023",
+    "Kolegium NKÚ schvaluje kontrolní závěr č. 22/32",
+    true
+   ],
+   [
+    "duben 2024",
+    "Státní zástupce obžaloval Vratislava Mynáře v dotační kauze wellness penzionu v Osvětimanech",
+    null
+   ],
+   [
+    "leden 2025",
+    "Krajský soud ve Zlíně Mynáře nepravomocně zprostil obžaloby",
+    null
+   ],
+   [
+    "březen 2025",
+    "Žalobce se nevzdal odvolání, zprošťující rozsudek nabývá právní moci",
+    null
+   ],
+   [
+    "říjen 2025",
+    "Orgány činné v trestním řízení hradní kauzy odkládají",
+    null
+   ],
+   [
+    "5. listopad 2025",
+    "NKÚ zveřejňuje kontrolní závěr č. 22/32",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>149 tisíc korun</strong> – částka, kterou KPR uhradila z prostředků státního rozpočtu za právní zastoupení prezidenta v soudním sporu, přestože ji měla nést zastupovaná osoba",
+   "<strong>83 tisíce korun</strong> – dvojí platba dvěma dodavatelům stavebních prací za stejný předmět plnění u Správy Pražského hradu",
+   "<strong>1 195 500 korun</strong> – částka, kterou Lesní správa Lány proplatila bez právního důvodu"
+  ],
+  "courts": [
+   [
+    "leden 2025",
+    "Krajský soud ve Zlíně nepravomocně zprostil Vratislava Mynáře obžaloby pro dotační podvod",
+    null
+   ],
+   [
+    "březen 2025",
+    "Žalobce se rozhodl nepodat odvolání, zprošťující rozsudek nabyl právní moci",
+    null
+   ],
+   [
+    "říjen 2025",
+    "Orgány činné v trestním řízení hradní kauzy odložily; podezření na trestnou činnost exkancléře se podle TI nepodařilo prokázat",
+    true
+   ],
+   [
+    "2025",
+    "Vrchní státní zastupitelství v Praze zamítlo stížnost kanceláře prezidenta Petra Pavla proti zastavení vyšetřování",
+    null
+   ]
+  ]
+ },
+ "country": "CZ",
+ "themes": [
+  "korupce",
+  "verejne_finance",
+  "politika"
+ ],
+ "rok_zaciatok": 2019,
+ "rok_koniec": 2025,
+ "stav": "uzavreté (právoplatné)"
 }

@@ -94,6 +94,8 @@ for s in {c["slug"] for c in cz} | {c["slug"] for c in hu} | {c["slug"] for c in
     if e: en_map[s] = e
 
 # --- normalize enums + titles ---
+STAV_MAP = {"nevyresene": "nevyriešené", "uzavrene": "uzavreté (právoplatné)", "uzavreté": "uzavreté (právoplatné)",
+            "bežíci": "behí", "bežiaci": "behí"}
 def norm(c, mode):
     k = c.get("kategoria")
     if k in CZ2SK:
@@ -101,6 +103,7 @@ def norm(c, mode):
         c["kategoria"] = CZ2SK[k]
     elif mode == "en" and k in EN2SK:
         c["kategoria"] = EN2SK[k]
+    if c.get("stav") in STAV_MAP: c["stav"] = STAV_MAP[c["stav"]]
     key = (c.get("slug"), mode)
     if key in TITLE_FIX: c["title"] = TITLE_FIX[key]
 for lst, mode in ((sk_cz,"sk"),(sk_hu,"sk"),(sk_eu,"sk"),(list(en_map.values()),"en"),(cz,"orig"),(hu,"orig"),(eu,"orig"),(sk_list,"orig")):

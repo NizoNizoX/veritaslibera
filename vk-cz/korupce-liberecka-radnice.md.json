@@ -1,117 +1,117 @@
 {
-  "slug": "korupce-liberecka-radnice",
-  "emoji": "🏗️",
-  "title": "Korupce na liberecké radnici",
-  "period": "2024–",
-  "desc": "Dubnová razie NCOZ v Liberci přinesla obvinění osmi lidí — včetně náměstka primátora Petra Židka a šéfa firmy Syner Petra Syrovátka. Kauza má tři větve: zakázky na opravy komunikací, majetkové operace radnice a chystanou solární elektrárnu v Ralsku.",
-  "kategoria": "Korupce",
-  "videoUrls": [],
-  "sections": {
-    "intro": "<p>V úterý <strong>9. dubna 2024</strong> zasáhla Národní centrála proti organizovanému zločinu (NCOZ) ve dvou budovách liberecké radnice a v <strong>S toweru</strong>, který vlastní stavební firma Syner Group. Podle státního zastupitelství kriminalisté případ rozvětvili na <strong>tři části</strong> a hned první den obvinili sedm lidí. Šest z nich čelí obvinění kvůli zadávání veřejných zakázek na opravy komunikací v Liberci a v jednom případě i ve <strong>Smržovce</strong> – pro zjednání výhody při zadání veřejné zakázky, přijetí úplatku, podplácení, zneužití pravomoci úřední osoby a porušení povinnosti při správě cizího majetku. Podle náměstkyně ústecké krajské státní zástupkyně Kateřiny Doušové hrozí jednomu z obviněných úředníků tři až deset let vězení.</p><p>Druhá větev míří na náměstka primátora za ODS <strong>Petra Židka</strong>, který měl podle policie přijmout úplatek a zneužít pravomoc úřední osoby; hrozí mu až dvanáct let. Seznam Zprávy s odkazem na neveřejný soudní příkaz k domovní prohlídce napsaly, že Židek měl od Syneru získat <strong>1,7 milionu korun</strong> a výhodně byt a firmě dlouhodobě předávat tajné informace – například o podmínkách soutěže na miliardovou opravu plaveckého bazénu. Židek to odmítl komentovat a později uvedl, že se bude hájit právní cestou. O dva dny později byl obviněn i předseda představenstva Syner Group a prezident Bílých Tygrů <strong>Petr Syrovátko</strong> (podplácení a účastenství na zneužití pravomoci úřední osoby, tři až deset let); vinu odmítl jako „pouhé nedorozumění“ a zdůraznil, že jeho firma pro město deset let nic nestavěla.</p><p>Výkonná rada ODS oba muže vyloučila ze strany a Židek <strong>15. dubna 2024</strong> rezignoval na funkce náměstka primátora, radního a předsedy dozorčí rady libereckého dopravního podniku; koalice pokračovala bez ODS. Třetí větev se týká <strong>Libereckého kraje</strong>: podle serveru Náš Liberec kriminalisté prověřovali podezření z korupce kolem plánované krajské fotovoltaické elektrárny v <strong>Ralsku</strong>. Hejtman Martin Půta podal policii vysvětlení a vinu odmítl – v říjnu 2025 byl obviněn z neoznámení nabídky úplatku, která měla souviset právě s Ralskem a s údajnou pomocí při výměně ředitele společnosti Diamo, a v prosinci 2026 policie jeho stíhání odložila. V lednu 2025 zastupitelství kvůli formální chybě policie zrušilo obvinění dvou ze zadržených, v dubnu 2025 je NCOZ znovu obvinila a podle tehdejšího vyjádření státní zástupkyně vyšetřování nadále běží.</p>",
-    "sources_intro": "<a href='https://www.idnes.cz/liberec/zpravy/korupce-liberecka-radnice-syner-zasah-primator-zidek-zamecnik.A240410_092512_liberec-zpravy_cink' target='_blank' rel='noopener'>iDNES — policie obvinila sedm lidí, vyšetřuje tři kauzy</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-korupce-v-liberci-politik-slouzil-firme-syner-za-byt-a-penize-pise-policie-249704' target='_blank' rel='noopener'>Seznam Zprávy — firma nastrčila politika na radnici</a> · <a href='https://www.irozhlas.cz/zpravy-domov/dva-obvinene-z-korupcni-kauzy-v-liberci-poslal-soud-do-vazby-zbylych-pet-je_2404111614_tkz' target='_blank' rel='noopener'>iROZHLAS — dva obvinění ve vazbě, pět na svobodě</a> · <a href='https://www.odkryto.cz/jedna-z-vetvi-liberecke-korupcni-kauzy-se-zbortila/' target='_blank' rel='noopener'>Odkryto.cz — jedna z větví kauzy se zbortila</a> · <a href='https://liberecka.drbna.cz/krimi/38974-z-korupce-v-liberci-policie-opet-stiha-dva-lidi-kterym-bylo-stihani-zruseno.html' target='_blank' rel='noopener'>Drbna — policie znovu stíhá dva lidi</a>",
-    "figures": [
-      [
-        "Petr Židek",
-        "náměstek primátora Liberce za ODS pro majetkovou správu a sport, obviněný z přijetí úplatku; v dubnu 2024 rezignoval"
-      ],
-      [
-        "Petr Syrovátko",
-        "předseda představenstva Syner Group a prezident hokejového klubu Bílí Tygři Liberec, obviněný z podplácení"
-      ],
-      [
-        "Lukáš Hýbner",
-        "bývalý vedoucí odboru správy veřejného majetku libereckého magistrátu, obviněný; v dubnu 2024 ve vazbě"
-      ],
-      [
-        "Josef Nadrchal",
-        "jednatel společnosti Investing CZ, obviněný; podle Odkryto.cz mu měl Hýbner přihrát zakázku na rekonstrukci opěrných zdí"
-      ],
-      [
-        "Jaroslav Zámečník",
-        "primátor Liberce (Starostové pro Liberecký kraj), který po zadržení Židka převzal jeho agendu"
-      ],
-      [
-        "Martin Půta",
-        "hejtman Libereckého kraje (SLK), kvůli třetí větvi podal policii vysvětlení; později obviněn a stíhání odloženo"
-      ]
-    ],
-    "timeline": [
-      [
-        "9. duben 2024",
-        "NCOZ zasahuje ve dvou budovách radnice a v S toweru; obviněno sedm lidí ve třech větvích",
-        true
-      ],
-      [
-        "11. duben 2024",
-        "Okresní soud v Liberci uvalil vazbu na Hýbnera a Nadrchala; hejtman Půta podal policii vysvětlení",
-        null
-      ],
-      [
-        "12. duben 2024",
-        "Obviněn Petr Syrovátko, počet obviněných roste na osm; výkonná rada ODS ruší členství Židkovi i Syrovátkovi",
-        null
-      ],
-      [
-        "15. duben 2024",
-        "Židek rezignuje na funkce náměstka primátora, radního a předsedy dozorčí rady dopravního podniku; koalice pokračuje bez ODS",
-        null
-      ],
-      [
-        "6. leden 2025",
-        "Krajské zastupitelství v Ústí nad Labem ruší obvinění Hýbnera a Nadrchala kvůli formálnímu nedostatku v odůvodnění",
-        true
-      ],
-      [
-        "9. duben 2025",
-        "NCOZ oba muže znovu obvinila; v první větvi je podle státní zástupkyně stíháno šest lidí",
-        true
-      ],
-      [
-        "15. říjen 2025",
-        "Hejtman Půta dostává usnesení o zahájení stíhání pro neoznámení nabídky úplatku kvůli třetí větvi (Ralsko)",
-        null
-      ],
-      [
-        "2. prosinec 2026",
-        "Policie stíhání Půty odložila; Půta obvinění od počátku odmítal",
-        null
-      ]
-    ],
-    "financial": [
-      "<strong>1,7 milionu korun</strong> a výhodně nabytý byt – podle policejního usnesení, z nějž citovaly Seznam Zprávy, měl takto Syner odměnit náměstka Židka",
-      "<strong>miliardová oprava plaveckého bazénu</strong> – soutěž, o jejíchž podmínkách měl Židek podle policie předávat firmě informace",
-      "<strong>bezmála 900 tisíc korun</strong> bez daně – poslední zakázka, kterou Syner podle Hlídače státu získal od Liberce (2014); Syrovátko uvedl, že firma pro město deset let nic nestavěla"
-    ],
-    "courts": [
-      [
-        "11. duben 2024",
-        "Okresní soud v Liberci uvalil vazbu na Lukáše Hýbnera a Josefa Nadrchala; jeden z nich podal stížnost ke krajskému soudu",
-        true
-      ],
-      [
-        "6. leden 2025",
-        "Krajské státní zastupitelství v Ústí nad Labem zrušilo obvinění Hýbnera a Nadrchala; podle Odkryto.cz šlo o reakci na to, že policisté opakovaně prohledali Hýbnerovu kancelář bez potřebného povolení",
-        null
-      ],
-      [
-        "9. duben 2025",
-        "NCOZ oba muže znovu obvinila; podle Doušové bylo v první větvi stíháno šest obviněných, ve druhé dva",
-        null
-      ],
-      [
-        "2. prosinec 2026",
-        "Policie odložila stíhání hejtmana Půty pro neoznámení nabídky úplatku",
-        true
-      ]
-    ]
-  },
-  "country": "CZ",
-  "themes": [
-    "korupce",
-    "politika",
-    "verejne_zakazky"
+ "slug": "korupce-liberecka-radnice",
+ "emoji": "🏗️",
+ "title": "Korupce na liberecké radnici",
+ "period": "2024–",
+ "desc": "Dubnová razie NCOZ v Liberci přinesla obvinění osmi lidí — včetně náměstka primátora Petra Židka a šéfa firmy Syner Petra Syrovátka. Kauza má tři větve: zakázky na opravy komunikací, majetkové operace radnice a chystanou solární elektrárnu v Ralsku.",
+ "kategoria": "Korupce",
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p>V úterý <strong>9. dubna 2024</strong> zasáhla Národní centrála proti organizovanému zločinu (NCOZ) ve dvou budovách liberecké radnice a v <strong>S toweru</strong>, který vlastní stavební firma Syner Group. Podle státního zastupitelství kriminalisté případ rozvětvili na <strong>tři části</strong> a hned první den obvinili sedm lidí. Šest z nich čelí obvinění kvůli zadávání veřejných zakázek na opravy komunikací v Liberci a v jednom případě i ve <strong>Smržovce</strong> – pro zjednání výhody při zadání veřejné zakázky, přijetí úplatku, podplácení, zneužití pravomoci úřední osoby a porušení povinnosti při správě cizího majetku. Podle náměstkyně ústecké krajské státní zástupkyně Kateřiny Doušové hrozí jednomu z obviněných úředníků tři až deset let vězení.</p><p>Druhá větev míří na náměstka primátora za ODS <strong>Petra Židka</strong>, který měl podle policie přijmout úplatek a zneužít pravomoc úřední osoby; hrozí mu až dvanáct let. Seznam Zprávy s odkazem na neveřejný soudní příkaz k domovní prohlídce napsaly, že Židek měl od Syneru získat <strong>1,7 milionu korun</strong> a výhodně byt a firmě dlouhodobě předávat tajné informace – například o podmínkách soutěže na miliardovou opravu plaveckého bazénu. Židek to odmítl komentovat a později uvedl, že se bude hájit právní cestou. O dva dny později byl obviněn i předseda představenstva Syner Group a prezident Bílých Tygrů <strong>Petr Syrovátko</strong> (podplácení a účastenství na zneužití pravomoci úřední osoby, tři až deset let); vinu odmítl jako „pouhé nedorozumění“ a zdůraznil, že jeho firma pro město deset let nic nestavěla.</p><p>Výkonná rada ODS oba muže vyloučila ze strany a Židek <strong>15. dubna 2024</strong> rezignoval na funkce náměstka primátora, radního a předsedy dozorčí rady libereckého dopravního podniku; koalice pokračovala bez ODS. Třetí větev se týká <strong>Libereckého kraje</strong>: podle serveru Náš Liberec kriminalisté prověřovali podezření z korupce kolem plánované krajské fotovoltaické elektrárny v <strong>Ralsku</strong>. Hejtman Martin Půta podal policii vysvětlení a vinu odmítl – v říjnu 2025 byl obviněn z neoznámení nabídky úplatku, která měla souviset právě s Ralskem a s údajnou pomocí při výměně ředitele společnosti Diamo, a v prosinci 2026 policie jeho stíhání odložila. V lednu 2025 zastupitelství kvůli formální chybě policie zrušilo obvinění dvou ze zadržených, v dubnu 2025 je NCOZ znovu obvinila a podle tehdejšího vyjádření státní zástupkyně vyšetřování nadále běží.</p>",
+  "sources_intro": "<a href='https://www.idnes.cz/liberec/zpravy/korupce-liberecka-radnice-syner-zasah-primator-zidek-zamecnik.A240410_092512_liberec-zpravy_cink' target='_blank' rel='noopener'>iDNES — policie obvinila sedm lidí, vyšetřuje tři kauzy</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-korupce-v-liberci-politik-slouzil-firme-syner-za-byt-a-penize-pise-policie-249704' target='_blank' rel='noopener'>Seznam Zprávy — firma nastrčila politika na radnici</a> · <a href='https://www.irozhlas.cz/zpravy-domov/dva-obvinene-z-korupcni-kauzy-v-liberci-poslal-soud-do-vazby-zbylych-pet-je_2404111614_tkz' target='_blank' rel='noopener'>iROZHLAS — dva obvinění ve vazbě, pět na svobodě</a> · <a href='https://www.odkryto.cz/jedna-z-vetvi-liberecke-korupcni-kauzy-se-zbortila/' target='_blank' rel='noopener'>Odkryto.cz — jedna z větví kauzy se zbortila</a> · <a href='https://liberecka.drbna.cz/krimi/38974-z-korupce-v-liberci-policie-opet-stiha-dva-lidi-kterym-bylo-stihani-zruseno.html' target='_blank' rel='noopener'>Drbna — policie znovu stíhá dva lidi</a>",
+  "figures": [
+   [
+    "Petr Židek",
+    "náměstek primátora Liberce za ODS pro majetkovou správu a sport, obviněný z přijetí úplatku; v dubnu 2024 rezignoval"
+   ],
+   [
+    "Petr Syrovátko",
+    "předseda představenstva Syner Group a prezident hokejového klubu Bílí Tygři Liberec, obviněný z podplácení"
+   ],
+   [
+    "Lukáš Hýbner",
+    "bývalý vedoucí odboru správy veřejného majetku libereckého magistrátu, obviněný; v dubnu 2024 ve vazbě"
+   ],
+   [
+    "Josef Nadrchal",
+    "jednatel společnosti Investing CZ, obviněný; podle Odkryto.cz mu měl Hýbner přihrát zakázku na rekonstrukci opěrných zdí"
+   ],
+   [
+    "Jaroslav Zámečník",
+    "primátor Liberce (Starostové pro Liberecký kraj), který po zadržení Židka převzal jeho agendu"
+   ],
+   [
+    "Martin Půta",
+    "hejtman Libereckého kraje (SLK), kvůli třetí větvi podal policii vysvětlení; později obviněn a stíhání odloženo"
+   ]
   ],
-  "rok_zaciatok": 2024,
-  "rok_koniec": null,
-  "stav": "nevyresene"
+  "timeline": [
+   [
+    "9. duben 2024",
+    "NCOZ zasahuje ve dvou budovách radnice a v S toweru; obviněno sedm lidí ve třech větvích",
+    true
+   ],
+   [
+    "11. duben 2024",
+    "Okresní soud v Liberci uvalil vazbu na Hýbnera a Nadrchala; hejtman Půta podal policii vysvětlení",
+    null
+   ],
+   [
+    "12. duben 2024",
+    "Obviněn Petr Syrovátko, počet obviněných roste na osm; výkonná rada ODS ruší členství Židkovi i Syrovátkovi",
+    null
+   ],
+   [
+    "15. duben 2024",
+    "Židek rezignuje na funkce náměstka primátora, radního a předsedy dozorčí rady dopravního podniku; koalice pokračuje bez ODS",
+    null
+   ],
+   [
+    "6. leden 2025",
+    "Krajské zastupitelství v Ústí nad Labem ruší obvinění Hýbnera a Nadrchala kvůli formálnímu nedostatku v odůvodnění",
+    true
+   ],
+   [
+    "9. duben 2025",
+    "NCOZ oba muže znovu obvinila; v první větvi je podle státní zástupkyně stíháno šest lidí",
+    true
+   ],
+   [
+    "15. říjen 2025",
+    "Hejtman Půta dostává usnesení o zahájení stíhání pro neoznámení nabídky úplatku kvůli třetí větvi (Ralsko)",
+    null
+   ],
+   [
+    "2. prosinec 2026",
+    "Policie stíhání Půty odložila; Půta obvinění od počátku odmítal",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>1,7 milionu korun</strong> a výhodně nabytý byt – podle policejního usnesení, z nějž citovaly Seznam Zprávy, měl takto Syner odměnit náměstka Židka",
+   "<strong>miliardová oprava plaveckého bazénu</strong> – soutěž, o jejíchž podmínkách měl Židek podle policie předávat firmě informace",
+   "<strong>bezmála 900 tisíc korun</strong> bez daně – poslední zakázka, kterou Syner podle Hlídače státu získal od Liberce (2014); Syrovátko uvedl, že firma pro město deset let nic nestavěla"
+  ],
+  "courts": [
+   [
+    "11. duben 2024",
+    "Okresní soud v Liberci uvalil vazbu na Lukáše Hýbnera a Josefa Nadrchala; jeden z nich podal stížnost ke krajskému soudu",
+    true
+   ],
+   [
+    "6. leden 2025",
+    "Krajské státní zastupitelství v Ústí nad Labem zrušilo obvinění Hýbnera a Nadrchala; podle Odkryto.cz šlo o reakci na to, že policisté opakovaně prohledali Hýbnerovu kancelář bez potřebného povolení",
+    null
+   ],
+   [
+    "9. duben 2025",
+    "NCOZ oba muže znovu obvinila; podle Doušové bylo v první větvi stíháno šest obviněných, ve druhé dva",
+    null
+   ],
+   [
+    "2. prosinec 2026",
+    "Policie odložila stíhání hejtmana Půty pro neoznámení nabídky úplatku",
+    true
+   ]
+  ]
+ },
+ "country": "CZ",
+ "themes": [
+  "korupce",
+  "politika",
+  "verejne_zakazky"
+ ],
+ "rok_zaciatok": 2024,
+ "rok_koniec": null,
+ "stav": "nevyriešené"
 }

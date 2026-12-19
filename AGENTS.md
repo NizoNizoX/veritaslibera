@@ -28,7 +28,7 @@ cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.j
    "intro": "2-3 odseky HTML <p>...</p>, <strong> na kľúčové mená/čísla",
    "sources_intro": "<a href=...>label</a> oddelené ' · ' — PRVÝ anchor je zdrojové dossier, 2-4 ďalšie primárne zdroje",
    "figures": [ ["meno", "role/popis"] ],          // 3-6
-   "timeline": [ ["date", "event", true|null] ],   // 6-10; presne 1-3 majú true (zlomové body)
+   "timeline": [ [ "date", "event", true|null] ],   // pri nových kartách 6-10; append pri update môže prekročiť 10 (validátor vyžaduje min 6); presne 1-3 majú true (zlomové body)
    "financial": [ "<strong>číslo</strong> kontext" ],  // 0-5
    "courts": [ ["date/rok", "rozhodnutie", true|null] ] // 0-5
  }
@@ -54,7 +54,7 @@ cez Cloudflare Worker+KV. Zatiaľ platí: **obsah sa mení iba commitom `cases.j
 2. **Generovanie**: subagent na modeli **deepseek-chat (provider `deepseek`) alebo gemini-flash-lite (provider `google`)**.
    **NIKDY DashScope/Alibaba qwen modely** — texty s násilím/extrémizmom deterministicky odmietnu (`HTTP 400 data_inspection_failed`) uprostred práce. Toto zablokovalo 2 z 12 dávok pri buildu archívu.
    V prompte subagentovi: presná schéma sekcie 2, tvrdé pravidlá sekcie 3, výsledok zapísať SUBOROM (`write_file`), do odpovede len cesty + validačný riadok (nepchať JSON do kontextu — vie mať státisíce znakov).
-3. **Validácia** (skriptom, nie očami): title<=50, kategoria zo 8, period regex `\d{4}(–\d{4}|–)`, figures 3-6, timeline 6-10 s 1-3× true, financial 0-5, courts 0-5, intro>=2 `<p>`, správny prvý anchor, žiadne cudzie mesiace v SK (POZOR: validačný regex musí byť case-sensitive — `november/december/september/august` sú zhodné SK/EN, case-insensitive dáva false positive), oEmbed 200 pre každé video.
+3. **Validácia** (skriptom, nie očami): title<=50, kategoria zo 8, period regex `\d{4}(–\d{4}|–)`, figures 3-6, timeline min 6 (nové karty 6-10, append môže prekročiť) s 1-3× true, financial 0-5, courts 0-5, intro>=2 `<p>`, správny prvý anchor, žiadne cudzie mesiace v SK (POZOR: validačný regex musí byť case-sensitive — `november/december/september/august` sú zhodné SK/EN, case-insensitive dáva false positive), oEmbed 200 pre každé video.
 4. **Záloha dát** (mimo repa, na PC Miloša): `C:\Users\nizo\veritaslibera-cases-master.json` (SK), `C:\Users\nizo\vk-cases\<slug>.json`, `C:\Users\nizo\vk-en\<slug>.json`. Stav 19.12.2026: `cases.json` sk:65 / en:119 / cz:17 / sk_cz:17 / hu:13 / sk_hu:13 / eu:30 / sk_eu:30 = 125 kariet — autoritatívny súhrn je vždy HANDOFF.md §2 + live, tu len backup cesty.
 5. **Rebuild `cases.json`**: `C:\Users\nizo\build_cases_json.py` (zlúči master + inline + vk-en) alebo append priamo do poľa.
 6. **Commit + push** (sekcia 6).
