@@ -1,0 +1,50 @@
+{
+ "slug": "wirecard",
+ "emoji": "💳",
+ "title": "Wirecard: pád miliardového kolosu z DAXu",
+ "period": "2018–",
+ "desc": "Po odmietnutí auditu a vyjadrení filipínskej centrálnej banky podal Wirecard v júni 2020 ako prvá firma z DAXu insolvenčný návrh. Trestné stíhanie bývalého šéfa Markusa Brauna vyvrcholilo záverečnými rečami v decembri 2026; rozsudok má padnúť 14. januára 2027.",
+ "kategoria": "Organizovaný zločin",
+ "country": "DE",
+ "themes": ["organizovaný_zločin", "digital"],
+ "stav": "behí",
+ "rok_zaciatok": 2018,
+ "rok_koniec": null,
+ "videoUrls": [
+  ["Ls_ZGqXFqcs", "DW Documentary", "Kauza Wirecard: zločiny v bielom línci"]
+ ],
+ "sections": {
+  "intro": "<p>Platobná prevádzka, ktorá sa stala ťažkou váhou indexu DAX: na jeseň 2018 Wirecard vstúpil do DAXu a s tržnou hodnotou okolo <strong>24 mld. eur</strong> bol dočasne drahší ako Deutsche Bank. V lete 2020 sa kartový dom zrútil: audítori <strong>EY</strong> 18. júna 2020 odmietli podpísať výročnú správu za rok 2019, pretože sa nenašli dôkazy o <strong>1,9 mld. eur</strong> na ázijských zvereneckých účtoch, a 21. júna Filipínska centrálna banka poprela, že by také prostriedky v krajine existovali. <strong>25. júna 2020</strong> podal Wirecard ako prvá spoločnosť z DAXu insolvenčný návrh; insolvenčným správcom sa stal <strong>Michael Jaffé</strong>.</p><p>Prokuratúra viní vedenie z bandenbetrugu (organizovaný podvod v bande), falšovania účtovníctva, manipulácie trhu a sprenevery. 8. decembra 2022 sa pred Okresným súdom v Mníchove I začal trestný proces proti bývalému šéfovi <strong>Markusovi Braunovi</strong>; spolužalovaný bývalý hlavný účtovník <strong>Stephan von Erffa</strong> vystupuje ako svedok činu. Bývalý manažér <strong>Jan Marsalek</strong> je na úteku — investigatívny tím Spiegel/ZDF/PBS Frontline zdokumentoval v roku 2025 jeho agentúrny život v Moskve a rakúska justícia v spojitosti s prípadom obvinila bývalého dôstojníka tajnej služby z vlastizrady.</p><p>Po takmer štyroch rokoch dokazovania prokuratúra 10. decembra 2026 požadovala pre Brauna <strong>13 rokov</strong> a senát naznačil trest blízko horných hranice 15 rokov; obhajoba 17. decembra žiadala oslobodenie. Braun sedí šesť a pol roka vo väzbe bez rozsudku. Rozsudok má predseda senátu Markus Födisch vyhlásiť <strong>14. januára 2027</strong>.</p>",
+  "sources_intro": "<a href='https://www.nzz.ch/wirtschaft/wirecard-prozessauftakt-die-chronik-des-betrugsskandals-ld.1715294' target='_blank' rel='noopener'>NZZ — chronika podvodného a insolvenčného prípadu</a> · <a href='https://www.dw.com/de/wirecard-kollabiert-nach-bilanzskandal/a-53936173' target='_blank' rel='noopener'>DW — kolaps po účtovnom podvode (25. jún 2020)</a> · <a href='https://www.br.de/nachrichten/wirtschaft/der-wirecard-skandal-eine-chronologie,TP8vjjT' target='_blank' rel='noopener'>BR — časová os: ad-hoc oznámenie, insolvencia, rozhodnutia BGH</a> · <a href='https://www.reuters.com/de/unternehmen/verteidigerin-fordert-freispruch-fr-ex-wirecard-chef-2026-12-17/' target='_blank' rel='noopener'>Reuters — záverečná reč obhajoby, termín rozsudku 14. 1. 2027</a> · <a href='https://www.faz.net/aktuell/wirtschaft/markus-braun-scheitert-am-bgh-chubb-muss-keine-weiteren-anwaltskosten-zahlen-201738292.html' target='_blank' rel='noopener'>FAZ — BGH zamietol Braunovu žalobu za D&O poistenie (2. december 2026)</a> · <a href='https://www.dw.com/de/wirecard-milliarden-nicht-auf-den-philippinen/a-53889595' target='_blank' rel='noopener'>DW — filipínska centrálna banka poprela zverenecké účty</a>",
+  "figures": [
+   ["Markus Braun", "bývalý generálny riaditeľ, šesť a pol roka vo väzbe bez rozsudku, obžalovaný okrem iného z organizovaného podvodu v bande"],
+   ["Jan Marsalek", "bývalý manažér na úteku; podľa joint vyšetrovania (2025) žije v Moskve"],
+   ["Stephan von Erffa", "bývalý hlavný účtovník, spolužalovaný a svedok činu"],
+   ["Michael Jaffé", "insolvenčný správca"]
+  ],
+  "timeline": [
+   ["jeseň 2018", "Wirecard vstupuje do DAXu a s hodnotou okolo 24 mld. eur je dočasne drahší ako Deutsche Bank", null],
+   ["28. apríla 2020", "Špeciálny audit KPMG vystavuje spoločnosti zlé známky v oblasti kontrol", null],
+   ["18. júna 2020", "EY odmieta podpísať účtovnú závierku za rok 2019: chýbajú dôkazy o 1,9 mld. eur na ázijských zvereneckých účtoch; BaFin podáva trestné oznámenie", true],
+   ["21. júna 2020", "Filipínska centrálna banka popiera, že by sporné prostriedky v krajine existovali", null],
+   ["25. júna 2020", "Wirecard ako prvá firma z DAXu podáva insolvenčný návrh; Jaffé sa stáva insolvenčným správcom", true],
+   ["5. mája 2022", "V občianskom konaní Mníchovský okresný súd I dodatočne vyhlásil účtovné závierky 2017 a 2018 za neplatné", null],
+   ["8. decembra 2022", "Pred Mníchovským okresným súdom I sa začína trestný proces proti Braunovi; von Erffa vystupuje ako svedok činu", null],
+   ["10. decembra 2026", "Prokuratúra požaduje pre Brauna 13 rokov; senát naznačuje trest blízko hornej hranice 15 rokov", true],
+   ["17. decembra 2026", "Obhajoba žiada oslobodenie; Braun je šesť a pol roka vo väzbe bez rozsudku", null],
+   ["14. januára 2027", "Stanovený termín vyhlásenia rozsudku nad Markusom Braunom (sudca Markus Födisch)", null]
+  ],
+  "financial": [
+   "<strong>1,9 mld. eur</strong> malo ležať na filipínskych zvereneckých účtoch — zhruba štvrtina bilancie; podľa centrálnej banky a EY nikdy neexistovali",
+   "<strong>~24 mld. eur</strong> maximálna tržná hodnota v roku 2018 — dočasne viac ako Deutsche Bank",
+   "<strong>8,5 mld. eur</strong> požadovali oklamaní akcionári — BGH ich v novembri 2025 odkázal na insolvenčnú podstatu (podriadené pohľadávky)",
+   "<strong>15 mil. eur</strong> namiesto požadovaných 25 mil. z D&O poistenia: BGH zamietol Braunovu opravu definitívne v decembri 2026"
+  ],
+  "courts": [
+   ["5. mája 2022", "Mníchovský okresný súd I (občianske právo): účtovné závierky 2017 a 2018 dodatočne za neplatné", null],
+   ["13. novembra 2025", "Uznesenie BGH: akcionári Wirecardu pri insolvenčnej podstate nedostanú nič", true],
+   ["2. decembra 2026", "BGH: opravné prostriedky Brauna a von Erffa voči D&O poisťovni Chubb zamietnuté", null],
+   ["14. januára 2027", "Očakávaný rozsudok v trestnej veci proti Braunovi", null]
+  ]
+ }
+}

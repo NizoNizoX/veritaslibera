@@ -1,0 +1,51 @@
+{
+ "slug": "wirecard",
+ "emoji": "💳",
+ "title": "Wirecard: collapse of a DAX billion-euro giant",
+ "period": "2018–",
+ "desc": "After EY refused to sign off the accounts and the Philippine central bank denied the trust balances existed, Wirecard became the first DAX company ever to file for insolvency in June 2020. The criminal trial against ex-CEO Markus Braun closed with pleadings in December 2026; judgment is due on 14 January 2027.",
+ "kategoria": "Organizovaný zločin",
+ "kategoria_en": "Organised crime",
+ "country": "DE",
+ "themes": ["organizovaný_zločin", "digital"],
+ "stav": "behí",
+ "rok_zaciatok": 2018,
+ "rok_koniec": null,
+ "videoUrls": [
+  ["Ls_ZGqXFqcs", "DW Documentary", "The Wirecard scandal: white-collar swindlers and their schemes"]
+ ],
+ "sections": {
+  "intro": "<p>From payment processor to DAX heavyweight: in autumn 2018 Wirecard joined the DAX index and, at some €24 billion, was briefly worth more than Deutsche Bank. The house of cards fell in summer 2020: on 18 June 2020 auditors <strong>EY</strong> refused to sign the 2019 accounts because evidence of €1.9 billion held in Asian trust accounts could not be obtained, and on 21 June the Philippine central bank denied that such balances existed in the country. On <strong>25 June 2020</strong> Wirecard became the first DAX company ever to file for insolvency; <strong>Michael Jaffé</strong> was appointed insolvency administrator.</p><p>Prosecutors charge the management with commercial <strong>gang fraud</strong>, accounting manipulation, market manipulation and breach of trust. On 8 December 2022 the criminal trial opened at the Munich Regional Court I against ex-CEO <strong>Markus Braun</strong>; co-defendant and former chief accountant <strong>Stephan von Erffa</strong> testifies as a crown witness. Ex-manager <strong>Jan Marsalek</strong> remains at large — a joint investigation by Spiegel, ZDF and PBS Frontline documented his agent life in Moscow in 2025, and Austrian prosecutors have charged a former intelligence official with treason in the case's orbit.</p><p>After nearly four years of evidence-taking, the prosecution demanded <strong>13 years</strong> for Braun on 10 December 2026, with the court signalling a sentence near the 15-year maximum; the defence called for acquittal on 17 December. Braun has spent six and a half years in pre-trial detention without a verdict. Presiding judge Markus Födisch is scheduled to hand down judgment on <strong>14 January 2027</strong>.</p>",
+  "sources_intro": "<a href='https://www.nzz.ch/wirtschaft/wirecard-prozessauftakt-die-chronik-des-betrugsskandals-ld.1715294' target='_blank' rel='noopener'>NZZ — chronicle of the fraud and insolvency case</a> · <a href='https://www.dw.com/de/wirecard-kollabiert-nach-bilanzskandal/a-53936173' target='_blank' rel='noopener'>DW — collapse after accounting scandal (25 June 2020)</a> · <a href='https://www.br.de/nachrichten/wirtschaft/der-wirecard-skandal-eine-chronologie,TP8vjjT' target='_blank' rel='noopener'>BR — timeline: ad-hoc notice, insolvency, BGH rulings</a> · <a href='https://www.reuters.com/de/unternehmen/verteidigerin-fordert-freispruch-fr-ex-wirecard-chef-2026-12-17/' target='_blank' rel='noopener'>Reuters — defence pleading, judgment set for 14 Jan 2027</a> · <a href='https://www.faz.net/aktuell/wirtschaft/markus-braun-scheitert-am-bgh-chubb-muss-keine-weiteren-anwaltskosten-zahlen-201738292.html' target='_blank' rel='noopener'>FAZ — BGH rejects Braun's D&O appeal (2 December 2026)</a> · <a href='https://www.dw.com/de/wirecard-milliarden-nicht-auf-den-philippinen/a-53889595' target='_blank' rel='noopener'>DW — Philippine central bank denies trust balances</a>",
+  "figures": [
+   ["Markus Braun", "ex-CEO, in pre-trial detention for six and a half years, charged with gang fraud among others"],
+   ["Jan Marsalek", "ex-manager at large; reported to be living in Moscow (2025 joint investigation)"],
+   ["Stephan von Erffa", "ex-chief accountant, co-defendant turned crown witness"],
+   ["Michael Jaffé", "insolvency administrator"]
+  ],
+  "timeline": [
+   ["Autumn 2018", "Wirecard is admitted to the DAX and, at around €24 billion, briefly worth more than Deutsche Bank", null],
+   ["28 April 2020", "KPMG special audit delivers a damning assessment of internal controls", null],
+   ["18 June 2020", "EY refuses to sign the 2019 accounts: no proof of €1.9 billion in Asian trust accounts; BaFin files criminal charges", true],
+   ["21 June 2020", "Philippine central bank denies that the alleged trust balances exist in the country", null],
+   ["25 June 2020", "Wirecard becomes the first DAX company ever to file for insolvency; Jaffé appointed administrator", true],
+   ["5 May 2022", "In civil proceedings the Munich Regional Court I declares the 2017 and 2018 accounts void", null],
+   ["8 December 2022", "Criminal trial against ex-CEO Braun opens at Munich Regional Court I; von Erffa turns crown witness", null],
+   ["10 December 2026", "Prosecution demands 13 years for Braun; court signals a sentence near the 15-year maximum", true],
+   ["17 December 2026", "Defence calls for acquittal; Braun has spent six and a half years in pre-trial detention without verdict", null],
+   ["14 January 2027", "Scheduled judgment against Markus Braun (Judge Markus Födisch)", null]
+  ],
+  "financial": [
+   "<strong>€1.9 billion</strong> allegedly held in Philippine trust accounts — about a quarter of the balance sheet; never existed, per the central bank and EY",
+   "<strong>~€24 billion</strong> peak market value in 2018 — briefly more than Deutsche Bank",
+   "<strong>€8.5 billion</strong> claimed by wronged shareholders — in November 2025 the BGH relegated them to the insolvency estate (subordinated)",
+   "<strong>€15 million</strong> D&O cover instead of the €25 million sought: BGH definitively rejected Braun's appeal in December 2026"
+  ],
+  "courts": [
+   ["5 May 2022", "Munich Regional Court I (civil): 2017 and 2018 accounts declared void retroactively", null],
+   ["13 November 2025", "BGH landmark ruling: Wirecard shareholders get nothing from the insolvency estate", true],
+   ["2 December 2026", "BGH: Braun's and von Erffa's appeals against D&O insurer Chubb rejected", null],
+   ["14 January 2027", "Expected judgment in the criminal trial against Braun", null]
+  ]
+ }
+}

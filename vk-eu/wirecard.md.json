@@ -1,0 +1,50 @@
+{
+ "slug": "wirecard",
+ "emoji": "💳",
+ "title": "Wirecard: Absturz eines DAX-Milliardenkonzerns",
+ "period": "2018–",
+ "desc": "Nach dem Prüfverweis von EY und dem Dementi der philippinischen Zentralbank stellte Wirecard im Juni 2020 als erster DAX-Konzern Insolvenzantrag. Der Strafprozess gegen Ex-Chef Markus Braun endete im Dezember 2026 mit Plädoyers; das Urteil soll am 14. Januar 2027 fallen.",
+ "kategoria": "Organizovaný zločin",
+ "country": "DE",
+ "themes": ["organizovaný_zločin", "digital"],
+ "stav": "behí",
+ "rok_zaciatok": 2018,
+ "rok_koniec": null,
+ "videoUrls": [
+  ["Ls_ZGqXFqcs", "DW Documentary", "Der Wirecard-Skandal: kriminelles Geschäftsgebaren im weißen Kittel"]
+ ],
+ "sections": {
+  "intro": "<p>Vom Zahlungsdienstleister zum DAX-Schwergewicht: Im Herbst 2018 stieg Wirecard in den DAX auf und war mit rund <strong>24 Mrd. Euro</strong> zeitweise mehr wert als die Deutsche Bank. Im Sommer 2020 fiel das Kartenhaus in sich zusammen: Die Prüfer von <strong>EY</strong> verweigerten am 18. Juni 2020 das Testat für die Bilanz 2019, weil Nachweise über <strong>1,9 Mrd. Euro</strong> auf asiatischen Treuhandkonten fehlten, und die philippinische Zentralbank dementierte am 21. Juni, dass solche Guthaben im Land existieren. Am <strong>25. Juni 2020</strong> stellte Wirecard als erster DAX-Konzern überhaupt Insolvenzantrag; zum Insolvenzverwalter wurde <strong>Michael Jaffé</strong> bestellt.</p><p>Die Staatsanwaltschaft wirft dem Management gewerbsmäßigen <strong>Bandenbetrug</strong>, Bilanzfälschung, Marktmanipulation und Untreue vor. Am 8. Dezember 2022 begann vor dem Landgericht München I der Strafprozess gegen Ex-Vorstandschef <strong>Markus Braun</strong>; der mitangeklagte Ex-Chefbuchhalter <strong>Stephan von Erffa</strong> trat als Kronzeuge auf. Der frühere Manager <strong>Jan Marsalek</strong> ist auf der Flucht – ein Rechercheverbund aus Spiegel, ZDF und PBS Frontline dokumentierte 2025 sein Agentenleben in Moskau; im Umfeld des Falls ermittelt die österreichische Justiz wegen Landesverrats gegen einen früheren Verfassungsschützer.</p><p>Nach bald vierjähriger Beweisaufnahme forderte die Staatsanwaltschaft am <strong>10. Dezember 2026</strong> 13 Jahre Haft für Braun; die Kammer deutete eine Strafe nahe der Höchstgrenze von 15 Jahren an, die Verteidigung verlangte am 17. Dezember Freispruch. Braun sitzt seit sechseinhalb Jahren ohne Urteil in Untersuchungshaft. Das Urteil will Richter Markus Födisch am <strong>14. Januar 2027</strong> verkünden.</p>",
+  "sources_intro": "<a href='https://www.nzz.ch/wirtschaft/wirecard-prozessauftakt-die-chronik-des-betrugsskandals-ld.1715294' target='_blank' rel='noopener'>NZZ — Chronik des Betrugs- und Insolvenzfalls</a> · <a href='https://www.dw.com/de/wirecard-kollabiert-nach-bilanzskandal/a-53936173' target='_blank' rel='noopener'>DW — Kollaps nach Bilanzskandal (25. Juni 2020)</a> · <a href='https://www.br.de/nachrichten/wirtschaft/der-wirecard-skandal-eine-chronologie,TP8vjjT' target='_blank' rel='noopener'>BR — Chronologie: Ad-hoc-Meldung, Insolvenz, BGH-Urteile</a> · <a href='https://www.reuters.com/de/unternehmen/verteidigerin-fordert-freispruch-fr-ex-wirecard-chef-2026-12-17/' target='_blank' rel='noopener'>Reuters — Plädoyer der Verteidigung, Urteilstermin 14.1.2027</a> · <a href='https://www.faz.net/aktuell/wirtschaft/markus-braun-scheitert-am-bgh-chubb-muss-keine-weiteren-anwaltskosten-zahlen-201738292.html' target='_blank' rel='noopener'>FAZ — BGH weist Brauns D&O-Revision ab (2. Dezember 2026)</a> · <a href='https://www.dw.com/de/wirecard-milliarden-nicht-auf-den-philippinen/a-53889595' target='_blank' rel='noopener'>DW — Philippinische Zentralbank dementiert Treuhandguthaben</a>",
+  "figures": [
+   ["Markus Braun", "Ex-Vorstandschef, seit sechseinhalb Jahren in U-Haft, angeklagt u. a. wegen Bandenbetrugs"],
+   ["Jan Marsalek", "Ex-Manager, auf der Flucht; laut Rechercheverbund (2025) in Moskau"],
+   ["Stephan von Erffa", "Ex-Chefbuchhalter, Mitangeklagter und Kronzeuge"],
+   ["Michael Jaffé", "Insolvenzverwalter"]
+  ],
+  "timeline": [
+   ["Herbst 2018", "Wirecard steigt in den DAX auf und ist mit rund 24 Mrd. Euro zeitweise mehr wert als die Deutsche Bank", null],
+   ["28. April 2020", "Die Sonderprüfung von KPMG stellt dem Unternehmen ein schlechtes Zeugnis aus", null],
+   ["18. Juni 2020", "EY verweigert das Testat für die Bilanz 2019: Für die 1,9 Mrd. Euro auf asiatischen Treuhandkonten fehlen die Nachweise; die BaFin erstattet Strafanzeige", true],
+   ["21. Juni 2020", "Die philippinische Zentralbank dementiert: Die angeblichen Guthaben existieren im Land nicht", null],
+   ["25. Juni 2020", "Als erster DAX-Konzern stellt Wirecard Insolvenzantrag wegen drohender Zahlungsunfähigkeit und Überschuldung; Jaffé wird Insolvenzverwalter", true],
+   ["5. Mai 2022", "Im Zivilverfahren erklärt das Landgericht München I die Bilanzen 2017 und 2018 nachträglich für nichtig", null],
+   ["8. Dezember 2022", "Vor dem Landgericht München I beginnt der Strafprozess gegen Ex-Chef Braun; von Erffa fungiert als Kronzeuge", null],
+   ["10. Dezember 2026", "Die Staatsanwaltschaft fordert 13 Jahre Haft für Braun; die Kammer deutet eine Strafe nahe der 15-Jahres-Grenze an", true],
+   ["17. Dezember 2026", "Die Verteidigung fordert Freispruch; Braun sitzt seit sechseinhalb Jahren ohne Urteil in U-Haft", null],
+   ["14. Januar 2027", "Anberaumte Urteilsverkündung gegen Markus Braun (Richter Markus Födisch)", null]
+  ],
+  "financial": [
+   "<strong>1,9 Mrd. Euro</strong> sollten auf philippinischen Treuhandkonten liegen – rund ein Viertel der Bilanzsumme; laut Zentralbank und EY existierten sie nie",
+   "<strong>Rund 24 Mrd. Euro</strong> Marktkapitalierung im Peak 2018 – mehr als die Deutsche Bank",
+   "<strong>8,5 Mrd. Euro</strong> hatten geschädigte Aktionäre gefordert – der BGH wies sie im November 2025 auf die Insolvenzmasse (nachrangig)",
+   "<strong>15 Mio. Euro</strong> statt geforderter 25 Mio. D&O-Deckung: Der BGH wies Brauns Revision im Dezember 2026 endgültig ab"
+  ],
+  "courts": [
+   ["5. Mai 2022", "LG München I (Zivil): Bilanzen 2017 und 2018 nachträglich für nichtig erklärt", null],
+   ["13. November 2025", "BGH-Grundsatzurteil: Wirecard-Aktionäre gehen bei der Insolvenzmasse leer aus", true],
+   ["2. Dezember 2026", "BGH: Revisionen von Braun und von Erffa gegen den D&O-Versicherer Chubb zurückgewiesen", null],
+   ["14. Januar 2027", "Erwartete Urteilsverkündung im Strafverfahren gegen Braun", null]
+  ]
+ }
+}
