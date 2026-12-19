@@ -95,7 +95,8 @@ for s in {c["slug"] for c in cz} | {c["slug"] for c in hu} | {c["slug"] for c in
 
 # --- normalize enums + titles ---
 STAV_MAP = {"nevyresene": "nevyriešené", "uzavrene": "uzavreté (právoplatné)", "uzavreté": "uzavreté (právoplatné)",
-            "bežíci": "behí", "bežiaci": "behí"}
+            "bežíci": "behí", "bežiaci": "behí",
+            "unresolved": "nevyriešené", "closed": "uzavreté (právoplatné)", "ongoing": "behí", "open": "behí"}
 def norm(c, mode):
     k = c.get("kategoria")
     if k in CZ2SK:
