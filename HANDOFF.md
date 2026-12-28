@@ -36,11 +36,13 @@
 
 ## 2. Stav archívu (overené live)
 
-- **146 kariet:** 65 SK · 17 CZ · 13 HU · 51 EÚ (8 DE, 7 PL, 5 RO, 3 FR, 6 ES, 6 IT, 1 CZ, 3 AT, 3 BE, 3 DK, 3 MT, 3 MD)
+- **157 kariet:** 65 SK · 17 CZ · 13 HU · 62 EÚ (8 DE, 7 PL, 5 RO, 3 FR, 6 ES, 6 IT, 1 CZ, 3 AT, 3 BE, 3 DK, 3 MT, 3 MD, 2 HR, 2 SI, 2 EL, 2 PT, 2 IE, 1 LU)
+- Kolo7 (28.12.2026): HR `agrokor`, `fimi-media`; SI `patria`, `telekom-nova24tv`; EL `novartis-ellada`, `siemens-ote`;
+  PT `operacao-marques`, `bes-ges`; IE `anglo-irish`, `siteserv`; LU `luxleaks`
 - Kolo6 (28.12.2026): AT `oevp-inseratenaffaere`, `signa-benko`; BE `kazachgate-reynders`, `bpost-krantencontract`;
   DK `britta-nielsen`, `minkkommissionen`; MT `vitals-steward`, `electrogas`; MD `furtul-miliardului`, `gutul-sor`
 - Non-SK karta = triplet `vk-<región>/<slug>.{md,en,sk}.json` + sidecar `vk-dates/<slug>.dates.json`
-- `index.json`: 1780 timeline eventov, 801 osôb, fulltext 146 (bez diakritiky, NFD normalizácia)
+- `index.json`: 1880 timeline eventov, 851 osôb, fulltext 157 (bez diakritiky, NFD normalizácia)
 - Sweep `behí` 19.12.2026: 48 kariet → 41 NOCHANGE, 7 DIFF zapísaných (append-only): caso-punica, cum-ex, integrity-authority-orban, projekt-forum-simeckova, sarkozy-libya, soresa-campania, traghettopoli; `sweep-20261219/` (plan, SWEEP-SPEC, part1–10.json); timeline nad 10: cum-ex 12, sarkozy 11, integrity 11 → `scripts/validate_pr.py` uvoľnený na min 6 (bez hornej hranice); tokenový diff v legacy karte projekt-forum-simeckova je pred-existujúci (HEAD)
 - Kolo5 (PR #5, 19.12.2026): ES caso-koldo, operacion-kitchen, caso-lezo, caso-punica, caso-plus-ultra; IT sanita-lombardia, soresa-campania, liguria-toti, mafia-capitale, traghettopoli; DE kaiserreichsgruppe (+ digest `radar-digest-kolo5.md`, `vk-kolo5-SPEC.md`)
 - Enum repair 19.12.2026: `STAV_MAP` v `build_cases_full.py` (nevyresene→nevyriešené, uzavrene/uzavreté→uzavreté (právoplatné), bežíci/bežiaci→behí) + prepísané `vk-cz` zdroje; **backfill facetov SK kariet**: 61 SK kariet dostalo `stav`/`themes`/`rok_zaciatok`/`rok_koniec` (master + inline; `quickwin/skfac/`); SK stav: behí 30 / uzavreté 27 / nevyriešené 8; 40 kariet má period≠timeline rozsah → to je DATA-FLAGS dlh (rieši update kolo)
@@ -50,7 +52,7 @@
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261228a**
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261228b**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 
@@ -99,6 +101,7 @@
 - Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
 - Kolo5 digest: `radar-digest-kolo5.md` (v repi) — IT/ES kandidáti + B2 Kaiserreich.
 - Kolo6 (PR #6, 28.12.2026, deploy `8d62966`): tenké krajiny AT/BE/DK/MT/MD — `oevp-inseratenaffaere`, `signa-benko`, `kazachgate-reynders`, `bpost-krantencontract`, `britta-nielsen`, `minkkommissionen`, `vitals-steward`, `electrogas`, `furtul-miliardului`, `gutul-sor`; digest `radar-digest-kolo6.md`, `vk-kolo6-SPEC.md`; EN_ORIG v `build_cases_full.py` rozšírené o 4 EN-originály; kategoria_en fix 2 CZ EN kariet (pelta, nsa); `cases.json` 146 / `index.json` 1780 eventov; cache-bust 20261228a.
+- Kolo7 (PR #7, 28.12.2026): nové krajiny HR/SI/EL/PT/IE + LU (11 kariet) — app.js COUNTRY_LANG + UI_EXTRA (hr/sl/el/pt) + OVERENO_L/mesiace, EN_ORIG + `anglo-irish`,`siteserv`,`luxleaks`, cases.json 157, index.json 1880 eventov, cache-bust 20261228b.
 - Pozn.: na tomto PC (user, nie nizo) je pracovná kópia `C:/Users/user/vk/veritaslibera`; `build_cases_full.py`/`build_index.py` majú cesty `B = C:/Users/nizo` — build sa spúšťa z kópií v `C:/Users/user/vk/buildenv/` (B → buildenv s prev/master/inline súbormi, R → repo).
 
 ## 6. Rýchle overenie stavu

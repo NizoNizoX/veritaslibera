@@ -233,7 +233,7 @@
   
   // Translation lookup helper
   function t(k) { return (UI[LANG] && UI[LANG][k]) || UI.sk[k]; }
-  const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl', RO: 'ro' };
+  const COUNTRY_LANG = { CZ: 'cz', SK: 'sk', FR: 'fr', BE: 'fr', DE: 'de', AT: 'de', IT: 'it', ES: 'es', DK: 'da', MT: 'en', MD: 'en', PL: 'pl', RO: 'ro', HR: 'hr', SI: 'sl', EL: 'el', PT: 'pt', IE: 'en', LU: 'en' };
   function renderTimelinePage() {
     const app = document.getElementById('app');
     const T = { sk: { title: 'Časová os všetkých kauz', sub: 'Kľúčové míľniky a súdne rozhodnutia naprieč archívom. Filtruj podľa roka a mesiaca.', year: 'Rok', month: 'Mesiac', allMonths: 'všetky mesiace', allYears: 'všetky roky', keyOnly: 'len kľúčové míľniky', courtsTag: 'súd' },
@@ -286,10 +286,14 @@
     da: { intro: 'Introduction', figures: 'Nøglepersoner', timeline: 'Tidslinje', financial: 'Økonomiske aspekter', courts: 'Domme', videos: '🎬 Videoer og reportager (YouTube)', videosAudio: '🎬 Optagelser (YouTube)', videosIntro: 'Videooptagelser, reportager og debat om sagen:', videosAudioIntro: 'Originale optagelser fra sagen på YouTube:', sources: 'Kilder:', sourcesTitle: '📚 Kilder og verifikation', sourcesNote: 'Sagen er bygget på de nævnte primærkilder; omtvistede påstande er tillagt.', period: 'Periode', related: '📌 Andre sager', subtitle: 'Fuld oversigt over sagen — fra start til de nuværende domme.' },
     ro: { intro: 'Introducere', figures: 'Personaje cheie', timeline: 'Cronologie', financial: 'Aspecte financiare', courts: 'Hotărâri judecătorești', videos: '🎬 Video și reportaje (YouTube)', videosAudio: '🎬 Înregistrări (YouTube)', videosIntro: 'Înregistrări video, reportaje și dezbateri despre caz:', videosAudioIntro: 'Înregistrări originale ale cazului disponibile pe YouTube:', sources: 'Surse:', sourcesTitle: '📚 Surse și verificare', sourcesNote: 'Dosarul se bazează pe sursele primare citate; afirmațiile contestate sunt atribuite.', period: 'Perioadă', related: '📌 Alte cazuri', subtitle: 'Privire de ansamblu completă — de la origini până la deciziile judecătorești actuale.' },
     pl: { intro: 'Wstęp', figures: 'Kluczowe postacie', timeline: 'Oś czasu', financial: 'Aspekty finansowe', courts: 'Wyroki sądów', videos: '🎬 Filmy i reportaże (YouTube)', videosAudio: '🎬 Nagrania (YouTube)', videosIntro: 'Nagrania wideo, reportaże i dyskusje o sprawie:', videosAudioIntro: 'Oryginalne nagrania sprawy na YouTube:', sources: 'Źródła:', sourcesTitle: '📚 Źródła i weryfikacja', sourcesNote: 'Sprawa oparta na cytowanych źródłach pierwotnych; kontrowersyjne tezy są przypisywane.', period: 'Okres', related: '📌 Inne sprawy', subtitle: 'Pełny przegląd sprawy — od początków do obecnych wyroków.' },
+    hr: { intro: 'Uvod', figures: 'Ključne osobe', timeline: 'Vremenska crta', financial: 'Financijski aspekti', courts: 'Sudbene odluke', videos: '🎬 Videozapisi i reportaže (YouTube)', videosAudio: '🎬 Snimke (YouTube)', videosIntro: 'Videozapisi, reportaže i rasprave o slučaju:', videosAudioIntro: 'Izvorne snimke slučaja dostupne na YouTubeu:', sources: 'Izvori:', sourcesTitle: '📚 Izvori i provjera', sourcesNote: 'Slučaj je obrađen prema navedenim primarnim izvorima; sporne tvrdnje su pripisane.', period: 'Razdoblje', related: '📌 Druge istrage', subtitle: 'Cjelovit pregled slučaja — od početka do aktualnih sudskih odluka.' },
+    sl: { intro: 'Uvod', figures: 'Ključne osebe', timeline: 'Časovnica', financial: 'Finančni vidiki', courts: 'Sodne odločbe', videos: '🎬 Videoposnetki in reportaže (YouTube)', videosAudio: '🎬 Posnetki (YouTube)', videosIntro: 'Videoposnetki, reportaže in razprave o zadevi:', videosAudioIntro: 'Izvirni posnetki zadeve na YouTubeu:', sources: 'Viri:', sourcesTitle: '📚 Viri in preverjanje', sourcesNote: 'Zadeva je obdelana po navedenih primarnih virih; sporne trditve so pripisane.', period: 'Obdobje', related: '📌 Druge preiskave', subtitle: 'Celovit pregled zadeve — od začetkov do aktualnih sodnih odločb.' },
+    el: { intro: 'Εισαγωγή', figures: 'Βασικά πρόσωπα', timeline: 'Χρονολόγιο', financial: 'Οικονομικές πτυχές', courts: 'Δικαστικές αποφάσεις', videos: '🎬 Βίντεο και ρεπορτάζ (YouTube)', videosAudio: '🎬 Ηχογραφήσεις (YouTube)', videosIntro: 'Βίντεο, ρεπορτάζ και συζητήσεις για την υπόθεση:', videosAudioIntro: 'Αυθεντικές ηχογραφήσεις της υπόθεσης στο YouTube:', sources: 'Πηγές:', sourcesTitle: '📚 Πηγές και επαλήθευση', sourcesNote: 'Η υπόθεση βασίζεται στις αναφερόμενες πρωτογενείς πηγές· οι αμφισβητούμενοι ισχυρισμοί αποδίδονται.', period: 'Περίοδος', related: '📌 Άλλες υποθέσεις', subtitle: 'Πλήρης επισκόπηση της υπόθεσης — από την αρχή έως τις τρέχουσες δικαστικές αποφάσεις.' },
+    pt: { intro: 'Introdução', figures: 'Figuras-chave', timeline: 'Cronologia', financial: 'Aspetos financeiros', courts: 'Decisões judiciais', videos: '🎬 Vídeos e reportagens (YouTube)', videosAudio: '🎬 Gravações (YouTube)', videosIntro: 'Vídeos, reportagens e debates sobre o caso:', videosAudioIntro: 'Gravações originais do caso disponíveis no YouTube:', sources: 'Fontes:', sourcesTitle: '📚 Fontes e verificação', sourcesNote: 'Caso elaborado a partir das fontes primárias citadas; as alegações controversas são atribuídas.', period: 'Período', related: '📌 Outros casos', subtitle: 'Visão completa do caso — das origens às decisões judiciais atuais.' },
   };
   function artMode(c) { return LANG === 'orig' ? (COUNTRY_LANG[(c && c.country) || 'SK'] || 'sk') : LANG; }
   function ta(k, c) { const m = artMode(c); return (UI[m] && UI[m][k]) || (UI_EXTRA[m] && UI_EXTRA[m][k]) || UI.sk[k]; }
-  const OVERENO_L = { sk: 'Naposledy overené:', en: 'Last verified:', cs: 'Naposledy ověřeno:', de: 'Zuletzt geprüft:', fr: 'Dernière vérification :', it: 'Ultima verifica:', es: 'Última verificación:', da: 'Sidst verificeret:', ro: 'Ultima verificare:', pl: 'Ostatnia weryfikacja:' };
+  const OVERENO_L = { sk: 'Naposledy overené:', en: 'Last verified:', cs: 'Naposledy ověřeno:', de: 'Zuletzt geprüft:', fr: 'Dernière vérification :', it: 'Ultima verifica:', es: 'Última verificación:', da: 'Sidst verificeret:', ro: 'Ultima verificare:', pl: 'Ostatnia weryfikacja:', hr: 'Posljednja provjera:', sl: 'Nazadnje preverjeno:', el: 'Τελευταία επαλήθευση:', pt: 'Última verificação:' };
   function fmtOvereno(iso, lang) {
     if (!iso || String(iso).length < 10) return '';
     const d = +String(iso).slice(8, 10), m = +String(iso).slice(5, 7), y = String(iso).slice(0, 4);
@@ -299,6 +303,14 @@
     if (!m || m < 1 || m > 12) return String(iso);
     if (lang === 'sk') return d + '. ' + SKM[m - 1] + ' ' + y;
     if (lang === 'cs') return d + '. ' + CZM[m - 1] + ' ' + y;
+    const HRM = ['siječnja','veljače','ožujka','travnja','svibnja','lipnja','srpnja','kolovoza','rujna','listopada','studenoga','prosinca'];
+    const SLM = ['januarja','februarja','marca','aprila','maja','junija','julija','avgusta','septembra','oktobra','novembra','decembra'];
+    const ELM = ['Ιανουαρίου','Φεβρουαρίου','Μαρτίου','Απριλίου','Μαΐου','Ιουνίου','Ιουλίου','Αυγούστου','Σεπτεμβρίου','Οκτωβρίου','Νοεμβρίου','Δεκεμβρίου'];
+    const PTM = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+    if (lang === 'hr') return d + '. ' + HRM[m - 1] + ' ' + y;
+    if (lang === 'sl') return d + '. ' + SLM[m - 1] + ' ' + y;
+    if (lang === 'el') return d + ' ' + ELM[m - 1] + ' ' + y;
+    if (lang === 'pt') return d + ' de ' + PTM[m - 1] + ' de ' + y;
     return d + ' ' + ENM[m - 1] + ' ' + y;
   }
   function overenoNote(c) {
@@ -319,7 +331,7 @@
 
   async function loadDB() {
     try {
-      const r = await fetch('cases.json?v=' + (window.__VLV || '20261228a'));
+      const r = await fetch('cases.json?v=' + (window.__VLV || '20261228b'));
       const j = await r.json();
       
       // Load Slovak originals
