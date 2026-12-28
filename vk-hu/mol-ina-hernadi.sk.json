@@ -25,7 +25,7 @@
   ],
   "sections": {
     "intro": "<p><strong>MOL Nyrt.</strong> v roku 2003 kúpil 25 percent plus jednu akciu chorvátskej ropnej spoločnosti <strong>INA</strong>, koncom roka 2008 ďalších 22,15 percenta a s chorvátskou vládou sa dohodol na prevzatí riadenia. Chorvátska prokuratúra boja proti organizovanému zločinu (<strong>USKOK</strong>) obvinila v roku 2011 bývalého premiéra <strong>Iva Sanadera</strong> a v roku 2013 <strong>Zsolta Hernádiho</strong>, predsedu predstavenstva a generálneho riaditeľa MOL-u, že pomohli MOL-u získať riadiace práva v INA úplatkom 10 miliónov eur.</p><p>Podľa obžaloby polovica peňazí, <strong>5 miliónov eur</strong>, prišla v júni 2009 od dvoch cyperských spoločností (Hangarn Oil Products, Ceroma Holdings) na účet švajčiarskej firmy chorvátskeho podnikateľa <strong>Roberta Ježića</strong>, Xenoplast AG. Ježić bol kľúčovým svedkom procesu: vypovedal, že ho Sanader požiadal, aby peniaze prijal, a že spolu s ďalšími 5 miliónmi eur malo ísť o 10 miliónov eur. Muži, ktorí peniaze poslali, <strong>Imre Fazakas</strong> a <strong>Michail Guzerijev</strong>, vypovedali, že 5 miliónov eur bolo na vybavenie stavby ropovodu (lobing, zálohu na kúpu nehnuteľnosti) a nemali nič spoločné s MOL-om. Hernádi aj MOL obvinenie po celý čas odmietali.</p><p><strong>Záhrebský župný súd</strong> uznal 30. decembra 2019 Sanadera a v neprítomnosti Hernádiho vinnými, chorvátsky najvyšší súd 25. októbra 2021 rozsudok právoplatne potvrdil. Chorvátsky ústavný súd v apríli 2023 zamietol Hernádiho ústavnú sťažnosť a Interpol v novembri 2023 stiahol medzinárodné pátranie, európsky zatykač však zostáva v platnosti, takže šéf MOL-u nemôže cestovať v rámci schengenského priestoru. Maďarský súd 18. marca 2026 právoplatne odmietol uznať chorvátske rozsudky.</p>",
-    "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádiho právoplatný rozsudok a tri ďalšie konania</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Chorvátsky súd odsúdil Hernádiho na dva roky</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Interpol už Hernádiho nehľadá</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Budapeštiansky súd neuznal chorvátsky rozsudok</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: téma MOL-INA</a>",
+    "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádiho právoplatný rozsudok a tri ďalšie konania</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Chorvátsky súd odsúdil Hernádiho na dva roky</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Interpol už Hernádiho nehľadá</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Budapeštiansky súd neuznal chorvátsky rozsudok</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: téma MOL-INA</a> · <a href=\"https://www.vg.hu/penz-es-tokepiac/2026/05/mol-ina-uy-hernadi-zsolt-itelet-reakcio\" target=\"_blank\" rel=\"noopener\">Világgazdaság — Kauza MOL–INA: reakcia MOL-u na arbitrážny výrok (27. mája 2026)</a>",
     "figures": [
       [
         "Zsolt Hernádi",
@@ -97,6 +97,11 @@
       [
         "18. marec 2026",
         "Budapeštiansky súd prvého stupňa právoplatne odmieta uznať chorvátske rozsudky",
+        null
+      ],
+      [
+        "26. mája 2026",
+        "Rozhodcovský tribunál v celom rozsahu zamietol žalobu MOL-u proti Chorvátsku a nariadil maďarskej ropnej spoločnosti zaplatiť Chorvátsku 775-tisíc eur trov konania",
         null
       ]
     ],

@@ -27,7 +27,7 @@
   ],
   "sections": {
     "intro": "<p>Die <strong>Signa Holding</strong> des Investors <strong>René Benko</strong> stellte am <strong>29. November 2023</strong> einen Insolvenzantrag; die Passiva liegen bei rund <strong>5 Mrd. Euro</strong>. Es handelt sich um den höchsten Schuldenstand in der österreichischen Wirtschaftsgeschichte.</p><p>Die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) ermittelt im Verfahrenskomplex Signa in zwölf verschiedenen Strängen; der Gesamtschaden beläuft sich laut Behörde auf rund <strong>300 Mio. Euro</strong>. Benko sitzt seit <strong>Jänner 2025</strong> in Untersuchungshaft.</p><p>Die erste Anklage wegen betrügerischer Krida wurde am <strong>1. August 2025</strong> rechtskräftig. Am <strong>10. Dezember 2025</strong> verurteilte das Landesgericht Innsbruck Benko wegen Schädigung von Gläubigern zu <strong>15 Monaten</strong> auf Bewährung; seine mitangeklagte Ehefrau Nathalie wurde freigesprochen. Am <strong>13. Juni 2026</strong> erhob die WKStA eine neue Anklage wegen schweren Betrugs und Schädigung von Gläubigerinteressen — laut Anklage soll eine Privatstiftung um <strong>5 Mio. Euro</strong> geschädigt worden sein.</p>",
-    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — Passiva bei 5 Milliarden Euro</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: Anklage gegen Benko rechtskräftig (1. August 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko zu 15 Monaten auf Bewährung verurteilt (10. Dezember 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: Neue Anklage gegen Benko (13. Juni 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Justizministerium: Presseinformation zum Verfahrenskomplex Signa</a>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — Passiva bei 5 Milliarden Euro</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: Anklage gegen Benko rechtskräftig (1. August 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko zu 15 Monaten auf Bewährung verurteilt (10. Dezember 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: Neue Anklage gegen Benko (13. Juni 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Justizministerium: Presseinformation zum Verfahrenskomplex Signa</a> · <a href=\"https://www.nzz.ch/wirtschaft/signa-krise-die-wichtigsten-meldungen-ld.1767273\" target=\"_blank\" rel=\"noopener\">NZZ — Signa-Krise: die wichtigsten Meldungen (Rückblick 2026)</a> · <a href=\"https://diepresse.com/41512827/rene-benko-bleibt-mit-fussfessel-im-hausarrest\" target=\"_blank\" rel=\"noopener\">Die Presse — Benko bleibt mit Fußfessel im Hausarrest (30 Monate rechtskräftig seit Ende September 2026)</a> · <a href=\"https://www.derstandard.at/story/3000000351434/benko-vom-olg-zu-zusaetzlichen-sechs-monaten-unbedingt-verurteilt\" target=\"_blank\" rel=\"noopener\">DER STANDARD — Benko vom OLG zu sechs Monaten unbedingt verurteilt (27. November 2026)</a> · <a href=\"https://www.profil.at/investigativ/rene-benko-fussfessel-gericht-hausarrest-wksta/403209849\" target=\"_blank\" rel=\"noopener\">profil — Benko behält die Fußfessel; Urteil zu zwei Jahren wegen schweren Betrugs (1. Dezember 2026)</a> · <a href=\"https://www.krone.at/4418147\" target=\"_blank\" rel=\"noopener\">Kronen Zeitung — Neue Ermittlungen gegen Benko und Ex-Handelsberater (11. Dezember 2026)</a>",
     "figures": [
       [
         "René Benko",
@@ -85,6 +85,26 @@
         "13. Juni 2026",
         "Die WKStA erhebt neue Anklage wegen schweren Betrugs und Schädigung von Gläubigerinteressen (5 Mio. Euro Schaden).",
         true
+      ],
+      [
+        "Ende September 2026",
+        "Das Landesgericht Innsbruck verurteilt Benko im neu aufgerollten Krida-Verfahren zu 30 Monaten unbedingter Haft; da weder Benko noch die Staatsanwaltschaft Rechtsmittel einlegen, wird das Urteil rechtskräftig",
+        null
+      ],
+      [
+        "5. November 2026",
+        "Das Landesgericht Innsbruck verurteilt Benko wegen schweren Betrugs zulasten der Haselsteiner-Stiftung (rund 5 Mio. Euro) zu zwei Jahren unbedingter Zusatzstrafe; das Urteil ist nicht rechtskräftig",
+        null
+      ],
+      [
+        "27. November 2026",
+        "Das Oberlandesgericht Innsbruck verurteilt Benko im Berufungsverfahren um versteckte Luxusuhren zu sechs Monaten unbedingter Zusatzstrafe; damit ist er rechtskräftig zu insgesamt drei Jahren (36 Monaten) Haft verurteilt",
+        null
+      ],
+      [
+        "11. Dezember 2026",
+        "Die WKStA leitet neue Ermittlungen wegen schwerer Untreue und schweren Betrugs ein: Ein Darlehen von 16,7 Mio. Euro aus der Signa Holding soll ein Privathaus finanziert haben",
+        null
       ]
     ],
     "financial": [

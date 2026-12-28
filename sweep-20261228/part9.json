@@ -1,0 +1,97 @@
+{
+  "batch": 9,
+  "cards": [
+    {
+      "slug": "telekom-nova24tv",
+      "status": "NOCHANGE",
+      "note": "Posledná položka september 2026 (SDT ešte nerozhodlo o súdnom vyšetrovaní). Vyhľadávanie nenašlo žiadnu vecnú novinku po septembri 2026 — vec stále čaká na rozhodnutie špecializovaného prokurátora, žiadne nové obvinenia ani meritórne rozhodnutie."
+    },
+    {
+      "slug": "traghettopoli",
+      "status": "NOCHANGE",
+      "note": "Posledná položka november 2026 (nové žiadosti o archiváciu pre ~120 indagati). Žiadna datovateľná meritórna novinka po novembri 2026 — články (Il Giornale) len rekapitulujú februárové rozhodnutie kasačného súdu o zrušení sekvestrácií, ktoré karta už obsahuje; definitívne rozhodnutie gip o archivácii zatiaľ nepadlo."
+    },
+    {
+      "slug": "unios-forrasok-befagyasztasa",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 23. decembra 2026 (prevod 10 mld. eur). Len 5 dní po cutoiffe; žiadna nová vecná udalosť — kartu netreba dopĺňať."
+    },
+    {
+      "slug": "unos-michala-kovaca-ml",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 21. októbra 2025; intro karty už zahŕňa stav k 15. novembru 2026 (prísediaci študujú spis, hlavné pojednávanie sa nezačalo). Žiadna nová meritórna udalosť — proces sa nezačal, rozsudok nepadol."
+    },
+    {
+      "slug": "unos-vietnamca",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 27. marec 2024; intro karty už zahŕňa stav k 16. novembru 2026 (slovenská vetva bez obvinených). Nenašla sa nová meritórna udalosť — vyšetrovanie ÚIS stagnuje (čaká na právnu pomoc zahraničných partnerov). Správa o stretnutí lídrov EÚ s Tô Lâmom (okt. 2026) je politický kontext, nie zmena stavu kauzy."
+    },
+    {
+      "slug": "vitals-steward",
+      "status": "DIFF",
+      "add_timeline": [
+        ["4 March 2026", "The Court of Magistrates rules there is sufficient prima facie evidence for Steward Healthcare Malta (the company) to stand trial on fraud, bribery, misappropriation and money laundering", null],
+        ["27 November 2026", "Maltese authorities issue an international arrest warrant for former Steward chief Ralph de la Torre; the Constitutional Court rejects his bid to halt the prosecution", null],
+        ["15 December 2026", "UK authorities serve forensic accountant Jeremy Harbinson a summons to testify; his evidence is scheduled in the case against Joseph Muscat on 27 January 2027", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.maltatoday.com.mt/news/court_and_police/146003/international_arrest_warrant_issued_for_exsteward_health_care_boss_ralph_de_la_torre_court_hears",
+          "label_orig": "MaltaToday: international arrest warrant for Ralph de la Torre (27 November 2026)",
+          "label_en": "MaltaToday: international arrest warrant for Ralph de la Torre (27 November 2026)",
+          "label_sk": "MaltaToday: medzinárodný zatykač na Ralpha de la Torre (27. novembra 2026)"
+        },
+        {
+          "url": "https://timesofmalta.com/article/uk-authorities-track-elusive-vitals-expert-jeremy-harbinson.1138638",
+          "label_orig": "Times of Malta: UK authorities serve Jeremy Harbinson a summons (15 December 2026)",
+          "label_en": "Times of Malta: UK authorities serve Jeremy Harbinson a summons (15 December 2026)",
+          "label_sk": "Times of Malta: britské úrady doručili Jeremy Harbinsonovi predvolanie (15. decembra 2026)"
+        },
+        {
+          "url": "https://www.maltatoday.com.mt/news/court_and_police/140112/enough_evidence_for_former_vitals_ceo_armin_ernst_to_face_criminal_proceedings_on_hospitals_concession_",
+          "label_orig": "MaltaToday: prima facie evidence for Steward Healthcare Malta company (4 March 2026)",
+          "label_en": "MaltaToday: prima facie evidence for Steward Healthcare Malta company (4 March 2026)",
+          "label_sk": "MaltaToday: dostatok dôkazov na postavenie spoločnosti Steward Healthcare Malta pred súd (4. marca 2026)"
+        }
+      ],
+      "note": "Tri nové datovateľné udalosti po cutoiffe (16. 10. 2025): marcové meritórne rozhodnutie o spoločnosti Steward, novembrový medzinárodný zatykač na de la Torre a decembrové predvolanie svedka Harbinsona (Muscatovo pojednávanie 27. 1. 2027). Stav kauzy zostáva behí."
+    },
+    {
+      "slug": "vojna-v-policii",
+      "status": "DIFF",
+      "add_timeline": [
+        ["30. novembra 2026", "Generálny prokurátor Maroš Žilinka paragrafom 363 zrušil obvinenia všetkým šiestim obvineným v kauze Kajúcnik — vyšetrovateľom NAKA Čurillovi, Ďurkovi, Dunčkovi, Magulovi, Stašovi a prokurátorovi Šúrekovi", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://sme.sk/domov/c/kauza-kajucnik-sa-rozpadla-zilinka-zrusil-vsetky-obvinenia",
+          "label_orig": "SME: Kauza Kajúcnik sa rozpadla — Žilinka zrušil všetky obvinenia (30. novembra 2026)",
+          "label_en": "SME: Kajúcnik case collapses — Žilinka revokes all charges (30 November 2026)",
+          "label_sk": "SME: Kauza Kajúcnik sa rozpadla — Žilinka zrušil všetky obvinenia (30. novembra 2026)"
+        }
+      ],
+      "note": "Nový datovateľný prípad pokračovania témy karty (masívne využívanie § 363): Žilinka koncom novembra 2026 zrušil obvinenia šiestim vyšetrovateľom/prokurátorovi v kauze Kajúcnik. Stav kauzy zostáva behí."
+    },
+    {
+      "slug": "volner-schadl",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 16. decembra 2026 (vypočutie pred parlamentným výborom). Následné rozhovory Schadla pre verejnoprávne médiá (19.–21. 12. 2026) sú mediálny šum, nie meritórna zmena — rozsudok stále nepadol."
+    },
+    {
+      "slug": "vrazda-daniela-tupeho",
+      "status": "DIFF",
+      "add_timeline": [
+        ["6. novembra 2026", "Súd vypočul bývalého bossa piťovcov Juraja Ondrejčáka, ktorý tvrdil, že obžalovaný A. P. bol v čase vraždy na mieste činu; čítali sa znalecké posudky a pojednávanie odročili na 3. a 5. februára 2027", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://spravy.stvr.sk/2026/11/v-pripade-vrazdy-daniela-tupeho-opat-vypovedal-juraj-ondrejcak-tvrdi-ze-adam-puskar-bol-na-mieste-cinu",
+          "label_orig": "STVR: V prípade vraždy Daniela Tupého opäť vypovedal Juraj Ondrejčák (6. novembra 2026)",
+          "label_en": "STVR: Ondrejčák testifies again in the Daniel Tupý murder case (6 November 2026)",
+          "label_sk": "STVR: V prípade vraždy Daniela Tupého opäť vypovedal Juraj Ondrejčák (6. novembra 2026)"
+        }
+      ],
+      "note": "Nové meritórne pojednávanie po cutoiffe (november 2025): 6. 11. 2026 súd vypočul kľúčového svedka Ondrejčáka a čítal znalecké posudky; rozsudok stále nepadol, ďalšie termíny 3. a 5. 2. 2027."
+    }
+  ]
+}

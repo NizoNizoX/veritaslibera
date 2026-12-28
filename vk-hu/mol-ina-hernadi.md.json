@@ -25,7 +25,7 @@
  ],
  "sections": {
   "intro": "<p>A <strong>Mol Nyrt.</strong> 2003-ban szerezte meg a horvát <strong>INA</strong> olajvállalat 25 százalék plusz egy részvényét, majd 2008 végén további 22,15 százalékot vásárolt, és megállapodott a horvát kormánnyal az irányítás átvételéről. A horvát szervezett bűnözés elleni ügyészség (<strong>USKOK</strong>) 2011-ben vádolta meg <strong>Ivo Sanader</strong> volt miniszterelnököt, 2013-ban pedig <strong>Hernádi Zsoltot</strong>, a Mol elnök-vezérigazgatóját azzal, hogy 10 millió euró kenőpénzzel segítették a Molt az INA irányítói jogaihoz.</p><p>A vád szerint a pénz fele, <strong>5 millió euró</strong> 2009 júniusában két ciprusi cégtől (Hangarn Oil Products, Ceroma Holdings) érkezett a horvát üzletember, <strong>Robert Ježić</strong> svájci vállalatához, a Xenoplast AG-hez. Ježić a per koronatanúja volt: azt vallotta, Sanader kérte meg, hogy fogadja a pénzt, és hogy a másik 5 millió euróval együtt 10 millió euróról volt szó. A pénzt küldő <strong>Fazakas Imre</strong> és <strong>Mihail Gucerijev</strong> ellenben azt vallotta, hogy az 5 millió euró egy olajvezeték megépítésének intézésére (lobbira, ingatlanvásárlási előlegre) ment, és nem volt köze a Molhoz. Hernádi és a Mol mindvégig tagadta a vádat.</p><p>A <strong>Zágráb megyei bíróság</strong> 2019. december 30-án bűnösnek mondta ki Sanadert és távollétében Hernádit, a horvát legfelsőbb bíróság 2021. október 25-én jogerősen helybenhagyta az ítéletet. A horvát alkotmánybíróság 2023 áprilisában elutasította Hernádi alkotmányjogi panaszát, az Interpol 2023 novemberében levette a nemzetközi körözési listáról, az európai elfogatóparancs azonban továbbra is érvényben van, így a Mol vezére a schengeni övezeten belül nem utazhat. A magyar bíróság 2026. március 18-án jogerősen megtagadta a horvát ítéletek elismerését.</p>",
-  "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádi Zsolt jogerős ítélete</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Két évre ítélte Hernádi Zsoltot a horvát bíróság</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Nem körözi már Hernádi Zsoltot az Interpol</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Nem ismeri el a horvát határozatot a Fővárosi Törvényszék</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: Mol-INA témakör</a>",
+  "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádi Zsolt jogerős ítélete</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Két évre ítélte Hernádi Zsoltot a horvát bíróság</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Nem körözi már Hernádi Zsoltot az Interpol</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Nem ismeri el a horvát határozatot a Fővárosi Törvényszék</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: Mol-INA témakör</a> · <a href=\"https://www.vg.hu/penz-es-tokepiac/2026/05/mol-ina-uy-hernadi-zsolt-itelet-reakcio\" target=\"_blank\" rel=\"noopener\">Világgazdaság — Mol–INA-ügy: a Mol válasza a választottbírósági ítéletre (2026. május 27.)</a>",
   "figures": [
    [
     "Hernádi Zsolt",
@@ -97,6 +97,11 @@
    [
     "2026. március 18.",
     "A Fővárosi Törvényszék jogerős végzésben megtagadja a horvát ítéletek elismerését",
+    null
+   ],
+   [
+    "2026. május 26.",
+    "Egy választottbírósági testület teljes egészében elutasítja a Mol Horvátország elleni keresetét, és a magyar olajcéget 775 ezer euró eljárási költség megfizetésére kötelezi Horvátország javára",
     null
    ]
   ],

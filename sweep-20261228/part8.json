@@ -1,0 +1,108 @@
+{
+  "batch": 8,
+  "cards": [
+    {
+      "slug": "scheuer-maut-prozess",
+      "status": "DIFF",
+      "add_timeline": [
+        ["21. Dezember 2026", "Scheuer und Schulz legen Revision beim BGH ein; die Urteile des LG Berlin sind damit noch nicht rechtskräftig.", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.deutschlandfunk.de/frueherer-bundesverkehrsminister-scheuer-legt-revision-ein-100.html",
+          "label_orig": "Deutschlandfunk — Scheuer legt Revision ein (21. Dezember 2026)",
+          "label_en": "Deutschlandfunk — Scheuer files appeal (21 December 2026)",
+          "label_sk": "Deutschlandfunk — Scheuer podáva dovolanie (21. decembra 2026)"
+        }
+      ],
+      "note": "Scheuer aj Schulz podali 21.12.2026 revíziu na BGH; rozsudok LG Berlín nie je právoplatný, vec ide na Spolkový súdny dvor."
+    },
+    {
+      "slug": "siemens-krim-turbinen",
+      "status": "NOCHANGE",
+      "note": "Po oslobodzujúcich rozsudkoch LG Hamburg zo 7.1.2026 (neprávoplatné) sa nepodarilo nájsť žiadnu novšiu správu; prípadné odvolanie prokuratúry nebolo medializované."
+    },
+    {
+      "slug": "signa-benko",
+      "status": "DIFF",
+      "add_timeline": [
+        ["5. November 2026", "Das Landesgericht Innsbruck verurteilt Benko wegen schweren Betrugs zulasten der Haselsteiner-Stiftung (rund 5 Mio. Euro) zu zwei Jahren unbedingter Zusatzstrafe; das Urteil ist nicht rechtskräftig.", null],
+        ["27. November 2026", "Das Oberlandesgericht Innsbruck verurteilt Benko im Berufungsverfahren um versteckte Luxusuhren zu sechs Monaten unbedingter Zusatzstrafe; damit ist er rechtskräftig zu insgesamt drei Jahren (36 Monaten) Haft verurteilt.", null],
+        ["11. Dezember 2026", "Die WKStA leitet neue Ermittlungen wegen schwerer Untreue und schweren Betrugs ein: Ein Darlehen von 16,7 Mio. Euro aus der Signa Holding soll ein Privathaus finanziert haben.", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.derstandard.at/story/3000000351434/benko-vom-olg-zu-zusaetzlichen-sechs-monaten-unbedingt-verurteilt",
+          "label_orig": "DER STANDARD — Benko vom OLG zu sechs Monaten unbedingt verurteilt (27. November 2026)",
+          "label_en": "DER STANDARD — Benko sentenced to six more months by OLG (27 November 2026)",
+          "label_sk": "DER STANDARD — Benko odsúdený OLG na ďalších šesť mesiacov (27. novembra 2026)"
+        },
+        {
+          "url": "https://www.profil.at/investigativ/rene-benko-fussfessel-gericht-hausarrest-wksta/403209849",
+          "label_orig": "profil — Benko behält die Fußfessel; Urteil zu zwei Jahren wegen schweren Betrugs (1. Dezember 2026)",
+          "label_en": "profil — Benko keeps his ankle tag; two-year sentence for serious fraud (1 December 2026)",
+          "label_sk": "profil — Benko si ponecháva náramok; dvojročný trest za závažný podvod (1. decembra 2026)"
+        },
+        {
+          "url": "https://www.krone.at/4418147",
+          "label_orig": "Kronen Zeitung — Neue Ermittlungen gegen Benko und Ex-Handelsberater (11. Dezember 2026)",
+          "label_en": "Kronen Zeitung — New investigations into Benko and former trade adviser (11 December 2026)",
+          "label_sk": "Kronen Zeitung — Nové vyšetrovanie Benka a bývalého obchodného poradcu (11. decembra 2026)"
+        }
+      ],
+      "note": "Po 13.6.2026 pribudli dva nové rozsudky (5.11. a 27.11.2026) a nové vyšetrovanie WKStA (11.12.2026); kauza ďalej behí."
+    },
+    {
+      "slug": "smrt-exprezidenta-policie-vo-vazbe",
+      "status": "DIFF",
+      "add_timeline": [
+        ["13. januára 2026", "Európsky súd pre ľudské práva povolil verejnému ochrancovi práv vstup ako tretej strane; ten doručil písomnú intervenciu k podmienkam kolúznej väzby a prevencii samovrážd.", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://vop.gov.sk/wp-content/uploads/2026/01/Tlacova-sprava-VOP-15.-01.-2026-1.pdf",
+          "label_orig": "Verejný ochranca práv — tlačová správa: vstup do konania Lučanský v. Slovensko (15. januára 2026)",
+          "label_en": "Public Defender of Rights — press release: intervention in Lučanský v. Slovakia (15 January 2026)",
+          "label_sk": "Verejný ochranca práv — tlačová správa: vstup do konania Lučanský v. Slovensko (15. januára 2026)"
+        }
+      ],
+      "note": "VOP Róbert Dobrovodský vstúpil ako tretia strana do konania pred ESĽP a 13.1.2026 doručil intervenciu k podmienkam kolúznej väzby a prevencii samovrážd."
+    },
+    {
+      "slug": "socinolab-hlas-dotacie",
+      "status": "NOCHANGE",
+      "note": "Po 11.6.2026 žiadne vecné novinky; výsledky podnetov na NKÚ/OLAF ani prípadné trestné stíhanie neboli zverejnené. Aktualizácia výzvy SocInoLab z 17.12.2026 je len administratívna zmena výzvy na rok 2027."
+    },
+    {
+      "slug": "soresa-campania",
+      "status": "NOCHANGE",
+      "note": "Po 4.12.2026 (domiciliari pre Casilla a Iardinovú) sa nepodarilo nájsť žiadne novšie vývoje vo vyšetrovaní."
+    },
+    {
+      "slug": "srebrna-dwie-wieze",
+      "status": "NOCHANGE",
+      "note": "Po 27.11.2026 žiadne nové rozhodnutie; Sąd Okręgowy w Warszawie o rozsahu zażalenia (včítane vlákna korupcie menedžerskej) zatiaľ nerozhodol."
+    },
+    {
+      "slug": "statne-it-projekty",
+      "status": "DIFF",
+      "add_timeline": [
+        ["2. októbra 2026", "NKÚ zverejňuje kontrolu digitalizácie Sociálnej poisťovne: 77 % krokov pri priznávaní dôchodkov je manuálnych, systémy bežia na COBOL z 90. rokov, od roku 2020 sa na ich prevádzku minulo vyše 8 miliónov eur.", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.nku.gov.sk/-/digitalizacia-procesov-v-socialnej-poistovni-dlhodobo-meska-pritom-to-ma-byt-aj-prioritou-vlady",
+          "label_orig": "NKÚ SR — Digitalizácia procesov v Sociálnej poisťovni dlhodobo mešká (2. októbra 2026)",
+          "label_en": "NKÚ SR — Digitalisation of Social Insurance processes lagging behind (2 October 2026)",
+          "label_sk": "NKÚ SR — Digitalizácia procesov v Sociálnej poisťovni dlhodobo mešká (2. októbra 2026)"
+        }
+      ],
+      "note": "Nové zistenie NKÚ z 2.10.2026 pokračuje v téme „digitálneho smetiska“: digitalizácia Sociálnej poisťovne výrazne mešká, prevláda manuálne spracovanie a zastarané systémy."
+    },
+    {
+      "slug": "tel-drum-dragnea",
+      "status": "NOCHANGE",
+      "note": "Jediná novinka po 27.11.2026 je, že ÎCCJ určila prvý termín rehabilitačného konania na 3.2.2027 — ide o predvolanie termínu (procesná záležitosť) v samostatnom konaní, nie o meritórnu zmenu v kauze Tel Drum."
+    }
+  ]
+}

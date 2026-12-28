@@ -23,7 +23,7 @@
  ],
  "sections": {
   "intro": "<p><strong>\"War in the police\"</strong> refers to the open conflict between investigators of <strong>NAKA</strong> and the <strong>Special Prosecutor's Office</strong> (ŠP) on one side and the leadership of the <strong>Slovak Information Service</strong> (SIS) and part of the <strong>General Prosecutor's Office</strong> (GP) on the other.</p>\n        <p>Both sides accused each other of <strong>witness manipulation</strong>, targeted prosecutions and political influence over the investigation of high-profile cases.</p>\n        <p>Part of the dispute was also the frequent use of <strong>§ 363 of the Criminal Procedure Code</strong> by General Prosecutor <strong>Maroš Žilinka</strong> to annul charges in high-profile cases — which allowed citizens to escape justice.</p>",
-  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a>",
+  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/2088127-zilinka-zrusil-obvinenia-curillu-sureka-a-dalsich-vysetrovatel-podla-neho-porusil-zakladnu-zasadu-trestneho-konania\" target=\"_blank\" rel=\"noopener\">Pravda — Žilinka cancels charges against Čurilla and colleagues (30 November 2026)</a> · <a href=\"https://hnonline.sk/slovensko/96315990-zilinka-zrusil-obvinenia-curillovcov-v-kauze-kajucnik\" target=\"_blank\" rel=\"noopener\">HN — Žilinka cancels charges against the Čurilla group in the Kajúcnik case (30 November 2026)</a>",
   "figures": [
    [
     "Maroš Žilinka",
@@ -69,6 +69,11 @@
     "2024",
     "Abolition of the Special Prosecutor's Office as the \"finale of the war\".",
     true
+   ],
+   [
+    "30 November 2026",
+    "General Prosecutor Maroš Žilinka used Section 363 to cancel the charges against all six defendants in the Kajúcnik case — NAKA investigators Čurilla, Ďurka, Dunčko, Magula, Staš and prosecutor Šúrek",
+    null
    ]
   ],
   "financial": [],

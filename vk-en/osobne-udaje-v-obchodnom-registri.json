@@ -1,0 +1,115 @@
+{
+ "slug": "osobne-udaje-v-obchodnom-registri",
+ "emoji": "🪪",
+ "title": "Personal data in the Commercial Register",
+ "period": "2026–",
+ "desc": "The new register has been publishing birth numbers, addresses, signatures and document numbers free of charge since August 2026. The Office for Personal Data Protection is taking action against the ministry — the core is a contradiction within a single paragraph.",
+ "kategoria": "Justícia",
+ "kategoria_en": "Justice",
+ "videoUrls": [
+  [
+   "2OS1gyFzeJ4",
+   "Publishing personal data in the Commercial Register",
+   "A legal analysis of the conflict between Section 100 of the new Commercial Register Act and the Personal Data Protection Act."
+  ],
+  [
+   "kxhSIue8RRc",
+   "Press briefing by Minister Susko on changes in the Commercial Register (20 August 2026)",
+   "The Ministry of Justice's explanation of why it considers the publication to be fulfilment of a legal obligation."
+  ],
+  [
+   "Qlcf6HzWzgs",
+   "360tka: Birth numbers circulate on the internet",
+   "A short report on the published birth numbers, signatures and document numbers on the new portal."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>On <strong>17 August 2026</strong>, the new Commercial Register Act — <strong>Act No. 29/2026 Coll.</strong> — entered into force, together with a portal that makes the collection of documents accessible <strong>without login, free of charge and without proving a legal interest</strong>. The documents contain birth numbers, addresses, specimen signatures and document numbers. The organisation <strong>Slovensko.Digital</strong> stresses that this is not a data leak in the technical sense: what changed is the height of the access barrier, not the content of the files.</p><p>The core of the dispute sits in a single paragraph: <strong>Section 100</strong> in its second subsection prohibits publishing a birth number and residence, yet in its third subsection immediately orders the publication of the document even if it contains such data. At the same time, Act No. <strong>18/2018 Coll.</strong> in Section 78(4) generally prohibits the publication of a generally usable identifier, which a birth number is. Protection is tied to the form of the document: the same birth number is concealed in an extract, but not in a scanned document.</p><p>On <strong>19 August 2026</strong>, the <strong>Office for Personal Data Protection</strong> initiated administrative proceedings against the <strong>Ministry of Justice of the Slovak Republic</strong> on its own initiative; the ministry responded that this is the fulfilment of a legal obligation grounded in the GDPR and EU Directive 2017/1132. According to the media, Minister <strong>Boris Susko</strong> claims that the law is correct and will not be changed. As of 15 November 2026 no amendment or anonymisation has been announced and the outcome of the office's proceedings has not been published.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/osobne-udaje-v-obchodnom-registri\" target=\"_blank\" rel=\"noopener\">Spisovňa — dossier</a> · <a href=\"https://dataprotection.gov.sk/sk/aktuality/vyhlasenie-uradu-ochranu-osobnych-udajov-sr.html\" target=\"_blank\" rel=\"noopener\">Office for Personal Data Protection of the Slovak Republic — statement of 19 August 2026</a> · <a href=\"https://www.youtube.com/watch?v=kxhSIue8RRc\" target=\"_blank\" rel=\"noopener\">Ministry of Justice of the Slovak Republic — press briefing by B. Susko (20 August 2026)</a> · <a href=\"https://www.youtube.com/watch?v=Qlcf6HzWzgs\" target=\"_blank\" rel=\"noopener\">360tka — report on the published data (19 August 2026)</a> · <a href=\"https://e.dennikn.sk/5718959/rodne-cisla-a-podpisy-podnikatelov-su-stale-volne-na-internete-urad-odmietol-preverit-ministerstvo\" target=\"_blank\" rel=\"noopener\">Denník E — Entrepreneurs' ID numbers and signatures are still freely online; the office refused to check the ministry</a>",
+  "figures": [
+   [
+    "Boris Susko",
+    "Minister of Justice; according to the media he defends the law, saying that entrepreneurs must endure a certain interference with their rights"
+   ],
+   [
+    "Úrad na ochranu osobných údajov SR",
+    "supervisory authority that initiated proceedings against the ministry on 19 August 2026 and two days later had registered approximately one hundred submissions"
+   ],
+   [
+    "Slovensko.Digital",
+    "organisation that analysed the dispute: the access barrier fell, not the content of the files; the solution is anonymisation, not limiting transparency"
+   ],
+   [
+    "Notárska komora SR",
+    "defends the reform as a fundamental simplification of the business environment and protection against fraudulent transfers of companies"
+   ],
+   [
+    "Milan Uhrík",
+    "chairman of Republika, one of the critics of the scope of the published data"
+   ],
+   [
+    "Vladimíra Marcinková",
+    "SaS MP; together with KDH chairman Milan Majerský she asked the government for a solution and expert discussion"
+   ]
+  ],
+  "timeline": [
+   [
+    "3 February 2026",
+    "the National Council of the Slovak Republic approves the new Commercial Register Act No. 29/2026 Coll.",
+    null
+   ],
+   [
+    "27 February 2026",
+    "the Act is published in the Collection of Laws; the ministry communicates mainly with notaries as registrars, the change in publication was not mentioned in the initial communication",
+    null
+   ],
+   [
+    "17 August 2026",
+    "the Act and the new portal enter into force and the old Act 530/2003 Coll. is repealed; the collection of documents becomes freely and publicly accessible without login, including birth numbers and signatures",
+    true
+   ],
+   [
+    "19 August 2026",
+    "the Office for Personal Data Protection issues a statement — the documents should have been anonymised — and on its own initiative initiates administrative proceedings against the Ministry of Justice of the Slovak Republic",
+    true
+   ],
+   [
+    "20 August 2026",
+    "the ministry replies that the publication has a clear legal basis and the register remains public as before; according to the media, Minister Susko rules out changing the law",
+    null
+   ],
+   [
+    "21 August 2026",
+    "the office reports approximately one hundred submissions for initiating proceedings and dozens of phone calls per day",
+    null
+   ],
+   [
+    "31 August 2026",
+    "the minister holds talks with entrepreneurs, lawyers, notaries, the ombudsman and the office; he announces neither an amendment nor anonymisation",
+    null
+   ],
+   [
+    "5 October 2026",
+    "Slovakia's Data Protection Office discontinued proceedings against the Ministry of Justice, reasoning that the Commercial Register is kept by courts and the office has no jurisdiction over them; the decision was served on the ministry on 5 October 2026",
+    null
+   ],
+   [
+    "as of 15 November 2026",
+    "the Act remains in force in unchanged wording, including the contradiction between Section 100(2) and (3); the outcome of the office's proceedings has not been published",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>19</strong> types of documents the collection is required to contain under Section 34 — including handwritten specimen signatures of statutory representatives",
+   "approximately <strong>100</strong> submissions for initiating administrative proceedings registered by the office four days after the portal's launch"
+  ],
+  "courts": []
+ },
+ "themes": [
+  "digital",
+  "justícia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2026,
+ "overeno": "2026-12-18"
+}

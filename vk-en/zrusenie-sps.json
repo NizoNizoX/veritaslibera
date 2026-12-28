@@ -2,7 +2,7 @@
  "slug": "zrusenie-sps",
  "emoji": "🏛️",
  "title": "Special Prosecutor's Office abolished, Penal Code",
- "period": "2020–",
+ "period": "2024–2024",
  "desc": "Fast-track legislative procedure: lower criminal penalties, shorter limitation periods and the abolition of the Special Prosecutor's Office — massive protests and criticism from the European Commission.",
  "videoUrls": [
   [
@@ -23,7 +23,7 @@
  ],
  "sections": {
   "intro": "<p>Robert Fico's government pushed through radical changes to the criminal codes in an <strong>abbreviated legislative procedure</strong> and abolished the <strong>Special Prosecutor's Office</strong>.</p>\n        <p>The changes included <strong>lower criminal penalties</strong> for property and economic crime, <strong>shorter limitation periods</strong> and the abolition of the Special Prosecutor's Office — an institution created specifically to investigate corruption and organised crime.</p>\n        <p>These steps triggered <strong>massive protests</strong> from the opposition and the public, as well as sharp <strong>criticism from the European Commission</strong> and international organisations for the support of justice.</p>",
-  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.ta3.com/\" target=\"_blank\" rel=\"noopener\">TA3</a>",
+  "sources_intro": "<a href=\"https://www.aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://www.ta3.com/\" target=\"_blank\" rel=\"noopener\">TA3</a> · <a href=\"https://static.slov-lex.sk/static/SK/ZZ/2024/215/vyhlasene_znenie.html\" target=\"_blank\" rel=\"noopener\">Slov-Lex — Constitutional Court ruling PL. ÚS 3/2024 (215/2024 Coll.)</a>",
   "figures": [
    [
     "Robert Fico",
@@ -70,11 +70,18 @@
    [
     "2024",
     "Criticism from the European Commission and foreign institutions."
+   ],
+   [
+    "3 July 2024",
+    "The Constitutional Court (PL. ÚS 3/2024) found parts of the criminal-code amendment — chiefly § 438k (1) and (5) on limitation periods — unconstitutional; the abolition of the Special Prosecutor's Office stood",
+    null
    ]
   ],
   "financial": [],
   "courts": []
  },
  "kategoria": "Politika",
- "kategoria_en": "Politics"
+ "kategoria_en": "Politics",
+ "stav": "uzavreté (právoplatné)",
+ "rok_koniec": 2024
 }

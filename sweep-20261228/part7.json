@@ -1,0 +1,65 @@
+{
+  "batch": 7,
+  "cards": [
+    {
+      "slug": "pegasus-cba",
+      "status": "DIFF",
+      "add_timeline": [
+        [
+          "2 grudnia 2026",
+          "Prokurator generalny Waldemar Żurek ujawnia, że Pegasusem inwigilowano m.in. wicepremiera i ministra spraw zagranicznych Radosława Sikorskiego oraz Małgorzatę Tusk i Katarzynę Tusk-Cudną (żonę i córkę Donalda Tuska); skala podsłuchów objęła „osoby z samego szczytu życia publicznego”, a prokuratura skierowała wnioski o uchylenie immunitetów kolejnym osobom",
+          null
+        ]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.pap.pl/aktualnosci/zurek-pegasusem-inwigilowano-min-radoslawa-sikorskiego-oraz-najblizszych-donalda-tuska",
+          "label_orig": "PAP – Żurek: Pegasusem inwigilowano m.in. Sikorskiego i najbliższych Tuska (2 grudnia 2026)",
+          "label_en": "PAP – Żurek: Pegasus used to surveil Sikorski and Tusk's closest family (2 December 2026)",
+          "label_sk": "PAP – Żurek: Pegasusom sledovali Sikorského a najbližšiu rodinu Tuska (2. decembra 2026)"
+        }
+      ],
+      "note": "Po cutofe (1. 12. 2026) prokurátor generalny Żurek 2. 12. 2026 zverejnil nové zistenia o rozsahu inwigilácie (Sikorski, rodina Tuska) a žiadosti o zrušenie imunít. Akt oskarżenia proti Wosiowi je z októbra 2025, teda pred cutoffom — nepridávané."
+    },
+    {
+      "slug": "podsvetie-a-policia",
+      "status": "NOCHANGE",
+      "note": "Žiadna vecná novinka po poslednej položke. Kauza únosu Kováča ml. stále bez začatého hlavného pojednávania (karta už obsahuje stav k 15. 11. 2026); senát bol zložený 21. 10. 2025, termín pojednávania neurčený."
+    },
+    {
+      "slug": "pripad-exnamestnika-sis",
+      "status": "NOCHANGE",
+      "note": "Žiadna novinka po 21. 10. 2025. Obžaloba z roku 2000 na I. L. a 12 ďalších sa k novembru 2026 nedostala na hlavné pojednávanie (zhodné s kartou); žiadne nové rozhodnutie."
+    },
+    {
+      "slug": "projekt-forum-simeckova",
+      "status": "NOCHANGE",
+      "note": "Po cutofe (28. 10. 2026) len politický šum — Kaliňákove trestné oznámenie na Nadáciu Zastavme korupciu (1. 11. 2026), bez meritórneho posunu v kauze Šimečkovej/Pukovej."
+    },
+    {
+      "slug": "qatargate",
+      "status": "NOCHANGE",
+      "note": "Po cutofe (27. 11. 2026) len procesné úkony: pojednávanie o žiadosti o vylúčenie sudkyne Monteiro bolo odročené na 4. januára 2027. Bez meritórneho rozhodnutia."
+    },
+    {
+      "slug": "quaestor-tarsoly",
+      "status": "NOCHANGE",
+      "note": "Po cutofe (17. 11. 2026) len procesné kroky druhostupňového konania: súd zamietol odklady, 24. 11. pokračovala záverečná reč prokurátora, rozsudok sa na rozdiel od plánu v januári nevyhlási. Žiadne meritórne rozhodnutie."
+    },
+    {
+      "slug": "russian-laundromat",
+      "status": "NOCHANGE",
+      "note": "Novinky z decembra 2026 (18. 12., záverečné reči) sa týkajú samostatného prípadu Platonovho falošného bankového cardu (Novac), nie kauzy Laundromat ako takej; pre túto kartu bez vecného posunu po 23. 11. 2026."
+    },
+    {
+      "slug": "sanita-lombardia",
+      "status": "NOCHANGE",
+      "note": "Po poslednej položke (28. 7. 2026) žiadny nový vývoj; archiviazione je stále len pravdepodobná hypotéza, nie rozhodnutie. Nenašiel sa žiadny článok s vecnou novinkou po júli 2026."
+    },
+    {
+      "slug": "sarkozy-libya",
+      "status": "NOCHANGE",
+      "note": "Po cutofe (11. 12. 2026) žiadna novinka. Podanie kasácie (5 dovolaní) je už zachytené v karte; žiadne nové rozhodnutie Cassation."
+    }
+  ]
+}

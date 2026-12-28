@@ -1,0 +1,15 @@
+{
+  "batch": 10,
+  "cards": [
+    {
+      "slug": "wirecard",
+      "status": "NOCHANGE",
+      "note": "Cutoff (posledná timeline položka) je 14. Januar 2027 — naplánované vynesenie rozsudku, teda budúci dátum. Žiadna vecná novinka po ňom neexistuje; hľadanie vracia len už zaznamenané udalosti (plédoyer 10./17. 12. 2026, termín rozsudku)."
+    },
+    {
+      "slug": "ziobro-fundusz",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 9–11 grudnia 2026 žiadna vecná novinka. Hľadanie vracia len už zaznamenané udalosti (zarzuty pre 5 osób, areszt Miłosza H. 10. 12. 2026). Okrajová administratívna vec — kasácia v spore o pas Ziobry pred NSA (pol. decembra 2026) — je mimo meritória trestnej kauzy Funduszu Sprawiedliwości, preto nie je diff."
+    }
+  ]
+}

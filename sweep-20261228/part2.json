@@ -1,0 +1,66 @@
+{
+  "batch": 2,
+  "cards": [
+    {
+      "slug": "caso-lezo",
+      "status": "DIFF",
+      "add_timeline": [
+        ["22 de diciembre de 2026", "La Audiencia Nacional absuelve a Ignacio González y a los otros cuatro acusados —entre ellos su hermano Pablo y su cuñado José Juan Caballero— en la pieza del campo de golf del Canal de Isabel II, al no considerar probado que conocieran o impulsaran las adjudicaciones a favor de Tecnoconcret, pese a constatar irregularidades.", null]
+      ],
+      "new_sources": [
+        {"url": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html", "label_orig": "El País — la Audiencia Nacional absuelve a Ignacio González por los campos de golf del caso Lezo (23 diciembre 2026)", "label_en": "El País — National Court acquits Ignacio González over the Lezo golf-course contracts (23 December 2026)", "label_sk": "El País — Audiencia Nacional oslobodila Ignacia Gonzáleza v kauze golfových ihrísk Lezo (23. decembra 2026)"},
+        {"url": "https://efe.com/espana/2026-12-23/caso-lezo-absueltos-ignacio-gonzalez-pieza-canal-isabel-ii", "label_orig": "EFE — absueltos Ignacio González y otros 4 acusados del caso Lezo (23 diciembre 2026)", "label_en": "EFE — Ignacio González and 4 other Lezo defendants acquitted (23 December 2026)", "label_sk": "EFE — Ignacio González a ďalší 4 obžalovaní v kauze Lezo oslobodení (23. decembra 2026)"}
+      ],
+      "note": "Oslobodzujúci rozsudok v kuse golfového ihriska (22. 12. 2026, známy 23. 12.). Kauza zostáva behí — proces o kúpe brazílskej Emissao má začať 12. januára 2027."
+    },
+    {
+      "slug": "caso-plus-ultra",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (19. 12. 2026) len procesné kroky: 22.–23. 12. 2026 Antikorupčná prokuratúra požiadala sudcu Calamu, aby sa vzdal prípadu (návrat sudcovi Morenovi), a Calama predbežne zastavil konanie voči advokátovi Palomerovi. Žiadne meritórne rozhodnutie ani zmena stavu kauzy."
+    },
+    {
+      "slug": "caso-punica",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (24. 9. 2026) žiadna nová vecná udalosť. Otvorenie ústneho pojednávania v diely 8 (máj 2026, 42 rokov pre Granadosa) karta už obsahuje; rozsudok ešte nepadol."
+    },
+    {
+      "slug": "colectiv",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (30. 10. 2026) žiadna novinka; medializácia 11. výročia (544 zväzkov, nula podozrivých, prekročený termín) už v karte."
+    },
+    {
+      "slug": "csad-misszio-orban-gaspar",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (11. 12. 2026) žiadna novinka; začatie vyšetrovania pre zneužitie právomoci je už v karte, podozrivý doteraz nevypočutý."
+    },
+    {
+      "slug": "ct",
+      "status": "DIFF",
+      "add_timeline": [
+        ["apríl 2016", "Generálna prokuratúra zrušila všetky obvinenia v kauze CT: podľa prvého námestníka generálneho prokurátora polícia pri vznesení obvinení porušila zákon v neprospech obvinených.", null],
+        ["máj 2016", "Krajská prokuratúra v Trenčíne definitívne zastavila stíhanie v kauze predraženého CT prístroja s tým, že podľa nej nešlo o trestný čin.", true]
+      ],
+      "set": {"stav": "uzavreté (právoplatné)", "rok_koniec": 2016},
+      "new_sources": [
+        {"url": "https://spectator.sme.sk/politics-and-society/c/prosecutors-office-drops-charges-in-piestany-ct-case", "label_orig": "SME/Spectator — prokuratúra zrušila obvinenia v piešťanskej kauze CT (apríl 2016)", "label_en": "SME/Spectator — prosecutor's office drops charges in Piešťany CT case (April 2016)", "label_sk": "SME/Spectator — prokuratúra zrušila obvinenia v piešťanskej kauze CT (apríl 2016)"},
+        {"url": "https://enrsi.stvr.sk/articles/topical-issue/105000/to-scan-or-not-to-scan-the-ct-scanner-scandal", "label_orig": "RTVS — zrušenie obvinení pre nepoužiteľný znalecký posudok v kauze CT (apríl 2016)", "label_en": "RTVS — charges scrapped over unusable expert report in CT case (April 2016)", "label_sk": "RTVS — zrušenie obvinení pre nepoužiteľný znalecký posudok v kauze CT (apríl 2016)"}
+      ],
+      "note": "Karta končí v roku 2016 (9. obvinená) so stavom „behí“, ale prípad bol v roku 2016 uzavretý: Generálna prokuratúra v apríli 2016 zrušila obvinenia a Krajská prokuratúra v Trenčíne v máji 2016 zastavila stíhanie (podľa nej nešlo o trestný čin). Stav opravený na uzavreté."
+    },
+    {
+      "slug": "cum-ex",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (16. 12. 2026) žiadna novinka; predbežné zastavenie konania voči dvom ex-bankárom Warburg (§ 153a) je už v karte."
+    },
+    {
+      "slug": "danske-estonia",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (27. 5. 2026) žiadna novinka. Estónsky proces (Harju kretsret, šesť ex-zamestnancov) je stále bez rozsudku; dánsky K/S rozsudok (9 a 6 rokov) karta už obsahuje."
+    },
+    {
+      "slug": "deutsche-bank-geldwaesche",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (29. 1. 2026) žiadna novinka v tejto kauze. Neskoršia razia (december 2026) sa týka iného prípadu — sprenevery zamestnanca (Untreue) — nie kauzy prania špinavých peňazí/Abramovič."
+    }
+  ]
+}

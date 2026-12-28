@@ -1,0 +1,73 @@
+{
+  "batch": 4,
+  "cards": [
+    {
+      "slug": "gutul-sor",
+      "status": "DIFF",
+      "add_timeline": [
+        ["28 May 2026", "The Centru Court of Appeal upholds Gutul's seven-year sentence; the verdict becomes final and enforceable, and she automatically loses her mandate as bashkan of Gagauzia", true]
+      ],
+      "new_sources": [
+        {"url": "https://www.moldpres.md/eng/society/moldova-s-court-of-appeal-upholds-sentence-in-file-case-of-gagauzia-s-governor", "label_orig": "Moldpres — Court of Appeal upholds Gutul sentence (28 May 2026)", "label_en": "Moldpres — Court of Appeal upholds Gutul sentence (28 May 2026)", "label_sk": "Moldpres — Odvolací súd potvrdil Gutulovej trest (28. mája 2026)"},
+        {"url": "https://ipn.md/en/after-the-sentence-was-upheld-on-appeal-evghenia-gutul-loses-her-mandate-as-bashkan-of-gagauzia", "label_orig": "IPN — Gutul loses her mandate as bashkan of Gagauzia (29 May 2026)", "label_en": "IPN — Gutul loses her mandate as bashkan of Gagauzia (29 May 2026)", "label_sk": "IPN — Gutulová prišla o mandát baškanky Gagauzska (29. mája 2026)"}
+      ],
+      "note": "Odvolací súd 28. 5. 2026 potvrdil 7-ročný trest; Gutulová automaticky prišla o mandát baškanky. Obhajoba avizovala podanie na Najvyšší súd (kasácia do 2 mesiacov), preto stav ostáva behí."
+    },
+    {
+      "slug": "ibiza-strache",
+      "status": "NOCHANGE",
+      "note": "Proces v Causa Casinos sa 25. 11. 2026 začal a v ten deň bol odročený na neurčito (už v karte). Po cutoife žiadna vecná novinka — len avizované výsluchy svedkov najskôr od januára 2027 (procesný detail bez meritória)."
+    },
+    {
+      "slug": "integrity-authority-orban",
+      "status": "NOCHANGE",
+      "note": "Posledná položka (9. 12. 2026, rozhodnutie Fővárosi Ítélőtábla) už v karte. Po cutoife len vymenovanie novej podpredsedníčky IH (23. 12. 2026) — personálna zmena, nie meritórna novinka."
+    },
+    {
+      "slug": "kauza-basternak",
+      "status": "NOCHANGE",
+      "note": "Karta je aktuálna do 30. 11. 2026 (oslobodenie bývalej správkyne L. I.). Odvolanie v kauze Bonaparte na Krajskom súde je stále bez verejne známeho rozhodnutia — po cutoife žiadna vecná novinka."
+    },
+    {
+      "slug": "kauza-burka",
+      "status": "DIFF",
+      "add_timeline": [
+        ["15. decembra 2026", "Súdna rada oznamuje, že sudkyňa Angela Balázsová z akcie Búrka bola právoplatne oslobodená — Krajský súd v Bratislave 17. septembra 2026 zamietol odvolanie prokurátora a rozhodnutie jej doručili 2. decembra 2026", null]
+      ],
+      "new_sources": [
+        {"url": "https://www.sudnarada.gov.sk/dalsia-oslobodena-sudkyna-z-policajnej-akcie-burka", "label_orig": "Súdna rada SR — Ďalšia oslobodená sudkyňa z akcie Búrka (15. 12. 2026)", "label_en": "Judicial Council of Slovakia — Another judge from Operation Búrka acquitted (15 Dec 2026)", "label_sk": "Súdna rada SR — Ďalšia oslobodená sudkyňa z akcie Búrka (15. 12. 2026)"},
+        {"url": "https://www.ta3.com/slovensko/clanok/1088295/sest-rokov-mimo-sudnej-siene-skutok-napokon-nie-je-trestnym-cinom-sudkynu-z-akcie-burka-oslobodili", "label_orig": "TA3 — Sudkyňu z akcie Búrka oslobodili (15. 12. 2026)", "label_en": "TA3 — Judge from Operation Búrka acquitted (15 Dec 2026)", "label_sk": "TA3 — Sudkyňu z akcie Búrka oslobodili (15. 12. 2026)"}
+      ],
+      "note": "Ďalšia sudkyňa z Búrky (Angela Balázsová) právoplatne oslobodená; potvrdzuje sa bilancia, že po dokazovaní nepadlo právoplatné odsúdenie."
+    },
+    {
+      "slug": "kauza-dobytkar",
+      "status": "NOCHANGE",
+      "note": "Karta je aktuálna do 16. 11. 2026. Po cutoife len potvrdenie (SITA 26. 11. 2026), že proces pôjde odznova po nesúhlase so zmenou senátu — žiadny rozsudok ani meritórne rozhodnutie."
+    },
+    {
+      "slug": "kauza-exriaditela-sis",
+      "status": "DIFF",
+      "add_timeline": [
+        ["9. decembra 2026", "Najvyšší súd zamietol odvolanie prokurátora a právoplatne oslobodil V. P. spod obžaloby v korupčnej kauze", null]
+      ],
+      "set": {"stav": "uzavreté (právoplatné)", "rok_koniec": 2026},
+      "new_sources": [
+        {"url": "https://sita.sk/najvyssi-sud-pravoplatne-oslobodil-byvaleho-sefa-sis-vladimira-pcolinskeho-v-korupcnej-kauze", "label_orig": "SITA — Najvyšší súd právoplatne oslobodil Pčolinského (9. 12. 2026)", "label_en": "SITA — Supreme Court finally acquitted Pčolinský (9 Dec 2026)", "label_sk": "SITA — Najvyšší súd právoplatne oslobodil Pčolinského (9. 12. 2026)"},
+        {"url": "https://www.tasr.sk/tasr-clanok/TASR:2026120900000415", "label_orig": "TASR — NS SR potvrdil oslobodenie exšéfa SIS Pčolinského (9. 12. 2026)", "label_en": "TASR — Supreme Court upheld acquittal of ex-SIS chief Pčolinský (9 Dec 2026)", "label_sk": "TASR — NS SR potvrdil oslobodenie exšéfa SIS Pčolinského (9. 12. 2026)"},
+        {"url": "https://www.teraz.sk/slovensko/ns-sr-potvrdil-oslobodenie-exsefa-sis/1014153-clanok.html", "label_orig": "Teraz.sk — NS SR potvrdil oslobodenie exšéfa SIS (9. 12. 2026)", "label_en": "Teraz.sk — Supreme Court upheld acquittal of ex-SIS chief (9 Dec 2026)", "label_sk": "Teraz.sk — NS SR potvrdil oslobodenie exšéfa SIS (9. 12. 2026)"}
+      ],
+      "note": "NS SR 9. 12. 2026 zamietol odvolanie prokurátora a právoplatne oslobodil exriaditeľa SIS — kauza sa právoplatne uzatvára."
+    },
+    {
+      "slug": "kauza-mytnik",
+      "status": "NOCHANGE",
+      "note": "Hlavné odvolanie Brhelovcov na Najvyššom súde je stále bez verejne známeho rozhodnutia. Minister Susko neuspel s (druhým) dovolaním vo veci Imreczeho trestného rozkazu a Brhel s ústavnou sťažnosťou na zaujatosť — procesné rozhodnutia bez meritória, navyše nejasný dátum, preto NOCHANGE."
+    },
+    {
+      "slug": "kauza-ocistec",
+      "status": "NOCHANGE",
+      "note": "Po cutoife (16. 11. 2026) len výsluchy svedkov (Čurilla 23. 11., Vorobjov a Kučerka 7. 12. 2026) a výmena prokurátora (Čeľovský → Hrivnák). Žiadne meritórne rozhodnutie; proces pokračuje v januári 2027."
+    }
+  ]
+}

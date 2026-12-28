@@ -16,7 +16,7 @@
   "videoUrls": [],
   "sections": {
     "intro": "<p>V auguste 2025 moldavský súd odsúdil <strong>Evgheniu Guțul</strong>, guvernérku autonómneho regiónu <strong>Gagauzsko</strong>, na <strong>sedem rokov</strong> za to, že posielala peniaze z Ruska na financovanie <strong>strany Șor</strong> — dnes už zakázanej strany exilového proruského oligarchu Ilana Șora, ktorú Moldavsko opisuje ako nástroj ruského zasahovania. Prokuratúra uviedla, že medzi rokmi <strong>2019 a 2022</strong>, keď pracovala ako tajomníčka strany, systematicky posielala do krajiny nepriznané peniaze; uznali ju vinnou aj z prevzatia <strong>2,5 milióna dolárov</strong> od organizovanej zločineckej skupiny na koordináciu činnosti strany.</p><p>Guțul, ktorá navštívila Moskvu na stretnutia s vysokými predstaviteľmi, vinu poprela a verdikt označila za politické rozhodnutie, ktoré nemá nič spoločné so spravodlivosťou — podľa jej slov „politický masaker“. Kremeľ rozsudok odsúdil ako politicky motivovaný. Jej právnik oznámil, že sa odvolá, verdikt teda zatiaľ nie je právoplatný.</p>",
-    "sources_intro": "<a href=\"https://www.reuters.com/world/europe/moldovan-regional-leader-jailed-aiding-russian-meddling-2025-08-05/\" target=\"_blank\" rel=\"noopener\">Reuters — moldavská regionálna líderka uväznená za pomoc ruskému zasahovaniu (5. augusta 2025)</a> · <a href=\"https://www.politico.eu/article/moldova-sentence-pro-russian-politician-evghenia-gutul-7-years-prison/\" target=\"_blank\" rel=\"noopener\">Politico — Moldavsko odsudzuje proruskú političku na 7 rokov</a> · <a href=\"https://www.dw.com/en/moldova-pro-russian-politician-sentenced-to-jail/a-73552105\" target=\"_blank\" rel=\"noopener\">DW — Moldavsko: proruskú političku odsúdili na väzenie</a>",
+    "sources_intro": "<a href=\"https://www.reuters.com/world/europe/moldovan-regional-leader-jailed-aiding-russian-meddling-2025-08-05/\" target=\"_blank\" rel=\"noopener\">Reuters — moldavská regionálna líderka uväznená za pomoc ruskému zasahovaniu (5. augusta 2025)</a> · <a href=\"https://www.politico.eu/article/moldova-sentence-pro-russian-politician-evghenia-gutul-7-years-prison/\" target=\"_blank\" rel=\"noopener\">Politico — Moldavsko odsudzuje proruskú političku na 7 rokov</a> · <a href=\"https://www.dw.com/en/moldova-pro-russian-politician-sentenced-to-jail/a-73552105\" target=\"_blank\" rel=\"noopener\">DW — Moldavsko: proruskú političku odsúdili na väzenie</a> · <a href=\"https://www.moldpres.md/eng/society/moldova-s-court-of-appeal-upholds-sentence-in-file-case-of-gagauzia-s-governor\" target=\"_blank\" rel=\"noopener\">Moldpres — Odvolací súd potvrdil trest Guțulovej (28. mája 2026)</a> · <a href=\"https://ipn.md/en/after-the-sentence-was-upheld-on-appeal-evghenia-gutul-loses-her-mandate-as-bashkan-of-gagauzia\" target=\"_blank\" rel=\"noopener\">IPN — Guțulová prišla o mandát baškanky Gagauzska (29. mája 2026)</a>",
     "figures": [
       [
         "Evghenia Guțul",
@@ -66,6 +66,11 @@
         "august 2025",
         "Guțul označuje verdikt za politický masaker; Kremeľ ho odsudzuje ako politicky motivovaný",
         null
+      ],
+      [
+        "28. mája 2026",
+        "Odvolací súd v Kišiňove (Curtea de Apel Chișinău) potvrdil Evghenii Guțulovej sedemročný trest v kauze „File”; rozsudok je právoplatný a vykonateľný, Guțulová stráca mandát baškanky Gagauzska",
+        true
       ]
     ],
     "financial": [

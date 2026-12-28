@@ -2,7 +2,7 @@
  "slug": "ct",
  "emoji": "🏥",
  "title": "The CT Scanner Case",
- "period": "2020–",
+ "period": "2012–2018",
  "desc": "Purchase of a CT scanner for the Piešťany hospital at double the price, which cost Health Minister Zvolenská, Speaker Paška and Zmajkovičová their posts.",
  "videoUrls": [
   [
@@ -23,7 +23,7 @@
  ],
  "sections": {
   "intro": "<p>The <strong>CT Scanner Case</strong> uncovered purchases of an overpriced computed tomography scanner for the Alexander Winter Hospital in Piešťany. In 2012, the hospital selected a CT scanner from Siemens in a public procurement for approximately <strong>1 million EUR</strong>, but ultimately did not buy it.</p>\n        <p>In March 2014, the competition was reopened. It was won by <strong>Medical Group</strong> for approximately <strong>1.6 million EUR</strong> — that is, 600 000 EUR more than Siemens had previously offered. Medical Group had only one competitor in the electronic auction — the Nitra-based company Meditecona. The difference between the bids was roughly <strong>300 EUR</strong> (two hundredths of a percent).</p>\n        <p>After the circumstances of the purchase were made public, <strong>Health Minister Zuzana Zvolenská</strong>, the chair of the supervisory board <strong>Renáta Zmajkovičová</strong>, and the Speaker of Parliament <strong>Pavol Paška</strong> left their posts.</p>",
-  "sources_intro": "<a href=\"https://www.cas.sk/spravy/domace-spravy/kauza-piestanskeho-ct-cka-nemocnica-zrusila-zmluvu-o-jeho-nakupe\" target=\"_blank\" rel=\"noopener\">Cas.sk</a> · <a href=\"https://www.aktuality.sk/clanok/304225/kauza-ct-vysetrovatel-obvinil-v-pripade-piestanskej-nemocnice-osem-ludi/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://www.tyzden.sk/casopis/17553/kauza-ct-pol-roka-po/\" target=\"_blank\" rel=\"noopener\">Týždeň</a> · <a href=\"https://e.dennikn.sk/386623/deviatou-obvinenou-kauze-ct-zena-ktora-pripravovala-tender/\" target=\"_blank\" rel=\"noopener\">Denník N</a>",
+  "sources_intro": "<a href=\"https://www.cas.sk/spravy/domace-spravy/kauza-piestanskeho-ct-cka-nemocnica-zrusila-zmluvu-o-jeho-nakupe\" target=\"_blank\" rel=\"noopener\">Cas.sk</a> · <a href=\"https://www.aktuality.sk/clanok/304225/kauza-ct-vysetrovatel-obvinil-v-pripade-piestanskej-nemocnice-osem-ludi/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://www.tyzden.sk/casopis/17553/kauza-ct-pol-roka-po/\" target=\"_blank\" rel=\"noopener\">Týždeň</a> · <a href=\"https://e.dennikn.sk/386623/deviatou-obvinenou-kauze-ct-zena-ktora-pripravovala-tender/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://spectator.sme.sk/politics-and-society/c/prosecutors-office-drops-charges-in-piestany-ct-case\" target=\"_blank\" rel=\"noopener\">SME/Spectator — prosecutors drop charges in the Piešťany CT case (April 2016)</a> · <a href=\"https://www.teraz.sk/slovensko/ciznar-kauza-piestanske-ct-uznesenie/192477-clanok.html\" target=\"_blank\" rel=\"noopener\">TASR/teraz.sk — prosecutor general on the ruling in the Piešťany CT case (April 2016)</a> · <a href=\"https://www.aktuality.sk/clanok/552677/prokuratura-opat-zrusila-obvinenia-v-kauze-piestanskeho-ct/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk — prosecutors again cancel the charges in the Piešťany CT case (January 2018)</a> · <a href=\"https://www.aktuality.sk/clanok/600778/koniec-kauzy-piestanskeho-ct-podozrenia-z-machinacii-zmietli-zo-stola/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk — the end of the Piešťany CT case (June 2018)</a>",
   "figures": [
    [
     "Zuzana Zvolenská",
@@ -76,6 +76,21 @@
    [
     "2016",
     "The ninth accused was the woman who prepared the tender."
+   ],
+   [
+    "April 2016",
+    "The General Prosecutor's Office cancelled all charges in the CT scanner case — First Deputy Prosecutor General R. Vanek upheld the defendants' complaints, finding that the police had breached the law to their detriment when filing the charges",
+    null
+   ],
+   [
+    "21 December 2017",
+    "Trenčín regional prosecutor Monika Piknová cancelled the charges filed by NAKA in early October 2017 (former Piešťany hospital head Mária Domčeková, rapper Michal Straka aka Ego and others), finding neither the subjective nor the objective element of the offence proven",
+    null
+   ],
+   [
+    "May 2018",
+    "The Trenčín regional prosecutor's office discontinued the prosecution — the conduct is not a criminal offence; suspicions of tender manipulation were referred in early May to the Special Prosecutor's Office, which said after review it had no new facts",
+    true
    ]
   ],
   "financial": [
@@ -95,5 +110,7 @@
   ]
  },
  "kategoria": "Korupcia",
- "kategoria_en": "Corruption"
+ "kategoria_en": "Corruption",
+ "stav": "uzavreté (právoplatné)",
+ "rok_koniec": 2018
 }

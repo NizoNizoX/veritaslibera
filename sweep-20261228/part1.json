@@ -1,0 +1,14 @@
+{
+  "batch": 1,
+  "cards": [
+    {"slug": "afd-spendenskandal", "status": "NOCHANGE", "note": "Po októbri 2026 (CORRECTIV-Leak) žiadne nové meritórne rozhodnutie; Berufung k OVG je z júna 2026 (pred cutoff, v intra už spomenutá). OVG zatiaľ nerozhodlo."},
+    {"slug": "afera-wizowa", "status": "NOCHANGE", "note": "Po druhom akte obžaloby (30. 12. 2025) žiadny rozsudok ani termín; zdroje k jeseni 2026 (Aferoteka, zero.pl, obustronna.pl) potvrdzujú, že výroky ešte nepadli."},
+    {"slug": "agrokor", "status": "NOCHANGE", "note": "Po potvrdení obžaloby (16. 7. 2026) zatiaľ bez začiatku hlavného pojednávania a bez rozsudku proti Todorićovi."},
+    {"slug": "arafat-smurd", "status": "NOCHANGE", "note": "Po 20. 11. 2026 žiadna nová udalosť; dosar je na Curtea de Apel București v štádiu fond, termín nebol stanovený."},
+    {"slug": "bes-ges", "status": "NOCHANGE", "note": "Hlavný proces beží (dôkazy obhajoby od 23. 9. 2026, záverečné reči po Veľkej noci 2027) — žiadny rozsudok. Samostatný prípad BES/Venezuela (termín od 5. 4. 2027) je mimo rámca karty."},
+    {"slug": "bpost-krantencontract", "status": "NOCHANGE", "note": "Po rozhodnutí ABC z 13. 2. 2026 žiadne odvolanie ani nové rozhodnutie nenájdené."},
+    {"slug": "bratia-m-z-hornej-nitry", "status": "NOCHANGE", "note": "Po obžalobe z 31. 1. 2026 termín procesu nie je známy (stav k 25. 8. 2026), žiadny rozsudok."},
+    {"slug": "capi-hnizdo", "status": "NOCHANGE", "note": "Po dovolaní Nagyovej (8. 12. 2026) Najvyšší súd zatiaľ nerozhodol; odklad 'lex Čapí hnízdo' v Snemovni je len legislatívny šum, nie udalosť v kauze."},
+    {"slug": "caso-koldo", "status": "NOCHANGE", "note": "Prórroga (11. 12. 2026) aj clonado diskov (15. 12. 2026) už v karte; po 15. 12. len procesné spory o registre/kompetenciu, žiadna nová meritórna udalosť."}
+  ]
+}

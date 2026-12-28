@@ -1,0 +1,132 @@
+{
+ "slug": "smrt-exprezidenta-policie-vo-vazbe",
+ "emoji": "🕯️",
+ "title": "Death of a former police president in custody",
+ "period": "2020–",
+ "desc": "The former president of the Police Corps died on 30 December 2020 in custody in Prešov after his detention in operation Judáš. Three official conclusions speak of suicide with no third-party fault; the family has filed complaints with the European Court of Human Rights.",
+ "kategoria": "Justícia",
+ "kategoria_en": "Justice",
+ "videoUrls": [
+  [
+   "0Lljv15FI_4",
+   "Regional Prosecutor's Office ruled out third-party fault in the death of M. Lučanský (TASRTV)",
+   "TASR report from November 2022 on the Prešov Regional Prosecutor's Office conclusion that the death of the former police president occurred with no third-party fault."
+  ],
+  [
+   "XxoQ2Tk4310",
+   "The death of Milan Lučanský – Unanswered, unforgotten, unforgiven",
+   "True-crime podcast Svet Zločinu about the death of the former police president in Prešov custody and the questions that remained."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>M. L.</strong> headed the Slovak police from 2018 to 2020. On <strong>2 December 2020</strong> the National Criminal Agency charged eight people in operation <strong>Judáš</strong>; it detained M. L. on 3 December. According to the media reports at the time from the investigation file, as a police officer he was alleged to have accepted bribes of more than half a million euros — the indictment rested mainly on the testimony of cooperating defendants. The claims were never examined by a court: the prosecution ended with the death of the accused, and the presumption of innocence applies.</p><p>On <strong>29 December 2020</strong> he was found unconscious in his cell in Prešov with a jacket tied around his neck; a day later he died in the university hospital. Three weeks before that he suffered an eye injury in his cell that required surgery — according to the prosecutor's office he tripped and hit the corner of the bed.</p><p>The commission of Justice Minister <strong>Mária Kolíková</strong> (2021) found no facts calling the suicide into question, the inspection service with the prosecutor's office (2022) ruled out third-party fault, and the General Prosecutor's Office (2024) found no unlawful conduct by members of the ZVJS. The family, led by his son, MP <strong>A. L.</strong>, did not accept the conclusions — it objects to a contradiction in the expert opinions — and the court has notified the government of the complaints to the <strong>European Court of Human Rights</strong>.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/smrt-exprezidenta-policie-vo-vazbe\">Spisovňa — dossier</a> · <a href=\"https://www.tasr.sk\">TASR — source cited in the file</a> · <a href=\"https://www.sita.sk\">SITA — source cited in the file</a> · <a href=\"https://noviny.sk\">TV JOJ / noviny.sk — source cited in the file</a> · <a href=\"https://vop.gov.sk/wp-content/uploads/2026/01/Tlacova-sprava-VOP-15.-01.-2026-1.pdf\" target=\"_blank\" rel=\"noopener\">Public Defender of Rights — press release: intervention in Lučanský v. Slovakia (15 January 2026)</a>",
+  "figures": [
+   [
+    "M. L.",
+    "president of the Police Corps 2018 – 2020; charged in operation Judáš, died in custody in Prešov on 30 December 2020; prosecution halted, the presumption of innocence applies"
+   ],
+   [
+    "Mária Kolíková",
+    "Justice Minister, who set up a seventeen-member commission after the death of M. L. to review the circumstances of the death"
+   ],
+   [
+    "Milan Ivan",
+    "Director General of the Prison and Judicial Guard Corps, who announced his departure from the post even before the death of M. L."
+   ],
+   [
+    "Maroš Žilinka",
+    "Prosecutor General, who announced an extraordinary review of the legality of the execution of custody"
+   ],
+   [
+    "A. L.",
+    "son of M. L. and MP of the National Council of the SR; objects to a contradiction in the expert opinions on the head injuries and filed complaints with the ECHR"
+   ],
+   [
+    "F. B.",
+    "businessman and cooperating defendant whose testimony was one of the main pillars of the bribery charge in operation Judáš"
+   ]
+  ],
+  "timeline": [
+   [
+    "3 December 2020",
+    "NAKA detained M. L. in the anti-corruption operation Judáš; the day before, eight people were charged",
+    true
+   ],
+   [
+    "6–7 December 2020",
+    "A judge of the Specialised Criminal Court decided on collusive custody; placement in the Prešov Remand Prison",
+    null
+   ],
+   [
+    "the night of 9 December 2020",
+    "An eye injury requiring surgery; according to the prosecutor's office a fall onto the corner of the bed, the commission ruled out the involvement of another person",
+    null
+   ],
+   [
+    "29 December 2020",
+    "Members of the ZVJS found him at 16:39 unconscious with a jacket tied around his neck; according to the cameras no one entered the cell",
+    true
+   ],
+   [
+    "30 December 2020",
+    "M. L. died at 15:55 in the Prešov hospital; the head of the ZVJS, Milan Ivan, resigned and the minister's commission was set up",
+    true
+   ],
+   [
+    "16 April 2021",
+    "The commission adopted its final report: it did not call the suicide version into question; Saková and Kotleba voted against",
+    null
+   ],
+   [
+    "25 November 2022",
+    "The Regional Prosecutor's Office in Prešov dismissed the family's complaint — death with no third-party fault (87 interviews, 13 expert reports)",
+    null
+   ],
+   [
+    "September 2023 – July 2024",
+    "The ÚIS halted the prosecution again (2023), the Regional Prosecutor's Office in Prešov dismissed the complaint (2024), the General Prosecutor's Office found no unlawful conduct by members of the ZVJS (2024)",
+    null
+   ],
+   [
+    "7 November 2024",
+    "The family published a new submission: according to the son there is an unresolved contradiction in the expert opinions on the head injuries",
+    null
+   ],
+   [
+    "October 2024 – January 2025",
+    "Two complaints to the European Court of Human Rights — the right to life and the prohibition of inhuman treatment; the court notified them to the government",
+    null
+   ],
+   [
+    "January 2026",
+    "The European Court of Human Rights allowed the Public Defender of Rights to intervene as a third party in Lučanský v. Slovakia; the defender's intervention points to systemic shortcomings in collusive custody and suicide prevention",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>more than half a million euros</strong> — the bribes M. L. was alleged to have accepted according to the media reports at the time from the investigation file (no court ever examined them)",
+   "<strong>87</strong> witness interviews and <strong>13</strong> expert reports were contained in the investigation of the death (according to prosecutor Švagerko)",
+   "<strong>17</strong> members sat on the Justice Minister's commission, which met eight times"
+  ],
+  "courts": [
+   [
+    "6 December 2020",
+    "The judge for preliminary proceedings of the Specialised Criminal Court decided on collusive and continuing custody",
+    null
+   ],
+   [
+    "since autumn 2024",
+    "The European Court of Human Rights notified the Government of the SR of two complaints by the family — proceedings on the right to life and the effectiveness of the investigation continue",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "justícia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2020,
+ "overeno": "2026-12-18"
+}

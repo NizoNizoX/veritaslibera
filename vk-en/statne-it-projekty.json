@@ -1,0 +1,124 @@
+{
+ "slug": "statne-it-projekty",
+ "emoji": "💻",
+ "title": "Twenty years of state IT",
+ "period": "2007–",
+ "desc": "Billions of euros, systems nobody uses: eHealth at 123 million with 7,769 logins, mailboxes with a six-percent activation rate, a portal in a state of emergency. According to the Supreme Audit Office, Slovakia is becoming the digital scrapyard of Europe.",
+ "kategoria": "Verejné financie",
+ "kategoria_en": "Public finances",
+ "videoUrls": [
+  [
+   "B0R7DO0QmRQ",
+   "We draw EU funds at a C grade, the subsidy mafias got their hands on them: Ľubomír Andrassy | Na telo PLUS",
+   "Markíza interview with the head of the Supreme Audit Office about eHealth, which swallowed a hundred million euros, and the portal he considers beyond repair."
+  ],
+  [
+   "y70na5u8DQw",
+   "IT projects are a Klondike in Slovakia (Aktuality.sk)",
+   "Ľubomír Andrassy (NKÚ) on the massive waste of money in informatisation and the reserves in cyber security."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>In <strong>2007</strong> Slovakia launched the Operational Programme Informatisation of Society with an allocation of <strong>1.16 billion euros</strong> (988 million from the ERDF + 174 million from the state budget). The results twenty years after the start: eHealth cost <strong>123.3 million euros</strong> by November 2018 and by mid-October 2018 it showed <strong>7,769</strong> login attempts instead of the promised 159 million; the state set up <strong>5,797,202</strong> electronic mailboxes for natural persons, and only <strong>6.09 %</strong> of them are activated for delivery.</p><p>According to the NKÚ the problem is not the sum — Estonia spends almost twice as much per capita — but governance: analyses before investment, evaluations of results and ownership of the systems are missing. By contracts from 2010 and 2017 the state also gave up its ownership rights to the central portal; the supplier later valued them at <strong>210 million euros</strong>. According to Eurostat, Slovakia is the only country compared where the use of e-services is falling (from 73.6 % in 2022 to 62.9 % in 2025) and in the European Commission's index of June 2026 it finished 26th out of 27.</p><p>Some things do work, however: ePrescription carried out more than <strong>72.8 million prescriptions</strong> in 2025, eKasa was launched on time and the PAMIS monuments system was delivered under budget and ahead of plan. In seven audits the NKÚ referred its reports to the criminal prosecution authorities — their outcome is not publicly known and the file contains not a single final conviction judgment.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/statne-it-projekty\">Spisovňa — dossier</a> · <a href=\"https://www.nku.sk\">Supreme Audit Office of the SR — audit findings</a> · <a href=\"https://ec.europa.eu/eurostat\">Eurostat — use of public e-services</a> · <a href=\"https://opii.gov.sk\">OPII — allocation drawdown reports</a> · <a href=\"https://www.slovensko.digital\">Slovensko.Digital — Red Flags assessments and the metaIS panel</a> · <a href=\"https://www.nku.gov.sk/-/digitalizacia-procesov-v-socialnej-poistovni-dlhodobo-meska-pritom-to-ma-byt-aj-prioritou-vlady\" target=\"_blank\" rel=\"noopener\">NKÚ SR — Digitalisation of Social Insurance processes lags behind (2 October 2026)</a>",
+  "figures": [
+   [
+    "Supreme Audit Office of the SR",
+    "audits informatisation continuously; its register contains 1,431 audit reports since 2012 and in seven instances it referred its reports to the criminal prosecution authorities"
+   ],
+   [
+    "Ľubomír Andrassy",
+    "head of the NKÚ — according to him eHealth swallowed over a hundred million and is not functional even after twelve years; he speaks of vendor lock-in and a \"digital scrapyard of Europe\""
+   ],
+   [
+    "Value for Money Unit (Ministry of Finance of the SR)",
+    "assesses state IT projects; it estimated the costs of operating and modifying the central portal for 2014 – 2025 at approximately 106 million euros"
+   ],
+   [
+    "National Agency for Network and Electronic Services (NASES)",
+    "operator of the slovensko.sk portal — in its own annual report it admits that the portal is in a state of emergency"
+   ],
+   [
+    "Slovensko.Digital",
+    "civic association that assesses state IT projects for free using the Red Flags methodology; of 107 assessed, only five are rated on results (not on preparation)"
+   ],
+   [
+    "Ministry of Finance of the SR",
+    "guarantor of the transition to electronic invoicing via the Peppol network; the state invoicing system, with 5 million euros approved, could not be procured even in seven years"
+   ]
+  ],
+  "timeline": [
+   [
+    "2007",
+    "Launch of the Operational Programme Informatisation of Society — allocation of 1,162,465,183 euros (according to the plan later audited by the NKÚ)",
+    true
+   ],
+   [
+    "2008",
+    "The National Concept of Public Administration Informatisation was adopted; the NKÚ later wrote that more than a billion euros was invested under it — for nine years nobody evaluated it",
+    null
+   ],
+   [
+    "11 March 2016",
+    "The European Commission suspended payments for the informatisation programme; it was one of five suspended OPs",
+    null
+   ],
+   [
+    "13 February 2019",
+    "An NKÚ audit published: eHealth cost 123.3 million euros, by mid-October 2018 only 7,769 login attempts instead of the promised 159 million",
+    true
+   ],
+   [
+    "2020",
+    "Cyber-security audits (1.98 % of delivered components in operation) and ISKRA (8.6 million euros, an unused system); the NKÚ filed a criminal complaint",
+    null
+   ],
+   [
+    "2021",
+    "Audit of the central portal: by contracts from 2010 and 2017 the state gave up its proprietary rights; the supplier valued them at 210 million euros",
+    true
+   ],
+   [
+    "2022",
+    "UNITAS audit: a programme for over 184 million euros implemented only about 25 % of its original goals",
+    null
+   ],
+   [
+    "May 2023",
+    "NKÚ head Andrassy speaks of vendor lock-in: with public and European money the state built systems it does not own",
+    null
+   ],
+   [
+    "April 2026",
+    "NKÚ report \"Digital chaos and a culture of irresponsibility deepen the decline of the state\": according to the office Slovakia is becoming the digital scrapyard of Europe",
+    null
+   ],
+   [
+    "17 June 2026",
+    "In the European Commission's digitalisation ranking Slovakia finished 26th out of 27, ahead of Romania",
+    null
+   ],
+   [
+    "2 October 2026",
+    "The Supreme Audit Office published an audit of the Social Insurance Agency's digitalisation: manual work accounts for up to 77 % of pension decisions, the process runs through 62 steps from application to decision, files are moved between departments in shopping carts, the systems run on 1990s COBOL and their operation has cost over €8 million since 2020",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>1,162,465,183 €</strong> — allocation of the first informatisation operational programme (ERDF + state budget), plus 97.2 million € in additional co-financing",
+   "<strong>123.3 million €</strong> — actual cost of eHealth up to November 2018 against an original estimate of 119.2 million",
+   "<strong>5,797,202</strong> — electronic mailboxes for natural persons; 353,237 are activated for delivery, i.e. 6.09 %",
+   "<strong>805,516,752 €</strong> — initial allocation of the priority axis \"Information Society\" of the Integrated Infrastructure OP; reduced by 378.6 million euros in 2023",
+   "<strong>6,569,524,560 €</strong> — the sum of expenditure of 1,828 projects in the metaIS register; it contains a documented hundredfold error (a half-billion item for a project worth ~5 million)"
+  ],
+  "courts": []
+ },
+ "themes": [
+  "digital",
+  "fondy_EÚ",
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2007,
+ "overeno": "2026-12-18"
+}

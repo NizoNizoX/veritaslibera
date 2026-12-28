@@ -20,7 +20,7 @@
   "country": "EL",
   "sections": {
     "intro": "<p>Škandál <strong>Novartis</strong> sa týka podozrení, že švajčiarska farmaceutická firma podplácala gréckych politikov a lekárov, aby si posilnila pozíciu na gréckom trhu. Dvaja chránení svedkovia tvrdili, že bolo podplatených <strong>desať politikov</strong>, medzi nimi <strong>dvaja bývalí premiéri</strong>. Vyšetrovanie týchto tvrdení neviedlo k vzneseniu obvinení a dotknutí politici podali žaloby s tým, že sa stali obeťou politicky riadeného sprisahania.</p><p><strong>15. septembra 2025</strong> aténsky súd odsúdil dvoch bývalých chránených svedkov za falošné obvinenie a opakovanú krivú výpoveď. <strong>Philistor Destempasides</strong> bol odsúdený za falošné obvinenia podané v rokoch <strong>2017</strong> a <strong>2018</strong> voči trom bývalým ministrom a dostal trest <strong>25 mesiacov</strong> s trojročným odkladom. <strong>Maria Marangeli</strong> bola odsúdená za falošné obvinenia voči <strong>piatim</strong> politikom – Adonisovi Georgiadisovi, Yannisovi Stournarasovi, Andreasovi Loverdosovi, Mariosovi Salmasovi a bývalému premiérovi Antonisovi Samarasovi – a dostala trest <strong>33 mesiacov</strong> s trojročným odkladom.</p><p>Samostatne grécka Štátna právna rada podala v roku <strong>2022</strong> žalobu, v ktorej od Novartisu žiadala <strong>214 miliónov eur</strong>; v <strong>júli 2025</strong> ju aténsky prvostupňový súd zamietol ako neurčitú. Americké úrady uviedli, že Novartis sa zúčastňoval na korupčných schémach vo viacerých krajinách už od roku <strong>2007</strong>, a v roku <strong>2020</strong> sa firma vyrovnala s americkou vládou za <strong>345 miliónov dolárov</strong>. Bývalá protikorupčná prokurátorka <strong>Eleni Touloupaki</strong>, ktorá viedla grécke vyšetrovanie, bola v roku <strong>2023</strong> oslobodená.</p>",
-    "sources_intro": "<a href='https://balkaninsight.com/2025/09/15/greek-court-convicts-former-novartis-whistleblowers/greece/greece-politics-and-society/' target='_blank' rel='noopener'>Balkan Insight — súd odsúdil svedkov Novartisu (15. septembra 2025)</a> · <a href='https://www.ekathimerini.com/politics/1279133/conviction-sought-for-protected-witnesses-in-novartis-case/' target='_blank' rel='noopener'>eKathimerini — návrh na odsúdenie chránených svedkov</a> · <a href='https://www.occrp.org/en/news/greek-court-acquits-anti-corruption-prosecutor-eleni-touloupaki' target='_blank' rel='noopener'>OCCRP — súd oslobodil prokurátorku Eleni Touloupaki</a>",
+    "sources_intro": "<a href='https://balkaninsight.com/2025/09/15/greek-court-convicts-former-novartis-whistleblowers/greece/greece-politics-and-society/' target='_blank' rel='noopener'>Balkan Insight — súd odsúdil svedkov Novartisu (15. septembra 2025)</a> · <a href='https://www.ekathimerini.com/politics/1279133/conviction-sought-for-protected-witnesses-in-novartis-case/' target='_blank' rel='noopener'>eKathimerini — návrh na odsúdenie chránených svedkov</a> · <a href='https://www.occrp.org/en/news/greek-court-acquits-anti-corruption-prosecutor-eleni-touloupaki' target='_blank' rel='noopener'>OCCRP — súd oslobodil prokurátorku Eleni Touloupaki</a> · <a href=\"https://kathimerini.gr/society/564633208/novartis-na-aporrifthoyn-oi-aitiseis-anairesis-ton-proin-prostateyomenon-martyron-zita-i-eisaggeleas\" target=\"_blank\" rel=\"noopener\">Kathimerini — Novartis: prokurátorka žiada zamietnutie sťažností bývalých chránených svedkov (4. decembra 2026)</a>",
     "figures": [
       [
         "Philistor Destempasides",
@@ -79,6 +79,11 @@
         "15. septembra 2025",
         "Súd odsudzuje dvoch bývalých chránených svedkov za falošné obvinenie a opakovanú krivú výpoveď",
         true
+      ],
+      [
+        "4. decembra 2026",
+        "Areios Pagos (Najvyšší súd) prerokoval kasačné sťažnosti dvoch bývalých chránených svedkov proti odsudzujúcemu rozsudku; prokurátorka navrhla ich zamietnutie a súd si vyhradil rozhodnutie",
+        null
       ]
     ],
     "financial": [

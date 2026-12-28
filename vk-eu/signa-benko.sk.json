@@ -27,7 +27,7 @@
   ],
   "sections": {
     "intro": "<p><strong>Signa Holding</strong> investora <strong>Reného Benka</strong> podala <strong>29. novembra 2023</strong> návrh na insolvenciu; pasíva dosahujú približne <strong>5 miliárd eur</strong>. Ide o najvyššie zadlženie v rakúskych hospodárskych dejinách.</p><p>Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA) vyšetruje komplex Signa v dvanástich líniách; celková škoda podľa úradu dosahuje približne <strong>300 miliónov eur</strong>. Benko je od <strong>januára 2025</strong> vo vyšetrovacej väzbe.</p><p>Prvá obžaloba pre podvodný úpadok sa stala právoplatnou <strong>1. augusta 2025</strong>. <strong>10. decembra 2025</strong> Krajinský súd v Innsbrucku odsúdil Benka za poškodenie veriteľov na <strong>15 mesiacov</strong> podmienečne; jeho spoluobvinená manželka Nathalie bola oslobodená. <strong>13. júna 2026</strong> podala WKStA novú obžalobu pre ťažký podvod a poškodenie záujmov veriteľov — podľa obžaloby mala byť poškodená súkromná nadácia o <strong>5 miliónov eur</strong>.</p>",
-    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — pasíva na úrovni 5 miliárd eur</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: obžaloba proti Benkovi právoplatná (1. augusta 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko odsúdený na 15 mesiacov podmienečne (10. decembra 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: nová obžaloba proti Benkovi (13. júna 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministerstvo spravodlivosti: tlačová správa ku komplexu Signa</a>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — pasíva na úrovni 5 miliárd eur</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: obžaloba proti Benkovi právoplatná (1. augusta 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko odsúdený na 15 mesiacov podmienečne (10. decembra 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: nová obžaloba proti Benkovi (13. júna 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministerstvo spravodlivosti: tlačová správa ku komplexu Signa</a> · <a href=\"https://www.nzz.ch/wirtschaft/signa-krise-die-wichtigsten-meldungen-ld.1767273\" target=\"_blank\" rel=\"noopener\">NZZ — Kriza Signa: najdôležitejšie správy (prehľad 2026)</a> · <a href=\"https://diepresse.com/41512827/rene-benko-bleibt-mit-fussfessel-im-hausarrest\" target=\"_blank\" rel=\"noopener\">Die Presse — Benko zostáva v domácom väzení s monitorom (30 mesiacov právoplatne od konca septembra 2026)</a> · <a href=\"https://www.derstandard.at/story/3000000351434/benko-vom-olg-zu-zusaetzlichen-sechs-monaten-unbedingt-verurteilt\" target=\"_blank\" rel=\"noopener\">DER STANDARD — Benko odsúdený OLG na ďalších šesť mesiacov (27. novembra 2026)</a> · <a href=\"https://www.profil.at/investigativ/rene-benko-fussfessel-gericht-hausarrest-wksta/403209849\" target=\"_blank\" rel=\"noopener\">profil — Benko má ďalej monitor; dvojročný trest za závažný podvod (1. decembra 2026)</a> · <a href=\"https://www.krone.at/4418147\" target=\"_blank\" rel=\"noopener\">Kronen Zeitung — Nové vyšetrovanie Benka a exobchodného poradcu (11. decembra 2026)</a>",
     "figures": [
       [
         "René Benko",
@@ -85,6 +85,26 @@
         "13. júna 2026",
         "WKStA podáva novú obžalobu pre ťažký podvod a poškodenie záujmov veriteľov (škoda 5 miliónov eur).",
         true
+      ],
+      [
+        "koniec septembra 2026",
+        "Krajinský súd v Innsbrucku odsúdil Benka v obnovenom konaní o marenie exekúcie na 30 mesiacov nepodmienečne; žiadne odvolanie nebolo podané, rozsudok nadobudol právoplatnosť",
+        null
+      ],
+      [
+        "5. novembra 2026",
+        "Krajinský súd v Innsbrucku odsúdil Benka za závažný podvod na úkor Haselsteinerovej nadácie (približne 5 mil. eur) na dva roky nepodmienečne; rozsudok nie je právoplatný",
+        null
+      ],
+      [
+        "27. novembra 2026",
+        "Vyšší krajinský súd v Innsbrucku uložil v odvolacom konaní o skrytých luxusných hodinkách ďalších šesť mesiacov nepodmienečne; Benko je tak právoplatne odsúdený na celkovo tri roky (36 mesiacov)",
+        null
+      ],
+      [
+        "11. decembra 2026",
+        "WKStA začala nové vyšetrovanie pre závažné porušenie povinnosti pri správe cudzieho majetku a závažný podvod: úver 16,7 mil. eur zo Signa Holding mal financovať súkromný dom",
+        null
       ]
     ],
     "financial": [

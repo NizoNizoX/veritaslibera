@@ -2,13 +2,13 @@
  "slug": "msk-silnice-korupce",
  "emoji": "🛣️",
  "title": "Korupce při zakázkách Moravskoslezského kraje",
- "period": "2024–",
+ "period": "2024–2026",
  "desc": "Zásah NCOZ v budově krajského úřadu Moravskoslezského kraje a obvinění pěti lidí a jedné firmy kvůli manipulaci se zakázkami na čištění silnic a marketing. Část smluv byla financována z peněz Evropské unie, případ proto dozoruje Úřad evropského veřejného žalobce.",
  "kategoria": "Korupce",
  "videoUrls": [],
  "sections": {
   "intro": "<p>Detektivové z <strong>Národní centrály proti organizovanému zločinu (NCOZ)</strong> obvinili v říjnu 2024 pět lidí a jednu firmu v souvislosti se zásahem v budově krajského úřadu <strong>Moravskoslezského kraje</strong>. Podle mluvčího NCOZ <strong>Jaroslava Ibeheje</strong> se případ týká veřejných zakázek malého rozsahu, které zadávalo <strong>Moravskoslezské energetické centrum</strong> a které podle policejních závěrů měly zahrnovat upřednostňování předem vybraných uchazečů, kteří za přidělení zakázek předávali úplatky.</p><p>Kauza se podle <strong>Úřadu evropského veřejného žalobce (EPPO)</strong> dotýká také zakázek <strong>Správy silnic Moravskoslezského kraje</strong>, konkrétně výběrových řízení na čištění komunikací. „Výběrové řízení bylo zmanipulováno tak, aby upřednostnilo předem vybrané uchazeče, kteří zaplatili úplatky,“ uvedl EPPO. Právě proto, že část marketingových smluv byla financována z peněz Evropské unie, případ dozoruje EPPO.</p><p>Pět obviněných je stíháno kvůli podezření ze spáchání čtyř trestných činů: zjednání výhody při zadání veřejné zakázky, zneužití pravomoci úřední osoby, přijetí úplatku a podplácení. Čtyřem z nich hrozí podle policie až osm let vězení; pátou obviněnou osobou je podle Seznam Zpráv bývalý náměstek hejtmana <strong>Jakub Unucka</strong>, jemuž v případě pravomocného rozsudku hrozí až deset let. Unucka kvůli obvinění pozastavil členství v ODS. Všichni obvinění jsou vyšetřováni na svobodě, žalobce neshledal důvody pro vazbu.</p>",
-  "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policiste-obvinili-z-korupce-byvaleho-namestka-hejtmana-262167'>Seznam Zprávy – Policisté obvinili z korupce bývalého náměstka hejtmana</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-politika-namestek-hejtmana-moravskoslezskeho-kraje-unucka-rezignuje-z-voleb-i-na-funkci-257829'>Seznam Zprávy – Náměstek hejtmana Moravskoslezského kraje Unucka rezignuje z voleb i na funkci</a>",
+  "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policiste-obvinili-z-korupce-byvaleho-namestka-hejtmana-262167'>Seznam Zprávy – Policisté obvinili z korupce bývalého náměstka hejtmana</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-politika-namestek-hejtmana-moravskoslezskeho-kraje-unucka-rezignuje-z-voleb-i-na-funkci-257829'>Seznam Zprávy – Náměstek hejtmana Moravskoslezského kraje Unucka rezignuje z voleb i na funkci</a> · <a href=\"https://irozhlas.cz/zpravy-domov/exnamestek-hejtmana-unucka-odsouzen-za-ohybani-zakazek-dostal-podminku-a_2609211026_pik\" target=\"_blank\" rel=\"noopener\">iROZHLAS — Exnáměstek hejtmana Unucka odsouzen za ohýbání zakázek (21. září 2026)</a> · <a href=\"https://ct24.ceskatelevize.cz/clanek/domaci/soud-potrestal-exnamestka-hejtmana-unucku-za-manipulace-podminkou-a-pokutou-377801\" target=\"_blank\" rel=\"noopener\">ČT24 — Soud potrestal exnáměstka hejtmana Unucku za manipulace podmínkou a pokutou (21. září 2026)</a>",
   "figures": [
    [
     "Jakub Unucka",
@@ -61,6 +61,16 @@
     "8. října 2024",
     "Policie obviněné propouští; všichni budou vyšetřováni na svobodě, žalobce neshledal důvody pro vazbu",
     null
+   ],
+   [
+    "12. června 2026",
+    "EPPO oznamuje uzavření dohod o vině a trestu s deseti obviněnými v moravskoslezské kauze silničních zakázek",
+    null
+   ],
+   [
+    "21. září 2026",
+    "Krajský soud v Ostravě schvaluje dohody o vině a trestu — Jakub Unucka dostává tříletý podmíněný trest, pokutu 2,5 milionu korun a pětiletý zákaz veřejných zakázek; soud schválil dohody i s dalšími sedmi obviněnými a kauzu uzavřel",
+    null
    ]
   ],
   "financial": [
@@ -90,7 +100,7 @@
   "politika"
  ],
  "rok_zaciatok": 2024,
- "rok_koniec": null,
- "stav": "behí",
+ "rok_koniec": 2026,
+ "stav": "uzavreté (právoplatné)",
  "overeno": "2026-12-18"
 }

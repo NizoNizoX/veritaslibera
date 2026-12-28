@@ -1,0 +1,68 @@
+{
+  "batch": 5,
+  "cards": [
+    {
+      "slug": "kauza-specialneho-prokuratora",
+      "status": "NOCHANGE",
+      "note": "O sťažnosti prokurátora proti odmietnutiu obžaloby Najvyšší súd k 19. 10. 2026 stále nerozhodol (už v karte); žiadna vecná novinka po júni 2026, nový verdikt nepadol."
+    },
+    {
+      "slug": "kazachgate-reynders",
+      "status": "DIFF",
+      "add_timeline": [
+        ["5 mai 2026", "Le parquet de Bruxelles annonce qu'ING Belgique paie une transaction pénale de 1,6 million d'euros et que les poursuites contre la banque s'éteignent dans le volet bancaire de l'affaire Reynders.", null],
+        ["8 novembre 2026", "Paris Match révèle que Didier Reynders, son conseiller Jean-Claude Fontinoy et l'antiquaire Olivier Theunissen sont tous trois inculpés pour blanchiment, les enquêteurs explorant une piste de blanchiment par le commerce d'œuvres d'art.", null]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.om-mp.be/fr/article/ing-belgique-paie-transaction-penale-dossier-blanchiment",
+          "label_orig": "Ministère public — ING Belgique paie une transaction pénale dans un dossier de blanchiment (5 mai 2026)",
+          "label_en": "Public Prosecutor's Office — ING Belgium pays a criminal settlement in a money-laundering case (5 May 2026)",
+          "label_sk": "Prokuratúra — ING Belgicko zaplatí trestnú transakciu v kauze prania špinavých peňazí (5. mája 2026)"
+        },
+        {
+          "url": "https://www.parismatch.be/actualites/politique/2026/11/08/affaire-reynders-fontinoy-ont-ils-transforme-largent-sale-en-pieces-de-collection-7EFVU4JTE5FPNDYTM6WPS5KTKU/",
+          "label_orig": "Paris Match — Affaire Reynders-Fontinoy : l'argent sale en pièces de collection ? (8 novembre 2026)",
+          "label_en": "Paris Match — Reynders-Fontinoy case: dirty money turned into collector coins? (8 November 2026)",
+          "label_sk": "Paris Match — kauza Reynders-Fontinoy: špinavé peniaze v zberateľských minciach? (8. novembra 2026)"
+        }
+      ],
+      "note": "ING Belgicko 5. mája 2026 zaplatilo trestnú transakciu 1,6 mil. € (koniec bankového vlákna kauzy); v novembri 2026 boli v kauze obvinení aj Fontinoy a starožitník Theunissen. Vecná kauza Reyndersa naďalej behí, bez rozsudku."
+    },
+    {
+      "slug": "letelepedesi-kotveny",
+      "status": "NOCHANGE",
+      "note": "Žiadna vecná novinka po novembri 2026; vyšetrovanie BRFK naďalej prebieha bez nových meritórnych krokov ani obvinení."
+    },
+    {
+      "slug": "liguria-toti",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 16. decembra 2026; odvtedy žiadna vecná novinka (rinvio a giudizio fixovaný na 27. januára je už v karte)."
+    },
+    {
+      "slug": "mafia-paliwowa",
+      "status": "NOCHANGE",
+      "note": "Po 2. decembri 2026 žiadna vecná novinka. Rozsudok Sądu Okręgowego v Białymstoku z 10. 11. 2026 (10 obžalovaných, neprávoplatný, transhraničná palivová kauza 2013–2014) časovo predchádza poslednej položke karty a vzťah k jej bielostockému vláknu je neistý, preto bez diffu."
+    },
+    {
+      "slug": "masaker-v-bare-fontana",
+      "status": "NOCHANGE",
+      "note": "Žiadna novinka po 1. októbri 2026; vec je naďalej v prípravnom konaní a právoplatný verdikt nepadol (stav k 15. 11. 2026, už v karte)."
+    },
+    {
+      "slug": "meszaros-v-hid-deli-korvasut",
+      "status": "NOCHANGE",
+      "note": "Po 30. októbri 2026 len procesné správy (V-Híd do jari 2027 robí stavozáchovné práce); žiadna vecná novinka ani nové obvinenie."
+    },
+    {
+      "slug": "mikulas-cernak",
+      "status": "NOCHANGE",
+      "note": "Podmienečné prepustenie naďalej nerozhodnuté — osobnosť skúmajú znalci znaleckého ústavu, súd zatiaľ nanovo nerozhodol; žiadne nové meritórne rozhodnutie po máji 2026."
+    },
+    {
+      "slug": "mnb-pallas-athene",
+      "status": "NOCHANGE",
+      "note": "Posledná položka 17. decembra 2026; odvtedy žiadna vecná novinka. Zatknutie Stofu Györgya v Moskve (9. 12. 2026) časovo predchádza poslednej položke karty a karta ho nezachytáva."
+    }
+  ]
+}

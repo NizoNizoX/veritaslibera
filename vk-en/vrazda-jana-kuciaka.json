@@ -1,0 +1,152 @@
+{
+ "slug": "vrazda-jana-kuciaka",
+ "emoji": "🕯️",
+ "title": "The murder of Ján Kuciak and Martina Kušnírová",
+ "period": "2018–",
+ "desc": "Investigative journalist Ján Kuciak and his fiancée Martina Kušnírová were shot dead on 21 February 2018 in Veľká Mača. The murder triggered mass protests and the fall of the government, but the question of who ordered it still has no final answer.",
+ "kategoria": "Justícia",
+ "kategoria_en": "Justice",
+ "videoUrls": [
+  [
+   "vcVMPmgjajg",
+   "A year after the murder of Ján Kuciak and Martina Kušnírová",
+   "Aktuality.sk recapitulates the first year since the double murder in Veľká Mača."
+  ],
+  [
+   "2yebYiSNuOI",
+   "The 7th anniversary of the murder of Ján Kuciak and Martina Kušnírová",
+   "ta3 TV on the anniversary of the murder, the protests and the political consequences."
+  ],
+  [
+   "XXOj14sJaPI",
+   "THE KUCIAK CASE (Documentary)",
+   "A documentary film about the journalist's murder, the investigation and its connections."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>Veľká Mača, Wednesday <strong>21 February 2018</strong>, 20:21. Two shots in a new building on the edge of the village ended the lives of investigative journalist <strong>Ján Kuciak</strong> and his fiancée, archaeologist <strong>Martina Kušnírová</strong>. Both were 27. It was the first murder of a journalist in the history of independent Slovakia, and its consequences hit the government, the police and society as a whole.</p><p>Since 2015 Kuciak had worked systematically on databases — the commercial register, the cadastre, VAT fraud and shell companies — and he kept returning to the name <strong>M. K.</strong>, a man known from promissory notes and behind-the-scenes recordings. In September 2017 M. K. told him on the phone that he would „start collecting dirt“ on him and would start taking an interest in his family; Kuciak filed a criminal complaint for dangerous threats, but police did not question him and passed the matter on as a minor offence. Five months later he was dead.</p><p>The investigation relied on mobile operators' metadata; the trail led to Kolárovo and on <strong>27 September 2018</strong> NAKA detained the perpetrators. The intermediary <strong>Zoltán Andruskó</strong> broke, the shooter <strong>Miroslav Marček</strong> confessed on 11 April 2019, and all three received heavy sentences. The question of who ordered the murder, however, remained open: <strong>M. K.</strong> and <strong>A. Z.</strong> were acquitted on 3 September 2020 and again on 19 May 2023, the Supreme Court quashed the 2023 verdict on 20 May 2025, and the third trial has been running in Pezinok since 26 January 2026.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/vrazda-jana-kuciaka\" target=\"_blank\" rel=\"noopener\">Spisovňa — dossier</a> · <a href=\"https://sita.sk/kauza-vrazdy-kuciaka-a-jeho-snubenice-sa-vracia-na-sts-po-zruseni-rozsudku-zacne-novy-proces/\" target=\"_blank\" rel=\"noopener\">SITA — the case returns to the Specialised Criminal Court</a> · <a href=\"https://spravy.stvr.sk/2026/11/v-kauze-jana-kuciaka-vypovedali-policajti-vysetrujuci-vrazdu-obzalobu-zaujimala-doveryhodnost-svedka\" target=\"_blank\" rel=\"noopener\">STVR — investigating police officers testified</a> · <a href=\"https://www.teraz.sk/najnovsie/fles-ns-sr-zrusil-rozsudok-v-kauze-ku/556393-clanok.html\" target=\"_blank\" rel=\"noopener\">TASR/teraz.sk — The Supreme Court quashed the verdict</a> · <a href=\"https://www.teraz.sk/slovensko/najvyssi-sud-sr-v-pripade-vrazdy-j/879604-clanok.html\" target=\"_blank\" rel=\"noopener\">TASR/teraz.sk — The Supreme Court in the murder case</a> · <a href=\"https://www.aktuality.sk/clanok/ovf7Pri/devat-rokov-bez-mena-objednavatela-proces-v-kauze-vrazdy-jana-kuciaka-bude-aj-tento-rok-bez-rozsudku/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk — Nine years without a named mastermind: the third trial (14 December 2026)</a>",
+  "figures": [
+   [
+    "Ján Kuciak",
+    "Investigative journalist of Aktuality.sk, murdered on 21 February 2018 at the age of 27"
+   ],
+   [
+    "Martina Kušnírová",
+    "Archaeologist and fiancée of Ján Kuciak, murdered together with him"
+   ],
+   [
+    "Miroslav Marček",
+    "professional soldier; confessed to the shooting on 11 April 2019, sentenced to 25 years"
+   ],
+   [
+    "Zoltán Andruskó",
+    "entrepreneur from Kolárovo, intermediary of the murder; plea bargain, 15 years"
+   ],
+   [
+    "A. Z.",
+    "according to the indictment she was to broker the murder; acquitted and convicted, the verdict was quashed"
+   ],
+   [
+    "M. K.",
+    "entrepreneur known from the promissory notes and behind-the-scenes recordings; repeatedly acquitted, finally convicted in the promissory notes case"
+   ]
+  ],
+  "timeline": [
+   [
+    "21 February 2018",
+    "Ján Kuciak and Martina Kušnírová are shot dead in their house in Veľká Mača",
+    true
+   ],
+   [
+    "25 February 2018",
+    "Police find the bodies after Martina Kušnírová's mother could not reach her",
+    null
+   ],
+   [
+    "9 March 2018",
+    "Protests „Let's stand up for a decent Slovakia“ — an estimated 50,000 people in Bratislava",
+    null
+   ],
+   [
+    "spring 2018",
+    "Culture Minister Maďarič, Interior Minister Kaliňák, Prime Minister Fico and the police president resign",
+    null
+   ],
+   [
+    "27.–28. 9. 2018",
+    "NAKA detains the perpetrators as well as A. Z.; Andruskó breaks and names M. K.",
+    true
+   ],
+   [
+    "11 April 2019",
+    "Marček confesses the course of the murder before a NAKA investigator",
+    null
+   ],
+   [
+    "30. 12. 2019",
+    "Andruskó receives 15 years under a plea bargain",
+    null
+   ],
+   [
+    "3. 9. 2020",
+    "The Specialised Criminal Court acquits M. K. and A. Z.",
+    null
+   ],
+   [
+    "19 May 2023",
+    "The court finds A. Z. guilty and imposes 25 years, acquits M. K. again",
+    null
+   ],
+   [
+    "20 May 2025",
+    "The Supreme Court quashes the verdict including the conviction of A. Z. and assigns the case to another panel",
+    true
+   ],
+   [
+    "26 January 2026",
+    "The third main trial of M. K. and A. Z. over ordering the murder opened at the Specialised Criminal Court in Pezinok; judge Miroslav Mazúch presides and the evidence is being taken afresh",
+    null
+   ]
+  ],
+  "financial": [
+   [
+    "<strong>70,000 euros</strong> — the price that according to the indictment was to be paid for the contract murder"
+   ]
+  ],
+  "courts": [
+   [
+    "3. 9. 2020",
+    "The Specialised Criminal Court acquitted M. K. and A. Z. — in dubio pro reo",
+    null
+   ],
+   [
+    "12 January 2021",
+    "The Supreme Court finally sentenced M. K. to 19 years in the forged promissory notes case",
+    null
+   ],
+   [
+    "15 June 2021",
+    "The Supreme Court quashed the acquittal and called the Threema communication legally obtained evidence",
+    null
+   ],
+   [
+    "19 May 2023",
+    "A. Z. guilty (25 years including preparations of murders of prosecutors), M. K. acquitted",
+    null
+   ],
+   [
+    "20 May 2025",
+    "The Supreme Court quashed the verdict for unclear findings of fact and ordered the case to another panel",
+    true
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "justícia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2018,
+ "overeno": "2026-12-18"
+}

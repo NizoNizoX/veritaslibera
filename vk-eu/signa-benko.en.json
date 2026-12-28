@@ -28,7 +28,7 @@
   ],
   "sections": {
     "intro": "<p>The <strong>Signa Holding</strong> of investor <strong>René Benko</strong> filed for insolvency on <strong>29 November 2023</strong>; its liabilities stand at around <strong>5 billion euros</strong>. It is the highest level of debt in Austrian economic history.</p><p>The economic and corruption prosecutor's office (WKStA) is investigating the Signa complex in twelve separate strands; according to the authority, the total damage amounts to around <strong>300 million euros</strong>. Benko has been in pre-trial detention since <strong>January 2025</strong>.</p><p>The first indictment for fraudulent krida became final on <strong>1 August 2025</strong>. On <strong>10 December 2025</strong> the Innsbruck regional court sentenced Benko to <strong>15 months</strong> on probation for harming creditors; his co-accused wife Nathalie was acquitted. On <strong>13 June 2026</strong> the WKStA brought a new indictment for serious fraud and harming creditors' interests — according to the indictment, a private foundation was harmed by <strong>5 million euros</strong>.</p>",
-    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — liabilities at 5 billion euros</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: indictment against Benko final (1 August 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko sentenced to 15 months on probation (10 December 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: new indictment against Benko (13 June 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministry of Justice: press release on the Signa complex</a>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — liabilities at 5 billion euros</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: indictment against Benko final (1 August 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko sentenced to 15 months on probation (10 December 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: new indictment against Benko (13 June 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministry of Justice: press release on the Signa complex</a> · <a href=\"https://www.nzz.ch/wirtschaft/signa-krise-die-wichtigsten-meldungen-ld.1767273\" target=\"_blank\" rel=\"noopener\">NZZ — Signa crisis: the latest news (2026 round-up)</a> · <a href=\"https://diepresse.com/41512827/rene-benko-bleibt-mit-fussfessel-im-hausarrest\" target=\"_blank\" rel=\"noopener\">Die Presse — Benko stays under house arrest with ankle tag (30 months final since end of September 2026)</a> · <a href=\"https://www.derstandard.at/story/3000000351434/benko-vom-olg-zu-zusaetzlichen-sechs-monaten-unbedingt-verurteilt\" target=\"_blank\" rel=\"noopener\">DER STANDARD — Benko sentenced to six more months by OLG (27 November 2026)</a> · <a href=\"https://www.profil.at/investigativ/rene-benko-fussfessel-gericht-hausarrest-wksta/403209849\" target=\"_blank\" rel=\"noopener\">profil — Benko keeps his ankle tag; two-year sentence for serious fraud (1 December 2026)</a> · <a href=\"https://www.krone.at/4418147\" target=\"_blank\" rel=\"noopener\">Kronen Zeitung — New investigation into Benko and ex-adviser (11 December 2026)</a>",
     "figures": [
       [
         "René Benko",
@@ -86,6 +86,26 @@
         "13 June 2026",
         "The WKStA brings a new indictment for serious fraud and harming creditors' interests (5 million euros in damage).",
         true
+      ],
+      [
+        "End of September 2026",
+        "Innsbruck Regional Court sentences Benko to 30 months' unconditional imprisonment in the reopened asset-stripping (Krida) case; no appeal is filed and the verdict becomes final",
+        null
+      ],
+      [
+        "5 November 2026",
+        "Innsbruck Regional Court sentences Benko to two years' additional unconditional imprisonment for serious fraud against the Haselsteiner foundation (about €5 million); the verdict is not final",
+        null
+      ],
+      [
+        "27 November 2026",
+        "Innsbruck Higher Regional Court imposes six more months of unconditional imprisonment in the appeal over hidden luxury watches; Benko is thus finally sentenced to a total of three years (36 months)",
+        null
+      ],
+      [
+        "11 December 2026",
+        "The WKStA opens a new investigation into serious breach of trust and serious fraud: a €16.7 million loan from Signa Holding allegedly financed a private house",
+        null
       ]
     ],
     "financial": [

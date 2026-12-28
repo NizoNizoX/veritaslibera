@@ -1,0 +1,50 @@
+{
+  "batch": 3,
+  "cards": [
+    {
+      "slug": "echo-airpods-eppo",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 26. 8. 2026 (zatknutie piatich vodcov) žiadna vecná novinka v kauze Echo. Novembrové zatknutia EPPO („Midas“, 19. 11. 2026) sú iný prípad DPH podvodu s AirPods, nie Echo."
+    },
+    {
+      "slug": "electrogas",
+      "status": "NOCHANGE",
+      "note": "Korupčná kauza Electrogas zostáva v štádiu „dostatok dôkazov na súd“ (prima facie, 27. 2. 2025), súdny proces sa ešte nezačal. Oslobodenie Yorgena Fenecha v kauze vraždy Daphne Caruana Galizia (2. 9. 2026) je samostatný prípad (vražda), nie korupcia Electrogas."
+    },
+    {
+      "slug": "elios-tiborcz",
+      "status": "NOCHANGE",
+      "note": "Karta je aktuálna do 15. 12. 2026 (presun dozoru na Fővárosi Főügyészség). Po tomto dátume žiadna nová udalosť — správy z 18. 12. 2026 len referujú o tom istom rozhodnutí z 15. 12."
+    },
+    {
+      "slug": "eppo-zdravotnictvi",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 1. 6. 2026 žiadna novinka: obžaloba podľa dostupných zdrojov zatiaľ nebola podaná, prípad zostáva vo vyšetrovaní/dozore EPPO."
+    },
+    {
+      "slug": "furtul-miliardului",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 8. 7. 2026 len procesné pojednávania v odvolaní Plahotniuca (napr. 7. 12. 2026 námietky obhajoby k dôkazom), žiadne meritórne rozhodnutie. (Pozn.: prvostupňové odsúdenie Plahotniuca na 19 rokov je z 22. 4. 2026, teda pred cutoffom.)"
+    },
+    {
+      "slug": "gang-papayovcov",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 1. 10. 2026 (KS Trnava vrátil vec do prípravného konania) žiadna novinka; k 15. 11. 2026 stále bez právoplatného verdiktu za masaker vo Fontáne."
+    },
+    {
+      "slug": "gang-satorovcov",
+      "status": "NOCHANGE",
+      "note": "Po cutoife 1. 10. 2026 žiadna novinka; vec Fontána je v prípravnom konaní, verdikt za masaker stále chýba."
+    },
+    {
+      "slug": "georgescu-potra",
+      "status": "NOCHANGE",
+      "note": "Karta je aktuálna k termínu 2. 12. 2026 (štyria svedkovia, ďalší termín 12. 1. 2027). Po 2. 12. 2026 žiadna nová udalosť — najbližší termín až v januári 2027."
+    },
+    {
+      "slug": "getback",
+      "status": "NOCHANGE",
+      "note": "Karta už obsahuje prvý rozsudok v Łodzi z 16. 12. 2026 (bývalí pracovníci Idea Banku). Po 16. 12. 2026 žiadna nová udalosť — rozsudok je neprávoplatný, očakávajú sa odvolania."
+    }
+  ]
+}

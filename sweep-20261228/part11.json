@@ -1,0 +1,60 @@
+{
+  "batch": 10,
+  "cards": [
+    {
+      "slug": "vrazda-ernesta-valka",
+      "status": "NOCHANGE",
+      "note": "Po októbrovom zrušení termínov (zmena predsedu senátu, Hajduk preradený na Okresný súd Malacky) sa k decembru 2026 neobjavil žiadny nový termín hlavného pojednávania ani meritórne rozhodnutie; proces stojí, nový predseda senátu termín zatiaľ neurčil."
+    },
+    {
+      "slug": "vrazda-jana-kuciaka",
+      "status": "DIFF",
+      "add_timeline": [
+        [
+          "26. januára 2026",
+          "Na ŠTS v Pezinku sa začína tretí hlavný proces s M. K. a A. Z. v kauze objednávky vraždy; senát vedie sudca Miroslav Mazúch a dokazovanie sa vykonáva odznova",
+          null
+        ]
+      ],
+      "new_sources": [
+        {
+          "url": "https://www.aktuality.sk/clanok/ovf7Pri/devat-rokov-bez-mena-objednavatela-proces-v-kauze-vrazdy-jana-kuciaka-bude-aj-tento-rok-bez-rozsudku/",
+          "label_orig": "Aktuality.sk — Deväť rokov bez mena objednávateľa, tretí proces",
+          "label_en": "Aktuality.sk — Nine years without a named mastermind, third trial",
+          "label_sk": "Aktuality.sk — Deväť rokov bez mena objednávateľa, tretí proces"
+        }
+      ],
+      "note": "Tretí proces sa začal 26. 1. 2026 a v decembri 2026 stále prebieha (čítanie komunikácie z Threemy, bankové účty); verdikt v roku 2026 nepadne, ďalšie pojednávanie 25. januára 2027."
+    },
+    {
+      "slug": "vrazda-roberta-holuba",
+      "status": "NOCHANGE",
+      "note": "Výsledok odvolania proti neprávoplatnému rozsudku zo 16. 6. 2021 v sýkorovskej vetve sa ani k 15. 11. 2026 nepodarilo overiť; žiadne nové meritórne rozhodnutie v tomto prípade, R. L. doživotie z 27. 1. 2026 už karta obsahuje."
+    },
+    {
+      "slug": "zablesk-dph-eppo",
+      "status": "NOCHANGE",
+      "note": "Mestský súd v Prahe o obžalobe zo 7. 10. 2026 a o návrhoch dohôd o vine a treste do konca decembra 2026 nerozhodol; termín rozhodnutia nie je známy, žiadna nová meritórna udalosť po cutoife."
+    },
+    {
+      "slug": "zrusenie-sps",
+      "status": "DIFF",
+      "add_timeline": [
+        [
+          "3. júla 2024",
+          "Ústavný súd SR nálezom PL. ÚS 3/2024 vyhlásil časť novely (najmä § 438k o prerušení premlčania) za nesúladnú s ústavou; samotné zrušenie ÚŠP ponechal ako ústavne súladné",
+          null
+        ]
+      ],
+      "new_sources": [
+        {
+          "url": "https://static.slov-lex.sk/static/SK/ZZ/2024/215/vyhlasene_znenie.html",
+          "label_orig": "Slov-Lex — Nález ÚS SR PL. ÚS 3/2024 (215/2024 Z. z.)",
+          "label_en": "Slov-Lex — Constitutional Court ruling PL. ÚS 3/2024 (215/2024 Coll.)",
+          "label_sk": "Slov-Lex — Nález ÚS SR PL. ÚS 3/2024 (215/2024 Z. z.)"
+        }
+      ],
+      "note": "Nález ÚS SR PL. ÚS 3/2024 (3. 7. 2024, vyhlásený 6. 8. 2024) je záverečným bodom sporu o ústavnosť novely: zrušenie ÚŠP označil za ústavne súladné, časť ustanovení za nesúladnú."
+    }
+  ]
+}

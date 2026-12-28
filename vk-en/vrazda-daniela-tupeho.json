@@ -1,0 +1,145 @@
+{
+ "slug": "vrazda-daniela-tupeho",
+ "emoji": "🕯️",
+ "title": "The murder of Daniel Tupý",
+ "period": "2005–",
+ "desc": "Since November 2005 the killer of the 21-year-old student has remained for years without a name and without punishment. Only in March 2023 did police charge Bratislava lawyer A. P.; the trial at Bratislava I District Court is under way and no verdict has yet been handed down.",
+ "kategoria": "Justícia",
+ "kategoria_en": "Justice",
+ "videoUrls": [
+  [
+   "btVQid9XB8M",
+   "The murder of Daniel Tupý: the investigation has lasted 20 years | Reflex",
+   "Markíza TV on the twentieth anniversary of the murder, on the twists and the doubts surrounding the investigation."
+  ],
+  [
+   "csRSPZr85xg",
+   "KVASNICA, TUPÝ: Investigator Daňko took no action for 6 years, the statute of limitations ran out for most of the perpetrators",
+   "The programme V teréne (Startitup): the family's legal representative and the victim's brother on the errors of the investigation."
+  ],
+  [
+   "_P77_xnBqEo",
+   "JURAJ „PIŤO“ ONDREJČÁK: I handed over information about the murder of Daniel Tupý back in 2006",
+   "Ivan Mego — Nič len pravda: an interview with the former boss of the Piťo gang about his testimony in court."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>The fourth November evening of <strong>2005</strong>: the attack on Tyršov nábrežie in Bratislava lasted barely a minute — and yet it marked Slovakia for two whole decades. After it, twenty-one-year-old philosophy student <strong>Daniel Tupý</strong> lay with eight stab wounds, and his killer remained for years without a name and without punishment.</p><p>Only in March <strong>2023</strong> did police, in operation Karma, charge Bratislava lawyer <strong>A. P.</strong>, who has emphatically denied guilt from the start and who is covered by the presumption of innocence. The indictment rests mainly on the testimony of key witness <strong>V. M.</strong>, whose credibility is disputed.</p><p>As of 15 November 2026 the trial at Bratislava I District Court is still running — no verdict has been handed down and further hearings are scheduled for 3 and 5 February 2027. A case that began as a symbol of neo-Nazi violence has become a reminder of the state's failure.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/vrazda-daniela-tupeho\">Spisovňa — dossier</a> · <a href=\"https://www.teraz.sk/slovensko/daniel-tupy-student-vrazda-vyrocie/63299-clanok.html\">TASR / teraz.sk — Chronology of the murder of D. Tupý and the investigation</a> · <a href=\"https://www.ta3.com/slovensko/clanok/1011203/novy-zvrat-vo-vrazde-daniela-tupeho-svedok-puskar-naka-mala-navadzat-vazna-na-loz\">TA3 — Witness at the hearing in the murder of D. Tupý</a> · <a href=\"https://spravy.stvr.sk/2026/11/v-pripade-vrazdy-daniela-tupeho-opat-vypovedal-juraj-ondrejcak-tvrdi-ze-adam-puskar-bol-na-mieste-cinu\" target=\"_blank\" rel=\"noopener\">STVR — Ondrejčák testifies again in the Daniel Tupý murder case (6 November 2026)</a>",
+  "figures": [
+   [
+    "Daniel Tupý",
+    "21-year-old student of the Faculty of Arts of Comenius University from Žilina; stabbed to death on 4 November 2005"
+   ],
+   [
+    "A. P.",
+    "Bratislava lawyer, at the Supreme Court of the Slovak Republic between 2008 and 2011; charged with murder as an accomplice, denies guilt"
+   ],
+   [
+    "V. M.",
+    "key witness for the prosecution; in November 2023 admitted participation in the attacking group, his testimony is challenged by a polygraph report"
+   ],
+   [
+    "Roman Kvasnica",
+    "legal representative of the Tupý family; points to errors in the investigation"
+   ],
+   [
+    "Juraj Ondrejčák alias Piťo",
+    "former boss of the Piťo gang; in January 2026 testified that they had wanted to drag his friends into the murder"
+   ],
+   [
+    "Ján Kaľavský",
+    "former police official convicted in another matter; the court will summon him for February 2027 at the defence's request"
+   ]
+  ],
+  "timeline": [
+   [
+    "4 November 2005",
+    "A group of about fifteen mostly masked attackers assaulted a party of young people on Tyršov nábrežie; Daniel Tupý died of eight stab wounds",
+    true
+   ],
+   [
+    "November 2005",
+    "Thousands of people took to the streets; the reward for revealing the perpetrator reached half a million korunas after a contribution from the Bratislava region",
+    true
+   ],
+   [
+    "February 2008",
+    "Interior Minister Robert Kaliňák confirmed charges against one person for murder and three others for bodily harm",
+    null
+   ],
+   [
+    "16 June 2009",
+    "Bratislava I District Court acquitted all five defendants; the prosecution withdrew its appeal and the acquittal became final",
+    true
+   ],
+   [
+    "24 August 2012",
+    "The criminal proceedings in the case were suspended",
+    null
+   ],
+   [
+    "24 March 2023",
+    "NAKA, in operation Karma, charged Bratislava lawyer A. P. with murder as an accomplice",
+    true
+   ],
+   [
+    "November 2023",
+    "Key witness V. M. admitted in court that he had been in the attacking group and had struck Tupý",
+    null
+   ],
+   [
+    "10 January 2024",
+    "Bratislava Regional Court finally confirmed the release of A. P. from custody — replaced by a financial guarantee of 50,000 euros and an electronic bracelet",
+    null
+   ],
+   [
+    "28 May 2025",
+    "Several witnesses refused to testify, citing the risk of their own criminal prosecution",
+    null
+   ],
+   [
+    "November 2025",
+    "The twenty-year statute of limitations expired; the family's legal representative proposed summoning the silent witnesses anew",
+    null
+   ],
+   [
+    "6 November 2026",
+    "The court heard former piťovci gang boss Juraj Ondrejčák, who claimed that defendant A. P. was at the crime scene at the time of the murder; expert reports were read and the hearing was adjourned to 3 and 5 February 2027",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>Half a million korunas</strong> was the reward for revealing the perpetrator after the contribution of the Bratislava region.",
+   "<strong>50,000 euros</strong> was the financial guarantee that replaced the custody of defendant A. P. on 10 January 2024."
+  ],
+  "courts": [
+   [
+    "16 June 2009",
+    "Bratislava I District Court acquitted all five defendants, the evidence was insufficient to find them guilty; the acquittal is final",
+    null
+   ],
+   [
+    "24 August 2012",
+    "The criminal proceedings in the case were suspended",
+    null
+   ],
+   [
+    "5 February 2025",
+    "Bratislava I District Court rejected A. P.'s objection to the change of the statutory judge",
+    null
+   ],
+   [
+    "2026",
+    "The trial continues without a verdict; further hearings are scheduled for 3 and 5 February 2027",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "justícia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2005,
+ "overeno": "2026-12-18"
+}

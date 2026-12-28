@@ -25,7 +25,7 @@
   ],
   "sections": {
     "intro": "<p><strong>MOL Nyrt.</strong> bought 25 percent plus one share of the Croatian oil company <strong>INA</strong> in 2003, then a further 22.15 percent at the end of 2008, agreeing with the Croatian government to take over management. Croatia's anti-organised-crime prosecutor's office (<strong>USKOK</strong>) charged former prime minister <strong>Ivo Sanader</strong> in 2011 and <strong>Zsolt Hernádi</strong>, MOL's chairman-CEO, in 2013 with helping MOL obtain management rights over INA through a 10 million euro bribe.</p><p>According to the indictment, half of the money, <strong>5 million euros</strong>, arrived in June 2009 from two Cypriot companies (Hangarn Oil Products, Ceroma Holdings) at the Swiss company of Croatian businessman <strong>Robert Ježić</strong>, Xenoplast AG. Ježić was the prosecution's key witness: he testified that Sanader asked him to receive the money and that together with the other 5 million euros the sum was meant to be 10 million euros. The men who sent the money, <strong>Imre Fazakas</strong> and <strong>Mikhail Guzeriev</strong>, testified instead that the 5 million euros was for arranging the construction of an oil pipeline (lobbying, a property purchase advance) and had nothing to do with MOL. Hernádi and MOL denied the charges throughout.</p><p>The <strong>Zagreb County Court</strong> found Sanader and, in absentia, Hernádi guilty on 30 December 2019, and the Croatian Supreme Court upheld the verdict as final on 25 October 2021. Croatia's Constitutional Court rejected Hernádi's constitutional complaint in April 2023, and Interpol removed him from its international wanted list in November 2023, but the European arrest warrant remains in force, so MOL's chief cannot travel inside the Schengen area. A Hungarian court finally refused to recognise the Croatian judgments on 18 March 2026.</p>",
-    "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádi's final verdict and the three remaining proceedings</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Croatian court sentences Hernádi to two years</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Interpol no longer seeks Hernádi</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Budapest court refuses to recognise the Croatian ruling</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: MOL-INA topic page</a>",
+    "sources_intro": "<a href='https://telex.hu/gazdasag/2021/10/25/hernadi-zsolt-jogeros-itelete-meg-mindig-johet-harom-jogi-eljaras-egy-budapesten-egy-zagrabban-egy-washingtonban'>Telex: Hernádi's final verdict and the three remaining proceedings</a> · <a href='https://jogaszvilag.hu/napi/ket-evre-itelte-hernadi-zsoltot-a-horvat-birosag/'>Jogászvilág: Croatian court sentences Hernádi to two years</a> · <a href='https://hvg.hu/kkv/20241217_Nem-korozi-mar-Hernadi-Zsoltot-az-Interpol'>HVG: Interpol no longer seeks Hernádi</a> · <a href='https://telex.hu/gazdasag/2026/03/19/hernadi-zsolt-megfeleltetesi-eljaras-itelet-fovarosi-torvenyszek'>Telex: Budapest court refuses to recognise the Croatian ruling</a> · <a href='https://hvg.hu/cimke/mol-ina'>HVG: MOL-INA topic page</a> · <a href=\"https://www.vg.hu/penz-es-tokepiac/2026/05/mol-ina-uy-hernadi-zsolt-itelet-reakcio\" target=\"_blank\" rel=\"noopener\">Világgazdaság — MOL–INA case: MOL's response to the arbitration award (27 May 2026)</a>",
     "figures": [
       [
         "Zsolt Hernádi",
@@ -97,6 +97,11 @@
       [
         "18 March 2026",
         "The Budapest Metropolitan Court refuses in a final order to recognise the Croatian judgments",
+        null
+      ],
+      [
+        "26 May 2026",
+        "An arbitration tribunal dismisses MOL's claim against Croatia in full and orders the Hungarian oil company to pay Croatia €775,000 in arbitration costs",
         null
       ]
     ],

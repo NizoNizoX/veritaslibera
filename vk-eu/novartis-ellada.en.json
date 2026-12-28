@@ -21,7 +21,7 @@
   "country": "EL",
   "sections": {
     "intro": "<p>The <strong>Novartis</strong> scandal concerns allegations that the Swiss pharmaceutical company bribed Greek politicians and doctors to strengthen its position in the Greek market. Two protected witnesses claimed that <strong>ten politicians</strong> had been bribed, including <strong>two former prime ministers</strong>. Investigations into the claims produced no charges, and the politicians involved filed complaints alleging they were victims of a politically driven conspiracy.</p><p>On <strong>15 September 2025</strong> an Athens court convicted the two former protected witnesses of false accusation and repeated false testimony. <strong>Philistor Destempasides</strong> was convicted of false accusations made in <strong>2017</strong> and <strong>2018</strong> against three former ministers and was given a <strong>25-month</strong> sentence suspended for three years. <strong>Maria Marangeli</strong> was convicted of false accusations against <strong>five</strong> politicians – Adonis Georgiadis, Yannis Stournaras, Andreas Loverdos, Marios Salmas and former prime minister Antonis Samaras – and was given a <strong>33-month</strong> sentence with a three-year suspension.</p><p>Separately, the Greek State Legal Council filed a lawsuit in <strong>2022</strong> seeking <strong>214 million euros</strong> from Novartis; in <strong>July 2025</strong> the Athens Court of First Instance rejected it as vague. US authorities said Novartis engaged in corrupt schemes in several jurisdictions dating back to as early as <strong>2007</strong>, and in <strong>2020</strong> the company settled with the US government for <strong>345 million dollars</strong>. Former anti-corruption prosecutor <strong>Eleni Touloupaki</strong>, who led the Greek probe, was acquitted in <strong>2023</strong>.</p>",
-    "sources_intro": "<a href='https://balkaninsight.com/2025/09/15/greek-court-convicts-former-novartis-whistleblowers/greece/greece-politics-and-society/' target='_blank' rel='noopener'>Balkan Insight — Greek court convicts Novartis whistleblowers (15 September 2025)</a> · <a href='https://www.ekathimerini.com/politics/1279133/conviction-sought-for-protected-witnesses-in-novartis-case/' target='_blank' rel='noopener'>eKathimerini — conviction sought for protected witnesses in Novartis case</a> · <a href='https://www.occrp.org/en/news/greek-court-acquits-anti-corruption-prosecutor-eleni-touloupaki' target='_blank' rel='noopener'>OCCRP — Greek court acquits anti-corruption prosecutor Eleni Touloupaki</a>",
+    "sources_intro": "<a href='https://balkaninsight.com/2025/09/15/greek-court-convicts-former-novartis-whistleblowers/greece/greece-politics-and-society/' target='_blank' rel='noopener'>Balkan Insight — Greek court convicts Novartis whistleblowers (15 September 2025)</a> · <a href='https://www.ekathimerini.com/politics/1279133/conviction-sought-for-protected-witnesses-in-novartis-case/' target='_blank' rel='noopener'>eKathimerini — conviction sought for protected witnesses in Novartis case</a> · <a href='https://www.occrp.org/en/news/greek-court-acquits-anti-corruption-prosecutor-eleni-touloupaki' target='_blank' rel='noopener'>OCCRP — Greek court acquits anti-corruption prosecutor Eleni Touloupaki</a> · <a href=\"https://kathimerini.gr/society/564633208/novartis-na-aporrifthoyn-oi-aitiseis-anairesis-ton-proin-prostateyomenon-martyron-zita-i-eisaggeleas\" target=\"_blank\" rel=\"noopener\">Kathimerini — Novartis: prosecutor seeks rejection of former protected witnesses' appeals (4 December 2026)</a>",
     "figures": [
       [
         "Philistor Destempasides",
@@ -80,6 +80,11 @@
         "15 September 2025",
         "A court convicts the two former protected witnesses of false accusation and repeated false testimony",
         true
+      ],
+      [
+        "4 December 2026",
+        "The Supreme Court (Areios Pagos) hears the two former protected witnesses' cassation appeals against their conviction; the prosecutor proposes that they be rejected and the court reserves its ruling",
+        null
       ]
     ],
     "financial": [

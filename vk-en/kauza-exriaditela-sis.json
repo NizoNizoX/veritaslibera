@@ -1,0 +1,133 @@
+{
+ "slug": "kauza-exriaditela-sis",
+ "emoji": "🕵️",
+ "title": "Case of the former SIS director",
+ "period": "2020–2026",
+ "desc": "The acting director of the SIS was the first head of the secret service to end up in the dock. According to the indictment he accepted half of a 40,000 bribe, his charges were twice dropped under Section 363, and in 2025 a non-final acquittal was handed down.",
+ "kategoria": "Korupcia",
+ "kategoria_en": "Corruption",
+ "videoUrls": [
+  [
+   "VDdwpN5CAiY",
+   "The act happened, but Pčolinský did not commit it. The former SIS director was acquitted",
+   "A 360tka report on the acquittal verdict of the Specialised Criminal Court from June 2025."
+  ],
+  [
+   "nq9w5AVHDWs",
+   "V. Pčolinský after acquittal: What happened during the investigation?",
+   "An interview with the former SIS director about the course of the proceedings and the testimonies of cooperating defendants."
+  ]
+ ],
+ "sections": {
+  "intro": "<p><strong>V. P.</strong> took over the helm of the Slovak Information Service in April 2020 as a nominee of the Sme rodina movement — and less than a year later he was sitting in custody as the acting director of the secret service. According to the indictment he accepted <strong>20,000 euros</strong> as half of a bribe from businessman and bankruptcy lawyer <strong>Z. K.</strong> for the SIS to stop working on his case; according to testimonies the handover of 40,000 euros was to be mediated by the former head of tax criminal investigators <strong>Ľ. M.</strong> through the SIS deputy <strong>B. B.</strong></p><p>The indictment is built mainly on the testimonies of cooperating defendants. The General Prosecutor's Office annulled the first charge via <strong>Section 363</strong> after only half a year (31 August 2021) and released the former secret service chief from Leopoldov; in February 2022 NAKA charged him again and a new indictment came on <strong>27 October 2023</strong>. The second Section 363 intervention came in operation <strong>Rozuzlenie</strong> — in March 2024 Deputy General Prosecutor <strong>Jozef Kandera</strong> annulled the charges against V. P. and the head of the NBÚ; the investigation of Rozuzlenie was definitively halted in April 2026.</p><p>The Specialised Criminal Court <strong>16 June 2025</strong> acquitted the former SIS director: the act — the handover of money — according to judge <strong>Rastislav Stieranka</strong> did happen, but the participation of the defendant was not proven. Prosecutor <strong>Peter Kysel</strong> appealed; according to SITA the Supreme Court set a public hearing for <strong>9 December 2026</strong> and the acquittal is not final.</p>",
+  "sources_intro": "<a href=\"https://spisovna.sk/kauza/kauza-exriaditela-sis\">Spisovňa — dossier</a> · <a href=\"https://www.aktuality.sk/clanok/XMpIbxH/exriaditel-sis-vladimir-pcolinsky-pred-sudom-usvedcia-ho-kajucnici-otazky-a-odpovede/\">Aktuality.sk — Former SIS director before the court (questions and answers)</a> · <a href=\"https://www.aktuality.sk/clanok/9RDe1Kl/specializovany-trestny-sud-oslobodil-exsefa-sis-vladimira-pcolinskeho-v-korupcnej-kauze\">Aktuality.sk — Specialised Criminal Court acquitted former SIS chief in corruption case</a> · <a href=\"https://www.aktuality.sk/clanok/JbW9ZLn/kauza-rozuzlenie-na-generalnej-prokurature-zrusili-obvinenie-byvalemu-riaditelovi-sis-pcolinskemu-aj-sefovi-nbu-konecnemu/\">Aktuality.sk — Rozuzlenie case: General Prosecutor's Office annulled the charges</a>",
+  "figures": [
+   [
+    "V. P.",
+    "SIS director from April 2020, Sme rodina nominee — the first head of the secret service in the dock, denies the charges from day one"
+   ],
+   [
+    "Z. K.",
+    "businessman and bankruptcy lawyer — in a plea bargain admitted that in August 2020 he provided a bribe so that he would not be the subject of SIS investigation"
+   ],
+   [
+    "B. B.",
+    "then SIS deputy — first cooperating defendant (January 2021); claims he handed half of the money to the director, which became the core of the dispute"
+   ],
+   [
+    "Ľ. M.",
+    "former head of tax criminal investigators — according to testimonies mediated the handover of 40,000 euros"
+   ],
+   [
+    "Jozef Kandera",
+    "deputy general prosecutor — twice (2021, 2024) annulled the charges via Section 363"
+   ],
+   [
+    "Rastislav Stieranka",
+    "judge of the Specialised Criminal Court — in June 2025 issued an acquittal for the unproven participation of the defendant"
+   ]
+  ],
+  "timeline": [
+   [
+    "April 2020",
+    "V. P. becomes SIS director as a nominee of the Sme rodina movement",
+    null
+   ],
+   [
+    "August 2020",
+    "according to the indictment Z. K. provided a bribe of 40,000 euros via Ľ. M. and B. B. so that the SIS would stop working on the case",
+    null
+   ],
+   [
+    "11 March 2021",
+    "NAKA detains the acting SIS director, the judge sends him to custody, charge of accepting a bribe",
+    true
+   ],
+   [
+    "31 August 2021",
+    "Kandera annuls the charge via Section 363 and V. P. is released from the prison in Leopoldov",
+    true
+   ],
+   [
+    "February 2022",
+    "NAKA charges V. P. again",
+    null
+   ],
+   [
+    "May – November 2022",
+    "the Specialised Criminal Court returns the first indictment to the prosecutor for procedural errors, the Supreme Court dismisses the complaint",
+    null
+   ],
+   [
+    "27 October 2023",
+    "the prosecutor of the Special Prosecutor's Office files a new indictment — adding abuse of authority and endangerment of a confidential and reserved fact",
+    null
+   ],
+   [
+    "March 2024",
+    "the charges from operation Rozuzlenie (V. P. and NBÚ head R. K.) also fall via Section 363",
+    null
+   ],
+   [
+    "16 June 2025",
+    "Specialised Criminal Court: the act happened, the money was handed over, but the defendant's participation was not proven — acquittal",
+    true
+   ],
+   [
+    "9 December 2026",
+    "according to SITA the Supreme Court is to continue deciding on the prosecutor's appeal at a public hearing",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>40 000 €</strong> — total amount of the bribe whose handover the court considered proven",
+   "<strong>20 000 €</strong> — the half that according to his own testimony B. B. was to hand over to director V. P.",
+   "<strong>50 000 €</strong> — the fine that the prosecutor proposed together with imprisonment in the middle of the statutory range (roughly 6 to 7 years)"
+  ],
+  "courts": [
+   [
+    "May – November 2022",
+    "the Specialised Criminal Court returned the first indictment for procedural errors; the Supreme Court dismissed the complaint against the return",
+    null
+   ],
+   [
+    "16 June 2025",
+    "the Specialised Criminal Court (judge Stieranka) acquits V. P. — the act happened, participation not proven; the verdict is not final",
+    true
+   ],
+   [
+    "9 Dec 2026",
+    "the Supreme Court is to decide on the prosecutor's appeal (as of 16 November 2026 it had not yet decided)",
+    null
+   ]
+  ]
+ },
+ "themes": [
+  "korupcia",
+  "bezpecnost"
+ ],
+ "stav": "uzavreté (právoplatné)",
+ "rok_zaciatok": 2020,
+ "overeno": "2026-12-18",
+ "rok_koniec": 2026
+}

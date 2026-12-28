@@ -1,0 +1,77 @@
+{
+  "batch": 6,
+  "cards": [
+    {
+      "slug": "mol-ina-hernadi",
+      "status": "DIFF",
+      "add_timeline": [
+        ["2026. május 26.", "Egy választottbírósági testület teljes egészében elutasítja a Mol Horvátország elleni keresetét, és a horvát állam javára 775 ezer euró eljárási költség megfizetésére kötelezi a magyar olajcéget", null]
+      ],
+      "new_sources": [
+        {"url": "https://www.vg.hu/penz-es-tokepiac/2026/05/mol-ina-uy-hernadi-zsolt-itelet-reakcio", "label_orig": "Világgazdaság: Mol-INA-ügy – a Mol válasza a választottbírósági ítéletre", "label_en": "Világgazdaság: MOL–INA case – MOL's response to the arbitration ruling", "label_sk": "Világgazdaság: Kauza MOL–INA – reakcia MOL-u na rozhodcovský rozsudok"}
+      ],
+      "note": "Po marcovom zamietnutí uznania chorvátskych rozsudkov nasledoval 26. mája 2026 nový rozhodcovský rozsudok, ktorý zamietol žalobu MOL-u voči Chorvátsku a zaviazal MOL zaplatiť Chorvátsku ~775-tisíc eur trov konania."
+    },
+    {
+      "slug": "msk-silnice-korupce",
+      "status": "DIFF",
+      "add_timeline": [
+        ["12. června 2026", "EPPO uzavírá dohodu o vině a trestu s deseti stíhanými v moravskoslezské zakázkové kauze", null],
+        ["21. září 2026", "Krajský soud v Ostravě schvaluje dohodu o vině a trestu; Jakub Unucka dostává tříletý podmíněný trest, pokutu 2,5 milionu korun a pětiletý zákaz účasti ve veřejných zakázkách a přijímání dotací; rozsudek je pravomocný a kauza je uzavřena", null]
+      ],
+      "set": {"stav": "uzavreté (právoplatné)", "rok_koniec": 2026},
+      "new_sources": [
+        {"url": "https://irozhlas.cz/zpravy-domov/exnamestek-hejtmana-unucka-odsouzen-za-ohybani-zakazek-dostal-podminku-a_2609211026_pik", "label_orig": "iROZHLAS: Exnáměstek hejtmana Unucka odsouzen za ohýbání zakázek", "label_en": "iROZHLAS: Former deputy governor Unucka sentenced for rigging contracts", "label_sk": "iROZHLAS: Bývalý námestník hejtmana Unucka odsúdený za ohýbanie zákaziek"},
+        {"url": "https://ct24.ceskatelevize.cz/clanek/domaci/soud-potrestal-exnamestka-hejtmana-unucku-za-manipulace-podminkou-a-pokutou-377801", "label_orig": "ČT24: Soud potrestal exnáměstka hejtmana Unucku za manipulace podmínkou a pokutou", "label_en": "ČT24: Court sentenced former deputy governor Unucka to suspended sentence and fine", "label_sk": "ČT24: Súd potrestal exnámestníka hejtmana Unucku podmienkou a pokutou"}
+      ],
+      "note": "Kauza je právoplatne uzavretá: EPPO 12. júna 2026 oznámila dohodu o vine a treste s desiatimi stíhanými a Krajský súd v Ostrave ju 21. septembra 2026 schválil; Unucka dostal 3-ročný podmienečný trest, pokutu 2,5 mil. Kč a 5-ročný zákaz účasti na verejných zákazkách a dotáciách. Rozsudok je právoplatný, nikto sa neodvolal."
+    },
+    {
+      "slug": "nord-stream-prozess",
+      "status": "NOCHANGE",
+      "note": "Proces pokračuje bez meritórneho rozhodnutia: 17. decembra 2026 bol 16. pojednávací deň (pokračovanie výpovede vodiča), ďalšie termíny sú naplánované od 4. januára 2027 až do júna 2027. Žiadny nový rozsudok ani meritórne rozhodnutie po 16. decembri 2026."
+    },
+    {
+      "slug": "novartis-ellada",
+      "status": "DIFF",
+      "add_timeline": [
+        ["4 Δεκεμβρίου 2026", "Ο Άρειος Πάγος εκδικάζει τις αιτήσεις αναίρεσης των δύο πρώην προστατευόμενων μαρτύρων κατά της καταδικαστικής απόφασης· η εισαγγελέας εισηγείται την απόρριψή τους και το δικαστήριο επιφυλάσσεται να εκδώσει την απόφασή του", null]
+      ],
+      "new_sources": [
+        {"url": "https://kathimerini.gr/society/564633208/novartis-na-aporrifthoyn-oi-aitiseis-anairesis-ton-proin-prostateyomenon-martyron-zita-i-eisaggeleas", "label_orig": "Η Καθημερινή: Novartis – να απορριφθούν οι αιτήσεις αναίρεσης των πρώην προστατευόμενων μαρτύρων", "label_en": "Kathimerini: Novartis – prosecutor asks to reject appeals of former protected witnesses", "label_sk": "Kathimerini: Novartis – prokurátorka žiada zamietnuť kasačné opravné prostriedky bývalých chránených svedkov"}
+      ],
+      "note": "Dňa 4. decembra 2026 Najvyšší súd (Areios Pagos) prerokoval kasačné opravné prostriedky oboch odsúdených bývalých chránených svedkov (Destempasides, Marangeli); prokurátorka navrhla ich zamietnutie a súd si vyhradil konečné rozhodnutie."
+    },
+    {
+      "slug": "oevp-inseratenaffaere",
+      "status": "NOCHANGE",
+      "note": "K decembru 2026 stále nie je voči Kurzovi v Inseratenaffäre podaná obžaloba (derStandard 14. 12. 2026); vyšetrovanie pokračuje, očakáva sa len druhý vyhodnocovací report. Bez novej meritórnej udalosti po 30. júli 2026."
+    },
+    {
+      "slug": "operacao-marques",
+      "status": "NOCHANGE",
+      "note": "Bez novej meritórnej udalosti po 16. decembri 2026: proces pokračuje, od 15. decembra vypovedá Zeinal Bava, proces nemá dátum ukončenia; ide len o pokračovanie dokazovania."
+    },
+    {
+      "slug": "operacion-kitchen",
+      "status": "NOCHANGE",
+      "note": "Rozsudok z 15. decembra 2026 je už v karte. Po ňom len procesné kroky bez meritórneho rozhodnutia: obhajoby ohlásili odvolanie a PSOE (acusación popular) 23. decembra 2026 požiadala o väzobné stíhanie odsúdených — o návrhu súd ešte nerozhodol."
+    },
+    {
+      "slug": "osobne-udaje-v-obchodnom-registri",
+      "status": "DIFF",
+      "add_timeline": [
+        ["5. októbra 2026", "Úrad na ochranu osobných údajov zastavuje konanie voči Ministerstvu spravodlivosti SR s odôvodnením, že obchodný register spravujú súdy a nad ich činnosťou úrad nemá právomoc; rozhodnutie doručuje ministerstvu", true]
+      ],
+      "new_sources": [
+        {"url": "https://e.dennikn.sk/5718959/rodne-cisla-a-podpisy-podnikatelov-su-stale-volne-na-internete-urad-odmietol-preverit-ministerstvo", "label_orig": "Denník E: Rodné čísla a podpisy podnikateľov sú stále voľne na internete. Úrad odmietol preveriť ministerstvo", "label_en": "Denník E: Entrepreneurs' birth numbers and signatures still freely online; the authority declined to investigate the ministry", "label_sk": "Denník E: Rodné čísla a podpisy podnikateľov sú stále voľne na internete. Úrad odmietol preveriť ministerstvo"}
+      ],
+      "note": "Úrad na ochranu osobných údajov zastavil konanie voči ministerstvu spravodlivosti — rozhodnutie doručil 5. októbra 2026 s odôvodnením, že register spravujú súdy, nad ktorými úrad nemá právomoc (Denník N, 27. 11. 2026). Karta doteraz uvádzala, že výsledok konania nebol zverejnený."
+    },
+    {
+      "slug": "paks-ii",
+      "status": "NOCHANGE",
+      "note": "Po novembri 2026 bez vecnej novinky: rozhodnutie o osude Paks II. sa posúva, podľa Klubrádia (24. 12. 2026) najskôr v marci 2027; preskúmanie štátnej pomoci Európskou komisiou pokračuje bez rozhodnutia, ide len o odklady termínov."
+    }
+  ]
+}
