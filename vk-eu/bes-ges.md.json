@@ -1,0 +1,102 @@
+{
+  "slug": "bes-ges",
+  "emoji": "🏦",
+  "title": "BES/GES: o colapso e o processo de Salgado",
+  "period": "2014–",
+  "desc": "O colapso do BES em 2014 deu origem ao maior processo da justiça portuguesa. Ricardo Salgado responde por 62 crimes, e o julgamento continua em curso.",
+  "kategoria": "Verejné financie",
+  "videoUrls": [
+    [
+      "5elWOQzKZ44",
+      "Ricardo Salgado absolvido de todos os crimes no processo BES Brasil",
+      "Vídeo da CMTV sobre a absolvição de Salgado no processo BES Brasil."
+    ],
+    [
+      "PbXsBkzrJBI",
+      "Ricardo Salgado: julgar o doente ou safar o vilão?",
+      "Podcast do Observador sobre o julgamento de Ricardo Salgado."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p>O <strong>Banco Espírito Santo</strong> (BES) colapsou em <strong>agosto de 2014</strong>. O antigo presidente <strong>Ricardo Salgado</strong> é o principal arguido do chamado caso <strong>BES/GES</strong>, respondendo por <strong>62 crimes</strong> alegadamente praticados entre <strong>2009</strong> e <strong>2014</strong>. Em <strong>julho de 2020</strong> o Ministério Público acusou <strong>25 arguidos</strong> — incluindo Salgado — no maior processo da história da justiça portuguesa, que reuniu <strong>242 inquéritos</strong> e queixas de mais de <strong>300 pessoas</strong>.</p><p>O julgamento principal arrancou a <strong>15 de outubro de 2024</strong>, em Lisboa. Em <strong>outubro de 2024</strong> o tribunal declarou prescritos <strong>11 crimes</strong>, <strong>três</strong> dos quais de Salgado. Dois meses depois, em <strong>dezembro de 2024</strong>, o julgamento continuava marcado pela alegada incapacidade de Salgado — o Ministério Público reconheceu a situação e requereu o regime de maior acompanhado.</p><p>Em paralelo corre o processo sobre a alegada burla no aumento de capital do BES, concretizado entre <strong>maio e junho de 2014</strong>, com arguidos como Salgado, Amílcar Morais Pires, Isabel Almeida e Rui Silveira. Segundo o Ministério Público, os crimes terão resultado em vantagens de <strong>mais de mil milhões de euros</strong>. O julgamento continua bloqueado por um conflito de competência entre tribunais, após a juíza de Vila do Conde recusar, em <strong>fevereiro de 2026</strong>, julgar o caso.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/02/03/julgamento-de-burla-do-caso-bes-continua-bloqueado-por-conflito-entre-tribunais/' target='_blank' rel='noopener'>ECO — julgamento de burla do caso BES bloqueado (3 de fevereiro de 2026)</a> · <a href='https://eco.sapo.pt/especiais/3-687-dias-depois-da-queda-do-bes-salgado-vai-finalmente-a-julgamento/' target='_blank' rel='noopener'>ECO — 3.687 dias depois da queda do BES, Salgado vai a julgamento</a> · <a href='https://www.dn.pt/sociedade/processo-bes-ges-advogados-de-arguidos-rejeitam-crimes-e-criticam-tese-do-ministerio-publico' target='_blank' rel='noopener'>Diário de Notícias — processo BES/GES: advogados rejeitam crimes</a> · <a href='https://rr.pt/noticia/pais/2024/12/16/dois-meses-de-julgamento-besges-alzheimer-prescricoes-e-um-bdp-que-assobiou-para-o-lado/406095/' target='_blank' rel='noopener'>Renascença — dois meses de julgamento BES/GES (16 de dezembro de 2024)</a>",
+    "figures": [
+      [
+        "Ricardo Salgado",
+        "antigo presidente do Banco Espírito Santo, principal arguido do caso BES/GES; 62 crimes"
+      ],
+      [
+        "Amílcar Morais Pires",
+        "antigo administrador do BES e braço direito de Salgado, arguido no processo do aumento de capital"
+      ],
+      [
+        "Isabel Almeida",
+        "antiga diretora financeira do BES, arguida no processo do aumento de capital"
+      ],
+      [
+        "José Manuel Espírito Santo",
+        "antigo administrador e primo de Salgado; morreu em fevereiro de 2023, extinguindo o procedimento criminal"
+      ],
+      [
+        "Rui Silveira",
+        "antigo administrador do BES, arguido no processo do aumento de capital"
+      ]
+    ],
+    "timeline": [
+      [
+        "agosto de 2014",
+        "Colapso do Banco Espírito Santo",
+        null
+      ],
+      [
+        "julho de 2020",
+        "O Ministério Público acusa 25 arguidos, incluindo Ricardo Salgado, no caso BES",
+        null
+      ],
+      [
+        "julho de 2022",
+        "Acusação do Ministério Público no processo do aumento de capital do BES",
+        null
+      ],
+      [
+        "15 de outubro de 2024",
+        "Arranca o julgamento principal do caso BES/GES em Lisboa",
+        null
+      ],
+      [
+        "dezembro de 2024",
+        "Ao fim de dois meses de julgamento, o MP reconhece a incapacidade de Salgado",
+        null
+      ],
+      [
+        "3 de fevereiro de 2026",
+        "O julgamento da burla no aumento de capital continua bloqueado por conflito de competência entre tribunais",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>mais de mil milhões de euros</strong> — vantagens que, segundo o Ministério Público, resultaram dos crimes no aumento de capital do BES"
+    ],
+    "courts": [
+      [
+        "outubro de 2024",
+        "O tribunal declara prescritos 11 crimes do caso BES, três dos quais de Salgado",
+        null
+      ],
+      [
+        "3 de fevereiro de 2026",
+        "A juíza de Vila do Conde recusa julgar o processo do aumento de capital, mantendo o conflito de competência",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí",
+  "overeno": "2026-12-28"
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "bes-ges",
+  "emoji": "🏦",
+  "title": "BES/GES: kolaps banky a proces so Salgadom",
+  "period": "2014–",
+  "desc": "Kolaps BES v roku 2014 viedol k najväčšiemu procesu v portugalskej justícii. Ricardo Salgado čelí 62 trestným činom a proces pokračuje.",
+  "kategoria": "Verejné financie",
+  "videoUrls": [
+    [
+      "5elWOQzKZ44",
+      "Ricardo Salgado oslobodený od všetkých trestných činov v kauze BES Brasil",
+      "Video CMTV o oslobodení Salgada v kauze BES Brasil."
+    ],
+    [
+      "PbXsBkzrJBI",
+      "Ricardo Salgado: súdiť chorého, alebo pustiť zločinca?",
+      "Podcast Observadoru o procese s Ricardom Salgadom."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p><strong>Banco Espírito Santo</strong> (BES) sa zrútil v <strong>auguste 2014</strong>. Bývalý predseda <strong>Ricardo Salgado</strong> je hlavným obžalovaným v takzvanej kauze <strong>BES/GES</strong> a čelí <strong>62 trestným činom</strong> údajne spáchaným v rokoch <strong>2009</strong> až <strong>2014</strong>. V <strong>júli 2020</strong> prokuratúra obvinila <strong>25 ľudí</strong> — vrátane Salgada — v najväčšom procese v dejinách portugalskej justície, ktorý spojil <strong>242 vyšetrovaní</strong> a sťažnosti od viac ako <strong>300 ľudí</strong>.</p><p>Hlavný proces sa začal <strong>15. októbra 2024</strong> v Lisabone. V <strong>októbri 2024</strong> súd vyhlásil <strong>11 trestných činov</strong> za premlčané, <strong>tri</strong> z nich Salgadove. O dva mesiace neskôr, v <strong>decembri 2024</strong>, proces stále poznačovala Salgadova údajná nespôsobilosť — prokuratúra situáciu uznala a požiadala o režim obmedzenej svojprávnosti.</p><p>Paralelne prebieha proces o údajnom podvode pri zvýšení kapitálu BES, ktoré sa uskutočnilo medzi <strong>májom a júnom 2014</strong>, s obžalovanými ako Salgado, Amílcar Morais Pires, Isabel Almeida a Rui Silveira. Podľa prokuratúry trestné činy priniesli prospech <strong>viac ako miliarda eur</strong>. Proces naďalej blokuje spor o príslušnosť medzi súdmi po tom, čo sudkyňa vo Vila do Conde vo <strong>februári 2026</strong> odmietla prípad prejednať.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/02/03/julgamento-de-burla-do-caso-bes-continua-bloqueado-por-conflito-entre-tribunais/' target='_blank' rel='noopener'>ECO — proces pre podvod v kauze BES zostáva zablokovaný (3. februára 2026)</a> · <a href='https://eco.sapo.pt/especiais/3-687-dias-depois-da-queda-do-bes-salgado-vai-finalmente-a-julgamento/' target='_blank' rel='noopener'>ECO — 3 687 dní po páde BES ide Salgado konečne pred súd</a> · <a href='https://www.dn.pt/sociedade/processo-bes-ges-advogados-de-arguidos-rejeitam-crimes-e-criticam-tese-do-ministerio-publico' target='_blank' rel='noopener'>Diário de Notícias — kauza BES/GES: advokáti odmietajú trestné činy</a> · <a href='https://rr.pt/noticia/pais/2024/12/16/dois-meses-de-julgamento-besges-alzheimer-prescricoes-e-um-bdp-que-assobiou-para-o-lado/406095/' target='_blank' rel='noopener'>Renascença — dva mesiace procesu BES/GES (16. decembra 2024)</a>",
+    "figures": [
+      [
+        "Ricardo Salgado",
+        "bývalý predseda Banco Espírito Santo, hlavný obžalovaný v kauze BES/GES; 62 trestných činov"
+      ],
+      [
+        "Amílcar Morais Pires",
+        "bývalý správca BES a Salgadova pravá ruka, obžalovaný v procese o zvýšení kapitálu"
+      ],
+      [
+        "Isabel Almeida",
+        "bývalá finančná riaditeľka BES, obžalovaná v procese o zvýšení kapitálu"
+      ],
+      [
+        "José Manuel Espírito Santo",
+        "bývalý správca a Salgadov bratranec; zomrel vo februári 2023, čím sa trestné stíhanie zastavilo"
+      ],
+      [
+        "Rui Silveira",
+        "bývalý správca BES, obžalovaný v procese o zvýšení kapitálu"
+      ]
+    ],
+    "timeline": [
+      [
+        "august 2014",
+        "Kolaps Banco Espírito Santo",
+        null
+      ],
+      [
+        "júl 2020",
+        "Prokuratúra obviňuje 25 ľudí vrátane Ricarda Salgada v kauze BES",
+        null
+      ],
+      [
+        "júl 2022",
+        "Obžaloba prokuratúry v procese o zvýšení kapitálu BES",
+        null
+      ],
+      [
+        "15. októbra 2024",
+        "V Lisabone sa začína hlavný proces v kauze BES/GES",
+        null
+      ],
+      [
+        "december 2024",
+        "Po dvoch mesiacoch procesu prokuratúra uznáva Salgadovu nespôsobilosť",
+        null
+      ],
+      [
+        "3. februára 2026",
+        "Proces o podvode pri zvýšení kapitálu naďalej blokuje spor o príslušnosť medzi súdmi",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>viac ako miliarda eur</strong> — prospech, ktorý podľa prokuratúry vznikol trestnými činmi pri zvýšení kapitálu BES"
+    ],
+    "courts": [
+      [
+        "október 2024",
+        "Súd vyhlasuje 11 trestných činov kauzy BES za premlčané, tri z nich Salgadove",
+        null
+      ],
+      [
+        "3. februára 2026",
+        "Sudkyňa vo Vila do Conde odmieta prejednať proces o zvýšení kapitálu a spor o príslušnosť pretrváva",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "operacao-marques",
+  "emoji": "⚖️",
+  "title": "Operation Marquis: the Sócrates trial",
+  "period": "2014–",
+  "desc": "Operation Marquis investigates alleged corruption and money-laundering crimes involving former prime minister José Sócrates. The main trial began in 2025 and still has no end date.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    [
+      "NSAzwXrBpXk",
+      "I come here to defend myself: Sócrates has arrived at court",
+      "Sócrates arrives at court in the Operation Marquis case."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p><strong>Operation Marquis</strong> investigates an alleged scheme of corruption, money laundering and tax fraud that allegedly involved former prime minister <strong>José Sócrates</strong>, head of government between <strong>2005</strong> and <strong>2011</strong>. The investigation began in <strong>2013</strong>, Sócrates was detained in <strong>2014</strong> and the prosecution's charge sheet was made known in <strong>2017</strong>. According to the accusation, the former prime minister received undue financial benefits to favour private interests in the areas of the Lena group, the Espírito Santo Group and the Vale do Lobo resort.</p><p>The main trial opened in <strong>July 2025</strong> in Lisbon and involves <strong>21 defendants</strong> and <strong>117 crimes</strong>; José Sócrates alone faces <strong>22 charges</strong>. After one year the case had totalled <strong>173 sessions</strong> and <strong>85 days</strong> of hearings, with <strong>35 sessions</strong> voided by lawyers' resignations. Of the more than <strong>650 witnesses</strong> planned, only <strong>91</strong> had been heard, and the main case still has no end date.</p><p>In <strong>June 2026</strong> the State was ordered to pay Sócrates <strong>15 thousand euros</strong> for breach of judicial secrecy in the case; the prosecution announced it will appeal. Judge <strong>Susana Seca</strong> refused for the <strong>fourth</strong> time to join the main case and the secondary money-laundering case, which should have begun on <strong>19 October 2026</strong>. The trial runs at the Lisbon Central Criminal Court until at least <strong>April 2027</strong>.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/12/16/operacao-marques-ja-se-perdeu-veja-em-que-ponto-esta-o-julgamento-e-o-que-ainda-falta' target='_blank' rel='noopener'>ECO — where the trial stands (16 December 2026)</a> · <a href='https://observador.pt/2026/10/19/operacao-marques-jose-socrates-comeca-esta-segunda-feira-a-ser-julgado-por-branqueamento/' target='_blank' rel='noopener'>Observador — Sócrates goes on trial for money laundering (19 October 2026)</a> · <a href='https://observador.pt/2026/06/30/estado-cometeu-um-crime-jose-socrates-celebra-vitoria-historica-mas-ministerio-publico-vai-recorrer-da-decisao/' target='_blank' rel='noopener'>Observador — State ordered to pay Sócrates 15 thousand euros (30 June 2026)</a> · <a href='https://rtp.pt/noticias/pais/operacao-marques-estado-condenado-a-pagar-15-mil-euros-a-socrates-por-violacoes-do-segredo-de-justica_n1750298' target='_blank' rel='noopener'>RTP — State ordered to pay 15 thousand euros (29 June 2026)</a>",
+    "figures": [
+      [
+        "José Sócrates",
+        "former prime minister (2005–2011), the main defendant"
+      ],
+      [
+        "Carlos Santos Silva",
+        "businessman and long-time friend of Sócrates, defendant in the same case"
+      ],
+      [
+        "Ricardo Salgado",
+        "former chairman of Banco Espírito Santo (BES), defendant in Operation Marquis"
+      ],
+      [
+        "Susana Seca",
+        "presiding judge of the main case panel"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "The Operation Marquis investigation begins",
+        null
+      ],
+      [
+        "2014",
+        "José Sócrates is detained",
+        null
+      ],
+      [
+        "2017",
+        "The prosecution's charge sheet is made known",
+        null
+      ],
+      [
+        "April 2021",
+        "Judge Ivo Rosa's instructional decision splits the case in two",
+        null
+      ],
+      [
+        "July 2025",
+        "The main trial opens in Lisbon with 21 defendants and 117 crimes",
+        null
+      ],
+      [
+        "June 2026",
+        "The State is ordered to pay Sócrates 15 thousand euros for breach of judicial secrecy",
+        true
+      ],
+      [
+        "19 October 2026",
+        "The secondary money-laundering trial should have begun; the opening session is suspended",
+        null
+      ],
+      [
+        "16 December 2026",
+        "ECO reports that only 91 of the more than 650 planned witnesses have been heard and the case still has no end date",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>15 thousand euros</strong> — compensation the State was ordered to pay José Sócrates for breach of judicial secrecy"
+    ],
+    "courts": [
+      [
+        "June 2026",
+        "The Lisbon Administrative Court orders the State to pay Sócrates 15 thousand euros for breach of judicial secrecy; the prosecution announces an appeal",
+        true
+      ],
+      [
+        "11 December 2026",
+        "Judge Susana Seca refuses for the fourth time to join the two cases and returns the file to the judge of the secondary case",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

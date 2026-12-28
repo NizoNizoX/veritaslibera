@@ -1,0 +1,77 @@
+{
+  "slug": "telekom-nova24tv",
+  "emoji": "📡",
+  "title": "Telekom Slovenije and the Nova24TV funding",
+  "period": "2021–",
+  "desc": "Investigation into the funding of the Nova24TV channel by the state-owned Telekom Slovenije. In 2026 the NPU filed a criminal complaint against 8 people over abuse of office and more than 3 million euros in damage.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "SI",
+  "sections": {
+    "intro": "<p>The National Bureau of Investigation (NPU) is examining how the state-owned <strong>Telekom Slovenije</strong> funded the <strong>Nova24TV</strong> channel, linked to the SDS party. After more than three years of investigation, in January 2026 the NPU filed a criminal complaint against <strong>8 people</strong> with the Specialised State Prosecutor's Office.</p><p>After the change of government in March 2020, Telekom began paying for the broadcasting of Nova24TV programmes, which the national operator had previously aired for free; the contract was signed through the intermediary IZAP. According to investigators, by overpaying for the broadcasting rights to Nova24TV and some other channels they caused Telekom <strong>more than 3 million euros</strong> in damage.</p><p>In 2024 the police carried out house searches; among the suspects were former CEO <strong>Tomaž Seljak</strong>, former board members <strong>Tomaž Jontes</strong> and <strong>Matjaž Beričič</strong>, and worker director <strong>Špela Fortin</strong>. The Specialised State Prosecutor's Office has not yet decided whether to seek a judicial investigation.</p>",
+    "sources_intro": "<a href='https://www.rtvslo.si/crna-kronika/npu-podal-ovadbe-zaradi-telekomovega-financiranja-televizije-nova24tv/794367' target='_blank' rel='noopener'>RTV SLO: NPU filed complaints over Telekom's funding of Nova24TV</a> · <a href='https://necenzurirano.si/clanek/novice/npu-kazensko-ovadil-bivse-sefe-telekoma-zaradi-financiranja-nova24tv-1927737' target='_blank' rel='noopener'>Necenzurirano: NPU filed a criminal complaint against former Telekom bosses over Nova24TV funding</a> · <a href='https://vecer.com/slovenija/kriminalisti-ovadba-telekom-nova24tv-10427804' target='_blank' rel='noopener'>Večer: Detectives reported former Telekom executives</a>",
+    "figures": [
+      [
+        "Tomaž Seljak",
+        "former CEO of Telekom Slovenije; among the suspects in the investigation"
+      ],
+      [
+        "Tomaž Jontes",
+        "former board member of Telekom; among the suspects"
+      ],
+      [
+        "Matjaž Beričič",
+        "former board member of Telekom; among the suspects"
+      ],
+      [
+        "Špela Fortin",
+        "worker director; among the suspects"
+      ]
+    ],
+    "timeline": [
+      [
+        "March 2020",
+        "After the change of government, Telekom signs a contract to pay for Nova24TV broadcasting through the intermediary IZAP; it had previously aired the programmes for free",
+        null
+      ],
+      [
+        "May 2022",
+        "Blaž Rant, founder of the intermediary IZAP, withdraws 30,000 euros in cash from his account",
+        null
+      ],
+      [
+        "2024",
+        "Police carry out house searches; among the suspects are Seljak, Jontes, Beričič and Fortin",
+        null
+      ],
+      [
+        "January 2026",
+        "The NPU files a criminal complaint against 8 people after more than three years of investigation",
+        true
+      ],
+      [
+        "21 September 2026",
+        "The public learns of the complaint; police allege damage of more than 3 million euros from overpaying for broadcasting rights",
+        null
+      ],
+      [
+        "September 2026",
+        "The Specialised State Prosecutor's Office has not yet decided whether to seek a judicial investigation",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>more than 3 million euros</strong> – the damage allegedly caused to Telekom by overpaying for broadcasting rights to Nova24TV and other channels",
+      "<strong>more than 4 million euros</strong> – the amount the intermediary IZAP received from Telekom over three years"
+    ],
+    "courts": []
+  },
+  "themes": [
+    "korupcia",
+    "digital"
+  ],
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "stav": "behí"
+}

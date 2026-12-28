@@ -1,0 +1,102 @@
+{
+  "slug": "operacao-marques",
+  "emoji": "⚖️",
+  "title": "Operação Marquês: o julgamento de Sócrates",
+  "period": "2014–",
+  "desc": "A Operação Marquês investiga alegados crimes de corrupção e branqueamento envolvendo o antigo primeiro-ministro José Sócrates. O julgamento principal arrancou em 2025 e continua sem data para terminar.",
+  "kategoria": "Korupcia",
+  "videoUrls": [
+    [
+      "NSAzwXrBpXk",
+      "Venho aqui defender-me: Sócrates já chegou ao tribunal",
+      "Sócrates chega ao tribunal no âmbito da Operação Marquês."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p>A <strong>Operação Marquês</strong> investiga um alegado esquema de corrupção, branqueamento de capitais e fraude fiscal que terá envolvido o antigo primeiro-ministro <strong>José Sócrates</strong>, chefe do Governo entre <strong>2005</strong> e <strong>2011</strong>. A investigação começou em <strong>2013</strong>, Sócrates foi detido em <strong>2014</strong> e a acusação do Ministério Público foi conhecida em <strong>2017</strong>. Segundo a acusação, o antigo primeiro-ministro terá recebido vantagens patrimoniais indevidas para favorecer interesses privados nas áreas do grupo Lena, do Grupo Espírito Santo e do empreendimento de Vale do Lobo.</p><p>O julgamento principal arrancou em <strong>julho de 2025</strong>, em Lisboa, e envolve <strong>21 arguidos</strong> e <strong>117 crimes</strong>; só a José Sócrates são imputados <strong>22 crimes</strong>. Ao fim de um ano, o processo somava <strong>173 sessões</strong> e <strong>85 dias</strong> de audiências, com <strong>35 sessões</strong> sem efeito devido a renúncias de advogados. Das mais de <strong>650 testemunhas</strong> previstas, apenas <strong>91</strong> tinham sido ouvidas, e o processo principal continua sem data para terminar.</p><p>Em <strong>junho de 2026</strong> o Estado foi condenado a pagar <strong>15 mil euros</strong> a Sócrates por violação do segredo de justiça no processo; o Ministério Público anunciou que vai recorrer. A juíza <strong>Susana Seca</strong> recusou pela <strong>quarta</strong> vez juntar o processo principal e o processo secundário de branqueamento de capitais, que deveria ter começado a <strong>19 de outubro de 2026</strong>. O julgamento decorre no Tribunal Central Criminal de Lisboa até, pelo menos, <strong>abril de 2027</strong>.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/12/16/operacao-marques-ja-se-perdeu-veja-em-que-ponto-esta-o-julgamento-e-o-que-ainda-falta' target='_blank' rel='noopener'>ECO — em que ponto está o julgamento (16 de dezembro de 2026)</a> · <a href='https://observador.pt/2026/10/19/operacao-marques-jose-socrates-comeca-esta-segunda-feira-a-ser-julgado-por-branqueamento/' target='_blank' rel='noopener'>Observador — Sócrates começa a ser julgado por branqueamento (19 de outubro de 2026)</a> · <a href='https://observador.pt/2026/06/30/estado-cometeu-um-crime-jose-socrates-celebra-vitoria-historica-mas-ministerio-publico-vai-recorrer-da-decisao/' target='_blank' rel='noopener'>Observador — Estado condenado a pagar 15 mil euros a Sócrates (30 de junho de 2026)</a> · <a href='https://rtp.pt/noticias/pais/operacao-marques-estado-condenado-a-pagar-15-mil-euros-a-socrates-por-violacoes-do-segredo-de-justica_n1750298' target='_blank' rel='noopener'>RTP — Estado condenado a pagar 15 mil euros (29 de junho de 2026)</a>",
+    "figures": [
+      [
+        "José Sócrates",
+        "antigo primeiro-ministro (2005–2011), principal arguido do processo"
+      ],
+      [
+        "Carlos Santos Silva",
+        "empresário e amigo de longa data de Sócrates, arguido no mesmo processo"
+      ],
+      [
+        "Ricardo Salgado",
+        "antigo presidente do Banco Espírito Santo (BES), arguido na Operação Marquês"
+      ],
+      [
+        "Susana Seca",
+        "juíza presidente do coletivo do processo principal"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "Começa a investigação da Operação Marquês",
+        null
+      ],
+      [
+        "2014",
+        "José Sócrates é detido",
+        null
+      ],
+      [
+        "2017",
+        "É conhecida a acusação do Ministério Público",
+        null
+      ],
+      [
+        "abril de 2021",
+        "A decisão instrutória do juiz Ivo Rosa divide o processo em dois blocos",
+        null
+      ],
+      [
+        "julho de 2025",
+        "Arranca o julgamento principal em Lisboa, com 21 arguidos e 117 crimes",
+        null
+      ],
+      [
+        "junho de 2026",
+        "O Estado é condenado a pagar 15 mil euros a Sócrates por violação do segredo de justiça",
+        true
+      ],
+      [
+        "19 de outubro de 2026",
+        "Deveria começar o julgamento do processo secundário de branqueamento; a sessão inaugural é suspensa",
+        null
+      ],
+      [
+        "16 de dezembro de 2026",
+        "O ECO reporta que apenas 91 das mais de 650 testemunhas previstas foram ouvidas e o processo continua sem data para terminar",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>15 mil euros</strong> — indemnização que o Estado foi condenado a pagar a José Sócrates por violação do segredo de justiça"
+    ],
+    "courts": [
+      [
+        "junho de 2026",
+        "O Tribunal Administrativo de Círculo de Lisboa condena o Estado a pagar 15 mil euros a Sócrates por violação do segredo de justiça; o MP anuncia recurso",
+        true
+      ],
+      [
+        "11 de dezembro de 2026",
+        "A juíza Susana Seca recusa pela quarta vez juntar os dois processos e devolve os autos ao juiz do processo secundário",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí",
+  "overeno": "2026-12-28"
+}

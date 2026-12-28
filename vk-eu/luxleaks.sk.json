@@ -1,0 +1,98 @@
+{
+  "slug": "luxleaks",
+  "emoji": "📊",
+  "title": "LuxLeaks: PwC, daňové rulingy a proces",
+  "period": "2014–2016",
+  "desc": "V roku 2014 vyšetrovanie LuxLeaks organizácie ICIJ odhalilo tisíce tajných luxemburských daňových rozhodnutí pre nadnárodné firmy sprostredkovaných cez PwC. Dvoch whistleblowerov v roku 2016 odsúdili, novinára oslobodili.",
+  "kategoria": "Verejné financie",
+  "country": "LU",
+  "themes": [
+    "korupcia",
+    "digital"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2014,
+  "rok_koniec": 2016,
+  "videoUrls": [
+    [
+      "DTB90Ulu_5E",
+      "Luxembourg Leaks: triky remesla",
+      "Video ICIJ vysvetľujúce, ako Luxembursko ponúkalo tajné daňové dohody nadnárodným firmám."
+    ],
+    [
+      "ex4WQ6ZT1Kc",
+      "LUXLEAKS: pohľad späť na medzinárodný škandál daňových únikov",
+      "Retrospektíva BLASTu o medzinárodnom škandále daňových únikov, ktorý odhalili LuxLeaks."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>V roku 2014 Medzinárodné konzorcium investigatívnych novinárov (ICIJ) zverejnilo vyšetrovanie <strong>LuxLeaks</strong>, ktoré odhalilo tisíce tajných daňových rozhodnutí, ktoré Luxembursko poskytlo nadnárodným firmám ako Apple, Ikea a Pepsi, sprostredkovaných cez účtovnícku firmu <strong>PwC</strong>.</p><p>Uniknuté dokumenty zverejnili dvaja bývalí zamestnanci PwC, <strong>Antoine Deltour</strong>, 31, a <strong>Raphaël Halet</strong>, 40, a informoval o nich novinár <strong>Edouard Perrin</strong>. Rozhodnutia boli vydané, keď bol <strong>Jean-Claude Juncker</strong> luxemburským premiérom, ešte predtým, ako sa stal predsedom Európskej komisie.</p><p>V júni 2016 luxemburský súd uznal Deltoura a Haleta za vinných, no uložil im podmienečné tresty — Deltourovi 12 mesiacov a pokutu 1 500 eur a Haletovi 9 mesiacov a pokutu 1 000 eur — zatiaľ čo Perrina oslobodil. Obaja bývalí zamestnanci uviedli, že sa odvolajú.</p>",
+    "sources_intro": "<a href=\"https://www.bbc.com/news/world-europe-36662636\" target=\"_blank\" rel=\"noopener\">BBC — LuxLeaks: luxemburských daňových whistleblowerov odsúdili (jún 2016)</a> · <a href=\"https://justice.public.lu/fr/actualites/2016/06/jugement-luxleaks.html\" target=\"_blank\" rel=\"noopener\">Gouvernement du Luxembourg — rozsudok v kauze LuxLeaks (29. júna 2016)</a> · <a href=\"https://www.dw.com/en/luxleaks-whistleblowers-get-suspended-sentences-journalist-acquitted/a-19365433\" target=\"_blank\" rel=\"noopener\">DW — whistlebloweri LuxLeaks dostali podmienečné tresty, novinára oslobodili</a>",
+    "figures": [
+      [
+        "Antoine Deltour",
+        "Bývalý zamestnanec PwC, ktorý vyniesol daňové rozhodnutia; dostal podmienečný trest 12 mesiacov a pokutu 1 500 eur"
+      ],
+      [
+        "Raphaël Halet",
+        "Bývalý zamestnanec PwC, ktorý vyniesol dokumenty; dostal podmienečný trest 9 mesiacov a pokutu 1 000 eur"
+      ],
+      [
+        "Edouard Perrin",
+        "Francúzsky novinár, ktorý o únikoch informoval; oslobodený spod všetkých obvinení"
+      ],
+      [
+        "Jean-Claude Juncker",
+        "Luxemburský premiér v čase vydania rozhodnutí; neskôr predseda Európskej komisie"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "ICIJ zverejňuje vyšetrovanie LuxLeaks, ktoré odhaľuje tisíce tajných luxemburských daňových rozhodnutí sprostredkovaných cez PwC",
+        true
+      ],
+      [
+        "26. apríl 2016",
+        "Na luxemburskom okresnom súde sa začína proces s Deltourom, Haletom a Perrinom",
+        null
+      ],
+      [
+        "3. máj 2016",
+        "Súd v ďalších pojednávaniach vypočúva výpovede obžalovaných",
+        null
+      ],
+      [
+        "29. jún 2016",
+        "Súd odsudzuje Deltoura (podmienečný trest 12 mesiacov, pokuta 1 500 eur) a Haleta (podmienečný trest 9 mesiacov, pokuta 1 000 eur) a oslobodzuje Perrina",
+        true
+      ],
+      [
+        "jún 2016",
+        "Obaja bývalí zamestnanci PwC oznamujú, že sa proti verdiktu odvolajú",
+        null
+      ],
+      [
+        "2016",
+        "Verdikt odsudzujú protikorupčné organizácie a skupiny na ochranu slobody tlače, ktoré ho označujú za útok na whistleblowerov",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>1 500 eur</strong> — podmienečná pokuta uložená Antoinovi Deltourovi",
+      "<strong>1 000 eur</strong> — podmienečná pokuta uložená Raphaëlovi Haletovi"
+    ],
+    "courts": [
+      [
+        "29. jún 2016",
+        "Súd odsudzuje Deltoura a Haleta za vynesenie dokumentov a oslobodzuje Perrina",
+        true
+      ],
+      [
+        "29. jún 2016",
+        "Deltourovi ukladá podmienečný trest 12 mesiacov a pokutu 1 500 eur; Haletovi podmienečný trest 9 mesiacov a pokutu 1 000 eur",
+        null
+      ]
+    ]
+  }
+}

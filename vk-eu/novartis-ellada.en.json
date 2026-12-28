@@ -1,0 +1,114 @@
+{
+  "slug": "novartis-ellada",
+  "emoji": "💊",
+  "title": "Novartis Hellas: bribery and the witnesses",
+  "period": "2017–",
+  "desc": "The Novartis case concerns allegations that the Swiss company bribed Greek politicians and doctors. In 2025 a court convicted two former protected witnesses of false accusations.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [
+    [
+      "XknGZxb3wW8",
+      "Novartis case back in the spotlight",
+      "A prosecutor's proposal concerning Triantopoulos in the Novartis case."
+    ],
+    [
+      "h3YDlDav3k4",
+      "The Novartis scheme: a story of corruption, crime and persecution",
+      "A video by The Left in the European Parliament on the Novartis case."
+    ]
+  ],
+  "country": "EL",
+  "sections": {
+    "intro": "<p>The <strong>Novartis</strong> scandal concerns allegations that the Swiss pharmaceutical company bribed Greek politicians and doctors to strengthen its position in the Greek market. Two protected witnesses claimed that <strong>ten politicians</strong> had been bribed, including <strong>two former prime ministers</strong>. Investigations into the claims produced no charges, and the politicians involved filed complaints alleging they were victims of a politically driven conspiracy.</p><p>On <strong>15 September 2025</strong> an Athens court convicted the two former protected witnesses of false accusation and repeated false testimony. <strong>Philistor Destempasides</strong> was convicted of false accusations made in <strong>2017</strong> and <strong>2018</strong> against three former ministers and was given a <strong>25-month</strong> sentence suspended for three years. <strong>Maria Marangeli</strong> was convicted of false accusations against <strong>five</strong> politicians – Adonis Georgiadis, Yannis Stournaras, Andreas Loverdos, Marios Salmas and former prime minister Antonis Samaras – and was given a <strong>33-month</strong> sentence with a three-year suspension.</p><p>Separately, the Greek State Legal Council filed a lawsuit in <strong>2022</strong> seeking <strong>214 million euros</strong> from Novartis; in <strong>July 2025</strong> the Athens Court of First Instance rejected it as vague. US authorities said Novartis engaged in corrupt schemes in several jurisdictions dating back to as early as <strong>2007</strong>, and in <strong>2020</strong> the company settled with the US government for <strong>345 million dollars</strong>. Former anti-corruption prosecutor <strong>Eleni Touloupaki</strong>, who led the Greek probe, was acquitted in <strong>2023</strong>.</p>",
+    "sources_intro": "<a href='https://balkaninsight.com/2025/09/15/greek-court-convicts-former-novartis-whistleblowers/greece/greece-politics-and-society/' target='_blank' rel='noopener'>Balkan Insight — Greek court convicts Novartis whistleblowers (15 September 2025)</a> · <a href='https://www.ekathimerini.com/politics/1279133/conviction-sought-for-protected-witnesses-in-novartis-case/' target='_blank' rel='noopener'>eKathimerini — conviction sought for protected witnesses in Novartis case</a> · <a href='https://www.occrp.org/en/news/greek-court-acquits-anti-corruption-prosecutor-eleni-touloupaki' target='_blank' rel='noopener'>OCCRP — Greek court acquits anti-corruption prosecutor Eleni Touloupaki</a>",
+    "figures": [
+      [
+        "Philistor Destempasides",
+        "former protected witness; convicted of false accusations in 2017–2018 against three former ministers, 25-month suspended sentence"
+      ],
+      [
+        "Maria Marangeli",
+        "former protected witness; convicted of false accusations against five politicians, 33-month suspended sentence"
+      ],
+      [
+        "Eleni Touloupaki",
+        "former anti-corruption prosecutor who led the Novartis probe; acquitted in 2023"
+      ],
+      [
+        "Antonis Samaras",
+        "former prime minister, among the politicians falsely accused by the witnesses"
+      ]
+    ],
+    "timeline": [
+      [
+        "2007",
+        "US authorities say Novartis's corrupt schemes date back to at least 2007",
+        null
+      ],
+      [
+        "2017",
+        "Protected witnesses file false accusations against politicians over Novartis bribes",
+        null
+      ],
+      [
+        "2020",
+        "Novartis settles with the US government for 345 million dollars",
+        null
+      ],
+      [
+        "2022",
+        "The Greek State files a 214 million euro lawsuit against Novartis",
+        null
+      ],
+      [
+        "6 March 2023",
+        "A court acquits former prosecutor Eleni Touloupaki",
+        null
+      ],
+      [
+        "July 2025",
+        "The Athens Court of First Instance rejects the state's lawsuit against Novartis as vague",
+        null
+      ],
+      [
+        "28 August 2025",
+        "Prosecutor Irini Pelekanos seeks conviction of the two witnesses for perjury",
+        null
+      ],
+      [
+        "15 September 2025",
+        "A court convicts the two former protected witnesses of false accusation and repeated false testimony",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>214 million euros</strong> — compensation sought by the Greek State in its 2022 lawsuit against Novartis",
+      "<strong>345 million dollars</strong> — Novartis's 2020 settlement with the US government"
+    ],
+    "courts": [
+      [
+        "6 March 2023",
+        "A court acquits former prosecutor Eleni Touloupaki of dereliction of duty and abuse of power",
+        true
+      ],
+      [
+        "July 2025",
+        "The Athens Court of First Instance rejects the state's lawsuit against Novartis as vague",
+        null
+      ],
+      [
+        "15 September 2025",
+        "A court sentences Philistor Destempasides to 25 months and Maria Marangeli to 33 months in prison, suspended for three years",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "zdravie_pandemia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

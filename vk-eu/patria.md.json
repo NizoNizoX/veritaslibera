@@ -1,0 +1,114 @@
+{
+  "slug": "patria",
+  "emoji": "🚌",
+  "title": "Afera Patria: oklepniki in podkupnina",
+  "period": "2008–2025",
+  "desc": "Afera Patria izvira iz nakupa finskih oklepnikov 8x8 za Slovensko vojsko. Janez Janša je bil leta 2013 obsojen zaradi sprejemanja daril za nezakonito posredovanje, leta 2015 pa je zadeva po razveljavitvi sodb zastarala in je država Janši pozneje izplačala odškodnino.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "SI",
+  "sections": {
+    "intro": "<p>Afera <strong>Patria</strong> je nastala ob nakupu finskih oklepnih vozil 8x8 za Slovensko vojsko. Ministrstvo za obrambo je <strong>12. junija 2006</strong> na razpisu izbralo podjetje <strong>Rotis</strong>, ki zastopa finsko <strong>Patrio</strong>; posel za dobavo <strong>135 oklepnikov</strong> je bil vreden dobrih <strong>278 milijonov evrov</strong>. Ko je finska televizija YLE <strong>2. septembra 2008</strong> predvajala oddajo o domnevni podkupnini, se je nakup razvil v eno največjih afer samostojne Slovenije.</p><p>Leta 2013 je sodnica okrajnega sodišča v Ljubljani <strong>Janeza Janšo</strong>, brigadirja <strong>Toneta Krkoviča</strong> in direktorja Rotisa <strong>Ivana Črnkoviča</strong> spoznala za krive dajanja oziroma sprejemanja daril za nezakonito posredovanje. Janša je bil obsojen na <strong>2 leti zapora</strong> in <strong>37.000 evrov</strong> denarne kazni ter je od junija do decembra 2014 prestajal kazen na odprtem oddelku zapora Dob. <strong>23. aprila 2015</strong> je ustavno sodišče sodbe razveljavilo, <strong>7. septembra 2015</strong> pa je zadeva zastarala.</p><p>Po razveljavitvi je Janša zahteval odškodnino za neutemeljen zapor. S sodbama s <strong>4. decembra 2024</strong> in <strong>15. julija 2025</strong> mu je sodišče prisodilo enotno odškodnino v vrednosti <strong>40 povprečnih plač</strong>, to je <strong>65.000 evrov</strong>, država pa mu je skupaj z zamudnimi obrestmi izplačala približno <strong>111.000 evrov</strong>.</p>",
+    "sources_intro": "<a href='https://www.rtvslo.si/slovenija/zaradi-zadeve-patria-drzava-jansi-izplacala-priblizno-111-000-evrov-odskodnine/789883' target='_blank' rel='noopener'>RTV SLO: država Janši izplačala približno 111.000 evrov odškodnine</a> · <a href='https://svet24.si/novice/politika/afera-patria-kronologija-496778' target='_blank' rel='noopener'>Svet24: afera Patria – kronologija</a> · <a href='https://www.rtvslo.si/crna-kronika/patria-ustavno-sodisce-razveljavilo-sodbo-krkovic-in-crnkovic-ze-izpuscena/363520' target='_blank' rel='noopener'>RTV SLO: ustavno sodišče razveljavilo sodbo</a> · <a href='https://ostro.si/zgodbe/objavljamo-sodbi-o-jansevi-zaporski-odskodnini-65-000-evrov-plus-obresti' target='_blank' rel='noopener'>Oštro: sodbi o Janševi zaporski odškodnini – 65.000 evrov plus obresti</a>",
+    "figures": [
+      [
+        "Janez Janša",
+        "predsednik SDS in nekdanji premier; obsojen na 2 leti zapora in 37.000 evrov denarne kazni, po razveljavitvi sodb formalno nedolžen"
+      ],
+      [
+        "Tone Krkovič",
+        "upokojeni brigadir; soobtoženi, obsojen na 22 mesecev zapora"
+      ],
+      [
+        "Ivan Črnkovič",
+        "direktor Rotisa; soobtoženi, obsojen na 22 mesecev zapora"
+      ],
+      [
+        "Walter Wolf",
+        "poslovnež; eden od petih obtoženih, kasneje izločen iz postopka"
+      ]
+    ],
+    "timeline": [
+      [
+        "13. julij 2004",
+        "Državni zbor sprejme program razvoja Slovenske vojske, ki predvideva nakup 135 bojnih kolesnih vozil 8x8",
+        null
+      ],
+      [
+        "12. junij 2006",
+        "Ministrstvo za obrambo izbere podjetje Rotis; posel vreden dobrih 278 milijonov evrov",
+        null
+      ],
+      [
+        "2. september 2008",
+        "Finska televizija YLE predvaja oddajo o domnevni podkupnini Janši",
+        null
+      ],
+      [
+        "5. junij 2013",
+        "Sodnica Janšo, Krkoviča in Črnkoviča spozna za krive; Janša obsojen na 2 leti zapora, Krkovič in Črnkovič na 22 mesecev",
+        true
+      ],
+      [
+        "28. april 2014",
+        "Višje sodišče potrdi obsodilno sodbo; Janša od junija do decembra 2014 prestaja kazen na odprtem oddelku zapora Dob",
+        null
+      ],
+      [
+        "23. april 2015",
+        "Ustavno sodišče razveljavi sodbe in vrne zadevo v ponovno odločanje okrajnemu sodišču",
+        true
+      ],
+      [
+        "7. september 2015",
+        "Zadeva Patria po odločitvi okrajnega sodišča zastara",
+        null
+      ],
+      [
+        "10. februar 2017",
+        "Vrhovno sodišče potrdi zastaranje; Janša formalno nedolžen",
+        null
+      ],
+      [
+        "15. julij 2025",
+        "Sodbi s 4. decembra 2024 in 15. julija 2025: enotna odškodnina 40 povprečnih plač, 65.000 evrov",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>278 milijonov evrov</strong> – vrednost posla za nakup oklepnikov 8x8, za katerega je bilo izbrano podjetje Rotis",
+      "<strong>37.000 evrov</strong> – denarna kazen, izrečena Janši ob obsodbi",
+      "<strong>65.000 evrov</strong> – enotna odškodnina (40 povprečnih plač), prisojena Janši",
+      "<strong>približno 111.000 evrov</strong> – skupni znesek odškodnine z zamudnimi obrestmi, ki ga je država izplačala Janši"
+    ],
+    "courts": [
+      [
+        "5. junij 2013",
+        "Okrajno sodišče v Ljubljani Janšo, Krkoviča in Črnkoviča spozna za krive",
+        true
+      ],
+      [
+        "28. april 2014",
+        "Višje sodišče potrdi prvostopenjsko obsodilno sodbo v zadevi Patria",
+        null
+      ],
+      [
+        "23. april 2015",
+        "Ustavno sodišče razveljavi obsodilne sodbe in vrne zadevo v ponovno odločanje",
+        true
+      ],
+      [
+        "10. februar 2017",
+        "Vrhovno sodišče potrdi odločitev o zastaranju zadeve Patria",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2025,
+  "stav": "uzavreté (právoplatné)",
+  "overeno": "2026-12-28"
+}

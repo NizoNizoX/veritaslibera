@@ -1,0 +1,91 @@
+{
+  "slug": "siemens-ote",
+  "emoji": "📞",
+  "title": "Siemens–OTE: kauza zmluvy 8002",
+  "period": "2008–2022",
+  "desc": "Kauza zmluvy 8002 medzi Siemensom a OTE sa týka úplatkov za digitalizáciu operátora. V roku 2019 odsúdili 22 z 54 obžalovaných, v roku 2022 však odvolací súd všetkých oslobodil.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "EL",
+  "sections": {
+    "intro": "<p><strong>Zmluvu 8002</strong> medzi nemeckým Siemensom a vtedajším štátnym telekomunikačným operátorom <strong>OTE</strong> podpísali v roku <strong>1997</strong> na digitalizáciu telefónnych ústrední operátora. Úrady odhadujú, že za získanie zmluvy sa zaplatili úplatky okolo <strong>70 miliónov eur</strong>, a manažéri Siemensu neskôr priznali, že do Grécka celkovo pretieklo <strong>130 miliónov mariek</strong>.</p><p>Proces sa v Aténach začal v roku <strong>2017</strong> s celkovo <strong>64 obžalovanými</strong>, z ktorých <strong>10</strong> zomrelo ešte pred prejednaním. <strong>19. novembra 2019</strong> trestný odvolací súd odsúdil <strong>22 z 54</strong> obžalovaných za úplatkárstvo a pranie špinavých peňazí; pri <strong>27</strong> boli obvinenia premlčané a <strong>5</strong> oslobodili, medzi nimi bývalého poslanca PASOK Theodorosa Tsoukatosa. Medzi odsúdenými boli bývalý generálny riaditeľ Siemens AG Heinrich von Pierer a bývalý manažér Reinhard Siekaczek.</p><p><strong>26. septembra 2022</strong> päťčlenný aténsky odvolací súd oslobodil všetkých <strong>20</strong> obžalovaných a zrušil prvostupňový rozsudok; väčšina skutkov spáchaných pred rokom 2002 bola premlčaná. V <strong>júli 2024</strong> odvolací súd nariadil vrátiť zaistený majetok bývalým obžalovaným. Christos Karavelas, bývalý obchodný riaditeľ Siemens Hellas, dostal <strong>15 rokov</strong>, no zostáva na úteku.</p>",
+    "sources_intro": "<a href='https://www.amna.gr/en/article/409466/Court-delivers-guilty-verdict-for-22-in-Siemens-OTE-bribery-case' target='_blank' rel='noopener'>ANA-MPA — súd vyniesol verdikt pre 22 v kauze Siemens–OTE (19. novembra 2019)</a> · <a href='https://www.ekathimerini.com/news/1194171/appeals-court-clears-all-defendants-in-siemens-bribery-case' target='_blank' rel='noopener'>eKathimerini — odvolací súd oslobodil všetkých obžalovaných (26. septembra 2022)</a> · <a href='https://www.ekathimerini.com/news/246614/court-finds-22-guilty-in-siemens-bribery-trial-2' target='_blank' rel='noopener'>eKathimerini — súd uznal vinnými 22 v procese Siemens</a> · <a href='https://taz.de/Ende-im-Siemens-Schmiergeldskandal/!6021634' target='_blank' rel='noopener'>taz — Ende im Siemens-Schmiergeldskandal</a>",
+    "figures": [
+      [
+        "Heinrich von Pierer",
+        "bývalý generálny riaditeľ Siemens AG; v roku 2019 odsúdený v kauze zmluvy 8002"
+      ],
+      [
+        "Michalis Christoforakos",
+        "bývalý generálny riaditeľ Siemens Hellas; v roku 2009 zatknutý v Mníchove a odsúdený v neprítomnosti"
+      ],
+      [
+        "Christos Karavelas",
+        "bývalý obchodný riaditeľ Siemens Hellas; odsúdený na 15 rokov, stále na úteku"
+      ],
+      [
+        "Theodoros Tsoukatos",
+        "bývalý poslanec PASOK a poradca bývalého premiéra Kostasa Simitisa; v roku 2019 oslobodený pre premlčanie"
+      ]
+    ],
+    "timeline": [
+      [
+        "1997",
+        "Podpisuje sa zmluva 8002 medzi Siemensom a OTE na digitalizáciu telefónnych ústrední",
+        null
+      ],
+      [
+        "15. novembra 2006",
+        "Nemecká polícia a prokuratúra robia rozsiahlu raziu v kanceláriách Siemensu v Mníchove",
+        null
+      ],
+      [
+        "2017",
+        "V Aténach sa začína proces s celkovo 64 obžalovanými",
+        null
+      ],
+      [
+        "19. novembra 2019",
+        "Trestný odvolací súd odsudzuje 22 z 54 obžalovaných; pri 27 sú obvinenia premlčané a 5 je oslobodených",
+        true
+      ],
+      [
+        "26. septembra 2022",
+        "Päťčlenný odvolací súd oslobodzuje všetkých obžalovaných a ruší prvostupňový rozsudok",
+        true
+      ],
+      [
+        "5. júla 2024",
+        "Odvolací súd nariaďuje vrátenie zaisteného majetku bývalým obžalovaným",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>70 miliónov eur</strong> — odhad úplatkov za získanie zmluvy 8002",
+      "<strong>130 miliónov mariek</strong> — celková suma úplatkov, ktorá podľa priznaní manažérov Siemensu tiekla do Grécka"
+    ],
+    "courts": [
+      [
+        "19. novembra 2019",
+        "Trestný odvolací súd odsudzuje 22 z 54 obžalovaných za úplatkárstvo a pranie špinavých peňazí",
+        true
+      ],
+      [
+        "26. septembra 2022",
+        "Päťčlenný aténsky odvolací súd oslobodzuje všetkých obžalovaných",
+        true
+      ],
+      [
+        "5. júla 2024",
+        "Odvolací súd nariaďuje vrátenie zaisteného majetku bývalým obžalovaným",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2022,
+  "stav": "uzavreté (právoplatné)"
+}

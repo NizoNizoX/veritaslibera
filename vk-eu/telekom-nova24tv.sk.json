@@ -1,0 +1,76 @@
+{
+  "slug": "telekom-nova24tv",
+  "emoji": "📡",
+  "title": "Telekom Slovenije a financovanie Nova24TV",
+  "period": "2021–",
+  "desc": "Vyšetrovanie financovania televízie Nova24TV zo strany štátneho Telekomu Slovenije. NPU v roku 2026 podal trestné oznámenie na 8 osôb pre zneužitie právomocí a viac ako 3 milióny eur škody.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "SI",
+  "sections": {
+    "intro": "<p>Národný vyšetrovací úrad (NPU) vyšetruje, ako štátny <strong>Telekom Slovenije</strong> financoval televíziu <strong>Nova24TV</strong>, prepojenú so stranou SDS. Po viac ako troch rokoch vyšetrovania podal NPU v januári 2026 na špecializovanú štátnu prokuratúru trestné oznámenie na <strong>8 osôb</strong>.</p><p>Po zmene vlády v marci 2020 začal Telekom platiť za vysielanie programov Nova24TV, ktoré národný operátor predtým vysielal zadarmo; zmluvu uzavrel prostredníctvom sprostredkovateľa IZAP. Podľa zistení kriminalistov mali preplácaním práv na vysielanie Nova24TV a niektorých ďalších staníc spôsobiť Telekomu škodu <strong>viac ako 3 milióny eur</strong>.</p><p>V roku 2024 polícia vykonala domové prehliadky; medzi podozrivými boli bývalý predseda predstavenstva <strong>Tomaž Seljak</strong>, bývalí členovia predstavenstva <strong>Tomaž Jontes</strong> a <strong>Matjaž Beričič</strong> a robotnícka riaditeľka <strong>Špela Fortinová</strong>. Špecializovaná štátna prokuratúra ešte nerozhodla, či požiada o začatie súdneho vyšetrovania.</p>",
+    "sources_intro": "<a href='https://www.rtvslo.si/crna-kronika/npu-podal-ovadbe-zaradi-telekomovega-financiranja-televizije-nova24tv/794367' target='_blank' rel='noopener'>RTV SLO: NPU podal trestné oznámenia pre financovanie televízie Nova24TV Telekomom</a> · <a href='https://necenzurirano.si/clanek/novice/npu-kazensko-ovadil-bivse-sefe-telekoma-zaradi-financiranja-nova24tv-1927737' target='_blank' rel='noopener'>Necenzurirano: NPU trestne oznámil bývalých šéfov Telekomu pre financovanie Nova24TV</a> · <a href='https://vecer.com/slovenija/kriminalisti-ovadba-telekom-nova24tv-10427804' target='_blank' rel='noopener'>Večer: Kriminalisti oznámili bývalé vedenie Telekomu</a>",
+    "figures": [
+      [
+        "Tomaž Seljak",
+        "bývalý predseda predstavenstva Telekomu Slovenije; medzi podozrivými vo vyšetrovaní"
+      ],
+      [
+        "Tomaž Jontes",
+        "bývalý člen predstavenstva Telekomu; medzi podozrivými"
+      ],
+      [
+        "Matjaž Beričič",
+        "bývalý člen predstavenstva Telekomu; medzi podozrivými"
+      ],
+      [
+        "Špela Fortinová",
+        "robotnícka riaditeľka; medzi podozrivými"
+      ]
+    ],
+    "timeline": [
+      [
+        "marec 2020",
+        "Po zmene vlády Telekom uzatvára zmluvu o platení vysielania Nova24TV prostredníctvom sprostredkovateľa IZAP; programy predtým vysielal zadarmo",
+        null
+      ],
+      [
+        "máj 2022",
+        "Blaž Rant, zakladateľ sprostredkovateľa IZAP, si zo svojho účtu vyberá 30 000 eur v hotovosti",
+        null
+      ],
+      [
+        "2024",
+        "Polícia vykonáva domové prehliadky; medzi podozrivými sú Seljak, Jontes, Beričič a Fortinová",
+        null
+      ],
+      [
+        "január 2026",
+        "NPU po viac ako troch rokoch vyšetrovania podáva trestné oznámenie na 8 osôb",
+        true
+      ],
+      [
+        "21. septembra 2026",
+        "Verejnosť sa dozvedá o oznámení; polícia vytýka škodu viac ako 3 milióny eur z preplácania práv na vysielanie",
+        null
+      ],
+      [
+        "september 2026",
+        "Špecializovaná štátna prokuratúra ešte nerozhodla o začatí súdneho vyšetrovania",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>viac ako 3 milióny eur</strong> – škoda, ktorá mala Telekomu vzniknúť preplácaním práv na vysielanie Nova24TV a ďalších staníc",
+      "<strong>viac ako 4 milióny eur</strong> – suma, ktorú sprostredkovateľ IZAP za tri roky prijal od Telekomu"
+    ],
+    "courts": []
+  },
+  "themes": [
+    "korupcia",
+    "digital"
+  ],
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "stav": "behí"
+}

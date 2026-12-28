@@ -1,0 +1,118 @@
+{
+  "slug": "anglo-irish",
+  "emoji": "🏦",
+  "title": "Anglo Irish Bank: €30bn and the fraud trials",
+  "period": "2009–2018",
+  "desc": "Anglo Irish Bank collapsed in 2009, leaving Irish taxpayers with a bill of more than €30 billion. Three of its former executives were later convicted of fraud related to the bank's collapse.",
+  "kategoria": "Verejné financie",
+  "country": "IE",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2009,
+  "rok_koniec": 2018,
+  "videoUrls": [
+    [
+      "tlmjcW1O2YE",
+      "Charlie Bird tracks down Anglo Irish Bank executive in USA",
+      "RTÉ reporter Charlie Bird confronts a former Anglo Irish Bank executive in the United States."
+    ],
+    [
+      "0ASDtWcioiw",
+      "David Drumm sentenced to 6 years in jail",
+      "Newstalk report on the sentencing of former Anglo Irish Bank chief executive David Drumm."
+    ],
+    [
+      "mlaIA2uhGqM",
+      "Former Anglo CEO David Drumm found guilty",
+      "Irish Independent report after David Drumm was found guilty of fraud."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>Anglo Irish Bank</strong>, once Ireland's third-largest lender, collapsed during the financial crisis and was nationalised in 2009, leaving Irish taxpayers with a bill of more than <strong>€30 billion</strong>. The bank's failure became one of the defining scandals of the Irish crash, and a series of criminal trials followed its former executives.</p><p>In April 2014 <strong>Pat Whelan</strong>, 52, the bank's former head of lending, and <strong>Willie McAteer</strong>, 63, its former finance director, were found guilty of making loans designed to illegally prop up the bank's share price, while former chairman <strong>Seán FitzPatrick</strong> was acquitted. In June 2018 former chief executive <strong>David Drumm</strong> was found guilty of conspiracy to defraud and false accounting for a <strong>€7.2 billion</strong> scheme, and Judge Karen O'Connor sentenced him to six years in prison.</p><p>Drumm had been extradited from the United States in March 2016 after spending five months in US custody. The scheme involved moving money in a circle between Anglo and Irish Life & Permanent to make the bank's deposits look <strong>€7.2 billion</strong> stronger in September 2008.</p>",
+    "sources_intro": "<a href=\"https://www.bbc.com/news/world-europe-27064475\" target=\"_blank\" rel=\"noopener\">BBC — Anglo trial: Whelan and McAteer found guilty</a> · <a href=\"https://www.rte.ie/news/courts/2018/0620/971786-david-drumm/\" target=\"_blank\" rel=\"noopener\">RTÉ — Drumm sentenced to six years for conspiracy to defraud</a> · <a href=\"https://www.irishtimes.com/news/crime-and-law/david-drumm-jailed-for-six-years-for-7-2bn-anglo-fraud-1.3537997\" target=\"_blank\" rel=\"noopener\">Irish Times — Drumm jailed for six years for the €7.2bn Anglo fraud</a> · <a href=\"https://www.bbc.co.uk/news/world-europe-44547000\" target=\"_blank\" rel=\"noopener\">BBC — former Anglo boss sentenced to six years in jail</a>",
+    "figures": [
+      [
+        "David Drumm",
+        "Chief executive of Anglo Irish Bank; extradited from the US and sentenced to six years for a €7.2bn fraud"
+      ],
+      [
+        "Pat Whelan",
+        "Former head of lending; found guilty in 2014 of unlawful loans to prop up the share price"
+      ],
+      [
+        "Willie McAteer",
+        "Former finance director; convicted alongside Whelan in 2014"
+      ],
+      [
+        "Seán FitzPatrick",
+        "Former chairman; acquitted of the unlawful-loan charges in 2014"
+      ],
+      [
+        "Karen O'Connor",
+        "Dublin Circuit Criminal Court judge who sentenced Drumm to six years in 2018"
+      ]
+    ],
+    "timeline": [
+      [
+        "2008",
+        "Drumm directs circular transactions with Irish Life & Permanent that make Anglo's deposits look €7.2bn stronger",
+        null
+      ],
+      [
+        "2009",
+        "Anglo Irish Bank collapses and is nationalised, ultimately costing taxpayers more than €30bn",
+        true
+      ],
+      [
+        "April 2014",
+        "Whelan and McAteer are found guilty of unlawful loans; FitzPatrick is acquitted",
+        true
+      ],
+      [
+        "28 April 2014",
+        "Whelan and McAteer are remanded on continuing bail pending sentencing",
+        null
+      ],
+      [
+        "March 2016",
+        "Drumm is extradited from the United States to Ireland",
+        null
+      ],
+      [
+        "6 June 2018",
+        "Drumm is found guilty of conspiracy to defraud and false accounting",
+        null
+      ],
+      [
+        "20 June 2018",
+        "Judge Karen O'Connor sentences Drumm to six years in prison",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>€30 billion</strong> — the cost of Anglo's rescue to the Irish taxpayer, according to the BBC",
+      "<strong>€7.2 billion</strong> — the scale of the false deposits created by the September 2008 transactions"
+    ],
+    "courts": [
+      [
+        "April 2014",
+        "Pat Whelan and Willie McAteer are found guilty of unlawful lending to support the bank's share price; Seán FitzPatrick is acquitted",
+        true
+      ],
+      [
+        "6 June 2018",
+        "David Drumm is found guilty of conspiracy to defraud and false accounting",
+        null
+      ],
+      [
+        "20 June 2018",
+        "Judge Karen O'Connor sentences Drumm to six years in prison at Dublin Circuit Criminal Court",
+        true
+      ]
+    ]
+  },
+  "overeno": "2026-12-28"
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "luxleaks",
+  "emoji": "📊",
+  "title": "LuxLeaks: PwC, the tax rulings and the trial",
+  "period": "2014–2016",
+  "desc": "In 2014 the ICIJ's LuxLeaks investigation exposed thousands of secret Luxembourg tax rulings for multinational companies arranged through PwC. Two whistleblowers were later convicted in 2016, while a journalist was acquitted.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "country": "LU",
+  "themes": [
+    "korupcia",
+    "digital"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2014,
+  "rok_koniec": 2016,
+  "videoUrls": [
+    [
+      "DTB90Ulu_5E",
+      "Luxembourg Leaks: Tricks of the Trade",
+      "ICIJ video explaining how Luxembourg offered secret tax deals to multinational companies."
+    ],
+    [
+      "ex4WQ6ZT1Kc",
+      "LUXLEAKS: looking back at an international tax evasion scandal",
+      "BLAST retrospective on the international tax avoidance scandal exposed by LuxLeaks."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In 2014 the International Consortium of Investigative Journalists (ICIJ) published the <strong>LuxLeaks</strong> investigation, exposing thousands of secret tax rulings that Luxembourg had granted to multinational companies such as Apple, Ikea and Pepsi, arranged through the accountancy firm <strong>PwC</strong>.</p><p>The leaked documents were disclosed by two former PwC employees, <strong>Antoine Deltour</strong>, 31, and <strong>Raphaël Halet</strong>, 40, and reported by journalist <strong>Edouard Perrin</strong>. The rulings were issued while <strong>Jean-Claude Juncker</strong> was prime minister of Luxembourg, before he became president of the European Commission.</p><p>In June 2016 a Luxembourg court found Deltour and Halet guilty but imposed suspended sentences — 12 months and a €1,500 fine for Deltour, and 9 months and a €1,000 fine for Halet — while acquitting Perrin. Both former employees said they would appeal.</p>",
+    "sources_intro": "<a href=\"https://www.bbc.com/news/world-europe-36662636\" target=\"_blank\" rel=\"noopener\">BBC — LuxLeaks: Luxembourg tax whistleblowers convicted (June 2016)</a> · <a href=\"https://justice.public.lu/fr/actualites/2016/06/jugement-luxleaks.html\" target=\"_blank\" rel=\"noopener\">Gouvernement du Luxembourg — judgment in the LuxLeaks case (29 June 2016)</a> · <a href=\"https://www.dw.com/en/luxleaks-whistleblowers-get-suspended-sentences-journalist-acquitted/a-19365433\" target=\"_blank\" rel=\"noopener\">DW — LuxLeaks whistleblowers get suspended sentences, journalist acquitted</a>",
+    "figures": [
+      [
+        "Antoine Deltour",
+        "Former PwC employee who leaked the tax rulings; received a 12-month suspended sentence and a €1,500 fine"
+      ],
+      [
+        "Raphaël Halet",
+        "Former PwC employee who leaked documents; received a 9-month suspended sentence and a €1,000 fine"
+      ],
+      [
+        "Edouard Perrin",
+        "French journalist who reported the leaks; acquitted of all charges"
+      ],
+      [
+        "Jean-Claude Juncker",
+        "Prime minister of Luxembourg when the rulings were issued; later president of the European Commission"
+      ]
+    ],
+    "timeline": [
+      [
+        "2014",
+        "The ICIJ publishes the LuxLeaks investigation, exposing thousands of secret Luxembourg tax rulings arranged through PwC",
+        true
+      ],
+      [
+        "26 April 2016",
+        "The trial of Deltour, Halet and Perrin opens at the Luxembourg district court",
+        null
+      ],
+      [
+        "3 May 2016",
+        "The court hears the defendants' statements in further hearings",
+        null
+      ],
+      [
+        "29 June 2016",
+        "The court convicts Deltour (12-month suspended sentence, €1,500 fine) and Halet (9-month suspended sentence, €1,000 fine) and acquits Perrin",
+        true
+      ],
+      [
+        "June 2016",
+        "Both former PwC employees announce they will appeal the verdict",
+        null
+      ],
+      [
+        "2016",
+        "The verdict draws condemnation from anti-corruption and press-freedom groups, who call it an attack on whistleblowers",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>€1,500</strong> — the suspended fine imposed on Antoine Deltour",
+      "<strong>€1,000</strong> — the suspended fine imposed on Raphaël Halet"
+    ],
+    "courts": [
+      [
+        "29 June 2016",
+        "The court convicts Deltour and Halet of leaking the documents and acquits Perrin",
+        true
+      ],
+      [
+        "29 June 2016",
+        "Deltour is given a 12-month suspended sentence and a €1,500 fine; Halet a 9-month suspended sentence and a €1,000 fine",
+        null
+      ]
+    ]
+  }
+}

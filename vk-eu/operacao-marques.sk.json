@@ -1,0 +1,101 @@
+{
+  "slug": "operacao-marques",
+  "emoji": "⚖️",
+  "title": "Operação Marquês: proces so Sócratesom",
+  "period": "2014–",
+  "desc": "Operação Marquês vyšetruje údajné korupčné trestné činy a pranie špinavých peňazí za účasti bývalého premiéra Josého Sócratesa. Hlavný proces sa začal v roku 2025 a nemá stanovený dátum konca.",
+  "kategoria": "Korupcia",
+  "videoUrls": [
+    [
+      "NSAzwXrBpXk",
+      "Prichádzam sa brániť: Sócrates dorazil na súd",
+      "Sócrates prichádza na súd v kauze Operação Marquês."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p><strong>Operação Marquês</strong> vyšetruje údajnú schému korupcie, prania špinavých peňazí a daňových podvodov, do ktorej mal byť zapojený bývalý premiér <strong>José Sócrates</strong>, šéf vlády v rokoch <strong>2005</strong> až <strong>2011</strong>. Vyšetrovanie sa začalo v roku <strong>2013</strong>, Sócratesa zadržali v roku <strong>2014</strong> a obžaloba prokuratúry bola zverejnená v roku <strong>2017</strong>. Podľa obžaloby mal bývalý premiér prijímať neoprávnené majetkové výhody za presadzovanie súkromných záujmov v oblastiach skupiny Lena, skupiny Espírito Santo a rezortu Vale do Lobo.</p><p>Hlavný proces sa začal v <strong>júli 2025</strong> v Lisabone a týka sa <strong>21 obžalovaných</strong> a <strong>117 trestných činov</strong>; len Josému Sócratesovi sa pripisuje <strong>22 trestných činov</strong>. Po roku mal proces za sebou <strong>173 pojednávaní</strong> a <strong>85 dní</strong> konaní, pričom <strong>35 pojednávaní</strong> bolo zrušených pre odstúpenia advokátov. Z viac ako <strong>650 plánovaných svedkov</strong> bolo vypočutých len <strong>91</strong> a hlavný proces stále nemá dátum konca.</p><p>V <strong>júni 2026</strong> štát odsúdili zaplatiť Sócratesovi <strong>15-tisíc eur</strong> za porušenie súdneho tajomstva v procese; prokuratúra oznámila, že sa odvolá. Sudkyňa <strong>Susana Seca</strong> po <strong>štvrtý</strong> raz odmietla spojiť hlavný proces a vedľajší proces o praní špinavých peňazí, ktorý sa mal začať <strong>19. októbra 2026</strong>. Proces prebieha na Ústrednom trestnom súde v Lisabone najmenej do <strong>apríla 2027</strong>.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/12/16/operacao-marques-ja-se-perdeu-veja-em-que-ponto-esta-o-julgamento-e-o-que-ainda-falta' target='_blank' rel='noopener'>ECO — v akom stave je proces (16. decembra 2026)</a> · <a href='https://observador.pt/2026/10/19/operacao-marques-jose-socrates-comeca-esta-segunda-feira-a-ser-julgado-por-branqueamento/' target='_blank' rel='noopener'>Observador — Sócratesa začínajú súdiť za pranie špinavých peňazí (19. októbra 2026)</a> · <a href='https://observador.pt/2026/06/30/estado-cometeu-um-crime-jose-socrates-celebra-vitoria-historica-mas-ministerio-publico-vai-recorrer-da-decisao/' target='_blank' rel='noopener'>Observador — štát odsúdený zaplatiť Sócratesovi 15-tisíc eur (30. júna 2026)</a> · <a href='https://rtp.pt/noticias/pais/operacao-marques-estado-condenado-a-pagar-15-mil-euros-a-socrates-por-violacoes-do-segredo-de-justica_n1750298' target='_blank' rel='noopener'>RTP — štát odsúdený zaplatiť 15-tisíc eur (29. júna 2026)</a>",
+    "figures": [
+      [
+        "José Sócrates",
+        "bývalý premiér (2005–2011), hlavný obžalovaný"
+      ],
+      [
+        "Carlos Santos Silva",
+        "podnikateľ a dlhoročný priateľ Sócratesa, obžalovaný v tom istom procese"
+      ],
+      [
+        "Ricardo Salgado",
+        "bývalý predseda Banco Espírito Santo (BES), obžalovaný v Operação Marquês"
+      ],
+      [
+        "Susana Seca",
+        "predsedníčka senátu hlavného procesu"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "Začína sa vyšetrovanie Operação Marquês",
+        null
+      ],
+      [
+        "2014",
+        "Josého Sócratesa zadržia",
+        null
+      ],
+      [
+        "2017",
+        "Zverejňuje sa obžaloba prokuratúry",
+        null
+      ],
+      [
+        "apríl 2021",
+        "Inštrukčné rozhodnutie sudcu Iva Rosu delí proces na dva bloky",
+        null
+      ],
+      [
+        "júl 2025",
+        "V Lisabone sa začína hlavný proces s 21 obžalovanými a 117 trestnými činmi",
+        null
+      ],
+      [
+        "jún 2026",
+        "Štát odsudzujú zaplatiť Sócratesovi 15-tisíc eur za porušenie súdneho tajomstva",
+        true
+      ],
+      [
+        "19. októbra 2026",
+        "Mal sa začať vedľajší proces o praní špinavých peňazí; úvodné pojednávanie prerušujú",
+        null
+      ],
+      [
+        "16. decembra 2026",
+        "ECO uvádza, že z viac ako 650 plánovaných svedkov bolo vypočutých len 91 a proces stále nemá dátum konca",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>15-tisíc eur</strong> — odškodné, ktoré štát odsúdili zaplatiť Josému Sócratesovi za porušenie súdneho tajomstva"
+    ],
+    "courts": [
+      [
+        "jún 2026",
+        "Správny súd v Lisabone odsudzuje štát zaplatiť Sócratesovi 15-tisíc eur za porušenie súdneho tajomstva; prokuratúra oznamuje odvolanie",
+        true
+      ],
+      [
+        "11. decembra 2026",
+        "Sudkyňa Susana Seca po štvrtý raz odmieta spojiť oba procesy a vracia spis sudcovi vedľajšieho procesu",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}
