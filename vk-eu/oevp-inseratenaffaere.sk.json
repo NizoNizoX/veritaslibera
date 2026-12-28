@@ -1,0 +1,98 @@
+{
+  "slug": "oevp-inseratenaffaere",
+  "emoji": "📰",
+  "title": "Inserátová aféra ÖVP: prieskumy za štátne peniaze",
+  "period": "2021–",
+  "desc": "Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA) vyšetruje v inserátovej afére ÖVP expremiéra Sebastiana Kurza a ďalších podozrivých: za štátne peniaze sa mali v médiách umiestňovať zmanipulované prieskumy pre Kurza a ÖVP. V júli 2026 predložila WKStA prvý vyhodnocovací spis s rozsahom 1 435 strán.",
+  "kategoria": "Korupcia",
+  "country": "AT",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "hvyDJvfDg3A",
+      "Viedlo k odstúpeniu Kurza: WKStA predložila správu o Beinschabovom nástroji",
+      "ZIB 2 o vyhodnocovacom spise WKStA k Beinschabovmu nástroju."
+    ],
+    [
+      "4CdvzlJhwaY",
+      "Inserátová aféra ÖVP: čo vie korunná svedkyňa Sabine Beinschabová?",
+      "Téma dňa: čo vie korunná svedkyňa Beinschabová o inserátovej afére ÖVP."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>V <strong>inserátovej afére ÖVP</strong> vyšetruje Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA) expremiéra <strong>Sebastiana Kurza</strong> a ďalších podozrivých. Podozrenie: za štátne peniaze z ministerstiev vedených ÖVP sa mali platiť prieskumy a umiestňovať v médiách, aby vytvárali priaznivú náladu pre Kurza a ÖVP. Spúšťačom boli domové prehliadky v <strong>októbri 2021</strong>; Kurz následne odstúpil z funkcie kancelára.</p><p>Bývalá ministerka pre rodinu za ÖVP a prieskumníčka <strong>Sophie Karmasinová</strong> bola odsúdená za navádzanie na protisúťažné dohody. Najvyšší súdny dvor (OGH) <strong>6. marca 2024</strong> potvrdil rozsudok o vine, ale trest znížil z <strong>15 na 10 mesiacov</strong> podmienečne; zároveň potvrdil oslobodenie od obvinenia z ťažkého podvodu. Prieskumníčka <strong>Sabine Beinschabová</strong> a bývalý generálny tajomník ministerstva financií <strong>Thomas Schmid</strong> získali štatút korunného svedka. <strong>28. novembra 2025</strong> OGH rozhodol, že údaje z domovej prehliadky možno použiť v konaní proti Kurzovi.</p><p><strong>30. júla 2026</strong> bol hotový prvý vyhodnocovací spis WKStA: <strong>1 435 strán</strong> za obdobie <strong>1. januára 2016 do 31. júla 2018</strong>. Podľa denníka Die Presse sa v ňom Karmasinová spomína približne <strong>1 700-krát</strong>.</p>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3350744/\" target=\"_blank\" rel=\"noopener\">ORF: OGH znížil Karmasinovej trest na 10 mesiacov podmienečne (6. marca 2024)</a> · <a href=\"https://kurier.at/politik/inland/oevp-inseratencausa-sebastian-kurz-thomas-schmid-beinschab-tool/403179256\" target=\"_blank\" rel=\"noopener\">Kurier: správa WKStA o inserátovej afére má 1 435 strán (30. júla 2026)</a> · <a href=\"https://derstandard.at/story/3000000333813/inseratenaff228re-erster-auswertungsbericht-liegt-vor\" target=\"_blank\" rel=\"noopener\">derStandard: prvý vyhodnocovací spis v inserátovej afére je hotový</a> · <a href=\"https://www.derstandard.de/story/3000000298447/neuer-schwung-in-ermittlungen-gegen-sebastian-kurz-wksta-darf-daten-zu-inseraten-verwerten\" target=\"_blank\" rel=\"noopener\">derStandard: OGH povolil použiť údaje z domovej prehliadky (28. novembra 2025)</a> · <a href=\"https://diepresse.com/40958032/beinschab-tool-wksta-bericht-nennt-karmasin-1700-mal\" target=\"_blank\" rel=\"noopener\">Die Presse: správa WKStA spomína Karmasinovú 1 700-krát</a>",
+    "figures": [
+      [
+        "Sebastian Kurz",
+        "bývalý kancelár (ÖVP), podozrivý v inserátovej afére; obvinenia popiera"
+      ],
+      [
+        "Sophie Karmasinová",
+        "bývalá ministerka pre rodinu za ÖVP a prieskumníčka; odsúdená za navádzanie na protisúťažné dohody"
+      ],
+      [
+        "Sabine Beinschabová",
+        "prieskumníčka; po priznaní získala štatút korunnej svedkyne"
+      ],
+      [
+        "Thomas Schmid",
+        "bývalý generálny tajomník ministerstva financií; korunný svedok"
+      ],
+      [
+        "Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA)",
+        "vyšetruje Kurza a ďalších podozrivých"
+      ]
+    ],
+    "timeline": [
+      [
+        "Október 2021",
+        "Domové prehliadky WKStA; Sebastian Kurz odstupuje z funkcie kancelára.",
+        null
+      ],
+      [
+        "Koniec mája 2023",
+        "Krajinský súd pre trestné veci vo Viedni odsudzuje Sophie Karmasinovú v prvom stupni na 15 mesiacov podmienečne.",
+        null
+      ],
+      [
+        "6. marca 2024",
+        "OGH potvrdzuje rozsudok o vine, trest znižuje z 15 na 10 mesiacov a potvrdzuje oslobodenie od obvinenia z ťažkého podvodu.",
+        true
+      ],
+      [
+        "28. novembra 2025",
+        "OGH povoľuje použiť údaje z domovej prehliadky v konaní proti Kurzovi.",
+        null
+      ],
+      [
+        "30. júla 2026",
+        "Prvý vyhodnocovací spis WKStA je hotový: 1 435 strán za obdobie 1. januára 2016 do 31. júla 2018.",
+        true
+      ],
+      [
+        "30. júla 2026",
+        "Denník Die Presse informuje, že Karmasinová sa v spise spomína približne 1 700-krát.",
+        null
+      ]
+    ],
+    "financial": [],
+    "courts": [
+      [
+        "6. marca 2024",
+        "Najvyšší súdny dvor (OGH): rozsudok Sophie Karmasinovej za navádzanie na protisúťažné dohody sa potvrdzuje, trest sa znižuje z 15 na 10 mesiacov podmienečne; oslobodenie od obvinenia z ťažkého podvodu sa potvrdzuje.",
+        true
+      ],
+      [
+        "28. novembra 2025",
+        "Najvyšší súdny dvor (OGH): údaje o inzerčných obchodoch nepodliehajú redakčnému tajomstvu a WKStA ich môže použiť.",
+        null
+      ]
+    ]
+  }
+}

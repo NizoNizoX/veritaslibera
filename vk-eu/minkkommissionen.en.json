@@ -1,0 +1,39 @@
+{
+  "slug": "minkkommissionen",
+  "emoji": "🧥",
+  "title": "Mink Commission: an unlawful cull order",
+  "period": "2020–2022",
+  "desc": "On 4 November 2020 Prime Minister Mette Frederiksen announced that all mink in Denmark had to be culled because of a mutated coronavirus variant, even though there was no legal basis. The Mink Commission's report of 30 June 2022 called the instruction grossly misleading and clearly unlawful, but cleared the prime minister of knowing about the legal breach.",
+  "kategoria": "Politika",
+  "kategoria_en": "Politics",
+  "country": "DK",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>On <strong>4 November 2020</strong> Prime Minister <strong>Mette Frederiksen</strong> announced at a press conference that all mink in Denmark had to be culled, after a mutated coronavirus variant was found on mink farms in northern Jutland. The decision, taken at a meeting of the government's coordination committee on the evening of <strong>3 November 2020</strong>, covered up to <strong>17 million</strong> mink. But there was no legal basis for ordering the culling of healthy mink outside the safety zones, which only emerged a few days later and triggered massive criticism.</p><p>Parliament set up the <strong>Mink Commission</strong> to investigate. The report, delivered on <strong>30 June 2022</strong>, found that the prime minister's announcement was 'objectively grossly misleading' and that the instruction to the authorities was 'clearly unlawful'. The commission nonetheless concluded that Mette Frederiksen 'subjectively had no knowledge of this or intent': she was only informed of the missing legal basis on the evening of <strong>8 November 2020</strong>. Its sharpest criticism was reserved for the Prime Minister's Office, the Ministry of Environment and Food and a number of top officials, including the prime minister's permanent secretary <strong>Barbara Bertelsen</strong> and the head of the police <strong>Thorkild Fogde</strong>.</p><p>Agriculture minister <strong>Mogens Jensen</strong> resigned on <strong>18 November 2020</strong> as a consequence of the case. The commission recommended disciplinary action against <strong>10</strong> top civil servants. On <strong>24 August 2022</strong> Barbara Bertelsen received a disciplinary warning, but on <strong>24 March 2023</strong> the Prime Minister's Office announced that the warning had been withdrawn, after a service hearing of Thorkild Fogde concluded that he had committed no misconduct and that the announcements of 4 November 2020 could not legally be characterised as an instruction.</p>",
+    "sources_intro": "<a href='https://nyheder.tv2.dk/politik/2022-06-30-minkkommissionen-statsministerens-instruks-var-groft-vildledende-og-klart-ulovlig'>TV 2 — Minkkommissionen: the instruction was grossly misleading and clearly unlawful (30 June 2022)</a> · <a href='https://www.bbc.com/news/world-europe-62001162'>BBC — Danish mink cull: PM Frederiksen and officials heavily criticised (30 June 2022)</a> · <a href='https://dr.dk/nyheder/politik/saa-voldsom-er-kritikken-i-minkskandalen-her-er-de-fem-afgoerende-afsnit-fra'>DR — the five decisive passages from the mink report</a> · <a href='https://stm.dk/presse/pressemeddelelser/2023/ansaettelsesretlig-opfoelgning-paa-minkkommissionens-beretning'>Statsministeriet — follow-up on the Mink Commission's report (24 March 2023)</a>",
+    "figures": [
+      ["Mette Frederiksen", "prime minister (Social Democrats); announced on 4 November 2020 that all mink had to be culled; the commission called her announcement objectively grossly misleading but found she had no knowledge of the missing legal basis"],
+      ["Barbara Bertelsen", "permanent secretary at the Prime Minister's Office; received a disciplinary warning on 24 August 2022, which was withdrawn on 24 March 2023"],
+      ["Thorkild Fogde", "head of the police; criticised by the Mink Commission, but a service hearing concluded he had committed no misconduct"],
+      ["Mogens Jensen", "agriculture minister (Social Democrats); resigned on 18 November 2020 over the missing legal basis"]
+    ],
+    "timeline": [
+      ["3 November 2020", "The government's coordination committee takes the decision in the evening to cull all mink.", null],
+      ["4 November 2020", "Prime Minister Mette Frederiksen announces at a press conference that all mink must be culled.", true],
+      ["8 November 2020", "Mette Frederiksen is informed of the missing legal basis, four days after the press conference.", null],
+      ["18 November 2020", "Agriculture minister Mogens Jensen resigns.", null],
+      ["30 June 2022", "The Mink Commission delivers its report: the instruction was grossly misleading and clearly unlawful, but the prime minister had no knowledge of the breach of the law.", true],
+      ["24 August 2022", "The Prime Minister's Office gives permanent secretary Barbara Bertelsen a disciplinary warning.", null],
+      ["24 March 2023", "The Prime Minister's Office withdraws the warning after a service hearing clears police chief Thorkild Fogde.", true]
+    ],
+    "financial": [],
+    "courts": [
+      ["30 June 2022", "Mink Commission: the instruction was grossly misleading and clearly unlawful; the prime minister had no subjective knowledge of the missing legal basis", true],
+      ["24 March 2023", "Prime Minister's Office: the disciplinary warning to permanent secretary Barbara Bertelsen is withdrawn after a service hearing of police chief Thorkild Fogde", true]
+    ]
+  },
+  "themes": ["justícia", "zdravie_pandemia"],
+  "rok_zaciatok": 2020,
+  "rok_koniec": 2022,
+  "stav": "uzavreté (právoplatné)"
+}

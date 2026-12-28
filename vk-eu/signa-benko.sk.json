@@ -1,0 +1,120 @@
+{
+  "slug": "signa-benko",
+  "emoji": "📉",
+  "title": "Signa: Benkova miliardová krachová kauza",
+  "period": "2023–",
+  "desc": "Signa Holding investora Reného Benka podala v novembri 2023 návrh na insolvenciu; pasíva dosahujú približne päť miliárd eur. Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA) vyšetruje rozsiahly komplex káuz, Benko už bol dvakrát odsúdený za poškodzovanie veriteľov.",
+  "kategoria": "Verejné financie",
+  "country": "AT",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2023,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "9tFHbnCB2nU",
+      "Začal sa nový proces so zakladateľom Signa Reném Benkom",
+      "KURIER TV o začiatku nového procesu so zakladateľom Signa."
+    ],
+    [
+      "D78zMIae2XI",
+      "WKStA podala na Reného Benka obžalobu pre podvodný úpadok",
+      "KURIER o obžalobe WKStA proti Benkovi."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>Signa Holding</strong> investora <strong>Reného Benka</strong> podala <strong>29. novembra 2023</strong> návrh na insolvenciu; pasíva dosahujú približne <strong>5 miliárd eur</strong>. Ide o najvyššie zadlženie v rakúskych hospodárskych dejinách.</p><p>Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA) vyšetruje komplex Signa v dvanástich líniách; celková škoda podľa úradu dosahuje približne <strong>300 miliónov eur</strong>. Benko je od <strong>januára 2025</strong> vo vyšetrovacej väzbe.</p><p>Prvá obžaloba pre podvodný úpadok sa stala právoplatnou <strong>1. augusta 2025</strong>. <strong>10. decembra 2025</strong> Krajinský súd v Innsbrucku odsúdil Benka za poškodenie veriteľov na <strong>15 mesiacov</strong> podmienečne; jeho spoluobvinená manželka Nathalie bola oslobodená. <strong>13. júna 2026</strong> podala WKStA novú obžalobu pre ťažký podvod a poškodenie záujmov veriteľov — podľa obžaloby mala byť poškodená súkromná nadácia o <strong>5 miliónov eur</strong>.</p>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — pasíva na úrovni 5 miliárd eur</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: obžaloba proti Benkovi právoplatná (1. augusta 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko odsúdený na 15 mesiacov podmienečne (10. decembra 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: nová obžaloba proti Benkovi (13. júna 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministerstvo spravodlivosti: tlačová správa ku komplexu Signa</a>",
+    "figures": [
+      [
+        "René Benko",
+        "zakladateľ Signa Holding a bývalý miliardár; viackrát obžalovaný a dvakrát odsúdený"
+      ],
+      [
+        "Signa Holding",
+        "Benkov realitný a obchodný koncern; insolventný"
+      ],
+      [
+        "Úrad prokuratúry pre hospodársku kriminalitu a korupciu (WKStA)",
+        "vyšetruje komplex Signa"
+      ],
+      [
+        "Krajinský súd v Innsbrucku",
+        "vedie trestné konania proti Benkovi"
+      ],
+      [
+        "Nathalie Benko",
+        "manželka Reného Benka, v druhom procese oslobodená"
+      ]
+    ],
+    "timeline": [
+      [
+        "29. novembra 2023",
+        "Signa Holding podáva návrh na insolvenciu; pasíva dosahujú približne 5 miliárd eur.",
+        true
+      ],
+      [
+        "Koniec roka 2023",
+        "WKStA začína vyšetrovanie v komplexe Signa.",
+        null
+      ],
+      [
+        "Január 2025",
+        "René Benko je vo vyšetrovacej väzbe.",
+        null
+      ],
+      [
+        "1. augusta 2025",
+        "Prvá obžaloba proti Benkovi pre podvodný úpadok sa stáva právoplatnou.",
+        null
+      ],
+      [
+        "V polovici októbra 2025",
+        "Benko je odsúdený na dva roky väzenia za dar matke.",
+        null
+      ],
+      [
+        "10. decembra 2025",
+        "Druhý rozsudok v Innsbrucku: 15 mesiacov podmienečne za poškodenie veriteľov; manželka Nathalie je oslobodená.",
+        true
+      ],
+      [
+        "13. júna 2026",
+        "WKStA podáva novú obžalobu pre ťažký podvod a poškodenie záujmov veriteľov (škoda 5 miliónov eur).",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>približne 5 miliárd eur</strong> – pasíva Signa Holding pri insolvencii (29. novembra 2023)",
+      "<strong>300 000 eur</strong> – dar Benkovej matke, predmet prvého rozsudku",
+      "<strong>370 000 eur</strong> – hotovosť, hodinky a šperky, ktoré mali byť podľa obžaloby ukryté v trezore",
+      "<strong>približne 300 miliónov eur</strong> – celková škoda v komplexe Signa podľa WKStA",
+      "<strong>5 miliónov eur</strong> – škoda na súkromnej nadácii podľa novej obžaloby z 13. júna 2026"
+    ],
+    "courts": [
+      [
+        "1. augusta 2025",
+        "Krajinský súd v Innsbrucku: prvá obžaloba pre podvodný úpadok sa stáva právoplatnou.",
+        null
+      ],
+      [
+        "V polovici októbra 2025",
+        "Krajinský súd v Innsbrucku: Benko je odsúdený na dva roky väzenia za dar matke.",
+        null
+      ],
+      [
+        "10. decembra 2025",
+        "Krajinský súd v Innsbrucku: Benko je odsúdený na 15 mesiacov podmienečne za poškodenie veriteľov; jeho manželka Nathalie je oslobodená.",
+        true
+      ],
+      [
+        "13. júna 2026",
+        "WKStA podáva na Krajinskom súde v Innsbrucku novú obžalobu pre ťažký podvod a poškodenie záujmov veriteľov (zatiaľ neprávoplatná).",
+        true
+      ]
+    ]
+  }
+}

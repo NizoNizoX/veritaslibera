@@ -1,0 +1,83 @@
+{
+  "slug": "gutul-sor",
+  "emoji": "🗳",
+  "title": "Gutul: Russian money for the Shor party",
+  "period": "2019–",
+  "desc": "Evghenia Gutul, the governor of Moldova's autonomous Gagauzia region, was sentenced in August 2025 to seven years in prison for channelling Russian funds to the now-banned Shor party between 2019 and 2022. She has called the verdict political and can appeal.",
+  "kategoria": "Korupcia",
+  "country": "MD",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2019,
+  "rok_koniec": null,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>In August 2025 a Moldovan court sentenced <strong>Evghenia Gutul</strong>, the governor of the autonomous <strong>Gagauzia</strong> region, to <strong>seven years</strong> in prison for channelling money from Russia to finance the <strong>Shor party</strong> — the now-banned party of exiled pro-Russian oligarch Ilan Shor, which Moldova describes as a front for Russian meddling. Prosecutors said she systematically sent undeclared funds into the country between <strong>2019 and 2022</strong>, while she worked as the party's secretary, and she was also found guilty of taking <strong>$2.5 million</strong> from an organised criminal group to coordinate the party's activity.</p><p>Gutul, who has visited Moscow to meet senior officials, denied wrongdoing and called the verdict a political decision with nothing to do with justice — “a political massacre” in her words. The Kremlin condemned the sentence as politically motivated. Her lawyer said she would appeal, so the verdict is not yet final.</p>",
+    "sources_intro": "<a href=\"https://www.reuters.com/world/europe/moldovan-regional-leader-jailed-aiding-russian-meddling-2025-08-05/\" target=\"_blank\" rel=\"noopener\">Reuters — Moldovan regional leader jailed for aiding Russian meddling (5 August 2025)</a> · <a href=\"https://www.politico.eu/article/moldova-sentence-pro-russian-politician-evghenia-gutul-7-years-prison/\" target=\"_blank\" rel=\"noopener\">Politico — Moldova sentences pro-Russian politician to 7 years in prison</a> · <a href=\"https://www.dw.com/en/moldova-pro-russian-politician-sentenced-to-jail/a-73552105\" target=\"_blank\" rel=\"noopener\">DW — Moldova: pro-Russian politician sentenced to jail</a>",
+    "figures": [
+      [
+        "Evghenia Gutul",
+        "governor of Gagauzia, sentenced in August 2025 to seven years for financing the Shor party with Russian money"
+      ],
+      [
+        "Ilan Shor",
+        "exiled pro-Russian oligarch whose party was financed with the funds"
+      ],
+      [
+        "Sergiu Moraru",
+        "Gutul's lawyer, who said he would appeal the sentence"
+      ]
+    ],
+    "timeline": [
+      [
+        "2019–2022",
+        "According to prosecutors, Gutul directs undeclared Russian funds into the Shor party while serving as its secretary",
+        null
+      ],
+      [
+        "2023",
+        "Gutul becomes governor of Gagauzia after an election later described as rigged",
+        null
+      ],
+      [
+        "2023",
+        "The Constitutional Court bans the Shor party over efforts to destabilise Moldova",
+        null
+      ],
+      [
+        "2024",
+        "The European Council imposes sanctions on Gutul for promoting separatism in Gagauzia",
+        null
+      ],
+      [
+        "March 2025",
+        "Gutul writes to Vladimir Putin asking him to press Moldova to end her prosecution",
+        null
+      ],
+      [
+        "5 August 2025",
+        "A Moldovan court sentences Gutul to seven years in prison for illegal party financing",
+        true
+      ],
+      [
+        "August 2025",
+        "Gutul calls the verdict a political massacre; the Kremlin condemns it as politically motivated",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>$2.5 million</strong> – the sum Gutul was found guilty of taking from an organised criminal group to coordinate the party's activity"
+    ],
+    "courts": [
+      [
+        "5 August 2025",
+        "A Moldovan court sentences Evghenia Gutul to seven years for channelling Russian money to the Shor party; she can appeal",
+        true
+      ]
+    ]
+  },
+  "overeno": "2026-12-28"
+}

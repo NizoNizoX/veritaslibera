@@ -1,0 +1,99 @@
+{
+  "slug": "oevp-inseratenaffaere",
+  "emoji": "📰",
+  "title": "ÖVP advertising affair: polls for public money",
+  "period": "2021–",
+  "desc": "The economic and corruption prosecutor's office (WKStA) is investigating former chancellor Sebastian Kurz and other suspects in the ÖVP advertising affair: rigged polls for Kurz and the ÖVP are alleged to have been placed in the media using public money. In July 2026 the WKStA presented a first evaluation report running to 1,435 pages.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "AT",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "hvyDJvfDg3A",
+      "Led to Kurz's resignation: WKStA presents Beinschab-Tool report",
+      "ZIB 2 on the WKStA's evaluation report on the Beinschab tool."
+    ],
+    [
+      "4CdvzlJhwaY",
+      "ÖVP advertising affair: what does crown witness Sabine Beinschab know?",
+      "Topic of the day: what crown witness Beinschab knows about the advertising affair."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In the <strong>ÖVP advertising affair</strong>, the economic and corruption prosecutor's office (WKStA) is investigating former chancellor <strong>Sebastian Kurz</strong> and other suspects. The allegation: public money from ÖVP-led ministries was used to pay for polls that were placed in the media to generate favourable coverage for Kurz and the ÖVP. The trigger was a series of house searches in <strong>October 2021</strong>, after which Kurz resigned as chancellor.</p><p>Former ÖVP family minister and pollster <strong>Sophie Karmasin</strong> was convicted of inducing anti-competitive agreements. On <strong>6 March 2024</strong> the Supreme Court (OGH) upheld the conviction but reduced the sentence from <strong>15 to 10 months</strong>, suspended; it also upheld her acquittal on serious fraud. Pollster <strong>Sabine Beinschab</strong> and former finance-ministry secretary-general <strong>Thomas Schmid</strong> were granted crown-witness status. On <strong>28 November 2025</strong> the OGH ruled that data from the house search could be used in the investigation against Kurz.</p><p>On <strong>30 July 2026</strong> the WKStA's first evaluation report was finalised: <strong>1,435 pages</strong> covering the period <strong>1 January 2016 to 31 July 2018</strong>. According to Die Presse, Karmasin is named in it around <strong>1,700 times</strong>.</p>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3350744/\" target=\"_blank\" rel=\"noopener\">ORF: OGH cuts Karmasin's sentence to 10 months suspended (6 March 2024)</a> · <a href=\"https://kurier.at/politik/inland/oevp-inseratencausa-sebastian-kurz-thomas-schmid-beinschab-tool/403179256\" target=\"_blank\" rel=\"noopener\">Kurier: WKStA report on the advertising affair runs to 1,435 pages (30 July 2026)</a> · <a href=\"https://derstandard.at/story/3000000333813/inseratenaff228re-erster-auswertungsbericht-liegt-vor\" target=\"_blank\" rel=\"noopener\">derStandard: first evaluation report in the advertising affair is ready</a> · <a href=\"https://www.derstandard.de/story/3000000298447/neuer-schwung-in-ermittlungen-gegen-sebastian-kurz-wksta-darf-daten-zu-inseraten-verwerten\" target=\"_blank\" rel=\"noopener\">derStandard: OGH allows data from house search to be used (28 November 2025)</a> · <a href=\"https://diepresse.com/40958032/beinschab-tool-wksta-bericht-nennt-karmasin-1700-mal\" target=\"_blank\" rel=\"noopener\">Die Presse: WKStA report names Karmasin 1,700 times</a>",
+    "figures": [
+      [
+        "Sebastian Kurz",
+        "former chancellor (ÖVP), suspect in the advertising affair; denies the allegations"
+      ],
+      [
+        "Sophie Karmasin",
+        "former ÖVP family minister and pollster; convicted of inducing anti-competitive agreements"
+      ],
+      [
+        "Sabine Beinschab",
+        "pollster; granted crown-witness status after confessing"
+      ],
+      [
+        "Thomas Schmid",
+        "former secretary-general in the finance ministry; crown witness"
+      ],
+      [
+        "Economic and Corruption Prosecutor's Office (WKStA)",
+        "investigating Kurz and other suspects"
+      ]
+    ],
+    "timeline": [
+      [
+        "October 2021",
+        "WKStA house searches; Sebastian Kurz resigns as chancellor.",
+        null
+      ],
+      [
+        "End of May 2023",
+        "The Vienna regional court for criminal matters sentences Sophie Karmasin to 15 months suspended in the first instance.",
+        null
+      ],
+      [
+        "6 March 2024",
+        "The OGH upholds the conviction, cuts the sentence from 15 to 10 months and upholds the acquittal on serious fraud.",
+        true
+      ],
+      [
+        "28 November 2025",
+        "The OGH allows data from the house search to be used in the investigation against Kurz.",
+        null
+      ],
+      [
+        "30 July 2026",
+        "The WKStA's first evaluation report is ready: 1,435 pages covering 1 January 2016 to 31 July 2018.",
+        true
+      ],
+      [
+        "30 July 2026",
+        "Die Presse reports that Karmasin is named in the report around 1,700 times.",
+        null
+      ]
+    ],
+    "financial": [],
+    "courts": [
+      [
+        "6 March 2024",
+        "Supreme Court (OGH): Sophie Karmasin's conviction for inducing anti-competitive agreements is upheld, the sentence reduced from 15 to 10 months suspended; the acquittal on serious fraud is upheld.",
+        true
+      ],
+      [
+        "28 November 2025",
+        "Supreme Court (OGH): data on advertising deals is not covered by editorial secrecy and may be used by the WKStA.",
+        null
+      ]
+    ]
+  }
+}

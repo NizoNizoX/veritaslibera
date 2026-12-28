@@ -1,0 +1,92 @@
+{
+  "slug": "electrogas",
+  "emoji": "⚡",
+  "title": "Electrogas: elektráreň a peniaze z 17 Black",
+  "period": "2013–",
+  "desc": "Zadanie plynovej elektrárne na Malte v roku 2013 konzorciu Electrogas pod vedením podnikateľa Yorgena Fenecha je v centre korupčnej kauzy spojenej s jeho dubajskou firmou 17 Black. Vo februári 2025 obvinili sedem osôb a štyri firmy z korupcie, obchodovania s vplyvom a zločinného spolčenia.",
+  "kategoria": "Korupcia",
+  "country": "MT",
+  "themes": [
+    "korupcia",
+    "energetika"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2013,
+  "rok_koniec": null,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>V roku 2013 konzorcium pod vedením podnikateľa <strong>Yorgena Fenecha</strong> — akcionára Electrogas a majiteľa dubajskej firmy <strong>17 Black</strong> — vyhralo zmluvu v hodnote približne <strong>450 miliónov eur</strong> na výstavbu a prevádzku plynovej elektrárne v Delimare, hlavného zdroja elektriny na Malte. Konrad Mizzi bol v tom čase ministrom energetiky a Keith Schembri šéfom úradu vlády premiéra Josepha Muscata. Investigatívna novinárka Daphne Caruana Galizia o zmluve a tajných offshorových firmách s ňou spojených písala ešte predtým, než ju v roku 2017 zavraždili.</p><p>Uniknuté dokumenty naznačili, že Fenech chcel cez <strong>17 Black</strong> posielať milióny eur Schembrimu a Mizzimu cez tajné offshorové štruktúry v Paname. Magistrátne vyšetrovanie vedené sudkyňou <strong>Charmaine Galea</strong> sa skončilo v júni 2024 a odporučilo trestné stíhanie pre úplatkárstvo a pranie špinavých peňazí. The Shift v júli 2024 informoval, že Schembri použil falošný e-mail pod prezývkou „Frank Pillow“ na sledovanie rokovaní o predaji akcií Gasolu v konzorciu.</p><p><strong>5. februára 2025</strong> prokuratúra obvinila sedem osôb a štyri firmy — vrátane Schembriho, Mizziho, Fenecha, akcionára Electrogas <strong>Paula Apapa Bolognu</strong> a agenta tankera <strong>Maria Pullicina</strong> — z korupcie, obchodovania s vplyvom a zločinného spolčenia; Mizziho obvinili aj z krivej výpovede. Všetci vinu popreli a majetok im zmrazili. <strong>27. februára 2025</strong> sudkyňa <strong>Rachel Montebello</strong> rozhodla, že existuje dostatok prima facie dôkazov, aby všetci obvinení stáli pred súdom.</p>",
+    "sources_intro": "<a href=\"https://timesofmalta.com/article/schembri-mizzi-fenech-apap-bologna-others-charged-17-black.1104705\" target=\"_blank\" rel=\"noopener\">Times of Malta — obvinení Schembri, Mizzi, Fenech a ďalší (5. februára 2025)</a> · <a href=\"https://www.theguardian.com/world/article/2024/jun/05/criminal-charges-recommended-in-malta-government-corruption-inquiry\" target=\"_blank\" rel=\"noopener\">Guardian — vyšetrovanie odporúča trestné stíhanie (5. júna 2024)</a> · <a href=\"https://www.theshiftnews.com/2024/07/13/exclusive-schembri-used-fake-email-to-manipulate-electrogas-negotiations\" target=\"_blank\" rel=\"noopener\">The Shift News — Schembri použil falošný e-mail (13. júla 2024)</a> · <a href=\"https://timesofmalta.com/article/enough-evidence-schembri-mizzi-fenech-face-electrogas-trial-court.1105822\" target=\"_blank\" rel=\"noopener\">Times of Malta — dostatok dôkazov na súd o Electrogase</a>",
+    "figures": [
+      [
+        "Yorgen Fenech",
+        "podnikateľ a akcionár Electrogas, majiteľ dubajskej firmy 17 Black; obvinený z korupcie, obchodovania s vplyvom a zločinného spolčenia"
+      ],
+      [
+        "Keith Schembri",
+        "šéf úradu vlády premiéra Josepha Muscata, obvinený pre zmluvu o Electrogas"
+      ],
+      [
+        "Konrad Mizzi",
+        "minister energetiky v čase zmluvy, obvinený z korupcie a krivej výpovede"
+      ],
+      [
+        "Paul Apap Bologna",
+        "akcionár Electrogas, v kauze tiež obvinený"
+      ],
+      [
+        "Charmaine Galea",
+        "vyšetrujúca sudkyňa, ktorej vyšetrovanie odporučilo trestné stíhanie"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "Konzorcium Electrogas pod vedením Yorgena Fenecha vyhráva koncesiu na plynovú elektráreň",
+        null
+      ],
+      [
+        "marec 2018",
+        "Polícia začína vyšetrovať prípad",
+        null
+      ],
+      [
+        "5. júna 2024",
+        "Vyšetrovanie sudkyne Charmaine Galea je podľa správ ukončené, odporúča obvinenia z úplatkárstva a prania špinavých peňazí",
+        true
+      ],
+      [
+        "13. júla 2024",
+        "The Shift informuje, že Schembri použil falošný e-mail na sledovanie rokovaní o Electrogase",
+        null
+      ],
+      [
+        "5. februára 2025",
+        "Obvinených je sedem osôb a štyri firmy; všetci vinu popierajú",
+        true
+      ],
+      [
+        "27. februára 2025",
+        "Sudkyňa Rachel Montebello zisťuje dostatok prima facie dôkazov, aby obvinení stáli pred súdom",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>450 miliónov eur</strong> – zmluva na výstavbu a prevádzku elektrárne v Delimare podľa Times of Malta",
+      "<strong>18 miliónov eur</strong> – zmrazenie majetku uložené Yorgenovi Fenechovi",
+      "<strong>12 miliónov eur</strong> – zmrazenie majetku uložené každému zo Schembriho, Mizziho, Tonnu a Ciniho"
+    ],
+    "courts": [
+      [
+        "5. februára 2025",
+        "Sedem osôb a štyri firmy je obvinených a vinu popiera; súd zmrazuje ich majetok",
+        null
+      ],
+      [
+        "27. februára 2025",
+        "Súd zisťuje dostatok prima facie dôkazov, aby všetkých obvinených obžaloval",
+        true
+      ]
+    ]
+  }
+}

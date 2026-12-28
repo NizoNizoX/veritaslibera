@@ -1,0 +1,99 @@
+{
+  "slug": "oevp-inseratenaffaere",
+  "emoji": "📰",
+  "title": "ÖVP-Inseratenaffäre: Inserate für Wohlwollen",
+  "period": "2021–",
+  "desc": "Die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) ermittelt in der ÖVP-Inseratenaffäre gegen Ex-Bundeskanzler Sebastian Kurz und weitere Beschuldigte: Mit Steuergeld sollen frisierte Umfragen für Kurz und die ÖVP in Medien platziert worden sein. Im Juli 2026 legte die WKStA einen ersten 1.435 Seiten langen Auswertungsbericht vor.",
+  "kategoria": "Korupcia",
+  "country": "AT",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "hvyDJvfDg3A",
+      "Führte zu Kurz-Rücktritt: WKStA legt Bericht zu Beinschab-Tool vor",
+      "ZIB 2 über den Auswertungsbericht der WKStA zum Beinschab-Tool."
+    ],
+    [
+      "4CdvzlJhwaY",
+      "ÖVP-Inseratenaffäre: Was weiß Kronzeugin Sabine Beinschab?",
+      "Thema des Tages: der Wissensstand der Kronzeugin Beinschab in der Inseratenaffäre."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In der <strong>ÖVP-Inseratenaffäre</strong> ermittelt die Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) gegen Ex-Bundeskanzler <strong>Sebastian Kurz</strong> und weitere Beschuldigte. Der Verdacht: Mit Steuergeld aus ÖVP-geführten Ministerien sollen Umfragen bezahlt und in Medien platziert worden sein, um Stimmung für Kurz und die ÖVP zu machen. Ausgangspunkt waren Hausdurchsuchungen im <strong>Oktober 2021</strong>; Kurz trat daraufhin als Bundeskanzler zurück.</p><p>Die ehemalige ÖVP-Familienministerin und Meinungsforscherin <strong>Sophie Karmasin</strong> wurde wegen Bestimmung zu wettbewerbsbeschränkenden Absprachen verurteilt. Der Oberste Gerichtshof (OGH) bestätigte am <strong>6. März 2024</strong> den Schuldspruch, reduzierte die Strafe jedoch von <strong>15 auf 10 Monate</strong> bedingt; zugleich bestätigte er den Freispruch vom schweren Betrug. Die Meinungsforscherin <strong>Sabine Beinschab</strong> und der frühere Generalsekretär im Finanzministerium <strong>Thomas Schmid</strong> erhielten Kronzeugenstatus. Am <strong>28. November 2025</strong> entschied der OGH, dass Daten aus der Hausdurchsuchung im Verfahren gegen Kurz verwertet werden dürfen.</p><p>Am <strong>30. Juli 2026</strong> lag der erste Auswertungsbericht der WKStA vor: <strong>1.435 Seiten</strong> für den Zeitraum <strong>1. Jänner 2016 bis 31. Juli 2018</strong>. Laut Die Presse wird Karmasin darin rund <strong>1.700 Mal</strong> genannt.</p>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3350744/\" target=\"_blank\" rel=\"noopener\">ORF: OGH reduziert Karmasin-Haft auf 10 Monate bedingt (6. März 2024)</a> · <a href=\"https://kurier.at/politik/inland/oevp-inseratencausa-sebastian-kurz-thomas-schmid-beinschab-tool/403179256\" target=\"_blank\" rel=\"noopener\">Kurier: WKStA-Bericht zur Inseratenaffäre umfasst 1.435 Seiten (30. Juli 2026)</a> · <a href=\"https://derstandard.at/story/3000000333813/inseratenaff228re-erster-auswertungsbericht-liegt-vor\" target=\"_blank\" rel=\"noopener\">derStandard: Erster Auswertungsbericht in der Inseratenaffäre liegt vor</a> · <a href=\"https://www.derstandard.de/story/3000000298447/neuer-schwung-in-ermittlungen-gegen-sebastian-kurz-wksta-darf-daten-zu-inseraten-verwerten\" target=\"_blank\" rel=\"noopener\">derStandard: OGH erlaubt Verwertung von Daten aus Hausdurchsuchung (28. November 2025)</a> · <a href=\"https://diepresse.com/40958032/beinschab-tool-wksta-bericht-nennt-karmasin-1700-mal\" target=\"_blank\" rel=\"noopener\">Die Presse: WKStA-Bericht nennt Karmasin 1.700 Mal</a>",
+    "figures": [
+      [
+        "Sebastian Kurz",
+        "ehemaliger Bundeskanzler (ÖVP), Beschuldigter in der Inseratenaffäre; bestreitet die Vorwürfe"
+      ],
+      [
+        "Sophie Karmasin",
+        "ehemalige ÖVP-Familienministerin und Meinungsforscherin; wegen Bestimmung zu wettbewerbsbeschränkenden Absprachen verurteilt"
+      ],
+      [
+        "Sabine Beinschab",
+        "Meinungsforscherin; erhielt nach Geständnis Kronzeugenstatus"
+      ],
+      [
+        "Thomas Schmid",
+        "früherer Generalsekretär im Finanzministerium; Kronzeuge"
+      ],
+      [
+        "Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA)",
+        "ermittelt gegen Kurz und weitere Beschuldigte"
+      ]
+    ],
+    "timeline": [
+      [
+        "Oktober 2021",
+        "Hausdurchsuchungen der WKStA; Sebastian Kurz tritt als Bundeskanzler zurück.",
+        null
+      ],
+      [
+        "Ende Mai 2023",
+        "Das Landesgericht für Strafsachen Wien verurteilt Sophie Karmasin erstinstanzlich zu 15 Monaten bedingter Haft.",
+        null
+      ],
+      [
+        "6. März 2024",
+        "Der OGH bestätigt die Verurteilung, senkt die Strafe von 15 auf 10 Monate und bestätigt den Freispruch vom schweren Betrug.",
+        true
+      ],
+      [
+        "28. November 2025",
+        "Der OGH erlaubt die Verwertung von Daten aus der Hausdurchsuchung in den Ermittlungen gegen Kurz.",
+        null
+      ],
+      [
+        "30. Juli 2026",
+        "Der erste Auswertungsbericht der WKStA liegt vor: 1.435 Seiten für den Zeitraum 1. Jänner 2016 bis 31. Juli 2018.",
+        true
+      ],
+      [
+        "30. Juli 2026",
+        "Die Presse berichtet, dass Karmasin im Bericht rund 1.700 Mal genannt wird.",
+        null
+      ]
+    ],
+    "financial": [],
+    "courts": [
+      [
+        "6. März 2024",
+        "Oberster Gerichtshof: Die Verurteilung Sophie Karmasins wegen Bestimmung zu wettbewerbsbeschränkenden Absprachen wird bestätigt, die Strafe von 15 auf 10 Monate bedingt reduziert; der Freispruch vom schweren Betrug wird bestätigt.",
+        true
+      ],
+      [
+        "28. November 2025",
+        "Oberster Gerichtshof: Daten zu Inseratengeschäften unterliegen nicht dem Redaktionsgeheimnis und dürfen von der WKStA verwertet werden.",
+        null
+      ]
+    ]
+  },
+  "overeno": "2026-12-28"
+}

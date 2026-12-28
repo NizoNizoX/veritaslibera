@@ -1,0 +1,45 @@
+{
+  "slug": "bpost-krantencontract",
+  "emoji": "📮",
+  "title": "Bpost: the manipulated newspaper contract",
+  "period": "2021–",
+  "desc": "On 13 February 2026 the Belgian Competition Authority imposed 11,898,483 euros in fines for rigging the newspaper distribution concession: 7.8 million euros for Mediahuis, 3.8 million for DPG Media and 323,486 euros for PPP. bpost, which had reported the deal with its rival, escaped any fine.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "country": "BE",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>The <strong>krantencontract</strong> ('newspaper contract') is the concession under which the Belgian state subsidises bpost, the historic postal operator, to distribute the press across the country — about <strong>170 million euros</strong> a year. In <strong>2021</strong>, ahead of the award of the <strong>2023-2027</strong> concession, bpost and its competitor <strong>PPP</strong> reached an agreement: PPP withdrew its bid in exchange for extra newspaper volumes supplied by the publishers DPG Media and Mediahuis (70,000 additional newspapers, notably in Ghent), leaving bpost the sole candidate. The agreement, uncovered by an internal audit, is described in internal emails under the name 'Project Cleopatra'.</p><p>The scandal broke in <strong>2022</strong>: several bpost executives, including CEO <strong>Dirk Tirez</strong>, left the company. The group's number two, <strong>Jean Muls</strong>, who had flagged the agreement internally, was dismissed in October 2022 with a severance of 620,000 euros. On <strong>23 April 2025</strong> the Brussels labour court ruled the dismissal unfair and ordered bpost to pay him <strong>200,000 euros</strong> — the equivalent of 17 weeks' pay — calling the dismissal a 'manoeuvre to silence him'.</p><p>On <strong>13 February 2026</strong> the Belgian Competition Authority (ABC) closed the case by imposing <strong>11,898,483 euros</strong> in fines in total: <strong>7.8 million euros</strong> for Mediahuis, <strong>3.8 million euros</strong> for DPG Media, <strong>323,486 euros</strong> for PPP and <strong>6,300 euros</strong> for two former bpost employees. bpost, which reported the infringement under the leniency programme, escaped any fine, and the public prosecutor closed the criminal side of the case.</p>",
+    "sources_intro": "<a href='https://www.abc-bma.be/sites/default/files/content/download/files/20260213_ComPres_6_ABC.pdf'>ABC — press release on the newspaper contract (13 February 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2026/02/13/bpost-boete-krantencontract'>VRT — bpost avoids the fine, publishers sanctioned (13 February 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2025/04/23/bpost-ontslag-uitspraak-muls'>VRT — former bpost number two wins his case (23 April 2025)</a> · <a href='https://brusselssignal.eu/2025/04/bpost-fined-for-sacking-ceo-who-flagged-fraud'>Brussels Signal — bpost fined for sacking executive who flagged fraud</a>",
+    "figures": [
+      ["Jean Muls", "former bpost number two and CEO of bpost Belgium; dismissed in October 2022, he won a labour court ruling on 23 April 2025 ordering bpost to pay him 200,000 euros for unfair dismissal"],
+      ["Dirk Tirez", "CEO of bpost until 2022; he resigned in the wake of the scandal and received no fine, having cooperated with the Authority's investigation"],
+      ["Damien Gerard", "auditor general of the Belgian Competition Authority; he announced the decision of 13 February 2026"],
+      ["Gert Ysebaert", "CEO of Mediahuis; he acknowledges that his company made a mistake in this case"]
+    ],
+    "timeline": [
+      ["2021", "Ahead of the award of the 2023-2027 newspaper distribution concession, bpost and its competitor PPP agree that PPP will not submit a bid, in exchange for extra newspaper volumes; bpost remains the sole candidate for the subsidies.", true],
+      ["January 2022", "Jean Muls, bpost's number two, learns of the agreement; at the end of March 2022 he informs CEO Dirk Tirez, without proof.", null],
+      ["October 2022", "Jean Muls is dismissed with a severance of 620,000 euros; he sees it as a manoeuvre to silence him.", null],
+      ["late 2022", "The Belgian Competition Authority opens an investigation into the manipulation of the krantencontract.", null],
+      ["summer 2024", "The Authority's investigation is completed, but the determination of the fines still drags on.", null],
+      ["23 April 2025", "The Brussels labour court rules Jean Muls's dismissal unfair and orders bpost to pay him 200,000 euros, i.e. 17 weeks' pay.", true],
+      ["13 February 2026", "The Belgian Competition Authority imposes 11,898,483 euros in fines on Mediahuis (7.8 million), DPG Media (3.8 million), PPP (323,486 euros) and two former bpost employees (6,300 euros); bpost, which reported the facts, escapes any fine.", true]
+    ],
+    "financial": [
+      "<strong>11,898,483 euros</strong> – combined fine imposed on 13 February 2026 on DPG Media, Mediahuis and PPP",
+      "<strong>7.8 million euros</strong> – Mediahuis's fine",
+      "<strong>3.8 million euros</strong> – DPG Media's fine",
+      "<strong>323,486 euros</strong> – PPP's fine",
+      "<strong>6,300 euros</strong> – total fine imposed on two former bpost employees"
+    ],
+    "courts": [
+      ["23 April 2025", "Brussels labour court: Jean Muls's dismissal is ruled unfair, bpost is ordered to pay him 200,000 euros", true],
+      ["13 February 2026", "Belgian Competition Authority: combined fine of 11,898,483 euros on DPG Media, Mediahuis and PPP; bpost is exempted from any fine under leniency", true]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "stav": "behí"
+}

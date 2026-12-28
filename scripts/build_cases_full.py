@@ -7,7 +7,8 @@ R = f"{B}/AppData/Local/hermes/cache/scratch/veritaslibera"
 SK_CANON = {"Politika","Korupcia","Organizovaný zločin","Podsvetie 90. rokov","Justícia","Nevyriešené prípady","Verejné financie","Nebezpečné zbrane"}
 CZ2SK = {"Korupce":"Korupcia","Veřejné finance":"Verejné financie","Politika":"Politika","Justice":"Justícia","Organizovaný zločin":"Organizovaný zločin"}
 EN2SK = {"Corruption":"Korupcia","Politics":"Politika","Public finances":"Verejné financie","Justice":"Justícia","Organized crime":"Organizovaný zločin"}
-EN_ORIG = {"daphne-caruana-galizia", "russian-laundromat", "ibiza-strache"}  # EN originals; DE April/Mai overlap
+EN_ORIG = {"daphne-caruana-galizia", "russian-laundromat", "ibiza-strache",
+           "vitals-steward", "electrogas", "furtul-miliardului", "gutul-sor"}  # EN originals; DE April/Mai overlap
 EN_ONLY = re.compile(r'\b(January|February|March|April|May|June|July|October)\b')
 # DE/AT originals legitimately share these spellings with English (April, August, September, November)
 DE_SAFE_MONTHS = re.compile(r'\b(April|August|September|November)\b')
