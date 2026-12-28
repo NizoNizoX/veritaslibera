@@ -1,0 +1,124 @@
+{
+ "slug": "rop-severozapad",
+ "emoji": "🗺️",
+ "title": "ROP Severozápad: najväčší dotačný podvod",
+ "period": "2011–2023",
+ "desc": "Manipulácie s európskymi dotáciami v severozápadných Čechách, kde podľa prokurátora išlo o ovplyvnenie projektov za viac než 14 miliárd Kč. Pred súdom stojí 27 obžalovaných.",
+ "kategoria": "Korupcia",
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p>Dotačná kauza <strong>ROP Severozápad</strong> je vzhľadom na vyčíslenú škodu a počet obžalovaných podľa Seznam Zpráv asi najväčším prípadom zneužívania európskych dotácií v Českej republike. Pred súdom stojí <strong>27 ľudí</strong>; podľa prokurátora sa kauza týka ovplyvnenia projektov za viac než <strong>14 miliárd korún</strong>. Polícia a prokurátori sa týmto prípadom zaoberajú už vyše desať rokov.</p><p>Ústrednou postavou je <strong>Petr Kušnierz</strong>, bývalý šéf dotačného úradu na severozápade Čiech. V októbri 2015 začal pred detektívmi Útvaru na odhaľovanie organizovaného zločinu hovoriť o tom, ako sa v regióne na Karlovarsku a Ústecku manipulovalo s dotáciami. Priznal, že ako riaditeľ plnil vôľu podnikateľov <strong>Daniela Ježka</strong> a <strong>Alexandra Nováka</strong>, a stal sa spolupracujúcim obvineným.</p><p>Keď na súde vypovedal ako posledný z obžalovaných, po hádke s advokátkou <strong>Markétou Tukinskou</strong> označil dokumenty, v ktorých predtým opisoval trestnú činnosť, za nepravdivé. V marci 2023 svoju výpoveď úplne otočil. Podľa zdrojov Seznam Zpráv mu hrozí, že príde o status spolupracujúceho obvineného; prokurátor <strong>Tomáš Minx</strong> to považuje za predčasné hodnotiť.</p>",
+  "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nejvetsi-dotacni-prusvih-v-historii-ztraci-korunniho-svedka-217066'>Seznam Zprávy – Najväčší dotačný škandál v histórii stráca korunného svedka</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vyhrozovali-mi-zabitim-svedek-proti-kmotrum-popsal-podvody-s-dotacemi-216683'>Seznam Zprávy – Vyhrážali sa mi zabitím, svedok proti kmotorom opísal podvody s dotáciami</a> · <a href=\"https://sever.rozhlas.cz/soud-projednava-kauzu-severozapad-uz-pres-dva-roky-vyslechy-svedku-prijdou-na-9112936\" target=\"_blank\" rel=\"noopener\">Český rozhlas Sever — Súd prejednáva kauzu Severozápad už vyše dva roky (13. novembra 2023)</a>",
+  "figures": [
+   [
+    "Petr Kušnierz",
+    "bývalý riaditeľ dotačného úradu ROP Severozápad; kľúčový spolupracujúci obvinený, na súde výpoveď otočil"
+   ],
+   [
+    "Daniel Ježek",
+    "podnikateľ; podľa Kušnierzovej výpovede jeden z tých, ktorí ovplyvňovali rozdeľovanie dotácií"
+   ],
+   [
+    "Alexandr Novák",
+    "podnikateľ; obžalovaný v prípade"
+   ],
+   [
+    "Tomáš Minx",
+    "prokurátor v prípade"
+   ],
+   [
+    "Jiří Blažek",
+    "sudca, ktorý viedol proces"
+   ],
+   [
+    "Markéta Tukinská",
+    "bývalá advokátka Kušnierza; hádka s ňou predchádzala jeho obratu"
+   ]
+  ],
+  "timeline": [
+   [
+    "2009",
+    "Petr Kušnierz sa stáva riaditeľom dotačného úradu ROP Severozápad",
+    null
+   ],
+   [
+    "marec 2011",
+    "Kušnierz zatknutý; podľa neskoršej obžaloby požadoval od žiadateľov o dotácie desaťpercentné provízie",
+    true
+   ],
+   [
+    "júl 2012",
+    "Obvinený v ďalšej kauze, na tri mesiace skončil vo väzbe; neprávoplatne odsúdený na súhrnný trest 7 rokov",
+    null
+   ],
+   [
+    "január 2013",
+    "Právoplatne odsúdený na päť rokov väzenia, kde strávil 20 mesiacov; vinu odmieta",
+    null
+   ],
+   [
+    "október 2015",
+    "Kušnierz začína pred detektívmi Útvaru na odhaľovanie organizovaného zločinu opisovať manipulácie s dotáciami",
+    true
+   ],
+   [
+    "február 2016",
+    "Krátko pred rozsudkom mení výpoveď a podrobne opisuje trestnú činnosť; priznaný mu je status spolupracujúceho obvineného",
+    null
+   ],
+   [
+    "október 2020",
+    "Krajský súd v Ústí nad Labem začína kauzu prejednávať",
+    null
+   ],
+   [
+    "október 2021",
+    "Petr Kušnierz začína na súde vypovedať ako posledný z 27 obžalovaných",
+    null
+   ],
+   [
+    "marec 2023",
+    "Po hádke s advokátkou označuje svoje pôvodné výpovede za nepravdivé a výpoveď úplne otáča; sudca mu dáva týždeň na nového obhajcu",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>viac než 14 miliárd Kč</strong> – objem projektov, pri ktorých podľa prokurátora došlo k ovplyvneniu; manipuláciami malo byť rozdelených okolo 14 miliárd eur",
+   "<strong>10 %</strong> – provízia, ktorú Kušnierz podľa neskoršej obžaloby požadoval od žiadateľov o dotácie",
+   "<strong>1 530 dní</strong> – celkový čas, ktorý si Kušnierz v jednom z prípadov kauzy odsedel vo väzbe a vo väzení",
+   "<strong>7 rokov</strong> – neprávoplatný súhrnný trest, ku ktorému bol Kušnierz odsúdený"
+  ],
+  "courts": [
+   [
+    "január 2013",
+    "Právoplatné odsúdenie Kušnierza na päť rokov väzenia; k trestnej činnosti sa nepriznal",
+    null
+   ],
+   [
+    "február 2016",
+    "Kušnierz zmenil výpoveď a bol mu priznaný status spolupracujúceho obvineného",
+    null
+   ],
+   [
+    "október 2020",
+    "Krajský súd v Ústí nad Labem začal prejednávať prípad 27 obžalovaných; proces musel byť pre kapacitu presunutý do Litoměřic",
+    null
+   ],
+   [
+    "marec 2023",
+    "Kušnierz na súde úplne otočil výpoveď; hrozí mu strata statusu spolupracujúceho obvineného",
+    true
+   ]
+  ]
+ },
+ "country": "CZ",
+ "themes": [
+  "fondy_EU",
+  "korupce",
+  "organizovany_zlocin"
+ ],
+ "rok_zaciatok": 2011,
+ "rok_koniec": 2023,
+ "stav": "nevyriešené",
+ "overeno": "2026-12-18"
+}

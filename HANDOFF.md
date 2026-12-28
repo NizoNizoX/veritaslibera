@@ -42,7 +42,7 @@
 - Kolo6 (28.12.2026): AT `oevp-inseratenaffaere`, `signa-benko`; BE `kazachgate-reynders`, `bpost-krantencontract`;
   DK `britta-nielsen`, `minkkommissionen`; MT `vitals-steward`, `electrogas`; MD `furtul-miliardului`, `gutul-sor`
 - Non-SK karta = triplet `vk-<región>/<slug>.{md,en,sk}.json` + sidecar `vk-dates/<slug>.dates.json`
-- `index.json`: 1908 timeline eventov, 851 osôb, fulltext 157 (bez diakritiky, NFD normalizácia)
+- `index.json`: 1910 timeline eventov, 851 osôb, fulltext 157 (bez diakritiky, NFD normalizácia)
 - Sweep `behí` 19.12.2026: 48 kariet → 41 NOCHANGE, 7 DIFF zapísaných (append-only): caso-punica, cum-ex, integrity-authority-orban, projekt-forum-simeckova, sarkozy-libya, soresa-campania, traghettopoli; `sweep-20261219/` (plan, SWEEP-SPEC, part1–10.json); timeline nad 10: cum-ex 12, sarkozy 11, integrity 11 → `scripts/validate_pr.py` uvoľnený na min 6 (bez hornej hranice); tokenový diff v legacy karte projekt-forum-simeckova je pred-existujúci (HEAD)
 - Kolo5 (PR #5, 19.12.2026): ES caso-koldo, operacion-kitchen, caso-lezo, caso-punica, caso-plus-ultra; IT sanita-lombardia, soresa-campania, liguria-toti, mafia-capitale, traghettopoli; DE kaiserreichsgruppe (+ digest `radar-digest-kolo5.md`, `vk-kolo5-SPEC.md`)
 - Enum repair 19.12.2026: `STAV_MAP` v `build_cases_full.py` (nevyresene→nevyriešené, uzavrene/uzavreté→uzavreté (právoplatné), bežíci/bežiaci→behí) + prepísané `vk-cz` zdroje; **backfill facetov SK kariet**: 61 SK kariet dostalo `stav`/`themes`/`rok_zaciatok`/`rok_koniec` (master + inline; `quickwin/skfac/`); SK stav: behí 30 / uzavreté 27 / nevyriešené 8; 40 kariet má period≠timeline rozsah → to je DATA-FLAGS dlh (rieši update kolo)
@@ -52,7 +52,7 @@
   cez `ta(k, caseData)` — vždy v jazyku tej-ktorej karty
 - Téma: **Editorial Light** (biela, serif, tenké čiary; redesign 18.–19. 12.)
 - verzie: cache-bust reťazec `20261219X` v troch miestach: `index.html` (`app.js?v=`,
-  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261228c**
+  `styles.css?v=`) a `app.js` (`window.__VLV || '...'`); aktuálne **20261228d**
 
 ## 3. Pipeline pre prídavok kariet (overené end-to-end, PR #2 a #3)
 
@@ -101,6 +101,7 @@
 - Kolo4 digest: `radar-digest-kolo4.md` (v repi) — DE kandidáti + zdroje.
 - Kolo5 digest: `radar-digest-kolo5.md` (v repi) — IT/ES kandidáti + B2 Kaiserreich.
 - Kolo6 (PR #6, 28.12.2026, deploy `8d62966`): tenké krajiny AT/BE/DK/MT/MD — `oevp-inseratenaffaere`, `signa-benko`, `kazachgate-reynders`, `bpost-krantencontract`, `britta-nielsen`, `minkkommissionen`, `vitals-steward`, `electrogas`, `furtul-miliardului`, `gutul-sor`; digest `radar-digest-kolo6.md`, `vk-kolo6-SPEC.md`; EN_ORIG v `build_cases_full.py` rozšírené o 4 EN-originály; kategoria_en fix 2 CZ EN kariet (pelta, nsa); `cases.json` 146 / `index.json` 1780 eventov; cache-bust 20261228a.
+- Cleanup 28.12.2026: `overeno` = 2026-12-28 pre 88 sweepnutých kariet (96 kariet celkovo), `validate_pr.py` 0 chýb na 285 súboroch (zmazané 7 mŕtvych `vk-en/*.md.json` CZ kariet, doplnené `vk-cz/<cz>.{en,sk}.json` pre 6 CZ, `kategoria_en`/`country`/`stav` doplnené, 4× true demoted na 3, sasanka+pandemicka 6. riadok, rop-severozapad 3. anchor), index 1910 eventov, cache-bust 20261228d.
 - Sweep 28.12.2026 (po kolo7): 88 `stav: behí` kariet preverených (10 dávok + 1 doplnková, `sweep-20261228/`), 20 DIFF → apply append-only do 20 kariet, 3 zatvorené (`ct` 2018, `kauza-exriaditela-sis` 2026, `msk-silnice-korupce` 2026, `zrusenie-sps` 2024), cases.json 157, index.json 1908 eventov, cache-bust 20261228c. Nové vk-en súbory pre 7 SK inline kariet + vk-cz msk .en/.sk.
 - Kolo7 (PR #7, 28.12.2026): nové krajiny HR/SI/EL/PT/IE + LU (11 kariet) — app.js COUNTRY_LANG + UI_EXTRA (hr/sl/el/pt) + OVERENO_L/mesiace, EN_ORIG + `anglo-irish`,`siteserv`,`luxleaks`, cases.json 157, index.json 1880 eventov, cache-bust 20261228b.
 - Pozn.: na tomto PC (user, nie nizo) je pracovná kópia `C:/Users/user/vk/veritaslibera`; `build_cases_full.py`/`build_index.py` majú cesty `B = C:/Users/nizo` — build sa spúšťa z kópií v `C:/Users/user/vk/buildenv/` (B → buildenv s prev/master/inline súbormi, R → repo).

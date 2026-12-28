@@ -4,11 +4,11 @@
  "title": "ROP Severozápad: největší dotační podvod",
  "period": "2011–2023",
  "desc": "Manipulace s evropskými dotacemi v severozápadních Čechách, kde podle státního zástupce šlo o ovlivnění projektů za více než 14 miliard Kč. Před soudem stojí 27 obžalovaných.",
- "kategoria": "Korupce",
+ "kategoria": "Korupcia",
  "videoUrls": [],
  "sections": {
   "intro": "<p>Dotační kauza <strong>ROP Severozápad</strong> je vzhledem k vyčíslené škodě a počtu obžalovaných podle Seznam Zpráv asi největším případem zneužívání evropských dotací v České republice. Před soudem stojí <strong>27 lidí</strong>; podle státního zástupce se kauza týká ovlivnění projektů za více než <strong>14 miliard korun</strong>. Policisté a žalobci se tímto případem zabývají již přes deset let.</p><p>Ústřední postavou je <strong>Petr Kušnierz</strong>, bývalý šéf dotačního úřadu na severozápadě Čech. V říjnu 2015 začal před detektivy Útvaru pro odhalování organizovaného zločinu mluvit o tom, jak se v regionu na Karlovarsku a Ústecku manipulovalo s dotacemi. Přiznal, že jako ředitel plnil vůli podnikatelů <strong>Daniela Ježka</strong> a <strong>Alexandra Nováka</strong>, a stal se spolupracujícím obviněným.</p><p>Když u soudu vypovídal jako poslední z obžalovaných, po hádce s advokátkou <strong>Markétou Tukinskou</strong> označil dokumenty, v nichž dříve popisoval trestnou činnost, za nepravdivé. V březnu 2023 svou výpověď úplně otočil. Podle zdrojů Seznam Zpráv mu hrozí, že přijde o statut spolupracujícího obviněného; žalobce <strong>Tomáš Minx</strong> to považuje za předčasné hodnotit.</p>",
-  "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nejvetsi-dotacni-prusvih-v-historii-ztraci-korunniho-svedka-217066'>Seznam Zprávy – Největší dotační průšvih v historii ztrácí korunního svědka</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vyhrozovali-mi-zabitim-svedek-proti-kmotrum-popsal-podvody-s-dotacemi-216683'>Seznam Zprávy – Vyhrožovali mi zabitím, svědek proti kmotrům popsal podvody s dotacemi</a>",
+  "sources_intro": "<a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-nejvetsi-dotacni-prusvih-v-historii-ztraci-korunniho-svedka-217066'>Seznam Zprávy – Největší dotační průšvih v historii ztrácí korunního svědka</a>, <a href='https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vyhrozovali-mi-zabitim-svedek-proti-kmotrum-popsal-podvody-s-dotacemi-216683'>Seznam Zprávy – Vyhrožovali mi zabitím, svědek proti kmotrům popsal podvody s dotacemi</a> · <a href=\"https://sever.rozhlas.cz/soud-projednava-kauzu-severozapad-uz-pres-dva-roky-vyslechy-svedku-prijdou-na-9112936\" target=\"_blank\" rel=\"noopener\">Český rozhlas Sever — Soud projednává kauzu Severozápad už přes dva roky (13. listopadu 2023)</a>",
   "figures": [
    [
     "Petr Kušnierz",
@@ -120,5 +120,6 @@
  "rok_zaciatok": 2011,
  "rok_koniec": 2023,
  "stav": "nevyriešené",
- "overeno": "2026-12-18"
+ "overeno": "2026-12-18",
+ "kategoria_cz": "Korupce"
 }

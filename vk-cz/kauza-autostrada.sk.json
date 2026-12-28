@@ -1,0 +1,118 @@
+{
+ "slug": "kauza-autostrada",
+ "emoji": "🛣️",
+ "title": "Kauza Autostráda",
+ "period": "2023–2026",
+ "desc": "NCOZ od novembra 2023 vyšetruje manipuláciu s dopravnými zákazkami v Olomouckom kraji. Obvinený bol aj bývalý šéf Správy Olomouc ŘSD Martin Smolka; v septembri 2026 podalo vrchné štátne zastupiteľstvo obžalobu na osem ľudí a jednu firmu.",
+ "kategoria": "Korupcia",
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p>V <strong>novembri 2023</strong> zasiahla NCOZ na olomouckom krajskom úrade, prerovskej radnici, v stavebných firmách aj na Správe ciest Olomouckého kraja a obvinila <strong>trinásť ľudí</strong>. Podľa obžaloby skupina niekoľko rokov ovplyvňovala cestné zákazky v kraji: podmienky niektorých výberových konaní mali byť nastavené tak, aby zvýhodnili vopred vybrané stavebné spoločnosti, a zákazky mali byť aj šizené – používalo sa menej materiálu alebo sa nedodržiavali predpísané technologické postupy. Obžalovaní sú stíhaní okrem iného za korupciu a za účasť na organizovanej zločineckej skupine.</p><p>Pri piatich z pôvodne obvinených súd následne schválil dohody o vine a treste s podmienečnými a peňažnými trestami aj zákazmi činnosti – týkali sa spoluvlastníka stavebnej firmy Frekomos <strong>Dušana Cimalu</strong> a lobbistu a sponzora ODS <strong>Roberta Knoblocha</strong>. V novembri 2024 sa kauza rozšírila o zákazku v <strong>Kostelci na Hané</strong> na Prostějovsku, kde NCOZ obvinila ďalších osem ľudí a jednu firmu.</p><p>Koncom apríla 2026 NCOZ oznámila začatie trestného stíhania jednej fyzickej osoby; podľa Českej televízie ide o <strong>Martina Smolku</strong>, bývalého riaditeľa Správy Olomouc Riaditeľstva ciest a diaľnic (ŘSD). Podľa námestníka vrchného štátneho zástupcu v Olomouci Radka Bartoša mal obvinený za zvýhodnenie prevziať úplatok <strong>jeden milión korún</strong> pri zákazke na stavebné práce za viac než <strong>155 miliónov korún</strong>, a to v rokoch 2020 až 2022. Smolka vinu odmieta, jeho sťažnosť proti začatiu stíhania prokurátor zamietol. V septembri 2026 podalo Vrchné štátne zastupiteľstvo v Olomouci obžalobu na ďalších osem ľudí a jednu firmu; podľa ČTK je v prípade obžalovaných osem ľudí a jedna firma a traja z obžalovaných majú status spolupracujúceho. Krajský súd v Olomouci nariadil hlavné pojednávanie na 8. až 12. marca, spis má približne <strong>20 000 strán</strong>.</p>",
+  "sources_intro": "<a href='https://www.idnes.cz/olomouc/zpravy/martin-smolka-kauza-autostrada-rsd-ncoz.A260918_162402_olomouc-zpravy_hava' target='_blank' rel='noopener'>iDNES — z ovplyvnenia zákazky je obvinený bývalý šéf olomouckého ŘSD</a> · <a href='https://www.metro.cz/kraje/olomoucky-kraj/kauza-autostrada-miri-pred-soud-uz-v-breznu-obzaloba-mluvi-o-manipulaci-zakazek-korupci-i-organizova.A261208_171535_metro-olomouc-zpravy_air' target='_blank' rel='noopener'>Metro/ČTK — kauza smeruje k súdu, vyčlenených päť dní</a> · <a href='https://www.irozhlas.cz/zpravy-domov/ncoz-obvinila-v-kauze-olomouckych-dopravnich-zakazek-v-kostelci-na-hane-dalsiho_2612041448_lhv' target='_blank' rel='noopener'>iROZHLAS — NCOZ obvinila v Kostelci na Hané ďalšieho človeka</a> · <a href='https://www.seznamzpravy.cz/clanek/domaci-kauzy-policie-navrhla-obzalovat-osm-lidi-a-firmu-v-kauze-zakazek-v-olomouckem-kraji-304973' target='_blank' rel='noopener'>Seznam Zprávy — polícia navrhla obžalovať osem ľudí a firmu</a>",
+  "figures": [
+   [
+    "Martin Smolka",
+    "bývalý riaditeľ Správy Olomouc ŘSD, obvinený z prijatia miliónového úplatku za ovplyvnenie zákazky"
+   ],
+   [
+    "Michal Zácha",
+    "bývalý námestník župana Olomouckého kraja pre dopravu a prerovský mestský poslanec; podľa Metra obžalovaný"
+   ],
+   [
+    "David Štěpánek",
+    "odvolaný riaditeľ Správy ciest Olomouckého kraja; podľa Metra obžalovaný"
+   ],
+   [
+    "Roman Láčík",
+    "vtedajší manažér stavebného koncernu Porr; podľa Seznam Zpráv mu prokurátor navrhol 8,5 roka väzenia"
+   ],
+   [
+    "Dušan Cimala",
+    "spoluvlastník stavebnej firmy Frekomos, so súdom uzavrel dohodu o vine a treste"
+   ],
+   [
+    "Robert Knobloch",
+    "lobbista a sponzor ODS, so súdom uzavrel dohodu o vine a treste"
+   ]
+  ],
+  "timeline": [
+   [
+    "november 2023",
+    "NCOZ zasahuje na krajskom úrade, prerovskej radnici, v stavebných firmách a na Správe ciest Olomouckého kraja; obvinených 13 ľudí",
+    true
+   ],
+   [
+    "november 2024",
+    "Kauza sa rozširuje o zákazku v Kostelci na Hané; NCOZ obvinila osem ľudí a jednu firmu",
+    null
+   ],
+   [
+    "február 2025",
+    "Olomoucký okresný súd schvaľuje dohodu o vine a treste Dušana Cimalu",
+    null
+   ],
+   [
+    "koniec apríla 2026",
+    "NCOZ oznamuje začatie stíhania jednej fyzickej osoby; podľa ČT ide o Martina Smolku",
+    true
+   ],
+   [
+    "september 2025",
+    "Súd schvaľuje dohodu o vine a treste lobbistu Roberta Knoblocha",
+    null
+   ],
+   [
+    "september 2026",
+    "Vrchné štátne zastupiteľstvo v Olomouci podáva obžalobu na ďalších osem ľudí a jednu firmu",
+    true
+   ],
+   [
+    "november 2026",
+    "NCOZ obvinila ďalšieho človeka v kosteleckej vetve; stíhaných je osem fyzických osôb a jedna právnická osoba",
+    null
+   ],
+   [
+    "8. december 2026",
+    "Krajský súd v Olomouci nariadil hlavné pojednávanie na 8. až 12. marca; spis má asi 20 000 strán",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>1 milión korún</strong> – úplatok, ktorý mal podľa obžaloby Martin Smolka prevziať za zvýhodnenie zákazky",
+   "<strong>vyše 155 miliónov korún</strong> – hodnota nadlimitnej zákazky na stavebné práce, o ktorú išlo",
+   "<strong>8,5 roka väzenia</strong> pre Romana Láčíka a sedem rokov pre Michala Záchu navrhol podľa Seznam Zpráv prokurátor"
+  ],
+  "courts": [
+   [
+    "február 2025",
+    "Olomoucký okresný súd schválil dohodu o vine a treste Dušana Cimalu — podmienečný a peňažný trest aj zákaz činnosti",
+    null
+   ],
+   [
+    "február 2025",
+    "Prokurátor na základe sťažnosti zrušil trestné stíhanie jednej osoby v kosteleckej vetve",
+    null
+   ],
+   [
+    "september 2025",
+    "Súd schválil dohodu o vine a treste Roberta Knoblocha",
+    null
+   ],
+   [
+    "december 2026",
+    "Krajský súd v Olomouci nariadil hlavné pojednávanie na 8.–12. marca; traja obžalovaní majú status spolupracujúceho, časť s obžalobou nesúhlasí",
+    true
+   ]
+  ]
+ },
+ "country": "CZ",
+ "themes": [
+  "korupce",
+  "organizovany_zlocin",
+  "verejne_zakazky"
+ ],
+ "rok_zaciatok": 2023,
+ "rok_koniec": 2026,
+ "stav": "nevyriešené",
+ "overeno": "2026-12-18"
+}

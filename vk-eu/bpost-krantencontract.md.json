@@ -11,19 +11,59 @@
     "intro": "<p>Le <strong>krantencontract</strong> (« contrat des journaux ») est la concession par laquelle l'État belge subventionne bpost, l'opérateur postal historique, pour la distribution de la presse dans tout le pays — environ <strong>170 millions d'euros</strong> par an. En <strong>2021</strong>, à l'approche de l'attribution de la concession <strong>2023-2027</strong>, bpost et son concurrent <strong>PPP</strong> concluent un accord : PPP retire sa candidature en échange de volumes supplémentaires de journaux fournis par les éditeurs DPG Media et Mediahuis (70 000 journaux supplémentaires, notamment à Gand), de sorte que bpost reste le seul candidat. L'entente, révélée par un audit interne, est décrite dans des courriels internes sous le nom de « Project Cleopatra ».</p><p>Le scandale éclate en <strong>2022</strong> : plusieurs cadres de bpost, dont le CEO <strong>Dirk Tirez</strong>, quittent l'entreprise. Le numéro deux du groupe, <strong>Jean Muls</strong>, qui avait signalé l'entente en interne, est licencié en octobre 2022 avec une indemnité de 620 000 euros. Le <strong>23 avril 2025</strong>, le tribunal du travail de Bruxelles juge ce licenciement abusif et condamne bpost à lui verser <strong>200 000 euros</strong> — l'équivalent de 17 semaines de salaire —, qualifiant le licenciement de « manœuvre pour le réduire au silence ».</p><p>Le <strong>13 février 2026</strong>, l'Autorité belge de la Concurrence (ABC) clôt l'affaire en infligeant <strong>11 898 483 euros</strong> d'amendes au total : <strong>7,8 millions d'euros</strong> pour Mediahuis, <strong>3,8 millions d'euros</strong> pour DPG Media, <strong>323 486 euros</strong> pour PPP et <strong>6 300 euros</strong> pour deux anciens employés de bpost. bpost, qui a dénoncé l'infraction dans le cadre du programme de clémence, échappe à toute amende, et le parquet a classé le volet pénal du dossier.</p>",
     "sources_intro": "<a href='https://www.abc-bma.be/sites/default/files/content/download/files/20260213_ComPres_6_ABC.pdf'>ABC — communiqué de presse sur le contrat des journaux (13 février 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2026/02/13/bpost-boete-krantencontract'>VRT — bpost évite l'amende, les éditeurs sanctionnés (13 février 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2025/04/23/bpost-ontslag-uitspraak-muls'>VRT — l'ancien numéro deux de bpost gagne son procès (23 avril 2025)</a> · <a href='https://brusselssignal.eu/2025/04/bpost-fined-for-sacking-ceo-who-flagged-fraud'>Brussels Signal — bpost fined for sacking executive who flagged fraud</a>",
     "figures": [
-      ["Jean Muls", "ancien numéro deux de bpost et CEO de bpost Belgique ; licencié en octobre 2022, il a obtenu du tribunal du travail, le 23 avril 2025, la condamnation de bpost à lui verser 200 000 euros pour licenciement abusif"],
-      ["Dirk Tirez", "CEO de bpost jusqu'en 2022 ; il démissionne dans la foulée du scandale et n'a reçu aucune amende, ayant coopéré à l'enquête de l'Autorité"],
-      ["Damien Gerard", "auditeur général de l'Autorité belge de la Concurrence ; il a annoncé la décision du 13 février 2026"],
-      ["Gert Ysebaert", "CEO de Mediahuis ; il reconnaît que son entreprise a commis une erreur dans ce dossier"]
+      [
+        "Jean Muls",
+        "ancien numéro deux de bpost et CEO de bpost Belgique ; licencié en octobre 2022, il a obtenu du tribunal du travail, le 23 avril 2025, la condamnation de bpost à lui verser 200 000 euros pour licenciement abusif"
+      ],
+      [
+        "Dirk Tirez",
+        "CEO de bpost jusqu'en 2022 ; il démissionne dans la foulée du scandale et n'a reçu aucune amende, ayant coopéré à l'enquête de l'Autorité"
+      ],
+      [
+        "Damien Gerard",
+        "auditeur général de l'Autorité belge de la Concurrence ; il a annoncé la décision du 13 février 2026"
+      ],
+      [
+        "Gert Ysebaert",
+        "CEO de Mediahuis ; il reconnaît que son entreprise a commis une erreur dans ce dossier"
+      ]
     ],
     "timeline": [
-      ["2021", "En amont de l'attribution de la concession de distribution de la presse 2023-2027, bpost et son concurrent PPP conviennent que PPP ne déposera pas d'offre, en échange de volumes supplémentaires de journaux ; bpost reste seul candidat aux subventions.", true],
-      ["janvier 2022", "Jean Muls, numéro deux de bpost, apprend l'existence de l'entente ; fin mars 2022, il en informe le CEO Dirk Tirez, sans preuve.", null],
-      ["octobre 2022", "Jean Muls est licencié avec une indemnité de départ de 620 000 euros ; il y voit une manœuvre pour le réduire au silence.", null],
-      ["fin 2022", "L'Autorité belge de la Concurrence ouvre une enquête sur la manipulation du krantencontract.", null],
-      ["été 2024", "L'enquête de l'Autorité est achevée, mais la détermination des amendes traîne encore.", null],
-      ["23 avril 2025", "Le tribunal du travail de Bruxelles juge le licenciement de Jean Muls abusif et condamne bpost à lui verser 200 000 euros, soit 17 semaines de salaire.", true],
-      ["13 février 2026", "L'Autorité belge de la Concurrence inflige 11 898 483 euros d'amendes à Mediahuis (7,8 millions), DPG Media (3,8 millions), PPP (323 486 euros) et deux anciens employés de bpost (6 300 euros) ; bpost, qui a dénoncé les faits, échappe à toute amende.", true]
+      [
+        "2021",
+        "En amont de l'attribution de la concession de distribution de la presse 2023-2027, bpost et son concurrent PPP conviennent que PPP ne déposera pas d'offre, en échange de volumes supplémentaires de journaux ; bpost reste seul candidat aux subventions.",
+        true
+      ],
+      [
+        "janvier 2022",
+        "Jean Muls, numéro deux de bpost, apprend l'existence de l'entente ; fin mars 2022, il en informe le CEO Dirk Tirez, sans preuve.",
+        null
+      ],
+      [
+        "octobre 2022",
+        "Jean Muls est licencié avec une indemnité de départ de 620 000 euros ; il y voit une manœuvre pour le réduire au silence.",
+        null
+      ],
+      [
+        "fin 2022",
+        "L'Autorité belge de la Concurrence ouvre une enquête sur la manipulation du krantencontract.",
+        null
+      ],
+      [
+        "été 2024",
+        "L'enquête de l'Autorité est achevée, mais la détermination des amendes traîne encore.",
+        null
+      ],
+      [
+        "23 avril 2025",
+        "Le tribunal du travail de Bruxelles juge le licenciement de Jean Muls abusif et condamne bpost à lui verser 200 000 euros, soit 17 semaines de salaire.",
+        true
+      ],
+      [
+        "13 février 2026",
+        "L'Autorité belge de la Concurrence inflige 11 898 483 euros d'amendes à Mediahuis (7,8 millions), DPG Media (3,8 millions), PPP (323 486 euros) et deux anciens employés de bpost (6 300 euros) ; bpost, qui a dénoncé les faits, échappe à toute amende.",
+        true
+      ]
     ],
     "financial": [
       "<strong>11 898 483 euros</strong> – amende combinée infligée le 13 février 2026 à DPG Media, Mediahuis et PPP",
@@ -33,11 +73,21 @@
       "<strong>6 300 euros</strong> – amende totale infligée à deux anciens employés de bpost"
     ],
     "courts": [
-      ["23 avril 2025", "Tribunal du travail de Bruxelles : le licenciement de Jean Muls est jugé abusif, bpost est condamnée à lui verser 200 000 euros", true],
-      ["13 février 2026", "Autorité belge de la Concurrence : amende combinée de 11 898 483 euros à DPG Media, Mediahuis et PPP ; bpost est exemptée d'amende au titre de la clémence", true]
+      [
+        "23 avril 2025",
+        "Tribunal du travail de Bruxelles : le licenciement de Jean Muls est jugé abusif, bpost est condamnée à lui verser 200 000 euros",
+        true
+      ],
+      [
+        "13 février 2026",
+        "Autorité belge de la Concurrence : amende combinée de 11 898 483 euros à DPG Media, Mediahuis et PPP ; bpost est exemptée d'amende au titre de la clémence",
+        true
+      ]
     ]
   },
-  "themes": ["korupcia"],
+  "themes": [
+    "korupcia"
+  ],
   "rok_zaciatok": 2021,
   "rok_koniec": null,
   "stav": "behí",

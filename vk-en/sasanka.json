@@ -18,7 +18,7 @@
  ],
  "sections": {
   "intro": "<p><strong>The Sasanka Affair</strong> exposed the ties between SaS leader <strong>Richard Sulík</strong> and the controversial businessman <strong>Marian Kočner</strong>. In late January 2012, transcripts of SMS messages from November 2010 surfaced on the web, and video recordings from Kočner's house appeared later.</p>\n        <p>In the text messages, Sulík discussed matters of the government's backstage with Kočner, including the election of the general prosecutor, the situation of Prime Minister Radičová, and the potential replacement of Mikuláš Dzurinda. Kočner was to help Sulík obtain information about \"coalition traitors\".</p>\n        <p>Sulík admitted the authenticity of the SMS messages, but denied the mentions of Radičová and Trnka. He considered the video to have been recorded without his knowledge.</p>",
-  "sources_intro": "<a href=\"https://hnonline.sk/focus/politika-s-spolocnost/1878799-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">HNonline</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/386415-co-bola-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">Pravda</a> · <a href=\"https://sita.sk/richard-sulik-o-kauze-sasanka-klame-tvrdi-marian-kocner/\" target=\"_blank\" rel=\"noopener\">SITA</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/505475-zname-kauzy-mariana-kocnera\" target=\"_blank\" rel=\"noopener\">Pravda — Kočner's affairs</a>",
+  "sources_intro": "<a href=\"https://hnonline.sk/focus/politika-s-spolocnost/1878799-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">HNonline</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/386415-co-bola-kauza-sasanka\" target=\"_blank\" rel=\"noopener\">Pravda</a> · <a href=\"https://sita.sk/richard-sulik-o-kauze-sasanka-klame-tvrdi-marian-kocner/\" target=\"_blank\" rel=\"noopener\">SITA</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/505475-zname-kauzy-mariana-kocnera\" target=\"_blank\" rel=\"noopener\">Pravda — Kočner's affairs</a> · <a href=\"https://spectator.sme.sk/politics-and-society/c/sasanka-file-draws-no-further-action\" target=\"_blank\" rel=\"noopener\">SME/Spectator — Sasanka file draws no further action (20 February 2012)</a>",
   "figures": [
    [
     "Richard Sulík",
@@ -52,6 +52,11 @@
     "Video recordings of the Sulík and Kočner meeting at the house in Sasanka also appeared."
    ],
    [
+    "20 February 2012",
+    "Neither the General Prosecutor's Office nor the Special Prosecutor's Office received a criminal complaint over the Sasanka file and neither planned to open an investigation",
+    null
+   ],
+   [
     "28 February 2012",
     "Kočner claims that Sulík is lying about the Sasanka affair.",
     true
@@ -61,5 +66,6 @@
   "courts": []
  },
  "kategoria": "Politika",
- "kategoria_en": "Politics"
+ "kategoria_en": "Politics",
+ "country": "SK"
 }

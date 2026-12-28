@@ -4,7 +4,7 @@
  "title": "Korupce na liberecké radnici",
  "period": "2024–2026",
  "desc": "Dubnová razie NCOZ v Liberci přinesla obvinění osmi lidí — včetně náměstka primátora Petra Židka a šéfa firmy Syner Petra Syrovátka. Kauza má tři větve: zakázky na opravy komunikací, majetkové operace radnice a chystanou solární elektrárnu v Ralsku.",
- "kategoria": "Korupce",
+ "kategoria": "Korupcia",
  "videoUrls": [],
  "sections": {
   "intro": "<p>V úterý <strong>9. dubna 2024</strong> zasáhla Národní centrála proti organizovanému zločinu (NCOZ) ve dvou budovách liberecké radnice a v <strong>S toweru</strong>, který vlastní stavební firma Syner Group. Podle státního zastupitelství kriminalisté případ rozvětvili na <strong>tři části</strong> a hned první den obvinili sedm lidí. Šest z nich čelí obvinění kvůli zadávání veřejných zakázek na opravy komunikací v Liberci a v jednom případě i ve <strong>Smržovce</strong> – pro zjednání výhody při zadání veřejné zakázky, přijetí úplatku, podplácení, zneužití pravomoci úřední osoby a porušení povinnosti při správě cizího majetku. Podle náměstkyně ústecké krajské státní zástupkyně Kateřiny Doušové hrozí jednomu z obviněných úředníků tři až deset let vězení.</p><p>Druhá větev míří na náměstka primátora za ODS <strong>Petra Židka</strong>, který měl podle policie přijmout úplatek a zneužít pravomoc úřední osoby; hrozí mu až dvanáct let. Seznam Zprávy s odkazem na neveřejný soudní příkaz k domovní prohlídce napsaly, že Židek měl od Syneru získat <strong>1,7 milionu korun</strong> a výhodně byt a firmě dlouhodobě předávat tajné informace – například o podmínkách soutěže na miliardovou opravu plaveckého bazénu. Židek to odmítl komentovat a později uvedl, že se bude hájit právní cestou. O dva dny později byl obviněn i předseda představenstva Syner Group a prezident Bílých Tygrů <strong>Petr Syrovátko</strong> (podplácení a účastenství na zneužití pravomoci úřední osoby, tři až deset let); vinu odmítl jako „pouhé nedorozumění“ a zdůraznil, že jeho firma pro město deset let nic nestavěla.</p><p>Výkonná rada ODS oba muže vyloučila ze strany a Židek <strong>15. dubna 2024</strong> rezignoval na funkce náměstka primátora, radního a předsedy dozorčí rady libereckého dopravního podniku; koalice pokračovala bez ODS. Třetí větev se týká <strong>Libereckého kraje</strong>: podle serveru Náš Liberec kriminalisté prověřovali podezření z korupce kolem plánované krajské fotovoltaické elektrárny v <strong>Ralsku</strong>. Hejtman Martin Půta podal policii vysvětlení a vinu odmítl – v říjnu 2025 byl obviněn z neoznámení nabídky úplatku, která měla souviset právě s Ralskem a s údajnou pomocí při výměně ředitele společnosti Diamo, a v prosinci 2026 policie jeho stíhání odložila. V lednu 2025 zastupitelství kvůli formální chybě policie zrušilo obvinění dvou ze zadržených, v dubnu 2025 je NCOZ znovu obvinila a podle tehdejšího vyjádření státní zástupkyně vyšetřování nadále běží.</p>",
@@ -114,5 +114,6 @@
  "rok_zaciatok": 2024,
  "rok_koniec": 2026,
  "stav": "nevyriešené",
- "overeno": "2026-12-18"
+ "overeno": "2026-12-18",
+ "kategoria_cz": "Korupce"
 }

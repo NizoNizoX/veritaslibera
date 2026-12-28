@@ -33,7 +33,7 @@
  ],
  "sections": {
   "intro": "<p>During the COVID-19 pandemic, purchases of <strong>antigen tests</strong>, protective equipment and vaccines under <strong>non-transparent conditions</strong> were repeatedly criticised. Many contracts were not awarded in standard competitive tendering.</p>\n        <p>Purchases through small companies <strong>with no prior track record</strong> and the <strong>Sputnik V vaccine</strong>, which Slovakia bought without standard tenders and under politically motivated conditions, were especially problematic.</p>\n        <p>Critics noted that these purchases bypassed the basic principles of public procurement — transparency, competition and verification of the supplier's capability.</p>",
-  "sources_intro": "<a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a> · <a href=\"https://aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a>",
+  "sources_intro": "<a href=\"https://www.sme.sk/\" target=\"_blank\" rel=\"noopener\">SME</a> · <a href=\"https://aktuality.sk/\" target=\"_blank\" rel=\"noopener\">Aktuality.sk</a> · <a href=\"https://dennikn.sk/\" target=\"_blank\" rel=\"noopener\">Denník N</a> · <a href=\"https://irozhlas.cz/zpravy-svet/slovensko-smlouva-sputnik-v_2104302015_btk\" target=\"_blank\" rel=\"noopener\">iROZHLAS — Slovakia confirmed it will pay $20 million for Sputnik V even if it never takes delivery (30 April 2021)</a>",
   "figures": [
    [
     "Igor Matovič",
@@ -64,6 +64,11 @@
     true
    ],
    [
+    "April 2021",
+    "The Health Ministry published the Sputnik V purchase contract — the state undertook to pay $19.9 million for two million doses even if it never takes delivery",
+    null
+   ],
+   [
     "July 2021",
     "Sputnik V — purchase of the vaccine without a tender.",
     true
@@ -71,7 +76,7 @@
    [
     "August 2021",
     "Release of information about overpriced test contracts.",
-    true
+    null
    ],
    [
     "2021–2022",
@@ -86,5 +91,6 @@
   "courts": []
  },
  "kategoria": "Korupcia",
- "kategoria_en": "Corruption"
+ "kategoria_en": "Corruption",
+ "country": "SK"
 }

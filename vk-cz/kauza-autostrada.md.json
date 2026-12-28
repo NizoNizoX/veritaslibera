@@ -4,7 +4,7 @@
  "title": "Kauza Autostráda",
  "period": "2023–2026",
  "desc": "NCOZ od listopadu 2023 vyšetřuje manipulaci s dopravními zakázkami v Olomouckém kraji. Obviněn byl i bývalý šéf Správy Olomouc ŘSD Martin Smolka; v září 2026 podalo vrchní státní zastupitelství obžalobu na osm lidí a jednu firmu.",
- "kategoria": "Korupce",
+ "kategoria": "Korupcia",
  "videoUrls": [],
  "sections": {
   "intro": "<p>V <strong>listopadu 2023</strong> zasáhla NCOZ na olomouckém krajském úřadě, přerovské radnici, ve stavebních firmách i na Správě silnic Olomouckého kraje a obvinila <strong>třináct lidí</strong>. Podle obžaloby skupina několik let ovlivňovala silniční zakázky v kraji: podmínky některých výběrových řízení měly být nastaveny tak, aby zvýhodnily předem vybrané stavební společnosti, a zakázky měly být i šizeny – používalo se méně materiálu nebo se nedodržovaly předepsané technologické postupy. Obžalovaní jsou stíháni mimo jiné za korupci a za účast na organizované zločinecké skupině.</p><p>U pěti z původně obviněných soud následně schválil dohody o vině a trestu s podmíněnými a peněžitými tresty i zákazy činnosti – týkaly se spolumajitele stavební firmy Frekomos <strong>Dušana Cimaly</strong> a lobbisty a sponzora ODS <strong>Roberta Knoblocha</strong>. V listopadu 2024 se kauza rozšířila o zakázku v <strong>Kostelci na Hané</strong> na Prostějovsku, kde NCOZ obvinila dalších osm lidí a jednu firmu.</p><p>Na konci dubna 2026 NCOZ oznámila zahájení trestního stíhání jedné fyzické osoby; podle České televize jde o <strong>Martina Smolku</strong>, bývalého ředitele Správy Olomouc Ředitelství silnic a dálnic (ŘSD). Podle náměstka vrchního státního zástupce v Olomouci Radka Bartoše měl obviněný za zvýhodnění převzít úplatek <strong>jeden milion korun</strong> u zakázky na stavební práce za více než <strong>155 milionů korun</strong>, a to v letech 2020 až 2022. Smolka vinu odmítá, jeho stížnost proti zahájení stíhání žalobce zamítl. V září 2026 podalo Vrchní státní zastupitelství v Olomouci obžalobu na dalších osm lidí a jednu firmu; podle ČTK je v případu obžalováno osm lidí a jedna firma a tři z obžalovaných mají status spolupracujícího. Krajský soud v Olomouci nařídil hlavní líčení na 8. až 12. března, spis má přibližně <strong>20 000 stran</strong>.</p>",
@@ -114,5 +114,6 @@
  "rok_zaciatok": 2023,
  "rok_koniec": 2026,
  "stav": "nevyriešené",
- "overeno": "2026-12-18"
+ "overeno": "2026-12-18",
+ "kategoria_cz": "Korupce"
 }

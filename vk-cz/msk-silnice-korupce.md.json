@@ -4,7 +4,7 @@
  "title": "Korupce při zakázkách Moravskoslezského kraje",
  "period": "2024–2026",
  "desc": "Zásah NCOZ v budově krajského úřadu Moravskoslezského kraje a obvinění pěti lidí a jedné firmy kvůli manipulaci se zakázkami na čištění silnic a marketing. Část smluv byla financována z peněz Evropské unie, případ proto dozoruje Úřad evropského veřejného žalobce.",
- "kategoria": "Korupce",
+ "kategoria": "Korupcia",
  "videoUrls": [],
  "sections": {
   "intro": "<p>Detektivové z <strong>Národní centrály proti organizovanému zločinu (NCOZ)</strong> obvinili v říjnu 2024 pět lidí a jednu firmu v souvislosti se zásahem v budově krajského úřadu <strong>Moravskoslezského kraje</strong>. Podle mluvčího NCOZ <strong>Jaroslava Ibeheje</strong> se případ týká veřejných zakázek malého rozsahu, které zadávalo <strong>Moravskoslezské energetické centrum</strong> a které podle policejních závěrů měly zahrnovat upřednostňování předem vybraných uchazečů, kteří za přidělení zakázek předávali úplatky.</p><p>Kauza se podle <strong>Úřadu evropského veřejného žalobce (EPPO)</strong> dotýká také zakázek <strong>Správy silnic Moravskoslezského kraje</strong>, konkrétně výběrových řízení na čištění komunikací. „Výběrové řízení bylo zmanipulováno tak, aby upřednostnilo předem vybrané uchazeče, kteří zaplatili úplatky,“ uvedl EPPO. Právě proto, že část marketingových smluv byla financována z peněz Evropské unie, případ dozoruje EPPO.</p><p>Pět obviněných je stíháno kvůli podezření ze spáchání čtyř trestných činů: zjednání výhody při zadání veřejné zakázky, zneužití pravomoci úřední osoby, přijetí úplatku a podplácení. Čtyřem z nich hrozí podle policie až osm let vězení; pátou obviněnou osobou je podle Seznam Zpráv bývalý náměstek hejtmana <strong>Jakub Unucka</strong>, jemuž v případě pravomocného rozsudku hrozí až deset let. Unucka kvůli obvinění pozastavil členství v ODS. Všichni obvinění jsou vyšetřováni na svobodě, žalobce neshledal důvody pro vazbu.</p>",
@@ -102,5 +102,6 @@
  "rok_zaciatok": 2024,
  "rok_koniec": 2026,
  "stav": "uzavreté (právoplatné)",
- "overeno": "2026-12-18"
+ "overeno": "2026-12-28",
+ "kategoria_cz": "Korupce"
 }

@@ -65,7 +65,7 @@
    [
     "2024",
     "Massive protests by the opposition and the public across Slovakia.",
-    true
+    null
    ],
    [
     "2024",
@@ -83,5 +83,6 @@
  "kategoria": "Politika",
  "kategoria_en": "Politics",
  "stav": "uzavreté (právoplatné)",
- "rok_koniec": 2024
+ "rok_koniec": 2024,
+ "country": "SK"
 }

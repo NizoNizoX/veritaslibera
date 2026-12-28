@@ -61,7 +61,7 @@
    [
     "November 2005",
     "Thousands of people took to the streets; the reward for revealing the perpetrator reached half a million korunas after a contribution from the Bratislava region",
-    true
+    null
    ],
    [
     "February 2008",
@@ -141,5 +141,6 @@
  ],
  "stav": "behí",
  "rok_zaciatok": 2005,
- "overeno": "2026-12-18"
+ "overeno": "2026-12-18",
+ "country": "SK"
 }

@@ -45,7 +45,7 @@
    [
     "February 2017",
     "An anonymous source published documents from the Financial Administration on the tax inspection at KTAG.",
-    true
+    null
    ],
    [
     "October 2023",
@@ -86,5 +86,6 @@
   ]
  },
  "kategoria": "Verejné financie",
- "kategoria_en": "Public finances"
+ "kategoria_en": "Public finances",
+ "country": "SK"
 }

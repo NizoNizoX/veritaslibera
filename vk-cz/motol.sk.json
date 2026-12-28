@@ -1,0 +1,100 @@
+{
+ "slug": "motol",
+ "emoji": "🏥",
+ "title": "Korupcia pri zákazkách pre FN Motol",
+ "period": "2022–2025",
+ "desc": "EPPO vyšetruje manipulácie s verejnými zákazkami Fakultnej nemocnice v Motole. Vo februári 2025 bolo zadržaných 22 ľudí a hodnota dotknutých projektov presahuje 160 miliónov eur.",
+ "kategoria": "Korupcia",
+ "videoUrls": [],
+ "sections": {
+  "intro": "<p><strong>Európsky úrad verejného prokurátora (EPPO)</strong> 24. februára 2025 oznámil zákrok v kauze zákaziek <strong>Fakultnej nemocnice v Motole</strong>, najväčšej nemocnice v Česku. Pri prehliadkach bolo podľa EPPO zadržaných <strong>22 ľudí</strong> a obvinených <strong>16 podozrivých</strong>, ktorí mali systematicky zneužívať verejné zákazky a požadovať aj poskytovať nezákonné finančné výhody. Akciu viedol EPPO v Českých Budějoviciach za podpory NCOZ a jej Útvaru rýchleho nasadenia.</p><p>Podľa vyšetrovania sa vážna korupcia mohla týkať projektov financovaných alebo spolufinancovaných EÚ z <strong>Národného plánu obnovy</strong> a <strong>Európskeho fondu súdržnosti</strong> (OP Životné prostredie 2014–2020) v celkovej hodnote vyše <strong>160 miliónov eur</strong> (4 miliardy Kč). Prehliadky vykonalo viac ako <strong>350 policajtov</strong> – v nemocnici, v obchodných priestoroch aj v jednej advokátskej kancelárii.</p><p>Na kauzu nadväzuje ďalší postup EPPO v Prahe: v októbri 2025 úrad oznámil zmrazenie <strong>7,9 milióna eur</strong> a dodatočné obvinenia v prípade manipulácií s dodávkami zdravotníckeho materiálu. Podľa EPPO mala organizovaná skupina pôsobiť najmenej od roku 2022, uprednostňovať vopred vybraných dodávateľov a za víťazné zákazky platiť <strong>10 % úplatky</strong> cez sprostredkovateľa. Všetci zúčastnení sú podľa EPPO považovaní za nevinných, kým nie je vina dokázaná pred príslušnými českými súdmi.</p>",
+  "sources_intro": "<a href='https://www.eppo.europa.eu/media/news/czechia-eppo-uncovers-heavy-corruption-and-eur160-million-eu-subsidy-fraud-healthcare-sector-2025-02-24_en'>EPPO – Česko: EPPO odhalil vážnu korupciu a podvod s dotáciami EÚ za 160 miliónov eur v zdravotníctve</a>, <a href='https://www.eppo.europa.eu/media/news/czechia-eppo-seizes-eur79-million-brings-additional-charges-investigation-hospital-medical-supply-2025-10-24_en'>EPPO – EPPO zaistil 7,9 milióna eur, pridáva ďalšie obvinenia</a>, <a href='https://www.eppo.europa.eu/media/news/czechia-ten-arrested-probe-corruption-ring-involving-medical-supplies-hospitals-2024-02-19_en'>EPPO – Desať zadržaných pri vyšetrovaní korupčného kruhu so zdravotníckym materiálom</a>",
+  "figures": [
+   [
+    "EPPO – Európsky úrad verejného prokurátora",
+    "vedie vyšetrovanie; pobočky v Českých Budějoviciach a v Prahe"
+   ],
+   [
+    "NCOZ – Národná centrála proti organizovanému zločinu",
+    "vykonáva zákroky, prehliadky a zaistenie majetku"
+   ],
+   [
+    "Útvar rýchleho nasadenia (URNA)",
+    "zásahová podpora pri februárových prehliadkach 2025"
+   ],
+   [
+    "Fakultná nemocnica v Motole",
+    "najväčšia nemocnica v Česku, dotknuté zákazky"
+   ],
+   [
+    "Organizovaná skupina (najmenej od roku 2022)",
+    "podľa EPPO systematicky manipulovala zákazky; na jej čele stál sprostredkovateľ"
+   ]
+  ],
+  "timeline": [
+   [
+    "2022",
+    "Podľa EPPO je podozrivá organizovaná skupina činná najmenej od tohto roku",
+    null
+   ],
+   [
+    "19. februára 2024",
+    "EPPO v Prahe: 36 prehliadok v 11 mestách, 10 zadržaných vrátane generálneho riaditeľa nemocnice a riaditeľov dodávateľov",
+    null
+   ],
+   [
+    "24. februára 2025",
+    "Zákrok vedený EPPO v Českých Budějoviciach: 22 zadržaných, 46 prehliadok, obvinených 16 osôb; hodnota dotknutých projektov vyše 160 miliónov eur (4 miliardy Kč)",
+    true
+   ],
+   [
+    "február 2025",
+    "Prehliadky v nemocnici, obchodných priestoroch a advokátskej kancelárii; podpora NCOZ a Útvaru rýchleho nasadenia, viac ako 350 policajtov",
+    null
+   ],
+   [
+    "24. októbra 2025",
+    "EPPO v Prahe: zmrazenie 7,9 milióna eur, dodatočné obvinenia proti 8 z 10 skôr obvinených, dvaja noví podozriví a sedem firiem",
+    true
+   ],
+   [
+    "október 2025",
+    "NCOZ zaistila bankové účty, nehnuteľnosti, hotovosť a luxusné hodinky; podľa EPPO išlo o 10 % úplatky cez sprostredkovateľa a fiktívne faktúry",
+    null
+   ]
+  ],
+  "financial": [
+   "<strong>160 miliónov eur</strong> (zhruba 4 miliardy Kč) – celková hodnota projektov, ktoré podľa EPPO mohla zasiahnuť vážna korupcia (Národný plán obnovy a Európsky fond súdržnosti, OP Životné prostredie 2014–2020)",
+   "<strong>7,9 milióna eur</strong> – hodnota zmrazeného majetku podľa EPPO (október 2025)",
+   "<strong>10 %</strong> – výška úplatku z ceny zákazky, ktorý mal podľa EPPO dostávať sprostredkovateľ stojaci na čele organizovanej skupiny",
+   "<strong>takmer 1 milión eur</strong> – škoda na rozpočte EÚ, ktorú polícia doteraz vyčíslila v pražskej vetve prípadu (február 2024)"
+  ],
+  "courts": [
+   [
+    "február 2024",
+    "Obvinených 10 osôb; európsky poverený prokurátor zvažoval návrh na vzatie časti z nich do väzby",
+    null
+   ],
+   [
+    "február 2025",
+    "Obvinených 16 osôb z korupcie, dotačného podvodu, poškodenia finančných záujmov EÚ a legalizácie výnosov z trestnej činnosti",
+    null
+   ],
+   [
+    "október 2025",
+    "Dodatočné obvinenia: 8 z 10 skôr obvinených, 2 noví podozriví a 7 firiem",
+    null
+   ]
+  ]
+ },
+ "country": "CZ",
+ "themes": [
+  "korupce",
+  "fondy_EU",
+  "organizovany_zlocin"
+ ],
+ "rok_zaciatok": 2022,
+ "rok_koniec": 2025,
+ "stav": "nevyriešené",
+ "overeno": "2026-12-18"
+}
