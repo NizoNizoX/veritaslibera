@@ -12,6 +12,18 @@ Ak ti tento súbor stačí na samostatnú prácu, nič ďalšie od človeka nepo
 - Poistka: ak agent-loop beží inde, généruj texty priamym volaním `api.deepseek.com/v1`
   (kľúč `DEEPSEEK_API_KEY` v `~/.hermes`/`.env` — mimo repa, nikam ho nekomentuj).
 
+### Výber modelu pre deti — merané 28. 12. 2026 (deň kolo6 + kolo7 + sweep 88 behí kariet)
+- **Lead/orchestrátor:** `deepseek-flash` stačí (overovanie DIFF-ov vo zdrojoch, preklady, skripty, build).
+- **Generovanie kariet (triplet orig/en/sk, schema + parita + anchory): `deepseek-v4-pro`.**
+  kolo6 deti $0.78, kolo7 deti $0.79; na flash ~$0.21, ale s 2–4× viac opráv — aj pro nechal
+  2 chyby (vymenené polia v `videoUrls` pri agrokor, riadok osi na konci pri telekom-nova24tv).
+- **Sweep deti (hľadaj + triáž NOCHANGE/DIFF, 9 kariet/dávka): `deepseek-flash` stačí.**
+  Dnes $1.02 na pro → ~$0.26 na flash; každý DIFF aj tak overuje orchestrátor vo zdroji,
+  riziko je len nižšia recall (viac prehliadnutých zmien = falošné NOCHANGE).
+- Dnešná realita: $3.33 (lead $0.74 + kolo6 $0.78 + kolo7 $0.79 + sweep $1.02).
+  Hybrid (sweep na flash) ≈ $2.57; all-flash ≈ $1.41 (cache-read ~0.003 $/M, in 0.15, out 0.60).
+- `qwen*`/DashScope NIKDY (HTTP 400 data_inspection_failed) — ani na extrakciu.
+
 ## Kontext
 - Repo: `NizoNizoX/veritaslibera`, branch `main`. Produkcia = GitHub Pages za Cloudflare DNS proxy.
 - Pracovný adresár tohto repa na PC: `C:/Users/nizo/AppData/Local/hermes/cache/scratch/veritaslibera`

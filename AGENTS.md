@@ -129,3 +129,14 @@ Vlastné dossierly (nie register odkazov) · originálny jazyk + predgenerovaná
   (model gate, fact-briefy, mesačné mapy všetkých jazykov archívu, pravidlá, PR vs deploy).
 - Jazyková realita archívu: `.md.json` originál v jazyku karty (PL/RO/FR/DE/ES/IT/DA/EN — MT karty po EN,
   BE po FR), `.sk.json` slovenčina, `.en.json` angličtina. Czech=orig jazyk CZ kariet, nie mutácia.
+
+## 11. Voľba modelu pri fan-out (merané 28.12.2026 — kolo6 + kolo7 + sweep 88 behí)
+
+- Lead/orchestrátor: `deepseek-flash` stačí.
+- Deti na generovanie kariet (triplet orig/en/sk, schema + parita + anchory): **`deepseek-v4-pro`** —
+  kolo6 $0.78, kolo7 $0.79; flash by bol ~$0.21, ale s 2–4× viac opráv (aj pro nechal 2 chyby:
+  vymenené polia v `videoUrls` agrokor, riadok osi na konci telekom-nova24tv).
+- Deti na sweep (hľadaj + triáž NOCHANGE/DIFF, 9 kariet/dávka): **`deepseek-flash` stačí** ($1.02 → ~$0.26);
+  každý DIFF overuje orchestrátor vo zdroji, riziko je len nižšia recall.
+- Spolu dnes $3.33; hybrid (sweep na flash) ≈ $2.57; all-flash ≈ $1.41.
+- `qwen*`/DashScope nikdy (HTTP 400 data_inspection_failed).
