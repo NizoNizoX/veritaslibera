@@ -1,0 +1,114 @@
+{
+  "slug": "kazachgate-reynders",
+  "emoji": "💶",
+  "title": "Kazakhgate: Reynders and the Kazakh money",
+  "period": "2010–",
+  "desc": "The Kazakhgate scandal combines a Belgian law of 2011 — the penal settlement that allowed three Kazakh oligarchs to buy their way out of their trial — and, since December 2024, a money-laundering investigation targeting former European commissioner Didier Reynders. The case has not yet gone to trial.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "country": "BE",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2010,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "8OjTHYLVsQY",
+      "Settlement in the Reynders affair: ING pays out 1.6 million euros",
+      "LN24 on the settlement reached by ING in the investigation into Didier Reynders."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In <strong>2010</strong> Kazakh president Nursultan Nazarbayev concluded an economic partnership with French president Nicolas Sarkozy. In <strong>March 2011</strong> the Belgian Chamber adopted the widened penal settlement — the “buy-out law” — which allowed three Kazakh oligarchs, <strong>Patokh Chodiev</strong>, <strong>Alijan Ibragimov</strong> and <strong>Alexander Maskevitsj</strong>, to buy their way out of their trial in Belgium and escape prosecution.</p><p>A parliamentary inquiry committee “Kazakhgate” examined the file from <strong>2016</strong> to <strong>2018</strong>. It questioned the ethics of MR minister of state <strong>Armand De Decker</strong>, who died in <strong>2019</strong>; the opposition denounced a minimisation of the facts. On <strong>15 October 2020</strong> the Court of Cassation closed the Kazakhgate dossier: magistrate <strong>Jean-François Godbille</strong> and princess <strong>Lea</strong> were definitively cleared.</p><p>A separate investigation has targeted former European commissioner and Belgian minister <strong>Didier Reynders</strong> since <strong>December 2024</strong> for money laundering: he allegedly bought national lottery tickets in cash and deposited large cash sums, totalling about <strong>1 million euros</strong>. The National Lottery had flagged its suspicions in <strong>2022</strong>. On <strong>16 October 2025</strong> Reynders was questioned; on <strong>4 November 2025</strong> he was officially charged with money laundering. On <strong>2 September 2025</strong> the Brussels prosecutor announced it was re-examining his links with Russian oligarch <strong>Oleg Deripaska</strong>.</p>",
+    "sources_intro": "<a href=\"https://www.vrt.be/vrtnws/nl/2025/11/04/didier-reynders-verdacht-witwassen/\" target=\"_blank\" rel=\"noopener\">VRT: Didier Reynders officially charged with money laundering (4 November 2025)</a> · <a href=\"https://www.ftm.eu/articles/reynders-charged-in-money-laundering-probe\" target=\"_blank\" rel=\"noopener\">Follow the Money: Reynders charged in money-laundering probe</a> · <a href=\"https://euobserver.com/30344/belgium-to-probe-russia-links-of-former-eu-commissioner\" target=\"_blank\" rel=\"noopener\">EUobserver: Belgium probes Reynders' links with Russia (2 September 2025)</a> · <a href=\"https://www.vrt.be/vrtnws/nl/2018/03/28/parlementaire-onderzoekscommissie-kazachgate-bereikt-geen-unanim/\" target=\"_blank\" rel=\"noopener\">VRT: the parliamentary inquiry committee Kazakhgate (28 March 2018)</a> · <a href=\"https://www.standaard.be/nieuws/prinses-lea-en-topmagistraat-niet-vervolgd-in-kazachgate-zaak/47755692.html\" target=\"_blank\" rel=\"noopener\">De Standaard: the Court of Cassation closes the Kazakhgate dossier (15 October 2020)</a>",
+    "figures": [
+      [
+        "Didier Reynders",
+        "former European justice commissioner and former Belgian minister; charged with money laundering, he denies it"
+      ],
+      [
+        "Armand De Decker",
+        "MR minister of state, lawyer for the Kazakh trio; deceased"
+      ],
+      [
+        "Patokh Chodiev",
+        "Kazakh oligarch who, with Ibragimov and Maskevitsj, bought his way out of his trial"
+      ],
+      [
+        "Jean-François Godbille",
+        "senior magistrate, cleared by the Court of Cassation"
+      ],
+      [
+        "Oleg Deripaska",
+        "Russian oligarch whose links with Reynders are being re-examined by the Brussels prosecutor"
+      ]
+    ],
+    "timeline": [
+      [
+        "2010",
+        "Nazarbayev–Sarkozy economic partnership; three Kazakh oligarchs are prosecuted in Belgium.",
+        null
+      ],
+      [
+        "March 2011",
+        "The Chamber adopts the widened penal settlement (“buy-out law”); the trio buys its way out of the trial.",
+        true
+      ],
+      [
+        "March 2018",
+        "The parliamentary inquiry committee Kazakhgate concludes its work without unanimity.",
+        null
+      ],
+      [
+        "2019",
+        "Death of Armand De Decker.",
+        null
+      ],
+      [
+        "15 October 2020",
+        "The Court of Cassation closes the Kazakhgate dossier; Godbille and princess Lea are cleared.",
+        null
+      ],
+      [
+        "December 2024",
+        "A money-laundering investigation targeting Didier Reynders is opened.",
+        true
+      ],
+      [
+        "16 October 2025",
+        "Reynders is questioned by investigators.",
+        null
+      ],
+      [
+        "4 November 2025",
+        "Reynders is officially charged with money laundering.",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>about 1 million euros</strong> – total suspicious transactions attributed to Reynders (cash and lottery tickets)",
+      "<strong>700,000 euros</strong> – cash deposited into an ING account between 2008 and 2018",
+      "<strong>200,000 euros</strong> – purchases of National Lottery tickets",
+      "<strong>25,000 euros</strong> – payment transferred to princess Lea's charity fund in the Kazakhgate branch"
+    ],
+    "courts": [
+      [
+        "March 2011",
+        "The Belgian Chamber adopts the widened penal settlement allowing the Kazakh trio to buy its way out of the trial.",
+        null
+      ],
+      [
+        "15 October 2020",
+        "Court of Cassation: Godbille and princess Lea will not be prosecuted; the Kazakhgate dossier is closed.",
+        true
+      ],
+      [
+        "4 November 2025",
+        "Investigating judge Olivier Leroux officially charges Didier Reynders with money laundering.",
+        true
+      ]
+    ]
+  }
+}

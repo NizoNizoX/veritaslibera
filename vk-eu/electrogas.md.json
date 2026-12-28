@@ -1,0 +1,93 @@
+{
+  "slug": "electrogas",
+  "emoji": "⚡",
+  "title": "Electrogas: the power station and 17 Black",
+  "period": "2013–",
+  "desc": "The 2013 award of Malta's gas-fired power station to the Electrogas consortium, led by businessman Yorgen Fenech, is at the centre of a corruption case centred on his Dubai firm 17 Black. In February 2025 seven individuals and four companies were charged with corruption, trading in influence and criminal association.",
+  "kategoria": "Korupcia",
+  "country": "MT",
+  "themes": [
+    "korupcia",
+    "energetika"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2013,
+  "rok_koniec": null,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>In 2013 a consortium led by businessman <strong>Yorgen Fenech</strong> — a shareholder in Electrogas and owner of the Dubai-registered company <strong>17 Black</strong> — won a deal worth around <strong>€450 million</strong> to build and operate a gas-fired power station at Delimara, Malta's main source of electricity. Konrad Mizzi was energy minister at the time and Keith Schembri was chief of staff to prime minister Joseph Muscat. Investigative journalist Daphne Caruana Galizia reported on the deal and on the secret offshore companies linked to it before she was murdered in 2017.</p><p>Leaked documents indicated Fenech intended to use <strong>17 Black</strong> to funnel millions of euro to Schembri and Mizzi through secretive offshore structures in Panama. A magisterial inquiry led by magistrate <strong>Charmaine Galea</strong> completed its work in June 2024 and recommended criminal charges of bribery and money laundering. The Shift reported in July 2024 that Schembri used a fake email under the alias “Frank Pillow” to keep track of negotiations over the sale of Gasol's shares in the consortium.</p><p>On <strong>5 February 2025</strong> prosecutors charged seven individuals and four companies — including Schembri, Mizzi, Fenech, Electrogas shareholder <strong>Paul Apap Bologna</strong> and tanker agent <strong>Mario Pullicino</strong> — with corruption, trading in influence and criminal association; Mizzi was also charged with perjury. All pleaded not guilty and their assets were frozen. On <strong>27 February 2025</strong> magistrate <strong>Rachel Montebello</strong> ruled there was enough prima facie evidence for all the accused to face trial.</p>",
+    "sources_intro": "<a href=\"https://timesofmalta.com/article/schembri-mizzi-fenech-apap-bologna-others-charged-17-black.1104705\" target=\"_blank\" rel=\"noopener\">Times of Malta — Schembri, Mizzi, Fenech and others charged (5 February 2025)</a> · <a href=\"https://www.theguardian.com/world/article/2024/jun/05/criminal-charges-recommended-in-malta-government-corruption-inquiry\" target=\"_blank\" rel=\"noopener\">Guardian — inquiry recommends criminal charges (5 June 2024)</a> · <a href=\"https://www.theshiftnews.com/2024/07/13/exclusive-schembri-used-fake-email-to-manipulate-electrogas-negotiations\" target=\"_blank\" rel=\"noopener\">The Shift News — Schembri used a fake email (13 July 2024)</a> · <a href=\"https://timesofmalta.com/article/enough-evidence-schembri-mizzi-fenech-face-electrogas-trial-court.1105822\" target=\"_blank\" rel=\"noopener\">Times of Malta — enough evidence for an Electrogas trial</a>",
+    "figures": [
+      [
+        "Yorgen Fenech",
+        "businessman and Electrogas shareholder, owner of the Dubai company 17 Black; charged with corruption, trading in influence and criminal association"
+      ],
+      [
+        "Keith Schembri",
+        "chief of staff to prime minister Joseph Muscat, charged over the Electrogas deal"
+      ],
+      [
+        "Konrad Mizzi",
+        "energy minister at the time of the deal, charged with corruption and perjury"
+      ],
+      [
+        "Paul Apap Bologna",
+        "Electrogas shareholder, also charged in the case"
+      ],
+      [
+        "Charmaine Galea",
+        "the investigating magistrate whose inquiry recommended criminal charges"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "The Electrogas consortium, led by Yorgen Fenech, wins the gas-fired power station concession",
+        null
+      ],
+      [
+        "March 2018",
+        "Police begin investigating the case",
+        null
+      ],
+      [
+        "5 June 2024",
+        "Magistrate Charmaine Galea's inquiry is reported complete, recommending bribery and money-laundering charges",
+        true
+      ],
+      [
+        "13 July 2024",
+        "The Shift reports Schembri used a fake email to keep track of Electrogas negotiations",
+        null
+      ],
+      [
+        "5 February 2025",
+        "Seven individuals and four companies are charged; all plead not guilty",
+        true
+      ],
+      [
+        "27 February 2025",
+        "Magistrate Rachel Montebello finds enough prima facie evidence for the accused to stand trial",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>€450 million</strong> – the deal to build and operate the Delimara power station, as reported by Times of Malta",
+      "<strong>€18 million</strong> – the asset freeze imposed on Yorgen Fenech",
+      "<strong>€12 million</strong> – the asset freeze imposed on each of Schembri, Mizzi, Tonna and Cini"
+    ],
+    "courts": [
+      [
+        "5 February 2025",
+        "Seven individuals and four companies are arraigned and plead not guilty; the court freezes their assets",
+        null
+      ],
+      [
+        "27 February 2025",
+        "The court finds enough prima facie evidence for all the accused to be placed under the bill of indictment",
+        true
+      ]
+    ]
+  },
+  "overeno": "2026-12-28"
+}

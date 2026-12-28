@@ -1,0 +1,44 @@
+{
+  "slug": "bpost-krantencontract",
+  "emoji": "📮",
+  "title": "Bpost: zmanipulovaný kontrakt na noviny",
+  "period": "2021–",
+  "desc": "13. februára 2026 Belgický úrad pre hospodársku súťaž uložil pokuty vo výške 11 898 483 eur za manipuláciu koncesie na distribúciu tlače: 7,8 milióna eur pre Mediahuis, 3,8 milióna pre DPG Media a 323 486 eur pre PPP. bpost, ktorý dohodu s konkurentom sám nahlásil, sa pokute vyhol.",
+  "kategoria": "Verejné financie",
+  "country": "BE",
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p><strong>Krantencontract</strong> („novinový kontrakt“) je koncesia, ktorou belgický štát dotuje bpost, historického poštového operátora, na distribúciu tlače po celej krajine – približne <strong>170 miliónov eur</strong> ročne. V roku <strong>2021</strong>, pred udelením koncesie na roky <strong>2023-2027</strong>, uzavreli bpost a jeho konkurent <strong>PPP</strong> dohodu: PPP stiahne svoju ponuku výmenou za dodatočné objemy novín od vydavateľov DPG Media a Mediahuis (70 000 novín navyše, najmä v Gente), takže bpost zostal jediným kandidátom. Dohodu, ktorú odhalil interný audit, opisujú interné e-maily pod názvom „Project Cleopatra“.</p><p>Škandál prepukol v roku <strong>2022</strong>: z bpostu odišlo viacero manažérov vrátane generálneho riaditeľa <strong>Dirka Tireza</strong>. Dvojka skupiny <strong>Jean Muls</strong>, ktorý na dohodu interne upozornil, dostal v októbri 2022 výpoveď s odstupným 620 000 eur. <strong>23. apríla 2025</strong> bruselský pracovný súd označil prepustenie za nezákonné a nariadil bpostu vyplatiť mu <strong>200 000 eur</strong> – čo zodpovedá 17 týždňom mzdy – pričom výpoveď označil za „manéver s cieľom umlčať ho“.</p><p><strong>13. februára 2026</strong> Belgický úrad pre hospodársku súťaž (ABC) kauzu uzavrel a uložil pokuty v celkovej výške <strong>11 898 483 eur</strong>: <strong>7,8 milióna eur</strong> pre Mediahuis, <strong>3,8 milióna eur</strong> pre DPG Media, <strong>323 486 eur</strong> pre PPP a <strong>6 300 eur</strong> pre dvoch bývalých zamestnancov bpostu. bpost, ktorý porušenie nahlásil v rámci programu zhovievavosti, sa vyhol akejkoľvek pokute a prokuratúra trestnú vetvu prípadu odložila.</p>",
+    "sources_intro": "<a href='https://www.abc-bma.be/sites/default/files/content/download/files/20260213_ComPres_6_ABC.pdf'>ABC — tlačová správa o novinovom kontrakte (13. február 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2026/02/13/bpost-boete-krantencontract'>VRT — bpost sa vyhol pokute, vydavatelia potrestaní (13. február 2026)</a> · <a href='https://www.vrt.be/vrtnws/nl/2025/04/23/bpost-ontslag-uitspraak-muls'>VRT — bývalá dvojka bpostu vyhrala spor (23. apríl 2025)</a> · <a href='https://brusselssignal.eu/2025/04/bpost-fined-for-sacking-ceo-who-flagged-fraud'>Brussels Signal — bpost fined for sacking executive who flagged fraud</a>",
+    "figures": [
+      ["Jean Muls", "bývalá dvojka bpostu a generálny riaditeľ bpost Belgicko; v októbri 2022 dostal výpoveď a 23. apríla 2025 dosiahol, že pracovný súd nariadil bpostu vyplatiť mu 200 000 eur za nezákonné prepustenie"],
+      ["Dirk Tirez", "generálny riaditeľ bpostu do roku 2022; po škandále odstúpil a nedostal žiadnu pokutu, pretože spolupracoval pri vyšetrovaní úradu"],
+      ["Damien Gerard", "generálny audítor Belgického úradu pre hospodársku súťaž; oznámil rozhodnutie z 13. februára 2026"],
+      ["Gert Ysebaert", "generálny riaditeľ Mediahuis; priznáva, že jeho firma v tomto prípade urobila chybu"]
+    ],
+    "timeline": [
+      ["2021", "Pred udelením koncesie na distribúciu tlače 2023-2027 sa bpost a konkurent PPP dohodnú, že PPP nepodá ponuku, výmenou za dodatočné objemy novín; bpost zostane jediným kandidátom na dotácie.", true],
+      ["január 2022", "Jean Muls, dvojka bpostu, sa dozvie o dohode; koncom marca 2022 o tom bez dôkazov informuje generálneho riaditeľa Dirka Tireza.", null],
+      ["október 2022", "Jean Muls dostane výpoveď s odstupným 620 000 eur; považuje to za manéver s cieľom umlčať ho.", null],
+      ["koniec 2022", "Belgický úrad pre hospodársku súťaž otvorí vyšetrovanie manipulácie krantencontractu.", null],
+      ["leto 2024", "Vyšetrovanie úradu je ukončené, no stanovenie pokút sa naťahuje.", null],
+      ["23. apríl 2025", "Bruselský pracovný súd označí prepustenie Jeana Mulsa za nezákonné a nariadi bpostu vyplatiť mu 200 000 eur, teda 17 týždňov mzdy.", true],
+      ["13. február 2026", "Belgický úrad pre hospodársku súťaž uloží pokuty 11 898 483 eur: Mediahuis (7,8 milióna), DPG Media (3,8 milióna), PPP (323 486 eur) a dvom bývalým zamestnancom bpostu (6 300 eur); bpost, ktorý fakty nahlásil, sa pokute vyhne.", true]
+    ],
+    "financial": [
+      "<strong>11 898 483 eur</strong> – celková pokuta uložená 13. februára 2026 spoločnostiam DPG Media, Mediahuis a PPP",
+      "<strong>7,8 milióna eur</strong> – pokuta pre Mediahuis",
+      "<strong>3,8 milióna eur</strong> – pokuta pre DPG Media",
+      "<strong>323 486 eur</strong> – pokuta pre PPP",
+      "<strong>6 300 eur</strong> – celková pokuta pre dvoch bývalých zamestnancov bpostu"
+    ],
+    "courts": [
+      ["23. apríl 2025", "Bruselský pracovný súd: prepustenie Jeana Mulsa je nezákonné, bpost mu musí vyplatiť 200 000 eur", true],
+      ["13. február 2026", "Belgický úrad pre hospodársku súťaž: pokuta 11 898 483 eur pre DPG Media, Mediahuis a PPP; bpost je vďaka zhovievavosti od pokuty oslobodený", true]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "stav": "behí"
+}

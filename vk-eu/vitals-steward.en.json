@@ -1,0 +1,114 @@
+{
+  "slug": "vitals-steward",
+  "emoji": "🏥",
+  "title": "Vitals and Steward: the hospitals concession",
+  "period": "2015–",
+  "desc": "In 2015 Malta's government handed three state hospitals — Gozo General, St Luke's and Karin Grech — to Vitals Global Healthcare in a concession the Guardian put at €4 billion; Steward Health Care took it over in 2018. Courts later annulled the deal as fraudulent, and former prime minister Joseph Muscat and others face corruption charges.",
+  "kategoria": "Korupcia",
+  "country": "MT",
+  "themes": [
+    "korupcia",
+    "zdravie_pandemia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2015,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "owTli8aeODQ",
+      "No due diligence on Vitals before award of hospitals, Nexia boss admits",
+      "MaltaToday interview on the missing checks before the hospitals deal."
+    ],
+    [
+      "op97N4TFPcI",
+      "PN questions deal struck over Gozo hospital privatisation",
+      "Nationalist Party questions the Gozo hospital deal."
+    ],
+    [
+      "hxJGG_0Gyi0",
+      "The privatisation of hospitals (part 1)",
+      "Explainer on the privatisation of the three hospitals."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>In 2015 the government of Malta, then led by prime minister <strong>Joseph Muscat</strong>, awarded the management of three state hospitals — <strong>Gozo General, St Luke's and Karin Grech</strong> — to the private firm <strong>Vitals Global Healthcare (VGH)</strong>, a company with no prior history in healthcare, in a <strong>30</strong>-year concession the Guardian put at <strong>€4 billion</strong>. The investigative journalist <strong>Daphne Caruana Galizia</strong>, later murdered in 2017, reported on the deal, and a court would later describe the concession as “fraudulently contrived”.</p><p>The concession passed to the US healthcare firm <strong>Steward Health Care</strong> in 2018. The National Audit Office, in three reports between 2020 and 2023, found that the government had paid the concessionaire <strong>€456 million</strong> between June 2016 and the end of 2021, and criticised the opacity around the change of control. In February 2023 a court rescinded the deed and annulled the concession agreements, finding the milestones had not been met and the deal was fraudulent; Steward appealed.</p><p>On <strong>9 May 2024</strong> Muscat was charged with accepting bribes, corruption in public office and money laundering, while deputy prime minister <strong>Chris Fearne</strong>, central bank governor <strong>Edward Scicluna</strong>, former chief of staff <strong>Keith Schembri</strong> and former minister <strong>Konrad Mizzi</strong> also faced charges. MaltaToday published the <strong>1,200</strong>-page magisterial inquiry on 26 May 2024. On <strong>16 October 2025</strong> a court ruled there was sufficient prima facie evidence for former Vitals and Steward CEO <strong>Armin Ernst</strong> to stand trial on fraud, bribery, money laundering and misappropriation; he has pleaded not guilty.</p>",
+    "sources_intro": "<a href=\"https://maltatoday.com.mt/news/national/129376/were_publishing_the_vitals_inquiry__heres_what_you_need_to_know\" target=\"_blank\" rel=\"noopener\">MaltaToday — the 1,200-page Vitals inquiry published (26 May 2024)</a> · <a href=\"https://nao.gov.mt/2023/05/15/an-audit-of-matters-relating-to-the-concession-awarded-to-vitals-global-healthcare-by-government-part-3-steward-health-care-assumes-control-of-the-concession/\" target=\"_blank\" rel=\"noopener\">National Audit Office — audit of the Vitals concession (15 May 2023)</a> · <a href=\"https://theguardian.com/world/article/2024/may/09/maltas-former-prime-minister-charged-with-corruption-over-hospital-scandal\" target=\"_blank\" rel=\"noopener\">Guardian — former PM Muscat charged over the hospitals scandal (9 May 2024)</a> · <a href=\"https://maltatoday.com.mt/news/court_and_police/137617/armin_ernst_to_stand_trial_over_hospital_concession_corruption_charges\" target=\"_blank\" rel=\"noopener\">MaltaToday — Armin Ernst to stand trial (16 October 2025)</a> · <a href=\"https://timesofmalta.com/article/live-blog-joseph-muscat-back-court-vitals-hospitals-criminal-case.1094415\" target=\"_blank\" rel=\"noopener\">Times of Malta — Muscat back in court in the Vitals case</a>",
+    "figures": [
+      [
+        "Joseph Muscat",
+        "former prime minister, charged in May 2024 with accepting bribes, corruption in public office and money laundering"
+      ],
+      [
+        "Armin Ernst",
+        "former CEO of Vitals Global Healthcare and Steward Health Care; in October 2025 a court found sufficient prima facie evidence for him to stand trial on fraud, bribery, money laundering and misappropriation"
+      ],
+      [
+        "Keith Schembri",
+        "former chief of staff at the Office of the Prime Minister, charged with money laundering, soliciting bribes and corruption"
+      ],
+      [
+        "Konrad Mizzi",
+        "former minister, charged with money laundering, soliciting bribes and corruption"
+      ],
+      [
+        "Chris Fearne",
+        "deputy prime minister at the time, charged with fraud, misappropriation and fraudulent gain"
+      ]
+    ],
+    "timeline": [
+      [
+        "2015",
+        "The Muscat government awards the hospitals concession to Vitals Global Healthcare",
+        null
+      ],
+      [
+        "2018",
+        "Steward Health Care assumes control of the concession",
+        null
+      ],
+      [
+        "15 May 2023",
+        "The NAO publishes the third part of its audit of the Vitals concession",
+        null
+      ],
+      [
+        "9 May 2024",
+        "Former prime minister Joseph Muscat is charged with corruption over the hospitals deal",
+        true
+      ],
+      [
+        "26 May 2024",
+        "MaltaToday publishes the 1,200-page magisterial inquiry",
+        true
+      ],
+      [
+        "16 October 2025",
+        "A court finds sufficient prima facie evidence for Armin Ernst to stand trial",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>€4 billion</strong> – the Guardian's conservative estimate of the hospitals deal value",
+      "<strong>€456 million</strong> – what the government paid the concessionaire between June 2016 and the end of 2021, per the NAO",
+      "<strong>€100 million</strong> – the government's liability to the concessionaire in case the concession agreements were annulled by a court, flagged by the NAO"
+    ],
+    "courts": [
+      [
+        "February 2023",
+        "A court rescinds the deed and annuls the concession agreements, finding the milestones were not met and the deal was fraudulently contrived; Steward appeals",
+        null
+      ],
+      [
+        "9 May 2024",
+        "Muscat is arraigned on corruption charges; the case proceeds through a magisterial inquiry",
+        null
+      ],
+      [
+        "16 October 2025",
+        "The Court of Magistrates finds sufficient prima facie evidence for Armin Ernst to stand trial on fraud, bribery, money laundering and misappropriation",
+        true
+      ]
+    ]
+  },
+  "kategoria_en": "Corruption"
+}

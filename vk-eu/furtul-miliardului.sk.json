@@ -1,0 +1,120 @@
+{
+  "slug": "furtul-miliardului",
+  "emoji": "🏦",
+  "title": "Krádež storočia: 1 miliarda z moldavských bánk",
+  "period": "2012–",
+  "desc": "Medzi rokmi 2012 a 2014 sa z troch najväčších bánk Moldavska — Banca de Economii, Banca Sociala a Unibank — stratila približne 1 miliarda dolárov, teda osmina HDP krajiny, v škandále známom ako „krádež storočia“. Podnikateľovi Veaceslavovi Platonovi, politikovi Ilanovi Șorovi a ďalším už súdy vymerali tresty, štát sa pritom stále snaží peniaze vymôcť.",
+  "kategoria": "Verejné financie",
+  "country": "MD",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2012,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "fUO8NmeEw1U",
+      "10 rokov od bankového podvodu: ako (ne)prebieha vyšetrovanie",
+      "Ziarul de Gardă sa obzerá za desaťročím od krádeže storočia."
+    ],
+    [
+      "0_dsNQG3HOI",
+      "Dorin Drăguțanu, bývalý guvernér Národnej banky, vypočúvaný v kauze krádeže",
+      "Jurnal TV: bývalého guvernéra centrálnej banky vypočúvali v spise o miliardovom podvode."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Medzi rokmi <strong>2012 a 2014</strong> sa z troch najväčších bánk krajiny — <strong>Banca de Economii (BEM)</strong>, Banca Sociala a Unibank — cez pochybné úvery, výmeny aktív a akcionárske dohody vyviedla približne <strong>1 miliarda dolárov</strong>, teda ekvivalent osminy hrubého domáceho produktu Moldavska. Škandál, ktorý miestni poznajú ako „<strong>krádež storočia</strong>“, vyvolal pouličné protesty, Medzinárodný menový fond aj Európska únia zmrazili pomoc a lei klesol na rekordné minimá. Vyšetrovanie identifikovalo približne <strong>40</strong> osôb, ktoré zo schémy profitovali alebo ju uľahčili.</p><p>Podnikateľa <strong>Veaceslava Platona</strong> zadržali v júli 2016 a v apríli 2017 ho súd Buiucani v Kišiňove odsúdil na <strong>18 rokov</strong> za spreneveru približne <strong>800 miliónov lei</strong> z BEM. Bývalého úradujúceho šéfa BEM odsúdili v januári 2024 na <strong>10 rokov</strong> a prikázali mu zaplatiť <strong>100 miliónov dolárov</strong> ako náhradu škody; Centrálny odvolací súd tento rozsudok potvrdil <strong>8. júla 2026</strong>.</p><p><strong>13. apríla 2023</strong> Kišiňovský odvolací súd právoplatne odsúdil podnikateľa a politika <strong>Ilana Șora</strong> na <strong>15 rokov</strong> a prikázal mu vrátiť vyše <strong>5,2 miliardy lei</strong>. V júni 2025 dvoch správcov firiem odsúdili na <strong>15 rokov</strong> a <strong>8 rokov a 6 mesiacov</strong> za podvod a pranie špinavých peňazí v kauze BEM.</p>",
+    "sources_intro": "<a href=\"https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/chisinau-court-appeals-definitively-sentenced-ilan-sor-15-years\" target=\"_blank\" rel=\"noopener\">Protikorupčná prokuratúra — Ilan Șor právoplatne odsúdený na 15 rokov</a> · <a href=\"https://www.moldpres.md/eng/society/court-of-appeal-upholds-sentence-in-case-of-former-bem-head-10-years-in-prison-and-100-million-dollars-in-damages\" target=\"_blank\" rel=\"noopener\">Moldpres — bývalý šéf BEM: 10 rokov a 100 miliónov dolárov náhrady (8. júla 2026)</a> · <a href=\"https://cna.md/en/press-releases/bem-case-two-individuals-investigated-nac-and-ap-were-sentenced-fraud-and-money\" target=\"_blank\" rel=\"noopener\">Národné protikorupčné centrum — dvaja odsúdení v kauze BEM</a> · <a href=\"https://www.reuters.com/article/moldova-banking-platon/moldovan-businessman-jailed-for-role-in-1-billion-bank-fraud-idINL8N1HS3T0/\" target=\"_blank\" rel=\"noopener\">Reuters — Platon uväznený za úlohu v podvode za 1 miliardu dolárov</a> · <a href=\"https://www.intellinews.com/moldovan-court-sentences-raider-platon-in-connection-to-1bn-bank-fraud-119957/\" target=\"_blank\" rel=\"noopener\">IntelliNews — Platon odsúdený v súvislosti s podvodom za 1 mld. dolárov</a>",
+    "figures": [
+      [
+        "Veaceslav Platon",
+        "podnikateľ, v roku 2017 odsúdený na 18 rokov za spreneveru približne 800 miliónov lei z BEM"
+      ],
+      [
+        "Ilan Șor",
+        "podnikateľ a politik, v roku 2023 právoplatne odsúdený na 15 rokov a zaviazaný vrátiť vyše 5,2 miliardy lei"
+      ],
+      [
+        "Bývalý úradujúci šéf BEM",
+        "odsúdený na 10 rokov a 100 miliónov dolárov náhrady, potvrdené v júli 2026"
+      ],
+      [
+        "Vlad Filat",
+        "bývalý premiér, v roku 2016 uväznený na 9 rokov v súvislosti s podvodom"
+      ]
+    ],
+    "timeline": [
+      [
+        "2012–2014",
+        "Z Banca de Economii, Banca Sociala a Unibank sa vyvedie približne 1 miliarda dolárov — osmina HDP Moldavska",
+        null
+      ],
+      [
+        "2015–2016",
+        "Tri banky skrachujú a vláda vydá dlhopisy za 680 miliónov dolárov na pokrytie strát",
+        null
+      ],
+      [
+        "apríl 2017",
+        "Súd Buiucani odsudzuje Veaceslava Platona na 18 rokov za spreneveru približne 800 miliónov lei z BEM",
+        true
+      ],
+      [
+        "13. apríla 2023",
+        "Kišiňovský odvolací súd právoplatne odsudzuje Ilana Șora na 15 rokov a prikazuje mu vrátiť vyše 5,2 miliardy lei",
+        true
+      ],
+      [
+        "29. januára 2024",
+        "Kišiňovský súd odsudzuje bývalého úradujúceho šéfa BEM na 10 rokov a 100 miliónov dolárov náhrady",
+        null
+      ],
+      [
+        "5. júna 2025",
+        "Dvoch správcov firiem odsudzujú v kauze BEM na 15 rokov a 8 rokov a 6 mesiacov",
+        true
+      ],
+      [
+        "8. júla 2026",
+        "Centrálny odvolací súd potvrdzuje rozsudok bývalého šéfa BEM",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>1 miliarda dolárov</strong> – suma vyvedená z BEM, Banca Sociala a Unibank medzi rokmi 2012 a 2014, osmina HDP Moldavska",
+      "<strong>800 miliónov lei</strong> – suma, ktorú podľa rozsudku Platon spreneveril z BEM",
+      "<strong>5,2 miliardy lei</strong> – suma, ktorú mal Ilan Șor vrátiť",
+      "<strong>100 miliónov dolárov</strong> – náhrada škody, ktorú mal zaplatiť bývalý šéf BEM",
+      "<strong>680 miliónov dolárov</strong> – dlhopisy vydané vládou na pokrytie strát bánk"
+    ],
+    "courts": [
+      [
+        "apríl 2017",
+        "Súd Buiucani odsudzuje Veaceslava Platona na 18 rokov za podvod a pranie špinavých peňazí; musí vrátiť približne 800 miliónov lei",
+        null
+      ],
+      [
+        "13. apríla 2023",
+        "Kišiňovský odvolací súd právoplatne odsudzuje Ilana Șora na 15 rokov a prikazuje vrátiť vyše 5,2 miliardy lei",
+        true
+      ],
+      [
+        "29. januára 2024",
+        "Kišiňovský súd odsudzuje bývalého úradujúceho šéfa BEM na 10 rokov a 100 miliónov dolárov náhrady",
+        null
+      ],
+      [
+        "5. júna 2025",
+        "Kišiňovský súd, sídlo Buiucani, odsudzuje dvoch správcov na 15 rokov a 8 rokov a 6 mesiacov za podvod a pranie špinavých peňazí",
+        null
+      ],
+      [
+        "8. júla 2026",
+        "Centrálny odvolací súd potvrdzuje 10-ročný trest a 100 miliónov dolárov náhrady bývalého šéfa BEM",
+        true
+      ]
+    ]
+  }
+}

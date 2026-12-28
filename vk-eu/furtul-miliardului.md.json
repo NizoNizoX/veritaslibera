@@ -1,0 +1,121 @@
+{
+  "slug": "furtul-miliardului",
+  "emoji": "🏦",
+  "title": "The theft of the century: $1bn bank fraud",
+  "period": "2012–",
+  "desc": "Between 2012 and 2014 about $1 billion — an eighth of Moldova's GDP — was siphoned from the country's three largest banks, Banca de Economii, Banca Sociala and Unibank, in a scandal known as the 'theft of the century'. Sentences have since been handed to businessman Veaceslav Platon, politician Ilan Șor and others, while the state is still trying to recover the money.",
+  "kategoria": "Verejné financie",
+  "country": "MD",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2012,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "fUO8NmeEw1U",
+      "10 years since the bank fraud: how the investigation is (not) going",
+      "Ziarul de Gardă looks back at the decade since the theft of the century."
+    ],
+    [
+      "0_dsNQG3HOI",
+      "Dorin Drăguțanu, former governor of the National Bank, heard in the theft case",
+      "Jurnal TV: the former central bank governor questioned in the billion-dollar fraud file."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>Between <strong>2012 and 2014</strong> about <strong>$1 billion</strong> — the equivalent of an eighth of Moldova's gross domestic product — was siphoned out of the country's three largest banks, <strong>Banca de Economii (BEM)</strong>, Banca Sociala and Unibank, through dodgy loans, asset swaps and shareholder deals. The scandal, known locally as the “<strong>theft of the century</strong>”, triggered street protests, saw the International Monetary Fund and the European Union freeze aid, and sent the leu to record lows. An investigation identified around <strong>40</strong> people who benefited from or facilitated the scheme.</p><p>The businessman <strong>Veaceslav Platon</strong> was detained in July 2016 and, in April 2017, the Buiucani court in Chișinău sentenced him to <strong>18 years</strong> for embezzling around <strong>800 million lei</strong> from BEM. The former acting head of BEM was sentenced in January 2024 to <strong>10 years</strong> and ordered to pay <strong>$100 million</strong> in damages; the Central Court of Appeal upheld that sentence on 8 July 2026.</p><p>On <strong>13 April 2023</strong> the Chișinău Court of Appeals definitively sentenced the businessman and politician <strong>Ilan Șor</strong> to <strong>15 years</strong> in prison and ordered him to repay more than <strong>5.2 billion lei</strong>. In June 2025 two company administrators were sentenced to <strong>15 years</strong> and <strong>8 years and 6 months</strong> for fraud and money laundering in the BEM case.</p>",
+    "sources_intro": "<a href=\"https://procuratura.md/anticoruptie/en/comunicate/comunicate-de-presa/chisinau-court-appeals-definitively-sentenced-ilan-sor-15-years\" target=\"_blank\" rel=\"noopener\">Anti-Corruption Prosecutor's Office — Ilan Șor definitively sentenced to 15 years</a> · <a href=\"https://www.moldpres.md/eng/society/court-of-appeal-upholds-sentence-in-case-of-former-bem-head-10-years-in-prison-and-100-million-dollars-in-damages\" target=\"_blank\" rel=\"noopener\">Moldpres — former BEM head: 10 years and $100 million in damages (8 July 2026)</a> · <a href=\"https://cna.md/en/press-releases/bem-case-two-individuals-investigated-nac-and-ap-were-sentenced-fraud-and-money\" target=\"_blank\" rel=\"noopener\">National Anti-Corruption Centre — two sentenced in the BEM case</a> · <a href=\"https://www.reuters.com/article/moldova-banking-platon/moldovan-businessman-jailed-for-role-in-1-billion-bank-fraud-idINL8N1HS3T0/\" target=\"_blank\" rel=\"noopener\">Reuters — Platon jailed for role in $1 billion bank fraud</a> · <a href=\"https://www.intellinews.com/moldovan-court-sentences-raider-platon-in-connection-to-1bn-bank-fraud-119957/\" target=\"_blank\" rel=\"noopener\">IntelliNews — Platon sentenced over the 1bn bank fraud</a>",
+    "figures": [
+      [
+        "Veaceslav Platon",
+        "businessman, sentenced in 2017 to 18 years for embezzling around 800 million lei from BEM"
+      ],
+      [
+        "Ilan Șor",
+        "businessman and politician, definitively sentenced in 2023 to 15 years and ordered to repay over 5.2 billion lei"
+      ],
+      [
+        "Former acting head of BEM",
+        "sentenced to 10 years and $100 million in damages, upheld in July 2026"
+      ],
+      [
+        "Vlad Filat",
+        "former prime minister, jailed for 9 years in 2016 in connection with the fraud"
+      ]
+    ],
+    "timeline": [
+      [
+        "2012–2014",
+        "About $1 billion is siphoned from Banca de Economii, Banca Sociala and Unibank — an eighth of Moldova's GDP",
+        null
+      ],
+      [
+        "2015–2016",
+        "The three banks go bankrupt and the government issues $680 million in bonds to cover the losses",
+        null
+      ],
+      [
+        "April 2017",
+        "The Buiucani court sentences Veaceslav Platon to 18 years for embezzling around 800 million lei from BEM",
+        true
+      ],
+      [
+        "13 April 2023",
+        "The Chișinău Court of Appeals definitively sentences Ilan Șor to 15 years and orders him to repay over 5.2 billion lei",
+        true
+      ],
+      [
+        "29 January 2024",
+        "The Chișinău Court sentences the former acting head of BEM to 10 years and $100 million in damages",
+        null
+      ],
+      [
+        "5 June 2025",
+        "Two company administrators are sentenced to 15 years and 8 years and 6 months in the BEM case",
+        true
+      ],
+      [
+        "8 July 2026",
+        "The Central Court of Appeal upholds the former BEM head's sentence",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>$1 billion</strong> – the sum stolen from BEM, Banca Sociala and Unibank between 2012 and 2014, an eighth of Moldova's GDP",
+      "<strong>800 million lei</strong> – the amount Platon was convicted of embezzling from BEM",
+      "<strong>5.2 billion lei</strong> – the amount Ilan Șor was ordered to repay",
+      "<strong>$100 million</strong> – the damages the former BEM head was ordered to pay",
+      "<strong>$680 million</strong> – bonds issued by the government to cover the banks' losses"
+    ],
+    "courts": [
+      [
+        "April 2017",
+        "The Buiucani court sentences Veaceslav Platon to 18 years for fraud and money laundering; he must repay around 800 million lei",
+        null
+      ],
+      [
+        "13 April 2023",
+        "The Chișinău Court of Appeals definitively sentences Ilan Șor to 15 years and orders repayment of over 5.2 billion lei",
+        true
+      ],
+      [
+        "29 January 2024",
+        "The Chișinău Court sentences the former acting head of BEM to 10 years and $100 million in damages",
+        null
+      ],
+      [
+        "5 June 2025",
+        "The Chișinău Court, Buiucani headquarters, sentences two administrators to 15 years and 8 years and 6 months for fraud and money laundering",
+        null
+      ],
+      [
+        "8 July 2026",
+        "The Central Court of Appeal upholds the 10-year sentence and $100 million damages of the former BEM head",
+        true
+      ]
+    ]
+  },
+  "overeno": "2026-12-28"
+}

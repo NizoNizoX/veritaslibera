@@ -1,0 +1,47 @@
+{
+  "slug": "britta-nielsen",
+  "emoji": "💸",
+  "title": "Britta Nielsen: fraud at the Social Board",
+  "period": "1993–2020",
+  "desc": "Britta Nielsen worked for 40 years at Socialstyrelsen, where she managed public grants for vulnerable citizens. In 2018 she was charged with having embezzled at least 117 million kroner since 1993, and in February 2020 the Copenhagen City Court sentenced her to 6.5 years in prison.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "country": "DK",
+  "videoUrls": [
+    ["naFWNX3509c", "KOVA", "Explainer on how Britta Nielsen defrauded the state of 117 million kroner"],
+    ["F5oybecf0YM", "Bag Sagsakten", "How Britta Nielsen received a medal while the money disappeared"]
+  ],
+  "sections": {
+    "intro": "<p><strong>Britta Nielsen</strong> worked for <strong>40 years</strong> as an office clerk at <strong>Socialstyrelsen</strong>, the national board that distributes grants to vulnerable groups. Her job was to pay out funds to organisations such as the Danish Cystic Fibrosis Association and the Danish Deaf Association, and in 2017 she received an official silver medal of merit for her service. In August 2018 she was dismissed and charged with <strong>gross data fraud</strong>: according to the prosecution she had created fictitious projects and channelled grant money into her own bank accounts.</p><p>New investigations by the Ministry of Children and Social Affairs showed that the amount had risen to around <strong>121 million kroner</strong> and that the fraud probably began as early as <strong>1993</strong>. Britta Nielsen fled to <strong>South Africa</strong>, but was placed on an international wanted list via Interpol, arrested and extradited to Denmark in November 2018. According to TV 2, she defrauded the state for <strong>25 years</strong>, siphoning off at least <strong>117 million kroner</strong>, and channelled much of the money on to her three children in the form of, among other things, expensive horses, luxury cars and houses in South Africa.</p><p>On <strong>18 February 2020</strong> the Copenhagen City Court sentenced her to <strong>6.5 years</strong>' unconditional imprisonment for defrauding 117 million kroner. On <strong>26 February 2020</strong> the prosecution service announced it would not appeal, and the sentence therefore stood. On <strong>13 October 2021</strong> the Eastern High Court sentenced her three adult children to prison for gross handling of stolen goods totalling around <strong>51 million kroner</strong>.</p>",
+    "sources_intro": "<a href='https://anklagemyndigheden.dk/dom-i-britta-nielsen-sag-staar-ved-magt/'>Anklagemyndigheden — the Britta Nielsen verdict stands</a> · <a href='https://www.bbc.com/news/world-europe-51544121'>BBC — Danish social worker convicted of stealing 117 million kroner (18 February 2020)</a> · <a href='https://www.theguardian.com/world/2020/feb/18/danish-social-worker-jailed-britta-nielsen'>The Guardian — Danish social worker jailed for 6.5 years</a> · <a href='https://www.dr.dk/nyheder/indland/beloebet-stiger-i-britta-nielsen-sag-mistaenkt-svindel-siden-1993'>DR — the amount keeps rising in the Britta Nielsen case: suspected fraud since 1993</a> · <a href='https://nyheder.tv2.dk/krimi/2021-10-13-landsretten-sender-britta-nielsens-boern-i-faengsel'>TV 2 — the high court sends Britta Nielsen's children to prison (13 October 2021)</a>",
+    "figures": [
+      ["Britta Nielsen", "office clerk at Socialstyrelsen for 40 years; sentenced in February 2020 to 6.5 years in prison for defrauding at least 117 million kroner; fled to South Africa and was extradited in November 2018"],
+      ["Kirsten Dyrman", "state prosecutor at the State Prosecutor for Serious Economic and International Crime (SØIK); said the 6.5-year sentence would not be appealed"],
+      ["Kia Reumert", "state prosecutor; called the case one of the gravest instances of financial crime in Danish history"]
+    ],
+    "timeline": [
+      ["1993", "According to new investigations, Britta Nielsen probably began defrauding the grant scheme as early as 1993.", null],
+      ["2017", "She receives an official silver medal of merit for her service.", null],
+      ["August 2018", "Britta Nielsen is dismissed and charged with gross data fraud; she flees to South Africa.", true],
+      ["November 2018", "She is arrested and extradited to Denmark after an international wanted notice via Interpol.", null],
+      ["18 February 2020", "The Copenhagen City Court sentences her to 6.5 years' unconditional imprisonment for defrauding 117 million kroner.", true],
+      ["26 February 2020", "The prosecution service announces it will not appeal, and the sentence stands.", null],
+      ["13 October 2021", "The Eastern High Court sentences her three adult children to prison for gross handling of stolen goods totalling around 51 million kroner.", true]
+    ],
+    "financial": [
+      "<strong>117 million kroner</strong> – the amount the Copenhagen City Court found in February 2020 that Britta Nielsen had at least defrauded",
+      "<strong>121 million kroner</strong> – the upwardly revised amount according to new investigations by the Ministry of Children and Social Affairs",
+      "<strong>51 million kroner</strong> – gross handling of stolen goods for which her three children were together convicted in the Eastern High Court",
+      "<strong>66 accounts</strong> – the number of accounts at nine banks that Britta Nielsen controlled, according to the investigations"
+    ],
+    "courts": [
+      ["18 February 2020", "Copenhagen City Court: 6.5 years' unconditional imprisonment for gross data fraud and defrauding 117 million kroner", true],
+      ["26 February 2020", "The prosecution service declines to appeal, and the sentence stands", null],
+      ["13 October 2021", "Eastern High Court: Britta Nielsen's three children are sentenced to prison for gross handling of stolen goods totalling about 51 million kroner", true]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 1993,
+  "rok_koniec": 2020,
+  "stav": "uzavreté (právoplatné)"
+}

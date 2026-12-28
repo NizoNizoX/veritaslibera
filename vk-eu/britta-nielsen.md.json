@@ -1,0 +1,47 @@
+{
+  "slug": "britta-nielsen",
+  "emoji": "💸",
+  "title": "Britta Nielsen: svindel i Socialstyrelsen",
+  "period": "1993–2020",
+  "desc": "Britta Nielsen arbejdede i 40 år i Socialstyrelsen, hvor hun forvaltede offentlige tilskud til udsatte borgere. I 2018 blev hun sigtet for siden 1993 at have svindlet for mindst 117 millioner kroner, og i februar 2020 idømte Københavns Byret hende 6,5 års fængsel.",
+  "kategoria": "Verejné financie",
+  "country": "DK",
+  "videoUrls": [
+    ["naFWNX3509c", "KOVA", "Gennemgang af, hvordan Britta Nielsen svindlede staten for 117 millioner kroner"],
+    ["F5oybecf0YM", "Bag Sagsakten", "Om hvordan Britta Nielsen fik en medalje, mens pengene forsvandt"]
+  ],
+  "sections": {
+    "intro": "<p><strong>Britta Nielsen</strong> arbejdede i <strong>40 år</strong> som kontorfuldmægtig i <strong>Socialstyrelsen</strong>, den statslige styrelse, der fordeler tilskud til udsatte grupper. Hun stod for at udbetale midler til organisationer som Cystisk Fibrose Foreningen og Danske Døves Landsforbund, og i 2017 modtog hun en officiel sølvmedalje for tro tjeneste. I august 2018 blev hun fyret og sigtet for <strong>grovt databedrageri</strong>: ifølge anklagemyndigheden havde hun oprettet fiktive projekter og kanaliseret tilskudsmidler til sine egne bankkonti.</p><p>Nye undersøgelser i Børne- og Socialministeriet viste, at beløbet var steget til omkring <strong>121 millioner kroner</strong>, og at svindlen sandsynligvis var begyndt allerede i <strong>1993</strong>. Britta Nielsen flygtede til <strong>Sydafrika</strong>, men blev efterlyst internationalt via Interpol, anholdt og udleveret til Danmark i november 2018. Ifølge TV 2 svindlede hun sig gennem <strong>25 år</strong> til mindst <strong>117 millioner kroner</strong>, og en stor del af pengene kanaliserede hun videre til sine tre børn i form af blandt andet dyre heste, eksklusive biler og huse i Sydafrika.</p><p>Den <strong>18. februar 2020</strong> idømte Københavns Byret hende <strong>6,5 års</strong> ubetinget fængsel for svindel med 117 millioner kroner. Den <strong>26. februar 2020</strong> meddelte Anklagemyndigheden, at dommen ikke ville blive anket, og dermed stod den ved magt. Den <strong>13. oktober 2021</strong> idømte Østre Landsret hendes tre voksne børn fængselsstraffe for groft hæleri af tilsammen omkring <strong>51 millioner kroner</strong>.</p>",
+    "sources_intro": "<a href='https://anklagemyndigheden.dk/dom-i-britta-nielsen-sag-staar-ved-magt/'>Anklagemyndigheden — dommen i Britta Nielsen-sagen står ved magt</a> · <a href='https://www.bbc.com/news/world-europe-51544121'>BBC — dansk socialrådgiver dømt for at stjæle 117 millioner kroner (18. februar 2020)</a> · <a href='https://www.theguardian.com/world/2020/feb/18/danish-social-worker-jailed-britta-nielsen'>The Guardian — dansk socialrådgiver fængslet i 6,5 år</a> · <a href='https://www.dr.dk/nyheder/indland/beloebet-stiger-i-britta-nielsen-sag-mistaenkt-svindel-siden-1993'>DR — beløbet stiger i Britta Nielsen-sag: mistænkt svindel siden 1993</a> · <a href='https://nyheder.tv2.dk/krimi/2021-10-13-landsretten-sender-britta-nielsens-boern-i-faengsel'>TV 2 — Landsretten sender Britta Nielsens børn i fængsel (13. oktober 2021)</a>",
+    "figures": [
+      ["Britta Nielsen", "kontorfuldmægtig i Socialstyrelsen i 40 år; idømt 6,5 års fængsel i februar 2020 for svindel med mindst 117 millioner kroner; flygtede til Sydafrika og blev udleveret i november 2018"],
+      ["Kirsten Dyrman", "statsadvokat ved Statsadvokaten for Særlig Økonomisk og International Kriminalitet (SØIK); oplyste, at dommen på 6,5 års fængsel ikke blev anket"],
+      ["Kia Reumert", "statsadvokat; kaldte sagen for et af de alvorligste tilfælde af økonomisk kriminalitet i danmarkshistorien"]
+    ],
+    "timeline": [
+      ["1993", "Ifølge nye undersøgelser begyndte Britta Nielsen sandsynligvis at svindle med tilskudsmidler allerede i 1993.", null],
+      ["2017", "Hun modtager en officiel sølvmedalje for tro tjeneste.", null],
+      ["august 2018", "Britta Nielsen fyres og sigtes for grovt databedrageri; hun flygter til Sydafrika.", true],
+      ["november 2018", "Hun anholdes og udleveres til Danmark efter en international efterlysning via Interpol.", null],
+      ["18. februar 2020", "Københavns Byret idømmer hende 6,5 års ubetinget fængsel for svindel med 117 millioner kroner.", true],
+      ["26. februar 2020", "Anklagemyndigheden meddeler, at dommen ikke ankes, og den står dermed ved magt.", null],
+      ["13. oktober 2021", "Østre Landsret idømmer hendes tre voksne børn fængselsstraffe for groft hæleri af tilsammen omkring 51 millioner kroner.", true]
+    ],
+    "financial": [
+      "<strong>117 millioner kroner</strong> – beløb, som Københavns Byret i februar 2020 fandt, at Britta Nielsen mindst havde svindlet for",
+      "<strong>121 millioner kroner</strong> – det opjusterede beløb ifølge nye undersøgelser i Børne- og Socialministeriet",
+      "<strong>51 millioner kroner</strong> – groft hæleri, som hendes tre børn i Østre Landsret tilsammen blev dømt for",
+      "<strong>66 konti</strong> – antallet af konti hos ni pengeinstitutter, som Britta Nielsen ifølge undersøgelserne rådede over"
+    ],
+    "courts": [
+      ["18. februar 2020", "Københavns Byret: 6,5 års ubetinget fængsel for grovt databedrageri og svindel med 117 millioner kroner", true],
+      ["26. februar 2020", "Anklagemyndigheden undlader at anke, og dommen står ved magt", null],
+      ["13. oktober 2021", "Østre Landsret: Britta Nielsens tre børn idømmes fængselsstraffe for groft hæleri af cirka 51 millioner kroner", true]
+    ]
+  },
+  "themes": ["korupcia"],
+  "rok_zaciatok": 1993,
+  "rok_koniec": 2020,
+  "stav": "uzavreté (právoplatné)",
+  "overeno": "2026-12-28"
+}

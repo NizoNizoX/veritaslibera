@@ -1,0 +1,82 @@
+{
+  "slug": "gutul-sor",
+  "emoji": "🗳",
+  "title": "Guțul: ruské peniaze pre stranu Șor",
+  "period": "2019–",
+  "desc": "Evghenia Guțul, guvernérka moldavského autonómneho regiónu Gagauzsko, bola v auguste 2025 odsúdená na sedem rokov za to, že medzi rokmi 2019 a 2022 posielala ruské peniaze dnes už zakázanej strane Șor. Verdikt označila za politický a môže sa odvolať.",
+  "kategoria": "Korupcia",
+  "country": "MD",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2019,
+  "rok_koniec": null,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>V auguste 2025 moldavský súd odsúdil <strong>Evgheniu Guțul</strong>, guvernérku autonómneho regiónu <strong>Gagauzsko</strong>, na <strong>sedem rokov</strong> za to, že posielala peniaze z Ruska na financovanie <strong>strany Șor</strong> — dnes už zakázanej strany exilového proruského oligarchu Ilana Șora, ktorú Moldavsko opisuje ako nástroj ruského zasahovania. Prokuratúra uviedla, že medzi rokmi <strong>2019 a 2022</strong>, keď pracovala ako tajomníčka strany, systematicky posielala do krajiny nepriznané peniaze; uznali ju vinnou aj z prevzatia <strong>2,5 milióna dolárov</strong> od organizovanej zločineckej skupiny na koordináciu činnosti strany.</p><p>Guțul, ktorá navštívila Moskvu na stretnutia s vysokými predstaviteľmi, vinu poprela a verdikt označila za politické rozhodnutie, ktoré nemá nič spoločné so spravodlivosťou — podľa jej slov „politický masaker“. Kremeľ rozsudok odsúdil ako politicky motivovaný. Jej právnik oznámil, že sa odvolá, verdikt teda zatiaľ nie je právoplatný.</p>",
+    "sources_intro": "<a href=\"https://www.reuters.com/world/europe/moldovan-regional-leader-jailed-aiding-russian-meddling-2025-08-05/\" target=\"_blank\" rel=\"noopener\">Reuters — moldavská regionálna líderka uväznená za pomoc ruskému zasahovaniu (5. augusta 2025)</a> · <a href=\"https://www.politico.eu/article/moldova-sentence-pro-russian-politician-evghenia-gutul-7-years-prison/\" target=\"_blank\" rel=\"noopener\">Politico — Moldavsko odsudzuje proruskú političku na 7 rokov</a> · <a href=\"https://www.dw.com/en/moldova-pro-russian-politician-sentenced-to-jail/a-73552105\" target=\"_blank\" rel=\"noopener\">DW — Moldavsko: proruskú političku odsúdili na väzenie</a>",
+    "figures": [
+      [
+        "Evghenia Guțul",
+        "guvernérka Gagauzska, v auguste 2025 odsúdená na sedem rokov za financovanie strany Șor ruskými peniazmi"
+      ],
+      [
+        "Ilan Șor",
+        "exilový proruský oligarcha, ktorého stranu financovali z týchto prostriedkov"
+      ],
+      [
+        "Sergiu Moraru",
+        "právnik Guțulovej, ktorý oznámil odvolanie"
+      ]
+    ],
+    "timeline": [
+      [
+        "2019–2022",
+        "Podľa prokuratúry Guțul posiela nepriznané ruské peniaze do strany Șor, kým pôsobí ako jej tajomníčka",
+        null
+      ],
+      [
+        "2023",
+        "Guțul sa stáva guvernérkou Gagauzska po voľbách, ktoré neskôr označili za zmanipulované",
+        null
+      ],
+      [
+        "2023",
+        "Ústavný súd zakazuje stranu Șor pre snahy o destabilizáciu Moldavska",
+        null
+      ],
+      [
+        "2024",
+        "Európska rada uvaľuje na Guțul sankcie za podporu separatizmu v Gagauzsku",
+        null
+      ],
+      [
+        "marec 2025",
+        "Guțul píše Vladimirovi Putinovi so žiadosťou, aby prinútil Moldavsko zastaviť jej stíhanie",
+        null
+      ],
+      [
+        "5. augusta 2025",
+        "Moldavský súd odsudzuje Guțul na sedem rokov za nezákonné financovanie strany",
+        true
+      ],
+      [
+        "august 2025",
+        "Guțul označuje verdikt za politický masaker; Kremeľ ho odsudzuje ako politicky motivovaný",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>2,5 milióna dolárov</strong> – suma, ktorú podľa rozsudku Guțul prevzala od organizovanej zločineckej skupiny na koordináciu činnosti strany"
+    ],
+    "courts": [
+      [
+        "5. augusta 2025",
+        "Moldavský súd odsudzuje Evgheniu Guțul na sedem rokov za posielanie ruských peňazí strane Șor; môže sa odvolať",
+        true
+      ]
+    ]
+  }
+}

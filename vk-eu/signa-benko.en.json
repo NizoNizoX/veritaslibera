@@ -1,0 +1,121 @@
+{
+  "slug": "signa-benko",
+  "emoji": "📉",
+  "title": "Signa collapse: Benko's billions and charges",
+  "period": "2023–",
+  "desc": "Signa Holding, owned by investor René Benko, filed for insolvency in November 2023; its liabilities stand at around five billion euros. The economic and corruption prosecutor's office (WKStA) is investigating a large complex of cases, and Benko has already been convicted twice of harming creditors.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "country": "AT",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2023,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "9tFHbnCB2nU",
+      "New trial against Signa founder René Benko has begun",
+      "KURIER TV on the start of the new trial against the Signa founder."
+    ],
+    [
+      "D78zMIae2XI",
+      "WKStA charges René Benko with fraudulent krida",
+      "KURIER on the WKStA's indictment of Benko."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>The <strong>Signa Holding</strong> of investor <strong>René Benko</strong> filed for insolvency on <strong>29 November 2023</strong>; its liabilities stand at around <strong>5 billion euros</strong>. It is the highest level of debt in Austrian economic history.</p><p>The economic and corruption prosecutor's office (WKStA) is investigating the Signa complex in twelve separate strands; according to the authority, the total damage amounts to around <strong>300 million euros</strong>. Benko has been in pre-trial detention since <strong>January 2025</strong>.</p><p>The first indictment for fraudulent krida became final on <strong>1 August 2025</strong>. On <strong>10 December 2025</strong> the Innsbruck regional court sentenced Benko to <strong>15 months</strong> on probation for harming creditors; his co-accused wife Nathalie was acquitted. On <strong>13 June 2026</strong> the WKStA brought a new indictment for serious fraud and harming creditors' interests — according to the indictment, a private foundation was harmed by <strong>5 million euros</strong>.</p>",
+    "sources_intro": "<a href=\"https://orf.at/stories/3341343\" target=\"_blank\" rel=\"noopener\">ORF: Signa Holding — liabilities at 5 billion euros</a> · <a href=\"https://orf.at/stories/3401390\" target=\"_blank\" rel=\"noopener\">ORF: indictment against Benko final (1 August 2025)</a> · <a href=\"https://www.deutschlandfunk.de/ex-milliardaer-benko-in-innsbruck-zu-bewaehrungsstrafe-verurteilt-100.html\" target=\"_blank\" rel=\"noopener\">Deutschlandfunk: Benko sentenced to 15 months on probation (10 December 2025)</a> · <a href=\"https://www.spiegel.de/wirtschaft/rene-benko-staatsanwaltschaft-erhebt-neue-anklage-gegen-ex-milliardaer-a-da61d0bf-2034-4165-9c6d-25aed5a0024c\" target=\"_blank\" rel=\"noopener\">Spiegel: new indictment against Benko (13 June 2026)</a> · <a href=\"https://justiz.gv.at/file/2c92fd15982be0810199385af5b0448e.de.0/Presseinformation%20Verfahrenskomplex%20Signa%20Weitere%20Anklage%20wegen%20betr%C3%BCgerischer%20Krida.pdf?forcedownload=true\" target=\"_blank\" rel=\"noopener\">Ministry of Justice: press release on the Signa complex</a>",
+    "figures": [
+      [
+        "René Benko",
+        "founder of Signa Holding and former billionaire; indicted several times and convicted twice"
+      ],
+      [
+        "Signa Holding",
+        "Benko's real-estate and retail group; insolvent"
+      ],
+      [
+        "Economic and Corruption Prosecutor's Office (WKStA)",
+        "investigating the Signa complex"
+      ],
+      [
+        "Innsbruck Regional Court",
+        "hearing the criminal cases against Benko"
+      ],
+      [
+        "Nathalie Benko",
+        "René Benko's wife, acquitted in the second trial"
+      ]
+    ],
+    "timeline": [
+      [
+        "29 November 2023",
+        "Signa Holding files for insolvency; liabilities at around 5 billion euros.",
+        true
+      ],
+      [
+        "End of 2023",
+        "The WKStA begins its investigations in the Signa complex.",
+        null
+      ],
+      [
+        "January 2025",
+        "René Benko is held in pre-trial detention.",
+        null
+      ],
+      [
+        "1 August 2025",
+        "The first indictment against Benko for fraudulent krida becomes final.",
+        null
+      ],
+      [
+        "Mid-October 2025",
+        "Benko is sentenced to two years in prison over a gift to his mother.",
+        null
+      ],
+      [
+        "10 December 2025",
+        "Second verdict in Innsbruck: 15 months on probation for harming creditors; wife Nathalie is acquitted.",
+        true
+      ],
+      [
+        "13 June 2026",
+        "The WKStA brings a new indictment for serious fraud and harming creditors' interests (5 million euros in damage).",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>around 5 billion euros</strong> – Signa Holding's liabilities at insolvency (29 November 2023)",
+      "<strong>300,000 euros</strong> – gift to Benko's mother, subject of the first verdict",
+      "<strong>370,000 euros</strong> – cash, watches and jewellery allegedly hidden in a safe",
+      "<strong>around 300 million euros</strong> – total damage in the Signa complex according to the WKStA",
+      "<strong>5 million euros</strong> – damage to a private foundation according to the new indictment of 13 June 2026"
+    ],
+    "courts": [
+      [
+        "1 August 2025",
+        "Innsbruck Regional Court: the first indictment for fraudulent krida becomes final.",
+        null
+      ],
+      [
+        "Mid-October 2025",
+        "Innsbruck Regional Court: Benko is sentenced to two years in prison over a gift to his mother.",
+        null
+      ],
+      [
+        "10 December 2025",
+        "Innsbruck Regional Court: Benko is sentenced to 15 months on probation for harming creditors; his wife Nathalie is acquitted.",
+        true
+      ],
+      [
+        "13 June 2026",
+        "WKStA brings a new indictment at the Innsbruck Regional Court for serious fraud and harming creditors' interests (not yet final).",
+        true
+      ]
+    ]
+  }
+}

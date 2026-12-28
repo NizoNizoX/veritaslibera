@@ -1,0 +1,113 @@
+{
+  "slug": "kazachgate-reynders",
+  "emoji": "💶",
+  "title": "Kazachgate: Reynders a kazašské peniaze",
+  "period": "2010–",
+  "desc": "Škandál Kazachgate spája belgický zákon z roku 2011 — trestné vyrovnanie, ktoré trom kazašským oligarchom umožnilo vykúpiť sa zo svojho procesu — a od decembra 2024 aj vyšetrovanie prania špinavých peňazí voči bývalému eurokomisárovi Didierovi Reyndersovi. Spis sa zatiaľ nedostal na súd.",
+  "kategoria": "Korupcia",
+  "country": "BE",
+  "themes": [
+    "korupcia"
+  ],
+  "stav": "behí",
+  "rok_zaciatok": 2010,
+  "rok_koniec": null,
+  "videoUrls": [
+    [
+      "8OjTHYLVsQY",
+      "Mimosúdne vyrovnanie v kauze Reynders: ING vyplatí 1,6 milióna eur",
+      "LN24 o vyrovnaní, ktoré uzavrela banka ING vo vyšetrovaní Didiera Reyndersa."
+    ]
+  ],
+  "sections": {
+    "intro": "<p>V roku <strong>2010</strong> uzavrel kazašský prezident Nursultan Nazarbajev hospodárske partnerstvo s francúzskym prezidentom Nicolasom Sarkozym. V <strong>marci 2011</strong> belgická komora schválila rozšírené trestné vyrovnanie — „vykupný zákon“ — ktoré trom kazašským oligarchom, <strong>Patokhovi Chodievovi</strong>, <strong>Alijanovi Ibragimovovi</strong> a <strong>Alexanderovi Maskevitsjovi</strong>, umožnilo vykúpiť sa zo svojho procesu v Belgicku a uniknúť stíhaniu.</p><p>Parlamentná vyšetrovacia komisia „Kazachgate“ skúmala spis od <strong>2016</strong> do <strong>2018</strong>. Spochybnila etiku ministra štátu za MR <strong>Armanda De Deckera</strong>, ktorý zomrel v roku <strong>2019</strong>; opozícia hovorí o zľahčovaní faktov. <strong>15. októbra 2020</strong> Kasačný súd uzavrel spis Kazachgate: sudca <strong>Jean-François Godbille</strong> a princezná <strong>Lea</strong> boli definitívne zbavení podozrenia.</p><p>Od <strong>decembra 2024</strong> sa samostatné vyšetrovanie zameriava na bývalého eurokomisára a belgického ministra <strong>Didiera Reyndersa</strong> pre pranie špinavých peňazí: údajne kupoval v hotovosti žreby národnej lotérie a vkladal veľké sumy v hotovosti, celkovo približne <strong>1 milión eur</strong>. Národná lotéria nahlásila podozrenia už v roku <strong>2022</strong>. <strong>16. októbra 2025</strong> Reyndersa vypočuli; <strong>4. novembra 2025</strong> bol oficiálne obvinený z prania špinavých peňazí. <strong>2. septembra 2025</strong> bruselská prokuratúra oznámila, že preveruje jeho väzby na ruského oligarchu <strong>Olega Deripasku</strong>.</p>",
+    "sources_intro": "<a href=\"https://www.vrt.be/vrtnws/nl/2025/11/04/didier-reynders-verdacht-witwassen/\" target=\"_blank\" rel=\"noopener\">VRT: Didier Reynders oficiálne obvinený z prania špinavých peňazí (4. novembra 2025)</a> · <a href=\"https://www.ftm.eu/articles/reynders-charged-in-money-laundering-probe\" target=\"_blank\" rel=\"noopener\">Follow the Money: Reynders obvinený v kauze prania špinavých peňazí</a> · <a href=\"https://euobserver.com/30344/belgium-to-probe-russia-links-of-former-eu-commissioner\" target=\"_blank\" rel=\"noopener\">EUobserver: Belgicko preveruje Reyndersove väzby na Rusko (2. septembra 2025)</a> · <a href=\"https://www.vrt.be/vrtnws/nl/2018/03/28/parlementaire-onderzoekscommissie-kazachgate-bereikt-geen-unanim/\" target=\"_blank\" rel=\"noopener\">VRT: parlamentná vyšetrovacia komisia Kazachgate (28. marca 2018)</a> · <a href=\"https://www.standaard.be/nieuws/prinses-lea-en-topmagistraat-niet-vervolgd-in-kazachgate-zaak/47755692.html\" target=\"_blank\" rel=\"noopener\">De Standaard: Kasačný súd uzatvára spis Kazachgate (15. októbra 2020)</a>",
+    "figures": [
+      [
+        "Didier Reynders",
+        "bývalý eurokomisár pre spravodlivosť a bývalý belgický minister; obvinený z prania špinavých peňazí, vinu popiera"
+      ],
+      [
+        "Armand De Decker",
+        "minister štátu za MR, advokát kazašského tria; zosnulý"
+      ],
+      [
+        "Patokh Chodiev",
+        "kazašský oligarcha, ktorý sa spolu s Ibragimovom a Maskevitsjom vykúpil zo svojho procesu"
+      ],
+      [
+        "Jean-François Godbille",
+        "vysoký sudca, ktorého Kasačný súd zbavil podozrenia"
+      ],
+      [
+        "Oleg Deripaska",
+        "ruský oligarcha, ktorého väzby na Reyndersa preveruje bruselská prokuratúra"
+      ]
+    ],
+    "timeline": [
+      [
+        "2010",
+        "Hospodárske partnerstvo Nazarbajev–Sarkozy; traja kazašskí oligarchovia sú v Belgicku stíhaní.",
+        null
+      ],
+      [
+        "marec 2011",
+        "Komora schvaľuje rozšírené trestné vyrovnanie („vykupný zákon“); trio sa vykupuje zo svojho procesu.",
+        true
+      ],
+      [
+        "marec 2018",
+        "Parlamentná vyšetrovacia komisia Kazachgate končí svoju prácu bez jednomyseľnosti.",
+        null
+      ],
+      [
+        "2019",
+        "Úmrtie Armanda De Deckera.",
+        null
+      ],
+      [
+        "15. októbra 2020",
+        "Kasačný súd uzatvára spis Kazachgate; Godbille a princezná Lea sú zbavení podozrenia.",
+        null
+      ],
+      [
+        "december 2024",
+        "Začína sa vyšetrovanie prania špinavých peňazí voči Didierovi Reyndersovi.",
+        true
+      ],
+      [
+        "16. októbra 2025",
+        "Reyndersa vypočúvajú vyšetrovatelia.",
+        null
+      ],
+      [
+        "4. novembra 2025",
+        "Reynders je oficiálne obvinený z prania špinavých peňazí.",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>približne 1 milión eur</strong> – celkový objem podozrivých transakcií pripisovaných Reyndersovi (hotovosť a žreby)",
+      "<strong>700 000 eur</strong> – hotovosť vložená na účet ING medzi rokmi 2008 a 2018",
+      "<strong>200 000 eur</strong> – nákupy žrebov národnej lotérie",
+      "<strong>25 000 eur</strong> – platba prevedená na charitatívny fond princeznej Ley vo vetve Kazachgate"
+    ],
+    "courts": [
+      [
+        "marec 2011",
+        "Belgická komora schvaľuje rozšírené trestné vyrovnanie umožňujúce kazašskému triu vykúpiť sa z procesu.",
+        null
+      ],
+      [
+        "15. októbra 2020",
+        "Kasačný súd: Godbille a princezná Lea nebudú stíhaní; spis Kazachgate je uzavretý.",
+        true
+      ],
+      [
+        "4. novembra 2025",
+        "Vyšetrujúci sudca Olivier Leroux oficiálne obviňuje Didiera Reyndersa z prania špinavých peňazí.",
+        true
+      ]
+    ]
+  }
+}
