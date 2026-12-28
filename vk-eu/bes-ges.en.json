@@ -1,0 +1,102 @@
+{
+  "slug": "bes-ges",
+  "emoji": "🏦",
+  "title": "BES/GES: the collapse and Salgado's trial",
+  "period": "2014–",
+  "desc": "The 2014 collapse of BES led to the largest case in Portuguese justice. Ricardo Salgado faces 62 crimes, and the trial is ongoing.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "videoUrls": [
+    [
+      "5elWOQzKZ44",
+      "Ricardo Salgado acquitted of all crimes in the BES Brasil case",
+      "CMTV video on Salgado's acquittal in the BES Brasil case."
+    ],
+    [
+      "PbXsBkzrJBI",
+      "Ricardo Salgado: judging the sick man or letting the villain off?",
+      "Observador podcast about Ricardo Salgado's trial."
+    ]
+  ],
+  "country": "PT",
+  "sections": {
+    "intro": "<p><strong>Banco Espírito Santo</strong> (BES) collapsed in <strong>August 2014</strong>. Former chairman <strong>Ricardo Salgado</strong> is the main defendant in the so-called <strong>BES/GES</strong> case, facing <strong>62 crimes</strong> allegedly committed between <strong>2009</strong> and <strong>2014</strong>. In <strong>July 2020</strong> the prosecution charged <strong>25 defendants</strong> — including Salgado — in the largest case in the history of Portuguese justice, which gathered <strong>242 inquiries</strong> and complaints from more than <strong>300 people</strong>.</p><p>The main trial opened on <strong>15 October 2024</strong> in Lisbon. In <strong>October 2024</strong> the court declared <strong>11 crimes</strong> time-barred, <strong>three</strong> of them Salgado's. Two months later, in <strong>December 2024</strong>, the trial was still marked by Salgado's alleged incapacity — the prosecution recognised the situation and requested a legal guardianship regime.</p><p>In parallel runs the case over the alleged fraud in the BES capital increase, carried out between <strong>May and June 2014</strong>, with defendants such as Salgado, Amílcar Morais Pires, Isabel Almeida and Rui Silveira. According to the prosecution, the crimes produced advantages of <strong>more than one billion euros</strong>. The trial remains blocked by a conflict of jurisdiction between courts, after the Vila do Conde judge refused in <strong>February 2026</strong> to hear the case.</p>",
+    "sources_intro": "<a href='https://eco.sapo.pt/2026/02/03/julgamento-de-burla-do-caso-bes-continua-bloqueado-por-conflito-entre-tribunais/' target='_blank' rel='noopener'>ECO — BES fraud trial remains blocked (3 February 2026)</a> · <a href='https://eco.sapo.pt/especiais/3-687-dias-depois-da-queda-do-bes-salgado-vai-finalmente-a-julgamento/' target='_blank' rel='noopener'>ECO — 3,687 days after BES collapsed, Salgado finally goes to trial</a> · <a href='https://www.dn.pt/sociedade/processo-bes-ges-advogados-de-arguidos-rejeitam-crimes-e-criticam-tese-do-ministerio-publico' target='_blank' rel='noopener'>Diário de Notícias — BES/GES case: defence lawyers reject the charges</a> · <a href='https://rr.pt/noticia/pais/2024/12/16/dois-meses-de-julgamento-besges-alzheimer-prescricoes-e-um-bdp-que-assobiou-para-o-lado/406095/' target='_blank' rel='noopener'>Renascença — two months of the BES/GES trial (16 December 2024)</a>",
+    "figures": [
+      [
+        "Ricardo Salgado",
+        "former chairman of Banco Espírito Santo, the main defendant in the BES/GES case; 62 crimes"
+      ],
+      [
+        "Amílcar Morais Pires",
+        "former BES administrator and Salgado's right-hand man, defendant in the capital-increase case"
+      ],
+      [
+        "Isabel Almeida",
+        "former BES chief financial officer, defendant in the capital-increase case"
+      ],
+      [
+        "José Manuel Espírito Santo",
+        "former administrator and Salgado's cousin; died in February 2023, ending the criminal proceedings against him"
+      ],
+      [
+        "Rui Silveira",
+        "former BES administrator, defendant in the capital-increase case"
+      ]
+    ],
+    "timeline": [
+      [
+        "August 2014",
+        "Banco Espírito Santo collapses",
+        null
+      ],
+      [
+        "July 2020",
+        "The prosecution charges 25 defendants, including Ricardo Salgado, in the BES case",
+        null
+      ],
+      [
+        "July 2022",
+        "The prosecution's charge sheet in the BES capital-increase case",
+        null
+      ],
+      [
+        "15 October 2024",
+        "The main BES/GES trial opens in Lisbon",
+        null
+      ],
+      [
+        "December 2024",
+        "After two months of trial, the prosecution recognises Salgado's incapacity",
+        null
+      ],
+      [
+        "3 February 2026",
+        "The capital-increase fraud trial remains blocked by a conflict of jurisdiction between courts",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>more than one billion euros</strong> — the advantage the prosecution says resulted from the BES capital-increase crimes"
+    ],
+    "courts": [
+      [
+        "October 2024",
+        "The court declares 11 BES-case crimes time-barred, three of them Salgado's",
+        null
+      ],
+      [
+        "3 February 2026",
+        "The Vila do Conde judge refuses to hear the capital-increase case, keeping the conflict of jurisdiction",
+        true
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2014,
+  "rok_koniec": null,
+  "stav": "behí"
+}

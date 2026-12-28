@@ -1,0 +1,82 @@
+{
+  "slug": "siteserv",
+  "emoji": "🏗",
+  "title": "Siteserv: the IBRC report and Denis O'Brien",
+  "period": "2012–2022",
+  "desc": "The 2012 sale of building services group Siteserv by the State-owned IBRC to a company controlled by Denis O'Brien was found by a Commission of Investigation to have been 'tainted by impropriety' and 'not reasonable'.",
+  "kategoria": "Korupcia",
+  "country": "IE",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2012,
+  "rok_koniec": 2022,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>In 2012 the State-owned Irish Bank Resolution Corporation (IBRC), the 'bad bank' that took over the debts of Anglo Irish Bank, sold the building services group <strong>Siteserv</strong> to Millington, a company controlled by businessman <strong>Denis O'Brien</strong>, for <strong>€45 million</strong>. The bank wrote off <strong>€119 million</strong> of the <strong>€150 million</strong> Siteserv owed it.</p><p>A Commission of Investigation into IBRC, led by Mr Justice <strong>Brian Cregan</strong> and established in 2015, published its 1,500-page report in September 2022. It found that the February 2012 decision to grant O'Brien exclusivity in the sale was 'tainted by impropriety' from the bank's perspective and was 'not reasonable'.</p><p>The report criticised the role of <strong>Robert Dix</strong>, chairman of the sale sub-committee, finding he gave 'false, misleading and untruthful evidence in sworn affidavits', and said the bank shut out the other leading bidder, Anchorage. It also found no evidence of an improper relationship between O'Brien and senior IBRC executives, and concluded the bank's own executives worked 'honestly and diligently'.</p>",
+    "sources_intro": "<a href=\"https://www.rte.ie/news/2022/0907/1321043-siteserv-commission-of-inquiry/\" target=\"_blank\" rel=\"noopener\">RTÉ — report finds Siteserv deal tainted by impropriety (7 September 2022)</a> · <a href=\"https://www.rte.ie/documents/news/2022/09/siteserv-report.pdf\" target=\"_blank\" rel=\"noopener\">Commission of Investigation (IBRC) — full Siteserv report (PDF, 29 July 2022)</a> · <a href=\"https://www.gov.ie/en/department-of-the-taoiseach/publications/irish-bank-resolution-corporation-ibrc-commission-of-investigation\" target=\"_blank\" rel=\"noopener\">Gov.ie — IBRC Commission of Investigation publications</a>",
+    "figures": [
+      [
+        "Denis O'Brien",
+        "Businessman whose company Millington bought Siteserv from IBRC in 2012"
+      ],
+      [
+        "Robert Dix",
+        "Chairman of the Siteserv sale sub-committee; found to have given false, misleading and untruthful evidence"
+      ],
+      [
+        "Brian Cregan",
+        "Mr Justice who led the Commission of Investigation into IBRC"
+      ],
+      [
+        "Brian Harvey",
+        "Siteserv co-founder and chief executive at the time of the sale"
+      ],
+      [
+        "Niall McFadden",
+        "Siteserv co-founder criticised in the report for concealing assets from IBRC"
+      ]
+    ],
+    "timeline": [
+      [
+        "February 2012",
+        "Siteserv's sale sub-committee grants Denis O'Brien exclusivity without contacting the other leading bidder, Anchorage",
+        null
+      ],
+      [
+        "2012",
+        "Siteserv is sold to Millington, O'Brien's company, for €45 million; IBRC writes off €119 million of the €150 million owed",
+        true
+      ],
+      [
+        "2015",
+        "The Commission of Investigation into IBRC, led by Mr Justice Brian Cregan, is established",
+        null
+      ],
+      [
+        "July 2022",
+        "The Commission submits its final report on the Siteserv transaction to the Taoiseach",
+        null
+      ],
+      [
+        "7 September 2022",
+        "The 1,500-page report is published, finding the exclusivity decision 'tainted by impropriety' and 'not reasonable'",
+        true
+      ],
+      [
+        "September 2022",
+        "The report finds sale sub-committee chairman Robert Dix gave 'false, misleading and untruthful evidence in sworn affidavits'",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>€45 million</strong> — the price paid by O'Brien's company Millington for Siteserv",
+      "<strong>€119 million</strong> — written off by IBRC of the €150 million Siteserv owed",
+      "<strong>€8.7 million</strong> — the additional repayment the bank could have received had the deal been commercially sound"
+    ],
+    "courts": []
+  },
+  "overeno": "2026-12-28"
+}

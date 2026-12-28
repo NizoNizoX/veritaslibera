@@ -1,0 +1,92 @@
+{
+  "slug": "siemens-ote",
+  "emoji": "📞",
+  "title": "Siemens–OTE: the contract 8002 bribery case",
+  "period": "2008–2022",
+  "desc": "The contract 8002 case between Siemens and OTE concerns bribes for the digitisation of the operator. In 2019 22 of 54 defendants were convicted, but in 2022 the appeals court acquitted everyone.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "EL",
+  "sections": {
+    "intro": "<p><strong>Contract 8002</strong> between the German company Siemens and the then state-owned telecoms operator <strong>OTE</strong> was signed in <strong>1997</strong> for the digitisation of the operator's telephone exchanges. The authorities estimate that bribes of around <strong>70 million euros</strong> were paid to secure the contract, while Siemens executives later admitted that a total of <strong>130 million deutschmarks</strong> flowed to Greece.</p><p>The trial opened in Athens in <strong>2017</strong> with <strong>64 defendants</strong> in total, <strong>10</strong> of whom had died before it was heard. On <strong>19 November 2019</strong> the criminal appeals court convicted <strong>22 of 54</strong> defendants of bribery and money laundering; charges against <strong>27</strong> were statute-barred and <strong>5</strong> were acquitted, among them former PASOK deputy Theodoros Tsoukatos. The convicted included former Siemens AG chief executive Heinrich von Pierer and former executive Reinhard Siekaczek.</p><p>On <strong>26 September 2022</strong> the five-member Athens appeals court cleared all <strong>20</strong> defendants, overturning the first-instance ruling; most acts committed before 2002 had become statute-barred. In <strong>July 2024</strong> the appeals court ordered frozen assets returned to the former defendants. Christos Karavelas, former commercial director of Siemens Hellas, was sentenced to <strong>15 years</strong> but remains a fugitive.</p>",
+    "sources_intro": "<a href='https://www.amna.gr/en/article/409466/Court-delivers-guilty-verdict-for-22-in-Siemens-OTE-bribery-case' target='_blank' rel='noopener'>ANA-MPA — court delivers guilty verdict for 22 in Siemens–OTE case (19 November 2019)</a> · <a href='https://www.ekathimerini.com/news/1194171/appeals-court-clears-all-defendants-in-siemens-bribery-case' target='_blank' rel='noopener'>eKathimerini — appeals court clears all defendants (26 September 2022)</a> · <a href='https://www.ekathimerini.com/news/246614/court-finds-22-guilty-in-siemens-bribery-trial-2' target='_blank' rel='noopener'>eKathimerini — court finds 22 guilty in Siemens bribery trial</a> · <a href='https://taz.de/Ende-im-Siemens-Schmiergeldskandal/!6021634' target='_blank' rel='noopener'>taz — Ende im Siemens-Schmiergeldskandal</a>",
+    "figures": [
+      [
+        "Heinrich von Pierer",
+        "former Siemens AG chief executive; convicted in 2019 over the contract 8002 case"
+      ],
+      [
+        "Michalis Christoforakos",
+        "former Siemens Hellas chief executive; arrested in Munich in 2009 and convicted in absentia"
+      ],
+      [
+        "Christos Karavelas",
+        "former Siemens Hellas commercial director; sentenced to 15 years and still a fugitive"
+      ],
+      [
+        "Theodoros Tsoukatos",
+        "former PASOK deputy and adviser to former prime minister Kostas Simitis; acquitted in 2019 on statute-of-limitations grounds"
+      ]
+    ],
+    "timeline": [
+      [
+        "1997",
+        "Contract 8002 is signed between Siemens and OTE for the digitisation of its telephone exchanges",
+        null
+      ],
+      [
+        "15 November 2006",
+        "German police and prosecutors carry out a large raid on Siemens offices in Munich",
+        null
+      ],
+      [
+        "2017",
+        "The trial opens in Athens with 64 defendants in total",
+        null
+      ],
+      [
+        "19 November 2019",
+        "The criminal appeals court convicts 22 of 54 defendants; charges against 27 are statute-barred and 5 are acquitted",
+        true
+      ],
+      [
+        "26 September 2022",
+        "The five-member appeals court acquits all defendants, overturning the first-instance ruling",
+        true
+      ],
+      [
+        "5 July 2024",
+        "The appeals court orders frozen assets returned to the former defendants",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>70 million euros</strong> — estimated bribes paid to secure contract 8002",
+      "<strong>130 million deutschmarks</strong> — total bribes that, by Siemens executives' admissions, flowed to Greece"
+    ],
+    "courts": [
+      [
+        "19 November 2019",
+        "The criminal appeals court convicts 22 of 54 defendants of bribery and money laundering",
+        true
+      ],
+      [
+        "26 September 2022",
+        "The five-member Athens appeals court acquits all defendants",
+        true
+      ],
+      [
+        "5 July 2024",
+        "The appeals court orders frozen assets returned to the former defendants",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2022,
+  "stav": "uzavreté (právoplatné)"
+}

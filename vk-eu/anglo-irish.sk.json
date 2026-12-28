@@ -1,0 +1,117 @@
+{
+  "slug": "anglo-irish",
+  "emoji": "🏦",
+  "title": "Anglo Irish Bank: 30 mld. € a podvodné procesy",
+  "period": "2009–2018",
+  "desc": "Anglo Irish Bank skolabovala v roku 2009 a írskym daňovým poplatníkom zanechala účet viac ako 30 miliárd eur. Traja jej bývalí manažéri boli neskôr odsúdení za podvod súvisiaci s pádom banky.",
+  "kategoria": "Verejné financie",
+  "country": "IE",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2009,
+  "rok_koniec": 2018,
+  "videoUrls": [
+    [
+      "tlmjcW1O2YE",
+      "Charlie Bird vypátra manažéra Anglo Irish Bank v USA",
+      "Reportér RTÉ Charlie Bird konfrontuje bývalého manažéra Anglo Irish Bank v USA."
+    ],
+    [
+      "0ASDtWcioiw",
+      "David Drumm odsúdený na 6 rokov väzenia",
+      "Reportáž Newstalku o odsúdení bývalého šéfa Anglo Irish Bank Davida Drumma."
+    ],
+    [
+      "mlaIA2uhGqM",
+      "Bývalý šéf Anglo David Drumm uznaný za vinného",
+      "Reportáž Irish Independent po tom, čo Davida Drumma uznali za vinného z podvodu."
+    ]
+  ],
+  "sections": {
+    "intro": "<p><strong>Anglo Irish Bank</strong>, kedysi tretia najväčšia banka Írska, počas finančnej krízy skolabovala a v roku 2009 ju znárodnili, pričom írskym daňovým poplatníkom zanechala účet viac ako <strong>30 miliárd eur</strong>. Pád banky sa stal jedným z určujúcich škandálov írskej krízy a po ňom nasledovala séria trestných procesov s jej bývalými manažérmi.</p><p>V apríli 2014 <strong>Pata Whelana</strong>, 52, bývalého šéfa úverov, a <strong>Willieho McAteera</strong>, 63, bývalého finančného riaditeľa, uznali za vinných z poskytovania pôžičiek na nezákonné umelé podporovanie ceny akcií banky, zatiaľ čo bývalého predsedu <strong>Seána FitzPatricka</strong> oslobodili. V júni 2018 bývalého generálneho riaditeľa <strong>Davida Drumma</strong> uznali za vinného zo sprisahania s cieľom podvodu a z falošného účtovníctva za schému <strong>7,2 miliardy eur</strong> a sudkyňa Karen O'Connorová ho odsúdila na šesť rokov väzenia.</p><p>Drumma vydali zo Spojených štátov v marci 2016 po tom, čo strávil päť mesiacov vo väzbe v USA. Schéma spočívala v presúvaní peňazí v kruhu medzi Anglo a Irish Life & Permanent, aby vklady banky v septembri 2008 vyzerali o <strong>7,2 miliardy eur</strong> vyššie.</p>",
+    "sources_intro": "<a href=\"https://www.bbc.com/news/world-europe-27064475\" target=\"_blank\" rel=\"noopener\">BBC — proces Anglo: Whelan a McAteer uznaní za vinných</a> · <a href=\"https://www.rte.ie/news/courts/2018/0620/971786-david-drumm/\" target=\"_blank\" rel=\"noopener\">RTÉ — Drumma odsúdili na šesť rokov za sprisahanie s cieľom podvodu</a> · <a href=\"https://www.irishtimes.com/news/crime-and-law/david-drumm-jailed-for-six-years-for-7-2bn-anglo-fraud-1.3537997\" target=\"_blank\" rel=\"noopener\">Irish Times — Drumma odsúdili na šesť rokov za podvod Anglo vo výške 7,2 mld. eur</a> · <a href=\"https://www.bbc.co.uk/news/world-europe-44547000\" target=\"_blank\" rel=\"noopener\">BBC — bývalého šéfa Anglo odsúdili na šesť rokov väzenia</a>",
+    "figures": [
+      [
+        "David Drumm",
+        "Generálny riaditeľ Anglo Irish Bank; vydaný z USA a odsúdený na šesť rokov za podvod 7,2 mld. eur"
+      ],
+      [
+        "Pat Whelan",
+        "Bývalý šéf úverov; v roku 2014 uznaný za vinného z nezákonných pôžičiek na podporu ceny akcií"
+      ],
+      [
+        "Willie McAteer",
+        "Bývalý finančný riaditeľ; odsúdený spolu s Whelanom v roku 2014"
+      ],
+      [
+        "Seán FitzPatrick",
+        "Bývalý predseda; v roku 2014 oslobodený spod obvinení z nezákonných pôžičiek"
+      ],
+      [
+        "Karen O'Connorová",
+        "Sudkyňa Dublin Circuit Criminal Court, ktorá v roku 2018 odsúdila Drumma na šesť rokov"
+      ]
+    ],
+    "timeline": [
+      [
+        "2008",
+        "Drumm riadi kruhové transakcie s Irish Life & Permanent, vďaka ktorým vklady Anglo vyzerali o 7,2 mld. eur vyššie",
+        null
+      ],
+      [
+        "2009",
+        "Anglo Irish Bank krachuje a znárodňujú ju, čo daňových poplatníkov nakoniec stojí viac ako 30 mld. eur",
+        true
+      ],
+      [
+        "apríl 2014",
+        "Whelana a McAteera uznávajú za vinných z nezákonných pôžičiek; FitzPatricka oslobodzujú",
+        true
+      ],
+      [
+        "28. apríl 2014",
+        "Whelan a McAteer zostávajú na kaucii až do vynesenia rozsudku",
+        null
+      ],
+      [
+        "marec 2016",
+        "Drumma vydávajú zo Spojených štátov do Írska",
+        null
+      ],
+      [
+        "6. jún 2018",
+        "Drumma uznávajú za vinného zo sprisahania s cieľom podvodu a z falošného účtovníctva",
+        null
+      ],
+      [
+        "20. jún 2018",
+        "Sudkyňa Karen O'Connorová odsudzuje Drumma na šesť rokov väzenia",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>30 miliárd eur</strong> — náklady záchrany Anglo pre írskych daňových poplatníkov podľa BBC",
+      "<strong>7,2 miliardy eur</strong> — rozsah falošných vkladov vytvorených transakciami zo septembra 2008"
+    ],
+    "courts": [
+      [
+        "apríl 2014",
+        "Pata Whelana a Willieho McAteera uznávajú za vinných z nezákonných pôžičiek na podporu ceny akcií; Seána FitzPatricka oslobodzujú",
+        true
+      ],
+      [
+        "6. jún 2018",
+        "Davida Drumma uznávajú za vinného zo sprisahania s cieľom podvodu a z falošného účtovníctva",
+        null
+      ],
+      [
+        "20. jún 2018",
+        "Sudkyňa Karen O'Connorová odsudzuje Drumma na šesť rokov väzenia na Dublin Circuit Criminal Court",
+        true
+      ]
+    ]
+  }
+}

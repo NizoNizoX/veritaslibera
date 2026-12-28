@@ -1,0 +1,96 @@
+{
+  "slug": "fimi-media",
+  "emoji": "🏛",
+  "title": "Fimi media: čierny fond HDZ a Sanader",
+  "period": "2008–2021",
+  "desc": "Afera Fimi media: vyťahovanie peňazí zo štátnych inštitúcií a firiem na financovanie HDZ. Najvyšší súd v roku 2021 právoplatne odsúdil Ivu Sanadera na 7 rokov väzenia a nariadil HDZ vrátiť 14,6 milióna kún.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "HR",
+  "sections": {
+    "intro": "<p>Afera <strong>Fimi media</strong> je jednou z najväčších korupčných afér chorvátskej politiky. Podľa rozsudkov sa peniaze zo štátnych inštitúcií a firiem prostredníctvom marketingovej agentúry <strong>Fimi media</strong>, ktorú vlastnila <strong>Nevenka Juraková</strong>, vyťahovali na financovanie čiernych fondov <strong>HDZ</strong> a osobných potrieb bývalého premiéra <strong>Ivu Sanadera</strong>.</p><p><strong>13. októbra 2021</strong> Najvyšší súd vyniesol právoplatný rozsudok po opakovanom konaní: Sanaderovi sa trest znížil z <strong>8</strong> na <strong>7 rokov</strong> väzenia, zatiaľ čo HDZ musel pre vyťahovanie peňazí zaplatiť pokutu <strong>3,5 milióna kún</strong> a vrátiť <strong>14,6 milióna kún</strong> neoprávneného prospechu. Potvrdené boli aj tresty spoluobvinených — pokladníkovi Mladenu Barišićovi <strong>2 roky a 10 mesiacov</strong>, pokladníčke Branke Pavoševićovej <strong>1 rok a 4 mesiace</strong> — zatiaľ čo hovorca Ratko Maček bol oslobodený.</p><p>O rok neskôr, <strong>13. októbra 2022</strong>, Župný súd v Záhrebe nariadil, aby sa do štátneho rozpočtu odviedlo takmer <strong>12 miliónov kún</strong> zablokovaného neoprávnene nadobudnutého zisku Fimi media.</p>",
+    "sources_intro": "<a href='https://www.jutarnji.hr/vijesti/hrvatska/presuda-za-fimi-mediju-sanaderu-smanjena-zatvorska-kazna-hdz-mora-vratiti-14-6-mil-kuna-15109772' target='_blank' rel='noopener'>Jutarnji list: Rozsudok v kauze Fimi media — HDZ musí vrátiť 14,6 milióna kún</a> · <a href='https://www.index.hr/vijesti/clanak/presuda-o-najvecoj-aferi-hdza-gotovo-12-milijuna-kuna-mora-biti-vraceno-u-proracun/2403053.aspx' target='_blank' rel='noopener'>Index.hr: Rozsudok o najväčšej afére HDZ — takmer 12 miliónov kún do rozpočtu</a> · <a href='https://net.hr/danas/vijesti/vrhovni-sud-donio-odluku-o-sanaderu-i-hdz-u-u-slucaju-fimi-media-c270cafa-2c2e-11ec-a53e-6a8c9c74185c' target='_blank' rel='noopener'>Net.hr: Najvyšší súd o kauze Fimi media — Sanaderovi znížený trest, HDZ potvrdená pokuta</a> · <a href='https://vijesti.hrt.hr/hrvatska/pravosudna-2021-konacne-presude-sanaderu-i-hdz-u-pod-lupom-dorh-i-lokalni-serifi-4403720' target='_blank' rel='noopener'>HRT: Justícia 2021 — konečné rozsudky pre Sanadera a HDZ</a>",
+    "figures": [
+      [
+        "Ivo Sanader",
+        "bývalý premiér a predseda HDZ; právoplatne odsúdený na 7 rokov väzenia"
+      ],
+      [
+        "Nevenka Juraková",
+        "majiteľka marketingovej agentúry Fimi media, podľa ktorej afera dostala meno; zomrela počas konania"
+      ],
+      [
+        "Mladen Barišić",
+        "bývalý pokladník HDZ; právoplatne odsúdený na 2 roky a 10 mesiacov väzenia"
+      ],
+      [
+        "Branka Pavoševićová",
+        "pokladníčka; právoplatne odsúdená na 1 rok a 4 mesiace väzenia"
+      ],
+      [
+        "Ratko Maček",
+        "hovorca Sanaderovej vlády; oslobodený spod obžaloby"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "Župný súd v Záhrebe vynáša prvý, prísnejší rozsudok v afére Fimi media",
+        null
+      ],
+      [
+        "2016",
+        "Začína sa opakované konanie po tom, čo Najvyšší súd zrušil prvý rozsudok",
+        null
+      ],
+      [
+        "november 2020",
+        "V opakovanom konaní sú neprávoplatne odsúdení Sanaderovi spoluobvinení",
+        null
+      ],
+      [
+        "13. októbra 2021",
+        "Najvyšší súd vynáša právoplatný rozsudok: Sanaderovi trest znížený z 8 na 7 rokov, HDZ platí 3,5 milióna kún pokuty a vracia 14,6 milióna kún",
+        true
+      ],
+      [
+        "13. októbra 2021",
+        "Potvrdené tresty spoluobvinených: Barišić 2 roky a 10 mesiacov, Pavoševićová 1 rok a 4 mesiace; Maček oslobodený",
+        null
+      ],
+      [
+        "13. októbra 2022",
+        "Župný súd nariaďuje odvod zablokovaného prospechu takmer 12 miliónov kún do štátneho rozpočtu",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>3,5 milióna kún</strong> – pokuta HDZ za vyťahovanie peňazí zo štátnych inštitúcií a firiem",
+      "<strong>14,6 milióna kún</strong> – neoprávnený prospech, ktorý musí HDZ vrátiť do štátneho rozpočtu",
+      "<strong>takmer 12 miliónov kún</strong> – zablokovaný neoprávnene nadobudnutý zisk Fimi media odvedený do rozpočtu (rozsudok z roku 2022)"
+    ],
+    "courts": [
+      [
+        "13. októbra 2021",
+        "Najvyšší súd potvrdzuje rozsudok: Sanader 7 rokov väzenia, HDZ pokuta 3,5 milióna kún a vrátenie 14,6 milióna kún",
+        true
+      ],
+      [
+        "13. októbra 2021",
+        "Najvyšší súd potvrdzuje tresty spoluobvinených a oslobodzuje Ratka Mačeka",
+        null
+      ],
+      [
+        "13. októbra 2022",
+        "Župný súd nariaďuje odvod takmer 12 miliónov kún do rozpočtu",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2021,
+  "stav": "uzavreté (právoplatné)"
+}

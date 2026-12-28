@@ -1,0 +1,114 @@
+{
+  "slug": "patria",
+  "emoji": "🚌",
+  "title": "Patria affair: armoured vehicles and a payoff",
+  "period": "2008–2025",
+  "desc": "The Patria affair grew out of the purchase of Finnish 8x8 armoured vehicles for the Slovenian army. Janez Janša was convicted in 2013 of accepting gifts for unlawful intermediation; in 2015 the case became statute-barred after the verdicts were annulled, and the state later paid Janša compensation.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "SI",
+  "sections": {
+    "intro": "<p>The <strong>Patria</strong> affair grew out of the purchase of Finnish 8x8 armoured vehicles for the Slovenian army. On <strong>12 June 2006</strong> the defence ministry selected the company <strong>Rotis</strong>, which represents the Finnish <strong>Patria</strong>, in a tender; the deal to supply <strong>135 armoured vehicles</strong> was worth just over <strong>278 million euros</strong>. When the Finnish broadcaster YLE aired a programme about an alleged bribe on <strong>2 September 2008</strong>, the purchase grew into one of the biggest affairs in independent Slovenia.</p><p>In 2013 a judge at the District Court in Ljubljana found <strong>Janez Janša</strong>, brigadier <strong>Tone Krkovič</strong> and Rotis director <strong>Ivan Črnkovič</strong> guilty of giving and accepting gifts for unlawful intermediation. Janša was sentenced to <strong>2 years in prison</strong> and a <strong>37,000 euro</strong> fine, and served his sentence from June to December 2014 in the open section of Dob prison. On <strong>23 April 2015</strong> the constitutional court annulled the verdicts, and on <strong>7 September 2015</strong> the case became statute-barred.</p><p>After the annulment, Janša sought compensation for the unjustified imprisonment. By verdicts of <strong>4 December 2024</strong> and <strong>15 July 2025</strong>, the court awarded him a single compensation of <strong>40 average salaries</strong>, that is <strong>65,000 euros</strong>, and the state paid him about <strong>111,000 euros</strong> including default interest.</p>",
+    "sources_intro": "<a href='https://www.rtvslo.si/slovenija/zaradi-zadeve-patria-drzava-jansi-izplacala-priblizno-111-000-evrov-odskodnine/789883' target='_blank' rel='noopener'>RTV SLO: state paid Janša about 111,000 euros in compensation</a> · <a href='https://svet24.si/novice/politika/afera-patria-kronologija-496778' target='_blank' rel='noopener'>Svet24: Patria affair – chronology</a> · <a href='https://www.rtvslo.si/crna-kronika/patria-ustavno-sodisce-razveljavilo-sodbo-krkovic-in-crnkovic-ze-izpuscena/363520' target='_blank' rel='noopener'>RTV SLO: constitutional court annulled the verdict</a> · <a href='https://ostro.si/zgodbe/objavljamo-sodbi-o-jansevi-zaporski-odskodnini-65-000-evrov-plus-obresti' target='_blank' rel='noopener'>Oštro: verdicts on Janša's prison compensation – 65,000 euros plus interest</a>",
+    "figures": [
+      [
+        "Janez Janša",
+        "SDS president and former prime minister; sentenced to 2 years in prison and a 37,000 euro fine, formally innocent after the verdicts were annulled"
+      ],
+      [
+        "Tone Krkovič",
+        "retired brigadier; co-defendant, sentenced to 22 months in prison"
+      ],
+      [
+        "Ivan Črnkovič",
+        "Rotis director; co-defendant, sentenced to 22 months in prison"
+      ],
+      [
+        "Walter Wolf",
+        "businessman; one of five defendants, later removed from the proceedings"
+      ]
+    ],
+    "timeline": [
+      [
+        "13 July 2004",
+        "Parliament adopts the army development programme foreseeing the purchase of 135 8x8 combat wheeled vehicles",
+        null
+      ],
+      [
+        "12 June 2006",
+        "The defence ministry selects Rotis; the deal is worth just over 278 million euros",
+        null
+      ],
+      [
+        "2 September 2008",
+        "Finnish broadcaster YLE airs a programme about an alleged bribe to Janša",
+        null
+      ],
+      [
+        "5 June 2013",
+        "A judge finds Janša, Krkovič and Črnkovič guilty; Janša gets 2 years in prison, Krkovič and Črnkovič 22 months",
+        true
+      ],
+      [
+        "28 April 2014",
+        "The higher court upholds the guilty verdict; Janša serves his sentence from June to December 2014 in the open section of Dob prison",
+        null
+      ],
+      [
+        "23 April 2015",
+        "The constitutional court annuls the verdicts and returns the case to the district court",
+        true
+      ],
+      [
+        "7 September 2015",
+        "The Patria case becomes statute-barred by decision of the district court",
+        null
+      ],
+      [
+        "10 February 2017",
+        "The Supreme Court confirms the expiry; Janša formally innocent",
+        null
+      ],
+      [
+        "15 July 2025",
+        "Verdicts of 4 December 2024 and 15 July 2025: a single compensation of 40 average salaries, 65,000 euros",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>278 million euros</strong> – the value of the deal to buy the 8x8 armoured vehicles, for which Rotis was selected",
+      "<strong>37,000 euros</strong> – the fine imposed on Janša at sentencing",
+      "<strong>65,000 euros</strong> – the single compensation (40 average salaries) awarded to Janša",
+      "<strong>about 111,000 euros</strong> – the total compensation with default interest paid to Janša by the state"
+    ],
+    "courts": [
+      [
+        "5 June 2013",
+        "The District Court in Ljubljana finds Janša, Krkovič and Črnkovič guilty",
+        true
+      ],
+      [
+        "28 April 2014",
+        "The higher court upholds the first-instance guilty verdict in the Patria case",
+        null
+      ],
+      [
+        "23 April 2015",
+        "The constitutional court annuls the guilty verdicts and returns the case for retrial",
+        true
+      ],
+      [
+        "10 February 2017",
+        "The Supreme Court confirms the decision that the Patria case has expired",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2025,
+  "stav": "uzavreté (právoplatné)"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "telekom-nova24tv",
+  "emoji": "📡",
+  "title": "Telekom Slovenije in financiranje Nova24TV",
+  "period": "2021–",
+  "desc": "Preiskava o financiranju televizije Nova24TV s strani državnega Telekoma Slovenije. NPU je leta 2026 vložil kazensko ovadbo zoper 8 oseb zaradi zlorabe položaja in več kot 3 milijone evrov škode.",
+  "kategoria": "Korupcia",
+  "videoUrls": [],
+  "country": "SI",
+  "sections": {
+    "intro": "<p>Nacionalni preiskovalni urad (NPU) preiskuje, kako je državni <strong>Telekom Slovenije</strong> financiral televizijo <strong>Nova24TV</strong>, povezano s stranko SDS. Po več kot treh letih preiskave je NPU januarja 2026 na specializirano državno tožilstvo vložil kazensko ovadbo zoper <strong>8 oseb</strong>.</p><p>Po zamenjavi oblasti marca 2020 je Telekom začel plačevati predvajanje programov Nova24TV, ki jih je nacionalni operater pred tem predvajal brezplačno; pogodbo je sklenil prek posrednika IZAP. Po ugotovitvah kriminalistov naj bi s preplačevanjem pravic za predvajanje Nova24TV in nekaterih drugih postaj Telekomu povzročili za <strong>več kot 3 milijone evrov</strong> škode.</p><p>Leta 2024 je policija opravila hišne preiskave; med osumljenimi so bili nekdanji predsednik uprave <strong>Tomaž Seljak</strong>, nekdanja člana uprave <strong>Tomaž Jontes</strong> in <strong>Matjaž Beričič</strong> ter delavska direktorica <strong>Špela Fortin</strong>. Specializirano državno tožilstvo še ni odločilo, ali bo zahtevalo uvedbo sodne preiskave.</p>",
+    "sources_intro": "<a href='https://www.rtvslo.si/crna-kronika/npu-podal-ovadbe-zaradi-telekomovega-financiranja-televizije-nova24tv/794367' target='_blank' rel='noopener'>RTV SLO: NPU podal ovadbe zaradi Telekomovega financiranja televizije Nova24TV</a> · <a href='https://necenzurirano.si/clanek/novice/npu-kazensko-ovadil-bivse-sefe-telekoma-zaradi-financiranja-nova24tv-1927737' target='_blank' rel='noopener'>Necenzurirano: NPU kazensko ovadil bivše šefe Telekoma zaradi financiranja Nova24TV</a> · <a href='https://vecer.com/slovenija/kriminalisti-ovadba-telekom-nova24tv-10427804' target='_blank' rel='noopener'>Večer: Kriminalisti ovadili nekdanje vodilne v Telekomu</a>",
+    "figures": [
+      [
+        "Tomaž Seljak",
+        "nekdanji predsednik uprave Telekoma Slovenije; med osumljenimi v preiskavi"
+      ],
+      [
+        "Tomaž Jontes",
+        "nekdanji član uprave Telekoma; med osumljenimi"
+      ],
+      [
+        "Matjaž Beričič",
+        "nekdanji član uprave Telekoma; med osumljenimi"
+      ],
+      [
+        "Špela Fortin",
+        "delavska direktorica; med osumljenimi"
+      ]
+    ],
+    "timeline": [
+      [
+        "marec 2020",
+        "Po zamenjavi oblasti Telekom sklene pogodbo o plačilu predvajanja Nova24TV prek posrednika IZAP; programe je pred tem predvajal brezplačno",
+        null
+      ],
+      [
+        "maj 2022",
+        "Blaž Rant, ustanovitelj posrednika IZAP, dvigne s svojega računa 30.000 evrov gotovine",
+        null
+      ],
+      [
+        "2024",
+        "Policija opravi hišne preiskave; med osumljenimi Seljak, Jontes, Beričič in Fortin",
+        null
+      ],
+      [
+        "januar 2026",
+        "NPU po več kot treh letih preiskave vloži kazensko ovadbo zoper 8 oseb",
+        true
+      ],
+      [
+        "21. september 2026",
+        "Javnost izve za ovadbo; policija očita škodo več kot 3 milijone evrov zaradi preplačevanja pravic",
+        null
+      ],
+      [
+        "september 2026",
+        "Specializirano državno tožilstvo še ni odločilo o uvedbi sodne preiskave",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>več kot 3 milijone evrov</strong> – škoda, ki naj bi Telekomu nastala s preplačevanjem pravic za predvajanje Nova24TV in drugih postaj",
+      "<strong>več kot 4 milijone evrov</strong> – znesek, ki ga je posrednik IZAP v treh letih prejel od Telekoma"
+    ],
+    "courts": []
+  },
+  "themes": [
+    "korupcia",
+    "digital"
+  ],
+  "rok_zaciatok": 2021,
+  "rok_koniec": null,
+  "stav": "behí",
+  "overeno": "2026-12-28"
+}

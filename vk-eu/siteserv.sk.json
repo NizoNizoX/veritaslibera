@@ -1,0 +1,81 @@
+{
+  "slug": "siteserv",
+  "emoji": "🏗",
+  "title": "Siteserv: správa IBRC a Denis O'Brien",
+  "period": "2012–2022",
+  "desc": "Predaj stavebno-servisnej skupiny Siteserv štátnou bankou IBRC firme kontrolovanej Denisom O'Brienom v roku 2012 bol podľa vyšetrovacej komisie „poškvrnený nekalosťami“ a „nerozumný“ z pohľadu banky.",
+  "kategoria": "Korupcia",
+  "country": "IE",
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "stav": "uzavreté (právoplatné)",
+  "rok_zaciatok": 2012,
+  "rok_koniec": 2022,
+  "videoUrls": [],
+  "sections": {
+    "intro": "<p>V roku 2012 štátna Irish Bank Resolution Corporation (IBRC), „zlá banka“, ktorá prevzala dlhy Anglo Irish Bank, predala stavebno-servisnú skupinu <strong>Siteserv</strong> firme Millington, ktorú kontroluje podnikateľ <strong>Denis O'Brien</strong>, za <strong>45 miliónov eur</strong>. Banka odpísala <strong>119 miliónov eur</strong> zo <strong>150 miliónov eur</strong>, ktoré jej Siteserv dlhovala.</p><p>Vyšetrovacia komisia pre IBRC, ktorú viedol sudca <strong>Brian Cregan</strong> a ktorá vznikla v roku 2015, zverejnila v septembri 2022 správu na 1 500 stranách. Zistila, že rozhodnutie z februára 2012 poskytnúť O'Brienovi pri predaji exkluzivitu bolo z pohľadu banky „poškvrnené nekalosťami“ a „nerozumné“.</p><p>Správa kritizovala úlohu <strong>Roberta Dixa</strong>, predsedu predajnej podkomisie, pričom zistila, že „v čestných vyhláseniach podal nepravdivé, zavádzajúce a klamlivé svedectvo“, a uviedla, že banka vyradila druhého vedúceho záujemcu, firmu Anchorage. Zároveň nenašla dôkazy o neprimeranom vzťahu medzi O'Brienom a vysokými manažérmi IBRC a konštatovala, že vlastní manažéri banky pracovali „čestne a usilovne“.</p>",
+    "sources_intro": "<a href=\"https://www.rte.ie/news/2022/0907/1321043-siteserv-commission-of-inquiry/\" target=\"_blank\" rel=\"noopener\">RTÉ — správa označila predaj Siteserv za poškvrnený nekalosťami (7. septembra 2022)</a> · <a href=\"https://www.rte.ie/documents/news/2022/09/siteserv-report.pdf\" target=\"_blank\" rel=\"noopener\">Vyšetrovacia komisia (IBRC) — úplná správa o Siteserv (PDF, 29. júla 2022)</a> · <a href=\"https://www.gov.ie/en/department-of-the-taoiseach/publications/irish-bank-resolution-corporation-ibrc-commission-of-investigation\" target=\"_blank\" rel=\"noopener\">Gov.ie — publikácie vyšetrovacej komisie IBRC</a>",
+    "figures": [
+      [
+        "Denis O'Brien",
+        "Podnikateľ, ktorého firma Millington kúpila Siteserv od IBRC v roku 2012"
+      ],
+      [
+        "Robert Dix",
+        "Predseda predajnej podkomisie Siteserv; podľa komisie podal nepravdivé, zavádzajúce a klamlivé svedectvo"
+      ],
+      [
+        "Brian Cregan",
+        "Sudca, ktorý viedol vyšetrovaciu komisiu pre IBRC"
+      ],
+      [
+        "Brian Harvey",
+        "Spoluzakladateľ a generálny riaditeľ Siteserv v čase predaja"
+      ],
+      [
+        "Niall McFadden",
+        "Spoluzakladateľ Siteserv, ktorého správa kritizovala za zatajovanie majetku pred IBRC"
+      ]
+    ],
+    "timeline": [
+      [
+        "február 2012",
+        "Predajná podkomisia Siteserv poskytuje Denisovi O'Brienovi exkluzivitu bez kontaktovania druhého vedúceho záujemcu, firmy Anchorage",
+        null
+      ],
+      [
+        "2012",
+        "Siteserv predávajú firme Millington, O'Brienovej spoločnosti, za 45 miliónov eur; IBRC odpíše 119 miliónov eur zo 150 miliónov eur dlhu",
+        true
+      ],
+      [
+        "2015",
+        "Vzniká vyšetrovacia komisia pre IBRC pod vedením sudcu Briana Cregana",
+        null
+      ],
+      [
+        "júl 2022",
+        "Komisia odovzdáva premiérovi záverečnú správu o transakcii Siteserv",
+        null
+      ],
+      [
+        "7. september 2022",
+        "Zverejňujú správu na 1 500 stranách, ktorá označuje rozhodnutie o exkluzivite za „poškvrnené nekalosťami“ a „nerozumné“",
+        true
+      ],
+      [
+        "september 2022",
+        "Správa konštatuje, že predseda predajnej podkomisie Robert Dix podal „nepravdivé, zavádzajúce a klamlivé svedectvo v čestných vyhláseniach“",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>45 miliónov eur</strong> — cena, ktorú O'Brienova firma Millington zaplatila za Siteserv",
+      "<strong>119 miliónov eur</strong> — odpis IBRC zo 150 miliónov eur, ktoré Siteserv dlhovala",
+      "<strong>8,7 milióna eur</strong> — dodatočná splátka, ktorú banka mohla získať, ak by bol obchod komerčne zdravý"
+    ],
+    "courts": []
+  }
+}

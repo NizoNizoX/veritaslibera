@@ -1,0 +1,118 @@
+{
+  "slug": "agrokor",
+  "emoji": "🏬",
+  "title": "Agrokor: Todorić and 180 million euros in damage",
+  "period": "2017–",
+  "desc": "The indictment panel of the Zagreb County Court confirmed the indictment against former Agrokor owner Ivica Todorić and auditor Olivio Discordia for fraud that caused the concern almost 180 million euros in damage.",
+  "kategoria": "Verejné financie",
+  "kategoria_en": "Public finances",
+  "videoUrls": [
+    [
+      "07Ix8jwDodw",
+      "The Big Agrokor affair: the indictment returned to court again",
+      "Al Jazeera Balkans report on the indictment being sent back to court in the Agrokor case."
+    ],
+    [
+      "mGB5qc87KEw",
+      "End of the prosecution of Todorić's children and his right-hand man: the details of the Agrokor turnaround",
+      "RTL report on the details of the turnaround in the Agrokor case."
+    ]
+  ],
+  "country": "HR",
+  "sections": {
+    "intro": "<p>The Agrokor affair — the criminal proceedings against former concern owner <strong>Ivica Todorić</strong> — is entering its final phase after nine years. On <strong>16 July 2026</strong> the indictment panel of the Zagreb County Court confirmed the indictment against Todorić and auditor <strong>Olivio Discordia</strong> for fraud that, according to the indictment, caused the concern almost <strong>180 million euros</strong> in damage. This is the third version of the indictment, now covering <strong>6 defendants</strong> instead of the earlier <strong>15</strong>.</p><p>Before the indictment was confirmed, four co-defendants struck plea deals with the prosecution. Former auditor <strong>Sanja Hrstić</strong> pleaded guilty and on <strong>16 July 2026</strong> was sentenced by agreement to <strong>9 months</strong> in prison with a <strong>4-year</strong> probation period and <strong>10,000 euros</strong> in costs. As early as October 2025, former board member <strong>Tomislav Lučić</strong> (a suspended sentence of <strong>11 months</strong>) and former directors <strong>Alojzije Pandžić</strong> and <strong>Marijan Alagušić</strong> (<strong>9 months</strong> each) pleaded guilty.</p><p>According to the indictment, from <strong>2006</strong> to mid-<strong>2016</strong> Todorić and Lučić misrepresented Agrokor's finances and paid out undeserved dividends, and from <strong>2013</strong> to <strong>2017</strong> Todorić was paid over <strong>100 million euros</strong> to buy back shares from the EBRD. Todorić denies wrongdoing and says he did nothing illegal, while Discordia's poor health could see the proceedings against him separated.</p>",
+    "sources_intro": "<a href='https://portal.hr/en/novosti/hr/111057-potvrdena-optuznica-protiv-ivice-todorica-180-milijuna' target='_blank' rel='noopener'>Portal.hr: indictment against Todorić confirmed — 180 million euros in damage (16 July 2026)</a> · <a href='https://index.hr/vijesti/clanak/potvrdjena-optuznica-ivici-todoricu-sudit-ce-mu-se-za-milijune-izvucene-iz-agrokora/2814348.aspx' target='_blank' rel='noopener'>Index.hr: Indictment against Ivica Todorić confirmed (16 July 2026)</a> · <a href='https://tportal.hr/vijesti/clanak/potvrdena-optuznica-protiv-ivice-todorica-20260716' target='_blank' rel='noopener'>tportal: Indictment against Ivica Todorić confirmed</a> · <a href='https://glas-slavonije.hr/novosti/hrvatska/2026/07/16/potvrdena-optuznica-protiv-ivice-todorica-zbog-180-milijuna-eura-stete-za-agrokor-774914' target='_blank' rel='noopener'>Glas Slavonije: 180 million euros in damage to Agrokor (16 July 2026)</a> · <a href='https://jutarnji.hr/vijesti/crna-kronika/veliki-agrokor-todoric-jedini-optuzen-nakon-nagodbi-15728532' target='_blank' rel='noopener'>Jutarnji list: Only Ivica Todorić will stand trial</a>",
+    "figures": [
+      [
+        "Ivica Todorić",
+        "former owner of the Agrokor concern; the only remaining defendant alongside Discordia, denies any guilt"
+      ],
+      [
+        "Olivio Discordia",
+        "auditor; indicted alongside Todorić, proceedings could be separated due to his serious health condition"
+      ],
+      [
+        "Sanja Hrstić",
+        "former auditor; pleaded guilty, 9 months in prison with a 4-year probation period"
+      ],
+      [
+        "Tomislav Lučić",
+        "former Agrokor board member; pleaded guilty, suspended sentence of 11 months"
+      ],
+      [
+        "Alojzije Pandžić",
+        "former Agrokor director; pleaded guilty, suspended sentence of 9 months"
+      ],
+      [
+        "Marijan Alagušić",
+        "former Agrokor director; pleaded guilty, suspended sentence of 9 months"
+      ]
+    ],
+    "timeline": [
+      [
+        "from 2006 to mid-2016",
+        "According to the indictment, Todorić and Lučić agreed to misrepresent Agrokor's financial position and pay out undeserved dividends",
+        null
+      ],
+      [
+        "from 2013 to 2017",
+        "According to the indictment, Todorić was paid over 100 million euros from Agrokor's account to buy back shares from the EBRD",
+        null
+      ],
+      [
+        "end of 2024",
+        "The prosecution seeks an additional year to complete the new accounting and financial expert report",
+        null
+      ],
+      [
+        "end of July 2025",
+        "A third indictment is filed: 6 defendants instead of 15",
+        null
+      ],
+      [
+        "October 2025",
+        "Lučić, Pandžić and Alagušić plead guilty and strike plea deals; suspended sentences",
+        true
+      ],
+      [
+        "16 July 2026",
+        "Hrstić pleads guilty; 9 months in prison with a 4-year probation period and 10,000 euros in costs",
+        null
+      ],
+      [
+        "16 July 2026",
+        "The indictment panel confirms the indictment against Todorić and Discordia; damage to Agrokor of almost 180 million euros",
+        true
+      ]
+    ],
+    "financial": [
+      "<strong>almost 180 million euros</strong> – the damage to Agrokor according to the confirmed indictment",
+      "<strong>over 100 million euros</strong> – the amount paid to Todorić, according to the indictment, to buy back shares from the EBRD",
+      "<strong>10,000 euros</strong> – the costs Hrstić must pay alongside her suspended sentence"
+    ],
+    "courts": [
+      [
+        "16 July 2026",
+        "The indictment panel of the Zagreb County Court confirms the indictment against Todorić and Discordia",
+        true
+      ],
+      [
+        "16 July 2026",
+        "Hrstić is sentenced by agreement to 9 months in prison with a 4-year probation period",
+        null
+      ],
+      [
+        "October 2025",
+        "Lučić, Pandžić and Alagušić strike plea deals; suspended sentences",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia",
+    "justícia"
+  ],
+  "rok_zaciatok": 2017,
+  "rok_koniec": null,
+  "stav": "behí"
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "fimi-media",
+  "emoji": "🏛",
+  "title": "Fimi media: HDZ's slush fund and Sanader",
+  "period": "2008–2021",
+  "desc": "The Fimi media affair: money siphoned from state institutions and companies to finance the HDZ. In 2021 the Supreme Court finally sentenced Ivo Sanader to 7 years in prison and ordered the HDZ to return 14.6 million kuna.",
+  "kategoria": "Korupcia",
+  "kategoria_en": "Corruption",
+  "videoUrls": [],
+  "country": "HR",
+  "sections": {
+    "intro": "<p>The <strong>Fimi media</strong> affair is one of the biggest corruption scandals in Croatian politics. According to the verdicts, money from state institutions and companies was siphoned through the marketing agency <strong>Fimi media</strong>, owned by <strong>Nevenka Jurak</strong>, to finance the <strong>HDZ</strong>'s slush funds and the personal needs of former prime minister <strong>Ivo Sanader</strong>.</p><p>On <strong>13 October 2021</strong> the Supreme Court issued its final verdict after the retrial: Sanader's sentence was reduced from <strong>8</strong> to <strong>7 years</strong> in prison, while the HDZ had to pay <strong>3.5 million kuna</strong> in fines and return <strong>14.6 million kuna</strong> of unlawful benefit for siphoning money. The sentences of the co-defendants were also confirmed — treasurer Mladen Barišić <strong>2 years and 10 months</strong>, cashier Branka Pavošević <strong>1 year and 4 months</strong> — while spokesman Ratko Maček was acquitted.</p><p>A year later, on <strong>13 October 2022</strong>, the Zagreb County Court ordered almost <strong>12 million kuna</strong> of blocked, unlawfully acquired profit from Fimi media to be paid into the state budget.</p>",
+    "sources_intro": "<a href='https://www.jutarnji.hr/vijesti/hrvatska/presuda-za-fimi-mediju-sanaderu-smanjena-zatvorska-kazna-hdz-mora-vratiti-14-6-mil-kuna-15109772' target='_blank' rel='noopener'>Jutarnji list: Fimi Media verdict — the HDZ must return 14.6 million kuna</a> · <a href='https://www.index.hr/vijesti/clanak/presuda-o-najvecoj-aferi-hdza-gotovo-12-milijuna-kuna-mora-biti-vraceno-u-proracun/2403053.aspx' target='_blank' rel='noopener'>Index.hr: Verdict in the HDZ's biggest affair — almost 12 million kuna to the budget</a> · <a href='https://net.hr/danas/vijesti/vrhovni-sud-donio-odluku-o-sanaderu-i-hdz-u-u-slucaju-fimi-media-c270cafa-2c2e-11ec-a53e-6a8c9c74185c' target='_blank' rel='noopener'>Net.hr: Supreme Court on Fimi media — Sanader's sentence reduced, the HDZ's fine upheld</a> · <a href='https://vijesti.hrt.hr/hrvatska/pravosudna-2021-konacne-presude-sanaderu-i-hdz-u-pod-lupom-dorh-i-lokalni-serifi-4403720' target='_blank' rel='noopener'>HRT: The judiciary in 2021 — final verdicts for Sanader and the HDZ</a>",
+    "figures": [
+      [
+        "Ivo Sanader",
+        "former prime minister and HDZ president; finally sentenced to 7 years in prison"
+      ],
+      [
+        "Nevenka Jurak",
+        "owner of the Fimi media marketing agency after which the affair was named; died during the proceedings"
+      ],
+      [
+        "Mladen Barišić",
+        "former HDZ treasurer; finally sentenced to 2 years and 10 months in prison"
+      ],
+      [
+        "Branka Pavošević",
+        "cashier; finally sentenced to 1 year and 4 months in prison"
+      ],
+      [
+        "Ratko Maček",
+        "spokesman of Sanader's government; acquitted"
+      ]
+    ],
+    "timeline": [
+      [
+        "2013",
+        "The Zagreb County Court issues the first, stricter verdict in the Fimi media affair",
+        null
+      ],
+      [
+        "2016",
+        "A retrial begins after the Supreme Court annulled the first verdict",
+        null
+      ],
+      [
+        "November 2020",
+        "Sanader's co-defendants are convicted in the retrial, not yet final",
+        null
+      ],
+      [
+        "13 October 2021",
+        "The Supreme Court issues the final verdict: Sanader's sentence cut from 8 to 7 years, the HDZ pays 3.5 million kuna and returns 14.6 million kuna",
+        true
+      ],
+      [
+        "13 October 2021",
+        "Co-defendants' sentences confirmed: Barišić 2 years and 10 months, Pavošević 1 year and 4 months; Maček acquitted",
+        null
+      ],
+      [
+        "13 October 2022",
+        "The Zagreb County Court orders almost 12 million kuna of blocked profit to be paid into the state budget",
+        null
+      ]
+    ],
+    "financial": [
+      "<strong>3.5 million kuna</strong> – the HDZ's fine for siphoning money from state institutions and companies",
+      "<strong>14.6 million kuna</strong> – the unlawful benefit the HDZ must return to the state budget",
+      "<strong>almost 12 million kuna</strong> – the blocked, unlawfully acquired profit of Fimi media paid into the budget (2022 ruling)"
+    ],
+    "courts": [
+      [
+        "13 October 2021",
+        "The Supreme Court confirms the verdict: Sanader 7 years in prison, the HDZ a 3.5 million kuna fine and return of 14.6 million kuna",
+        true
+      ],
+      [
+        "13 October 2021",
+        "The Supreme Court confirms the co-defendants' sentences and acquits Ratko Maček",
+        null
+      ],
+      [
+        "13 October 2022",
+        "The Zagreb County Court orders almost 12 million kuna to be paid into the budget",
+        null
+      ]
+    ]
+  },
+  "themes": [
+    "korupcia"
+  ],
+  "rok_zaciatok": 2008,
+  "rok_koniec": 2021,
+  "stav": "uzavreté (právoplatné)"
+}
