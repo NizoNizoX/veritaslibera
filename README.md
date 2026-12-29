@@ -6,10 +6,10 @@ súdne rozhodnutia, videá a zdroje — primárny zdroj vždy ako prvý anchor.
 
 ## Stav archívu
 
-- **120 kariet**: 65 SK · 17 CZ · 13 HU · 25 EÚ (Poľsko, Rumunsko, FR/DE/IT/ES/AT/DK/MT/MD…)
+- **158 kariet**: 66 SK · 17 CZ · 13 HU · 62 EÚ (DE, PL, RO, ES, IT, FR, AT, BE, DK, MT, MD, HR, SI, EL, PT, IE, LU, CZ…)
 - 3 mutácie každej karty: **pôvodný jazyk** (orig) + **EN** + **SK**; pri SK kartách orig+EN.
   Čeština pri CZ kartách nie je „mutácia navyše" — originál CZ karty je česky.
-- 1 500+ dátumových bodov v časovej osi celého archívu (`index.json`), fulltext bez diakritiky,
+- 1 900+ dátumových bodov v časovej osi celého archívu (`index.json`), fulltext bez diakritiky,
   filter podľa kategórie a krajiny.
 
 ## Architektúra
