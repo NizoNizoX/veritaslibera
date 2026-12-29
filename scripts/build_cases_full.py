@@ -49,7 +49,8 @@ sk_list = list(master) + [c for c in inline if c["slug"] not in DUP]
 have = {c["slug"] for c in sk_list}
 for s in slugs_in("vk-cases", ".json"):
     if s not in have:
-        sk_list.append(load(os.path.join(B, "vk-cases", s + ".json")))
+        _pu = os.path.join(B, "vk-cases", s + ".json"); _pr = os.path.join(R, "vk-cases", s + ".json")
+        sk_list.append(load(_pu if os.path.exists(_pu) else _pr))
 
 LEGACY_KAT = {"sasanka": "Politika", "ct": "Korupcia", "ktag": "Verejné financie",
               "pandemicka-obstaravania": "Korupcia", "vojna-v-policii": "Politika", "zrusenie-sps": "Politika"}

@@ -1,0 +1,103 @@
+{
+ "slug": "olympic-arena-samorin",
+ "emoji": "🏟️",
+ "title": "Olympic Arena in Šamorín for 20 million euros",
+ "period": "2024–",
+ "desc": "The government approved 20 million euros for a multi-purpose Olympic Arena hall next to the X-Bionic Sphere resort in Šamorín. The Supreme Audit Office later found the ministry signed the contract with a recipient not registered in the Public Sector Partners Register; the hall will be owned by a private entity, not the state.",
+ "kategoria": "Verejné financie",
+ "kategoria_en": "Public finances",
+ "country": "SK",
+ "themes": [
+  "korupcia"
+ ],
+ "stav": "behí",
+ "rok_zaciatok": 2024,
+ "rok_koniec": null,
+ "videoUrls": [
+  [
+   "vVToyWEWs5E",
+   "Cez čiaru: Hoffmann's daughter bought X-Bionic for a euro. The state will add 20 million",
+   "Nadácia Zastavme korupciu on the state's 20 million euro support for the Olympic Arena hall in Šamorín."
+  ]
+ ],
+ "sections": {
+  "intro": "<p>On <strong>13 November 2024</strong> the government approved a contribution of <strong>20 million euros</strong> for the construction of the multi-purpose Olympic Arena hall in Šamorín. The money is to go to <strong>Olympic arena, s. r. o.</strong>, a company founded with partners by the Slovak Olympic and Sports Committee (SOŠV) to secure a public-private partnership. The hall is to stand next to the <strong>X-Bionic Sphere</strong> sports resort, meet the standards of FIBA, FIVB, IHF, ITF and IFF, and have a capacity of at least <strong>5000</strong> spectators. The estimated value of the investment plan is <strong>31 million euros</strong>, with the owner of the resort to co-finance the rest.</p><p>The Ministry of Tourism and Sport signed the contribution contract with the company on <strong>20 December 2024</strong>. In October 2026 the Supreme Audit Office (NKÚ) found that at the time of signature the recipient was not registered in the <strong>Public Sector Partners Register</strong> and the ministry had not verified compliance with the statutory or contractual conditions – allowing a binding relationship to arise without the conditions being met. Then minister <strong>Dušan Keketi</strong> claimed this was not unlawful state aid and that the Hungarian side had shown interest in borrowing sports venues, as Hungary wants to organise the Summer Olympics.</p><p>The company Olympic arena was founded on <strong>31 August 2024</strong>; its partners are X-BIONIC SPHERE and Sport Event, the architect is the studio Becker architekti, and the hall is to have 4 480 m² of sports areas for <strong>5004</strong> spectators. The foundation stone was tapped on <strong>8 January 2025</strong> also by International Olympic Committee president <strong>Thomas Bach</strong>. New sports minister <strong>Rudolf Huliak</strong> said in March 2025 that the state had already sent the money, that legal analyses were under way and that he wanted to challenge the contract; opposition MP <strong>Alojz Hlina</strong> (SaS) pointed out a biogas station right next to the hall. The public procurement was won by the Žilina-based company <strong>ODU trade</strong>; the works contract was signed on 27 November 2025 for <strong>24 390 243,90 €</strong>. According to Pravda the hall will be owned by a private entity rather than the state, and under the schedule it must be completed by the end of 2026.</p>",
+  "sources_intro": "<a href=\"https://www.olympic.sk/clanok/131124-olympic-arena-vlada\">SOŠV/TASR — Government approved 20 million euros for the Olympic Arena in Šamorín (13. 11. 2024)</a> · <a href=\"https://www.nku.gov.sk/-/do-sportu-smeruju-miliony-ich-kontrola-je-pre-nedostatocnu-legislativu-slaba\">NKÚ SR — Millions go to sport, oversight is weak (29. 10. 2026)</a> · <a href=\"https://www.pravda.sk/spravy/domace/clanok/777398-olympijska-pycha-ci-drahy-omyl-projekt-olympic-areny-za-31-milionov-zostane-mimo-majetku-statu-vystavbe-sa-nevyhneme\">Pravda — Olympic pride or an expensive mistake? (7. 12. 2025)</a> · <a href=\"https://www.crz.gov.sk/zmluva/11677882/\">CRZ — Works contract no. 0001/2025 (27. 11. 2025)</a> · <a href=\"https://dennikn.sk/minuta/4535727\">Denník N — Huliak: the state has already sent the money (21. 3. 2025)</a> · <a href=\"https://www.asb.sk/aktualne/olympic-arenu-v-samorine-pre-15-sportov-by-mali-postavit-do-dvoch-rokov\">ASB — Olympic arena in Šamorín for 15 sports (8. 1. 2025)</a>",
+  "figures": [
+   [
+    "Rudolf Huliak",
+    "minister of tourism and sport, critic of the contract (2025)"
+   ],
+   [
+    "Dušan Keketi",
+    "former minister of tourism and sport, signed the contract"
+   ],
+   [
+    "Anton Siekel",
+    "president of the Slovak Olympic and Sports Committee"
+   ],
+   [
+    "Miroslav Krištofovič",
+    "managing director of Olympic arena, board member of X-Bionic Sphere"
+   ],
+   [
+    "Alojz Hlina",
+    "SaS MP, critic of building next to a biogas station"
+   ],
+   [
+    "Thomas Bach",
+    "president of the International Olympic Committee (2025)"
+   ]
+  ],
+  "timeline": [
+   [
+    "13 November 2024",
+    "The government approved a contribution of 20 million euros for Olympic arena, s. r. o. to build the multi-purpose hall next to X-Bionic Sphere; total plan 31 million euros, at least 5000 spectators.",
+    true
+   ],
+   [
+    "20 December 2024",
+    "The Ministry of Tourism and Sport signed the contract on a contribution of 20 million euros with Olympic arena; according to NKÚ the company was not registered in the Public Sector Partners Register at the time.",
+    null
+   ],
+   [
+    "8 January 2025",
+    "The foundation stone was tapped also by IOC president Thomas Bach; investor Olympic arena (founded 31 August 2024), architect Becker architekti, 4 480 m² of sports areas for 5004 spectators.",
+    null
+   ],
+   [
+    "21 March 2025",
+    "Sports minister Rudolf Huliak: the state has already sent the money to the company, he is doing legal analyses and wants to challenge the contract; SaS MP Alojz Hlina pointed to a biogas station next to the hall.",
+    null
+   ],
+   [
+    "September 2025",
+    "The public procurement for the builder was won by the Žilina-based company ODU trade.",
+    null
+   ],
+   [
+    "27 November 2025",
+    "Works contract signed with ODU trade for 24 390 243,90 € (published on 2 December 2025); the sum may no longer be changed under it.",
+    true
+   ],
+   [
+    "7 December 2025",
+    "Pravda: the state will not own the hall, it will remain with a private owner; under the schedule it must be completed by the end of 2026 or the builder loses its funding.",
+    null
+   ],
+   [
+    "29 October 2026",
+    "NKÚ: the ministry signed the contract on 20 December 2024 with a recipient not registered in the Public Sector Partners Register and did not verify the statutory conditions.",
+    true
+   ]
+  ],
+  "financial": [
+   "<strong>EUR 20 million</strong> — state contribution of the Ministry of Tourism and Sport to Olympic arena, s. r. o. (government 13. 11. 2024, contract 20. 12. 2024)",
+   "<strong>EUR 31 million</strong> — estimated value of the investment plan; the rest is the resort owner's contribution",
+   "<strong>24 390 243,90 €</strong> — works contract with ODU trade, s. r. o. (27. 11. 2025)",
+   "<strong>4 480 m²</strong> — sports areas of the hall, capacity <strong>5004</strong> spectators"
+  ],
+  "courts": []
+ },
+ "overeno": "2026-12-29"
+}
